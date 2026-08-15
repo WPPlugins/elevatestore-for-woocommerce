@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Out of Stock">
+  <rect x="15" y="65" width="170" height="70" rx="6" fill="#6b7280"/>
+  <rect x="24" y="74" width="152" height="52" rx="3" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 6" opacity="0.85"/>
+  <text x="100" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="19" fill="#ffffff">OUT OF</text>
+  <text x="100" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="19" fill="#ffffff">STOCK</text>
+</svg>

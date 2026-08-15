@@ -1,0 +1,405 @@
+/*
+ * Frontend styles for the Product Badge module. Color, radius, font size and
+ * padding are supplied as CSS custom properties via an inline <style> block
+ * (see ESFW_Product_Badge::enqueue_styles()) so they can reflect the admin
+ * settings without editing this file.
+ */
+
+.woocommerce div.product,
+.woocommerce-page div.product,
+.woocommerce ul.products li.product,
+.woocommerce-page ul.products li.product,
+li.wc-block-product,
+.wc-block-components-product-image,
+.wp-block-woocommerce-product-image-gallery,
+.woocommerce-product-gallery {
+  position: relative;
+}
+
+.esfw-badge-position-wrap {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+  max-width: calc(100% - 24px);
+}
+
+.esfw-badge-pos-top-left {
+  top: 12px;
+  left: 12px;
+  align-items: flex-start;
+}
+
+.esfw-badge-pos-top-right {
+  top: 12px;
+  right: 12px;
+  align-items: flex-end;
+}
+
+.esfw-badge-pos-bottom-left {
+  bottom: 12px;
+  left: 12px;
+  align-items: flex-start;
+}
+
+.esfw-badge-pos-bottom-right {
+  bottom: 12px;
+  right: 12px;
+  align-items: flex-end;
+}
+
+.esfw-product-badge {
+  position: relative;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px;
+  min-width: 64px;
+  min-height: var(--esfw-badge-min-height, 42px);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  font-size: var(--esfw-badge-font-size, 15px);
+  padding: var(--esfw-badge-pad-v, 12px) var(--esfw-badge-pad-h, 22px);
+  color: var(--esfw-badge-color, #ffffff);
+  background-color: var(--esfw-badge-bg, #7c3aed);
+  background-image: linear-gradient(
+    135deg,
+    var(--esfw-badge-bg, #7c3aed),
+    var(--esfw-badge-bg-end, #5b21b6)
+  );
+  border-radius: var(--esfw-badge-radius, 12px);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.esfw-product-badge-inline .esfw-product-badge {
+  margin-inline-start: 6px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.esfw-product-badge:hover {
+  transform: translateY(-2px);
+}
+
+.esfw-product-badge-image {
+  display: block;
+  height: auto;
+  object-fit: contain;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.esfw-product-badge-image:hover {
+  transform: translateY(-2px);
+}
+
+.esfw-product-badge-image.esfw-badge-shadow {
+  box-shadow: none;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.2));
+}
+
+.esfw-product-badge-image.esfw-badge-shadow:hover {
+  filter: drop-shadow(0 9px 14px rgba(0, 0, 0, 0.24));
+}
+
+.esfw-badge-image-small {
+  width: 48px;
+}
+
+.esfw-badge-image-medium {
+  width: 72px;
+}
+
+.esfw-badge-image-large {
+  width: 100px;
+}
+
+.esfw-badge-image-auto {  
+  width: auto;
+  min-width: 72px;
+  max-width: 140px;
+  max-height: 72px;
+}
+
+@media (max-width: 768px) {
+  /* .esfw-badge-image-small {
+    width: 40px;
+  }
+
+  .esfw-badge-image-medium {
+    width: 56px;
+  }
+
+  .esfw-badge-image-large {
+    width: 76px;
+  }
+
+  .esfw-badge-image-auto {
+    max-width: 110px;
+    max-height: 56px;
+  }
+}    */
+
+.esfw-badge-shape-rectangle {
+  border-radius: var(--esfw-badge-rect-radius, 4px);
+}
+
+.esfw-badge-shape-pill {
+  border-radius: var(--esfw-badge-pill-radius, 22px);
+  padding-inline: calc(var(--esfw-badge-pad-h, 22px) * 1.15);
+}
+
+.esfw-badge-shape-circle {
+  border-radius: 50%;
+  width: var(--esfw-badge-min-height, 42px);
+  height: var(--esfw-badge-min-height, 42px);
+  min-width: var(--esfw-badge-min-height, 42px);
+  min-height: var(--esfw-badge-min-height, 42px);
+  max-width: var(--esfw-badge-min-height, 42px);
+  padding: 4px;
+  white-space: normal;
+  word-break: break-word;
+  text-align: center;
+  font-size: calc(var(--esfw-badge-font-size, 15px) * 0.72);
+  line-height: 1.05;
+}
+
+.esfw-badge-shape-ribbon {
+  border-radius: 0;
+  padding-inline: calc(var(--esfw-badge-pad-h, 22px) * 1.3);
+  clip-path: polygon(4% 0%, 96% 0%, 100% 50%, 96% 100%, 4% 100%, 0% 50%);
+}
+
+.esfw-badge-shape-corner-ribbon {
+  border-radius: 0;
+  min-width: 150px;
+  width: 150px;
+  padding: calc(var(--esfw-badge-pad-v, 12px) * 0.75) 0;
+  text-align: center;
+  transform: rotate(-45deg);
+  margin: 10px -40px 0 -40px;
+  box-shadow: none !important;
+}
+
+.esfw-badge-shape-corner-ribbon:hover {
+  transform: rotate(-45deg);
+}
+
+.esfw-badge-pos-top-right .esfw-badge-shape-corner-ribbon,
+.esfw-badge-pos-bottom-left .esfw-badge-shape-corner-ribbon {
+  transform: rotate(45deg);
+}
+
+.esfw-badge-pos-top-right .esfw-badge-shape-corner-ribbon:hover,
+.esfw-badge-pos-bottom-left .esfw-badge-shape-corner-ribbon:hover {
+  transform: rotate(45deg);
+}
+
+.esfw-badge-shape-diamond {
+  background-color: transparent;
+  background-image: none;
+  width: calc(var(--esfw-badge-min-height, 42px) * 1.05);
+  height: calc(var(--esfw-badge-min-height, 42px) * 1.05);
+  min-width: calc(var(--esfw-badge-min-height, 42px) * 1.05);
+  min-height: calc(var(--esfw-badge-min-height, 42px) * 1.05);
+  max-width: calc(var(--esfw-badge-min-height, 42px) * 1.05);
+  padding: 0;
+  border-radius: 0;
+  font-size: calc(var(--esfw-badge-font-size, 15px) * 0.7);
+}
+
+.esfw-badge-shape-diamond::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 4px;
+  background-color: var(--esfw-badge-bg, #7c3aed);
+  background-image: linear-gradient(
+    135deg,
+    var(--esfw-badge-bg, #7c3aed),
+    var(--esfw-badge-bg-end, #5b21b6)
+  );
+  transform: rotate(45deg);
+}
+
+.esfw-badge-shape-hexagon {
+  background-color: transparent;
+  background-image: none;
+  border-radius: 0;
+  padding: var(--esfw-badge-pad-v, 12px)
+    calc(var(--esfw-badge-pad-h, 22px) * 1.5);
+}
+
+.esfw-badge-shape-hexagon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--esfw-badge-bg, #7c3aed);
+  background-image: linear-gradient(
+    135deg,
+    var(--esfw-badge-bg, #7c3aed),
+    var(--esfw-badge-bg-end, #5b21b6)
+  );
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.esfw-badge-shape-flag {
+  border-radius: 0;
+  padding-inline: calc(var(--esfw-badge-pad-h, 22px) * 0.9)
+    calc(var(--esfw-badge-pad-h, 22px) * 1.6);
+  clip-path: polygon(0% 0%, 82% 0%, 100% 50%, 82% 100%, 0% 100%);
+}
+
+.esfw-badge-shape-outline {
+  background-color: transparent;
+  background-image: none;
+  color: var(--esfw-badge-bg, #7c3aed);
+  border: 2px solid var(--esfw-badge-bg, #7c3aed);
+  padding: calc(var(--esfw-badge-pad-v, 12px) - 2px)
+    calc(var(--esfw-badge-pad-h, 22px) - 2px);
+}
+
+.esfw-badge-shape-glass {
+  background-color: rgba(255, 255, 255, 0.16);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: var(--esfw-badge-color, #ffffff);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.esfw-badge-shape-tag {
+  border-radius: 0;
+  padding: var(--esfw-badge-pad-v, 12px)
+    calc(var(--esfw-badge-pad-h, 22px) * 0.9) var(--esfw-badge-pad-v, 12px)
+    calc(var(--esfw-badge-pad-h, 22px) * 1.4);
+  clip-path: polygon(18% 0%, 100% 0%, 100% 100%, 18% 100%, 0% 50%);
+}
+
+.esfw-badge-shape-tag::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  transform: translateY(-50%);
+}
+
+.esfw-badge-shadow.esfw-badge-shape-ribbon,
+.esfw-badge-shadow.esfw-badge-shape-tag,
+.esfw-badge-shadow.esfw-badge-shape-flag,
+.esfw-badge-shadow.esfw-badge-shape-corner-ribbon {
+  box-shadow: none !important;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.2));
+}
+
+.esfw-badge-shadow.esfw-badge-shape-ribbon:hover,
+.esfw-badge-shadow.esfw-badge-shape-tag:hover,
+.esfw-badge-shadow.esfw-badge-shape-flag:hover,
+.esfw-badge-shadow.esfw-badge-shape-corner-ribbon:hover {
+  filter: drop-shadow(0 9px 14px rgba(0, 0, 0, 0.24));
+}
+
+.esfw-badge-shadow.esfw-badge-shape-diamond::before,
+.esfw-badge-shadow.esfw-badge-shape-hexagon::before {
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.esfw-badge-shadow {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.esfw-badge-shadow:hover {
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 768px) {
+  .esfw-badge-hide-mobile {
+    display: none;
+  }
+
+  .esfw-product-badge {
+    font-size: calc(var(--esfw-badge-font-size, 15px) * 0.9);
+    padding: calc(var(--esfw-badge-pad-v, 12px) * 0.85)
+      calc(var(--esfw-badge-pad-h, 22px) * 0.85);
+    min-height: calc(var(--esfw-badge-min-height, 42px) * 0.9);
+  }
+
+  .esfw-badge-shape-circle {
+    width: calc(var(--esfw-badge-min-height, 42px) * 0.85);
+    height: calc(var(--esfw-badge-min-height, 42px) * 0.85);
+    min-width: calc(var(--esfw-badge-min-height, 42px) * 0.85);
+    min-height: calc(var(--esfw-badge-min-height, 42px) * 0.85);
+    max-width: calc(var(--esfw-badge-min-height, 42px) * 0.85);
+  }
+}
+
+@keyframes esfw-badge-fade {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes esfw-badge-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes esfw-badge-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.esfw-badge-anim-fade {
+  animation: esfw-badge-fade 1.6s ease-in-out infinite;
+}
+
+.esfw-badge-anim-bounce {
+  animation: esfw-badge-bounce 1.2s ease-in-out infinite;
+}
+
+.esfw-badge-anim-pulse {
+  animation: esfw-badge-pulse 1.2s ease-in-out infinite;
+}
+
+.esfw-badge-shape-corner-ribbon.esfw-badge-anim-bounce {
+  animation: none;
+}

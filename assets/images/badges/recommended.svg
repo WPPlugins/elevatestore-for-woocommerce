@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Recommended">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="70" width="180" height="60" rx="30" fill="url(#g)"/>
+  <circle cx="47" cy="100" r="17" fill="#ffffff" opacity="0.9"/>
+  <path d="M39 100 L45 107 L57 92" fill="none" stroke="#0e7490" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="122" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#ffffff">RECOMMENDED</text>
+</svg>

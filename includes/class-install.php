@@ -1,0 +1,64 @@
+<?php
+
+if (!defined('ABSPATH')) {
+    exit;
+}
+
+class ESFW_Install
+{
+
+    /**
+     * Create the necessary database tables for the plugin.
+     * @since 1.0.0
+     */
+
+    public static function create_tables()
+    {
+        global $wpdb;
+
+        $table_name = $wpdb->prefix . 'esfw_product_codes';
+        $charset_collate = $wpdb->get_charset_collate();
+
+        require_once ABSPATH . 'wp-admin/includes/upgrade.php';
+
+        $sql = "CREATE TABLE $table_name (
+            id BIGINT(20) UNSIGNED NOT NULL AUTO_INCREMENT,
+            product_id BIGINT(20) UNSIGNED NOT NULL,
+            variation_id BIGINT(20) UNSIGNED DEFAULT NULL,
+            product_code VARCHAR(255) NOT NULL,
+            product_type VARCHAR(50) NOT NULL,
+            sku VARCHAR(255) DEFAULT NULL,
+            status VARCHAR(20) DEFAULT 'active',
+            source VARCHAR(50) DEFAULT 'manual',
+            created_by BIGINT(20) UNSIGNED DEFAULT NULL,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+            updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+            PRIMARY KEY (id),
+            UNIQUE KEY product_code (product_code),
+            KEY product_id (product_id),
+            KEY variation_id (variation_id)
+        ) $charset_collate;";
+
+        dbDelta($sql);
+
+        $badges_table_name = $wpdb->prefix . 'esfw_product_badges';
+
+        $badges_sql = "CREATE TABLE $badges_table_name (
+            id BIGINT(20) UNSIGNED NOT NULL AUTO_INCREMENT,
+            product_id BIGINT(20) UNSIGNED NOT NULL,
+            variation_id BIGINT(20) UNSIGNED DEFAULT NULL,
+            badge_type VARCHAR(20) NOT NULL,
+            custom_text VARCHAR(255) DEFAULT NULL,
+            status VARCHAR(20) DEFAULT 'active',
+            source VARCHAR(50) DEFAULT 'manual',
+            created_by BIGINT(20) UNSIGNED DEFAULT NULL,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+            updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+            PRIMARY KEY (id),
+            KEY product_id (product_id),
+            KEY variation_id (variation_id)
+        ) $charset_collate;";
+
+        dbDelta($badges_sql);
+    }
+}

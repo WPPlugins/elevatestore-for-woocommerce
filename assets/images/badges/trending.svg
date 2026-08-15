@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Trending">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="70" width="180" height="60" rx="30" fill="url(#g)"/>
+  <polygon points="36,110 36,88 58,88 58,80 74,100 58,120 58,112" fill="#ffffff" opacity="0.9"/>
+  <text x="122" y="107" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#ffffff">TRENDING</text>
+</svg>

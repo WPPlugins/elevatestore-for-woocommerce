@@ -1,0 +1,376 @@
+@media (max-width: 320px) {
+  .esfw-admin-wrap {
+    margin: 8px 8px 0 0;
+  }
+
+  .esfw-logo {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .esfw-header {
+    padding: 10px;
+  }
+
+  .esfw-sidebar-menu .esfw-submenu,
+  .esfw-sidebar-menu .esfw-menu-item {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 0;
+    border: 1px solid #e5e7eb;
+  }
+
+  .esfw-sidebar-menu .esfw-menu-item.active {
+    background: #7c3aed;
+    color: #fff;
+    border-color: #7c3aed
+  }
+
+  .esfw-header-left {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .esfw-header .heading-one {
+    font-size: 16px;
+  }
+
+  .esfw-header p {
+    font-size: 12px;
+  }
+
+  .esfw-layout {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .esfw-sidebar,
+  .esfw-main-content,
+  .esfw-right-sidebar {
+    width: 100%;
+  }
+
+  .esfw-sidebar-menu {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .esfw-sidebar-menu .esfw-submenu,
+  .esfw-sidebar-menu .esfw-menu-item {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 8px 6px;
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+
+  .esfw-feature-header {
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .esfw-feature-header .heading-two {
+    font-size: 16px;
+    white-space: normal;
+  }
+
+  .esfw-feature-header p {
+    font-size: 12px;
+  }
+
+  .esfw-setting-toggle {
+    display: block;
+  }
+
+  .esfw-tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+    padding: 0 10px;
+    gap: 12px;
+  }
+
+  .esfw-tab {
+    font-size: 13px;
+    padding: 12px 0;
+    white-space: nowrap;
+  }
+
+  .esfw-settings-box {
+    padding: 10px;
+  }
+
+  .esfw-setting-row label {
+    font-size: 12px;
+
+  }
+
+  .esfw-setting-row input[type="text"],
+  .esfw-setting-row select {
+    font-size: 12px !important;
+    padding: 6px 8px;
+    max-width: 100%;
+  }
+
+  .esfw-display-item {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .esfw-display-item label:first-child {
+    font-size: 12px;
+  }
+
+  .esfw-actions {
+    padding: 10px;
+  }
+
+  .esfw-actions .button-primary {
+    width: 100%;
+    text-align: center;
+  }
+
+  .esfw-side-card {
+    padding: 10px;
+  }
+
+  .esfw-side-card .heading-three {
+    font-size: 14px;
+  }
+
+
+  /* ---- Barcode Live Preview card ---- */
+  .esfw-barcode-type-gallery {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .esfw-barcode-preview-card {
+    padding: 10px;
+  }
+
+  .esfw-barcode-preview-stage {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    overflow-x: auto;
+  }
+
+  #esfw-barcode-preview-wrap {
+    max-width: 100%;
+  }
+
+  .esfw-barcode-preview-image svg {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .esfw-barcode-preview-desc {
+    font-size: 11px;
+    text-align: center;
+  }
+
+  /* ---- Badge Live Preview card ---- */
+  .esfw-radio-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+
+  .esfw-badge-preview-card {
+    padding: 10px;
+  }
+
+  .esfw-badge-preview-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 10px;
+    min-height: 80px;
+  }
+
+  #esfw-badge-preview-wrap {
+    position: relative;
+    max-width: 100%;
+  }
+
+  #esfw-badge-preview-badge {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+@media (min-width: 375px) and (max-width:425px) {
+
+  .esfw-admin-wrap {
+    margin: 10px 10px 0 0;
+  }
+
+  /* Header: logo + text stack vertically */
+  .esfw-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .esfw-header {
+    padding: 15px;
+  }
+
+  .esfw-header-left {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .esfw-header .heading-one {
+    line-height: 25px;
+    font-size: 20px;
+  }
+
+  /* Layout: sidebar, main content, right sidebar all stack full-width */
+  .esfw-layout {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .esfw-sidebar,
+  .esfw-right-sidebar,
+  .esfw-main-content {
+    width: 100%;
+  }
+
+  .esfw-sidebar-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    white-space: normal;
+  }
+
+  .esfw-sidebar-menu .esfw-submenu,
+  .esfw-sidebar-menu .esfw-menu-item {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 0;
+    border: 1px solid #e5e7eb;
+  }
+
+  .esfw-sidebar-menu .esfw-menu-item.active {
+    background: hsl(262, 83%, 58%);
+    color: #fff;
+    border-color: #7c3aed
+  }
+
+  .esfw-feature-header {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .esfw-feature-header .heading-two {
+    font-size: 18px;
+    white-space: normal;
+  }
+
+  /* Tabs: horizontal scroll */
+  .esfw-tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 0 15px;
+    gap: 16px;
+  }
+
+  .esfw-settings-box {
+    padding: 15px;
+  }
+
+  .esfw-setting-row input[type="text"],
+  .esfw-setting-row select {
+    max-width: 100%;
+
+  }
+
+  .esfw-setting-row input {
+    font-size: 13px !important;
+  }
+
+  .esfw-prefix-fields .esfw-setting-row {
+    margin-bottom: 18px;
+  }
+
+  .esfw-color-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .esfw-display-item {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .esfw-actions {
+    padding: 12px 15px;
+  }
+
+  /* Right sidebar cards */
+  .esfw-side-card {
+    padding: 14px;
+  }
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .esfw-layout {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .esfw-sidebar {
+    flex: 0 0 100%;
+    order: -1;
+  }
+
+  .esfw-sidebar-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .esfw-sidebar-menu .esfw-submenu,
+  .esfw-sidebar-menu .esfw-menu-item {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+    cursor: pointer;
+  }
+
+  .esfw-sidebar-menu .esfw-submenu.active,
+  .esfw-sidebar-menu .esfw-menu-item.active {
+    background: #7c3aed;
+    color: #fff;
+    border-color: #7c3aed;
+  }
+
+  .esfw-main-content {
+    order: 1;
+    flex: 1 1 60%;
+  }
+
+  .esfw-right-sidebar {
+    order: 2;
+    flex: 1 1 30%;
+  }
+}

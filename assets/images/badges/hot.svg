@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Hot">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <polygon points="190,100 177.9,145 145,177.9 100,190 55,177.9 22.1,145 10,100 22.1,55 55,22.1 100,10 145,22.1 177.9,55" fill="url(#g)"/>
+  <text x="100" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="38" fill="#ffffff">HOT</text>
+</svg>
