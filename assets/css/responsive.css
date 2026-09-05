@@ -181,7 +181,7 @@
   /* ---- Badge Live Preview card ---- */
   .esfw-radio-row {
     display: flex;
-    flex-wrap: nowrap;
+    /* flex-wrap: nowrap; */
     gap: 20px;
   }
 
@@ -205,6 +205,50 @@
   #esfw-badge-preview-badge {
     font-size: 12px;
     padding: 6px 12px;
+  }
+
+  .badge-style-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .esfw-custom-badge-design-field .badge-style-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .esfw-custom-badge-design-field .badge-style {
+    min-height: 78px;
+    padding: 8px;
+  }
+
+  #badge-appearance .badge-style {
+    width: 80%;
+    height: 100%;
+  }
+
+  #esfw-color-pair-row {
+    display: block;
+  }
+
+  .esfw-barcode-warning {
+    margin: 6px 19px !important;
+    padding: 6px 8px !important;
+  }
+
+  #esfw-badge-preview-badge .esfw-badge-preview-img {
+    display: block;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .esfw-barcode-print-link {
+    margin: 6px 19px !important;
   }
 }
 
@@ -327,9 +371,41 @@
     padding: 14px;
   }
 
+  /* Badge-style */
+  .badge-style-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  #esfw-color-pair-row {
+    display: block;
+  }
+
+  .esfw-custom-badge-design-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .esfw-barcode-warning {
+    margin: 6px 19px !important;
+    padding: 6px 8px !important;
+  }
+
+  .esfw-barcode-print-link {
+    margin: 6px 19px !important;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {
+
+  .esfw-tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+    padding: 0 10px;
+    gap: 12px;
+  }
+
   .esfw-layout {
     display: flex;
     flex-wrap: wrap;
@@ -373,4 +449,54 @@
     order: 2;
     flex: 1 1 30%;
   }
+
+  .badge-style-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .esfw-custom-badge-design-field .badge-style-wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  #esfw-color-pair-row {
+    display: block;
+  }
+
+  .esfw-custom-badge-design-grid {
+    grid-template-columns: repeat(3, minmax(100px, 1fr));
+  }
+  .esfw-barcode-warning {
+    margin-left: 170px !important;
+    padding: 6px 8px !important;
+  }
+   .esfw-barcode-print-link {
+    margin: 6px 170px !important;
+  }
+    .esfw-badge-hide-mobile {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  .esfw-product-badge {
+    font-size: calc(var(--esfw-badge-font-size, 15px) * 0.9);
+
+    padding:
+      calc(var(--esfw-badge-pad-v, 12px) * 0.85) calc(var(--esfw-badge-pad-h, 22px) * 0.85);
+
+    min-height:
+      calc(var(--esfw-badge-min-height, 42px) * 0.9);
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1440px) {
+  .esfw-custom-badge-design-grid {
+    grid-template-columns: repeat(4, minmax(110px, 1fr));
+  }
+ .esfw-barcode-warning {
+    margin-left: 170px !important;
+    padding: 6px 8px !important;
+  }
+   
 }

@@ -30,7 +30,7 @@ class ESFW_QRCode_Generator
         }
 
         if (ESFW_QR_Encoder::get_modules($value) === null) {
-            return __('Value is too long to encode as a QR code (max 53 bytes with this generator).', 'elevatestore-for-woocommerce');
+            return __('Value is too long to encode as a QR code (max 134 bytes with this generator).', 'elevatestore-for-woocommerce');
         }
 
         return true;
@@ -55,7 +55,7 @@ class ESFW_QRCode_Generator
             'bar_width'  => 3,
             'show_text'  => false,
             'foreground' => '#000000',
-            
+             'background' => '',
         ]);
 
         $module_size = max(1, (int) $args['bar_width']);

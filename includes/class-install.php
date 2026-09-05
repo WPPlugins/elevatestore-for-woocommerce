@@ -49,6 +49,7 @@ class ESFW_Install
             variation_id BIGINT(20) UNSIGNED DEFAULT NULL,
             badge_type VARCHAR(20) NOT NULL,
             custom_text VARCHAR(255) DEFAULT NULL,
+            badge_design VARCHAR(32) DEFAULT '01',
             status VARCHAR(20) DEFAULT 'active',
             source VARCHAR(50) DEFAULT 'manual',
             created_by BIGINT(20) UNSIGNED DEFAULT NULL,
@@ -60,5 +61,20 @@ class ESFW_Install
         ) $charset_collate;";
 
         dbDelta($badges_sql);
+
+        $column_exists = $wpdb->get_var(
+            $wpdb->prepare(
+                'SHOW COLUMNS FROM `' . esc_sql($badges_table_name) . '` LIKE %s',
+                'badge_design'
+            )
+        );
+
+        if (!$column_exists) {
+            $wpdb->query(
+                'ALTER TABLE `' . esc_sql($badges_table_name) . '`
+         ADD COLUMN `badge_design` VARCHAR(32) DEFAULT \'01\'
+         AFTER `custom_text`'
+            );
+        }
     }
 }

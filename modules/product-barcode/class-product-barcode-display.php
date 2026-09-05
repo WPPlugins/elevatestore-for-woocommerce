@@ -69,6 +69,36 @@ class ESFW_Product_Barcode_Display
      * @since 1.0.3
      */
 
+    /**
+     * Resolve the frontend product URL used by Print and PDF Invoice QR codes.
+     *
+     * @param int $product_id_or_variation_id Product or variation ID.
+     * @return string Validated product URL, or empty string.
+     * @since 1.0.4
+     */
+    private function get_qr_payload_url($product_id_or_variation_id)
+    {
+        $product = wc_get_product(absint($product_id_or_variation_id));
+
+        if (!$product) {
+            return '';
+        }
+
+        if ($product->is_type('variation')) {
+            $product = wc_get_product($product->get_parent_id());
+        }
+
+        if (!$product) {
+            return '';
+        }
+
+        $url = (string) $product->get_permalink();
+
+        return ($url !== '' && ESFW_QRCode_Generator::validate($url) === true)
+            ? $url
+            : '';
+    }
+
     private function get_render_args()
     {
         return [
@@ -94,12 +124,44 @@ class ESFW_Product_Barcode_Display
             return '';
         }
 
-        if (ESFW_Barcode_Generator::validate($code) !== true) {
+        $barcode_type = ESFW_Barcode_Generator::get_current_type();
+        $barcode_value = $code;
+
+        // QR codes use the frontend product URL as their payload.
+        if ($barcode_type === 'qrcode') {
+            $qr_url = $this->get_qr_payload_url($variation_id ? $variation_id : $product_id);
+
+            if ($qr_url === '') {
+                return '';
+            }
+
+            // Pass the product URL directly to the QR encoder.
+            $barcode_value = $qr_url;
+        }
+
+        $resolved = ESFW_Barcode_Generator::get_compatible_value(
+            $barcode_value,
+            $barcode_type,
+            $variation_id ? $variation_id : $product_id
+        );
+
+        if ($resolved['value'] === '') {
             return '';
         }
 
+        $render_args = $this->get_render_args();
+
+        // Do not print the QR URL as human-readable text.
+        if ($barcode_type === 'qrcode') {
+            $render_args['show_text'] = false;
+        }
+
         $svg = wp_kses(
-            ESFW_Barcode_Generator::generate_svg($code, $this->get_render_args()),
+            ESFW_Barcode_Generator::generate_svg(
+                $resolved['value'],
+                $render_args,
+                ESFW_Barcode_Generator::get_current_type()
+            ),
             ESFW_Barcode_Generator::get_allowed_svg_tags()
         );
 
@@ -131,6 +193,14 @@ class ESFW_Product_Barcode_Display
 
     public function __construct()
     {
+        // Allow Invoice Product Code to enable barcode output in PDF invoices.
+        if (
+            get_option('esfw_barcode_location_invoice') === 'yes'
+            || get_option('esfw_show_product_code_invoice') === 'yes'
+        ) {
+            add_action('wpo_wcpdf_after_item_meta', [$this, 'show_invoice_barcode'], 10, 3);
+        }
+
         if (get_option('esfw_product_barcode') !== 'yes') {
             return;
         }
@@ -142,10 +212,6 @@ class ESFW_Product_Barcode_Display
 
         if (get_option('esfw_barcode_location_admin_orders') === 'yes') {
             add_action('woocommerce_after_order_itemmeta', [$this, 'show_admin_order_barcode'], 10, 3);
-        }
-
-        if (get_option('esfw_barcode_location_invoice') === 'yes') {
-            add_action('wpo_wcpdf_after_item_meta', [$this, 'show_invoice_barcode'], 10, 3);
         }
 
         if (get_option('esfw_barcode_location_my_account_orders') === 'yes') {
@@ -274,7 +340,7 @@ class ESFW_Product_Barcode_Display
 
         if (!empty($html)) {
             $item_data[] = [
-                'key'   => __('Barcode', 'elevatestore-for-woocommerce'),
+                'key'   => get_option('esfw_barcode_label', 'Barcode'),
                 'value' => $html,
             ];
         }
@@ -363,16 +429,273 @@ class ESFW_Product_Barcode_Display
 
     public function show_invoice_barcode($template_type, $item, $order)
     {
-        if (!isset($item['product_id'])) {
+        if (!is_object($order) || !is_a($order, 'WC_Order')) {
             return;
         }
 
-        $variation_id = isset($item['variation_id']) ? $item['variation_id'] : null;
-        $html = $this->render_barcode($item['product_id'], $variation_id);
+        // WPO's current Simple template supplies an associative item array
+        // containing product/product_id/variation_id. Older versions and some
+        // custom templates can pass a WooCommerce order-item object instead.
+        // Resolve both forms so the invoice integration is not template-shape
+        // dependent.
+        $product = null;
+        $product_id = 0;
+        $variation_id = 0;
 
-        if (!empty($html)) {
-            echo '<div>' . $html . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+        if (is_array($item)) {
+            if (isset($item['product']) && is_a($item['product'], 'WC_Product')) {
+                $product = $item['product'];
+            }
+
+            $product_id = isset($item['product_id']) ? absint($item['product_id']) : 0;
+            $variation_id = isset($item['variation_id']) ? absint($item['variation_id']) : 0;
+
+            if (!$product && isset($item['item']) && is_a($item['item'], 'WC_Order_Item_Product')) {
+                $product = $item['item']->get_product();
+                $product_id = $item['item']->get_product_id();
+                $variation_id = $item['item']->get_variation_id();
+            }
+        } elseif (is_a($item, 'WC_Order_Item_Product')) {
+            $product = $item->get_product();
+            $product_id = $item->get_product_id();
+            $variation_id = $item->get_variation_id();
         }
+
+        if (!$product && $variation_id) {
+            $product = wc_get_product($variation_id);
+        }
+
+        if (!$product && $product_id) {
+            $product = wc_get_product($product_id);
+        }
+
+        if (!$product) {
+            return;
+        }
+
+        $product_id = $product->get_id();
+        if ($product->is_type('variation')) {
+            $variation_id = $product_id;
+            $parent_id = $product->get_parent_id();
+        } else {
+            $parent_id = $product_id;
+        }
+
+        // The stored ESFW Product Code is the source value for linear barcode
+        // types. A variation code takes precedence over its parent code.
+        $code = $this->get_product_code($parent_id, $variation_id ?: null);
+        if ($code === '') {
+            $code = $this->get_product_code($parent_id);
+        }
+
+        // Keep the invoice useful when a product has no ESFW code but has a
+        // WooCommerce SKU. This mirrors the existing invoice product-code
+        // behavior without changing stored data.
+        if ($code === '') {
+            $code = (string) $product->get_sku();
+        }
+
+        if ($code === '') {
+            return;
+        }
+
+        $barcode_type = ESFW_Barcode_Generator::get_current_type();
+        $barcode_value = $code;
+
+        if ($barcode_type === 'qrcode') {
+            // Use the exact same payload resolver as Print QR. This keeps the
+            // PDF and Print paths on one source of truth for product URL,
+            // variation handling, validation and encoded data.
+            $qr_url = $this->get_qr_payload_url($product->get_id());
+
+            if ($qr_url === '') {
+                return;
+            }
+
+            $barcode_value = $qr_url;
+        }
+
+        $resolved = ESFW_Barcode_Generator::get_compatible_value(
+            $barcode_value,
+            $barcode_type,
+            $product_id
+        );
+
+        if ($resolved['value'] === '') {
+            return;
+        }
+
+        $show_text = get_option('esfw_barcode_show_text', 'yes') === 'yes';
+
+        // mPDF's HTML parser is more reliable with ordinary HTML boxes/tables
+        // than inline SVG in a table cell. Render the exact same generated
+        // barcode data as PDF-safe HTML instead of depending on the PDF
+        // renderer's SVG support. The barcode generator remains the single
+        // source of truth for the encoded value.
+        $pdf_barcode = $this->render_pdf_barcode(
+            $resolved['value'],
+            $barcode_type,
+            $show_text
+        );
+
+        if ($pdf_barcode === '') {
+            return;
+        }
+
+        $alignment = get_option('esfw_barcode_alignment', 'center');
+        $alignment = in_array($alignment, ['left', 'center', 'right'], true) ? $alignment : 'center';
+        $margin = max(0, (int) get_option('esfw_barcode_margin', 10));
+        $show_name = get_option('esfw_barcode_show_name', 'no') === 'yes';
+
+        $invoice_html = '<div class="esfw-pdf-barcode esfw-barcode-align-' . esc_attr($alignment) . '" '
+            . 'style="margin-top:3pt;margin-bottom:3pt;padding:' . esc_attr((string) $margin) . 'px;'
+            . 'text-align:' . esc_attr($alignment) . ';line-height:1;page-break-inside:avoid;">'
+            . $pdf_barcode;
+
+        if ($show_name) {
+            $invoice_html .= '<div style="font-size:8pt;line-height:1.1;margin-top:2pt;text-align:' . esc_attr($alignment) . ';">'
+                . esc_html($product->get_name())
+                . '</div>';
+        }
+
+        $invoice_html .= '</div>';
+
+        echo $invoice_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- generated PDF-safe barcode HTML.
+    }
+
+    /**
+     * Render a barcode as PDF-safe HTML.
+     * Linear barcodes use a compact table; QR codes use the encoder matrix.
+     *
+     * @param string $value Barcode payload.
+     * @param string $type Barcode type.
+     * @param bool $show_text Whether the human-readable value should be shown.
+     * @return string
+     * @since 1.0.4
+     */
+    private function render_pdf_barcode($value, $type, $show_text)
+    {
+        if ($type === 'qrcode') {
+            // Build the PDF QR from the same module matrix used by the QR encoder.
+            // Keep a standard quiet zone and fixed square modules for reliable scanning.
+            $modules = ESFW_QR_Encoder::get_modules((string) $value);
+
+            if (!is_array($modules) || empty($modules)) {
+                return '';
+            }
+
+            $module_count = count($modules);
+            $quiet_zone = 4;
+            $module_pt = 2.25;
+            $grid_size = $module_count + ($quiet_zone * 2);
+            $dimension_pt = $grid_size * $module_pt;
+
+            $html = '<table cellpadding="0" cellspacing="0" border="0" '
+                . 'style="border-collapse:collapse;border-spacing:0;table-layout:fixed;'
+                . 'width:' . esc_attr((string) $dimension_pt) . 'pt;'
+                . 'height:' . esc_attr((string) $dimension_pt) . 'pt;'
+                . 'margin:0;padding:0;line-height:0;font-size:0;page-break-inside:avoid;">';
+
+            for ($row_index = 0; $row_index < $grid_size; $row_index++) {
+                $html .= '<tr style="height:' . esc_attr((string) $module_pt) . 'pt;">';
+
+                for ($col_index = 0; $col_index < $grid_size; $col_index++) {
+                    $module_row = $row_index - $quiet_zone;
+                    $module_col = $col_index - $quiet_zone;
+
+                    $dark = (
+                        $module_row >= 0
+                        && $module_row < $module_count
+                        && $module_col >= 0
+                        && $module_col < $module_count
+                        && !empty($modules[$module_row][$module_col])
+                    );
+
+                    $background = $dark ? '#000000' : '#FFFFFF';
+
+                    $html .= '<td style="width:' . esc_attr((string) $module_pt) . 'pt;'
+                        . 'height:' . esc_attr((string) $module_pt) . 'pt;'
+                        . 'min-width:' . esc_attr((string) $module_pt) . 'pt;'
+                        . 'padding:0;margin:0;border:0;'
+                        . 'background-color:' . $background . ';'
+                        . 'font-size:0;line-height:0;">&#160;</td>';
+                }
+
+                $html .= '</tr>';
+            }
+
+            $html .= '</table>';
+
+            return $html;
+        }
+
+        $svg = ESFW_Barcode_Generator::generate_svg(
+            $value,
+            [
+                'show_text' => false,
+            ],
+            $type
+        );
+
+        if ($svg === '') {
+            return '';
+        }
+
+        if (!preg_match('/<svg[^>]*viewBox=["\']0\s+0\s+(\d+)\s+(\d+)["\'][^>]*>/i', $svg, $viewbox)) {
+            return '';
+        }
+
+        $barcode_width = max(1, (int) $viewbox[1]);
+        $barcode_height = max(1, (int) $viewbox[2]);
+
+        preg_match_all(
+            '/<rect[^>]*x=["\']([0-9.]+)["\'][^>]*y=["\']([0-9.]+)["\'][^>]*width=["\']([0-9.]+)["\'][^>]*height=["\']([0-9.]+)["\'][^>]*fill=["\']([^"\']+)["\'][^>]*\/>/i',
+            $svg,
+            $matches,
+            PREG_SET_ORDER
+        );
+
+        if (empty($matches)) {
+            return '';
+        }
+
+        // The linear generators all produce vertical bars from y=0. Build a
+        // one-row table using each bar's exact x/width, preserving quiet zones
+        // and inter-bar spaces.
+        $scale = 1;
+        $html = '<table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width:' . esc_attr((string) $barcode_width) . 'px;height:' . esc_attr((string) $barcode_height) . 'px;">';
+        $html .= '<tr style="height:' . esc_attr((string) $barcode_height) . 'px;">';
+
+        $cursor = 0;
+        foreach ($matches as $match) {
+            $x = max(0, (int) round((float) $match[1]));
+            $width = max(1, (int) round((float) $match[3]));
+            $gap = max(0, $x - $cursor);
+
+            if ($gap > 0) {
+                $html .= '<td style="width:' . esc_attr((string) ($gap * $scale)) . 'px;padding:0;font-size:0;line-height:0;background-color:#ffffff;">&nbsp;</td>';
+            }
+
+            $fill = sanitize_hex_color($match[5]);
+            if (!$fill) {
+                $fill = '#000000';
+            }
+
+            $html .= '<td style="width:' . esc_attr((string) ($width * $scale)) . 'px;height:' . esc_attr((string) $barcode_height) . 'px;padding:0;font-size:0;line-height:0;background-color:' . esc_attr($fill) . ';">&nbsp;</td>';
+            $cursor = $x + $width;
+        }
+
+        if ($cursor < $barcode_width) {
+            $html .= '<td style="width:' . esc_attr((string) ($barcode_width - $cursor)) . 'px;padding:0;font-size:0;line-height:0;background-color:#ffffff;">&nbsp;</td>';
+        }
+
+        $html .= '</tr></table>';
+
+        if ($show_text) {
+            $html .= '<div style="font-size:8pt;text-align:center;line-height:1.1;margin-top:1pt;">' . esc_html($value) . '</div>';
+        }
+
+        return $html;
     }
 
     /**

@@ -1,12 +1,23 @@
 .esfw-admin-wrap {
   margin: 20px 20px 0 0;
   font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  box-sizing: border-box;
 }
+
+.esfw-admin-wrap *,
+.esfw-admin-wrap *::before,
+.esfw-admin-wrap *::after {
+  box-sizing: border-box;
+}
+
 .heading-three {
   margin: 0;
   font-size: 16px;
   font-weight: 600;
 }
+
 .esfw-header {
   background: #fff;
   padding: 25px;
@@ -48,6 +59,7 @@
   display: flex;
   gap: 20px;
 }
+
 .esfw-sidebar {
   width: 250px;
 }
@@ -76,13 +88,14 @@
 
 .esfw-submenu.active,
 .esfw-menu-item.active {
-  background: #f3e8ff;
+  background: #f9f5fd;
   color: #7c3aed;
   font-weight: 600;
 }
 
 .esfw-main-content {
   flex: 1;
+  min-width: 0;
 }
 
 .esfw-feature-card {
@@ -104,10 +117,12 @@
   padding: 25px;
   border-bottom: 1px solid #f3f4f6;
 }
-.esfw-feature-head{
+
+.esfw-feature-head {
   width: auto;
 }
-.esfw-feature-right-toggle{
+
+.esfw-feature-right-toggle {
   width: 40px;
   padding: 10px;
 }
@@ -128,7 +143,7 @@
   display: flex;
   gap: 25px;
   padding: 0 25px;
-   white-space: nowrap; 
+  white-space: nowrap;
   border-bottom: 1px solid #f3f4f6;
 }
 
@@ -145,24 +160,39 @@
   color: #7c3aed;
   border-bottom: 2px solid #7c3aed;
 }
+
 .esfw-settings-box {
   padding: 25px;
-  
+
 }
-.esfw-setting-toggle{
+
+.esfw-setting-toggle {
   display: flex;
   justify-content: space-between;
-  background-color:rgb(250, 248, 248);
+  background-color: #f9f5fd;
   border-radius: 10px;
   padding: 10px;
 
 }
-.esfw-setting-toggle:hover{
-   background-color:#f2ecf8;
+
+.esfw-setting-toggle:hover {
+  background-color: #f2ecf8;
+}
+
+/* Master Toggles */
+.esfw-master-toggle {
+  border-left: 4px solid #8b5cf6;
+  background: #fcfaff;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.esfw-master-toggle .esfw-setting-toggle {
+  padding: 16px 18px;
 }
 
 .esfw-setting-row {
-  margin-bottom: 25px;
+  margin-bottom: 15px;
 }
 
 .esfw-setting-row label {
@@ -180,15 +210,15 @@
 .esfw-setting-row select {
   width: 100%;
   max-width: 350px;
-  padding: 8px 10px;
   border-radius: 6px;
   border: 1px solid #e5e7eb;
-  
-} 
+
+}
+
 .esfw-setting-row label {
   display: flex;
   align-items: center;
- 
+
   font-size: 13px;
   color: #374151;
 }
@@ -200,53 +230,92 @@
   align-items: center;
   gap: 30px;
 }
- 
+
 .esfw-setting-row input[type="color"].esfw-color-input {
-  max-width: 100%;
-  height: 44px;
+  width: 100%;
+  max-width: 100px;
+
   border: 1px solid #d1d5db;
   box-shadow: inset 0 0 0 1px #fff;
 }
- 
-.esfw-setting-row:has(input[type="color"]) {
-  background: #fafafa;
-  border: 1px solid #eef0f2;
-  border-radius: 8px;
-  padding: 14px;
-}
- 
-.esfw-display-card.esfw-mt-20 {
-  margin-top: 20px;
-  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
-}
- 
-.esfw-display-card .heading-three {
-  font-size: 15px;
-  color: #111827;
+
+#esfw-color-pair-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 30px;
 }
 
-
-
-.esfw-range-value {
-  font-weight: 600;
-  color: #6b7280;
+#esfw-color-pair-row>.esfw-setting-row,
+#esfw-color-pair-row>.esfw-lf-field {
+  flex: 1;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.esfw-mt-20 {
-  margin-top: 20px;
+
+#esfw-color-pair-row>.esfw-setting-row>label,
+#esfw-color-pair-row>.esfw-lf-field>label:first-child {
+  margin-bottom: 10px;
+  text-align: center;
 }
 
-.esfw-badge {
-  display: inline-block;
-  padding: 8px 14px;
-  background: #ede9fe;
-  color: #7c3aed;
-  border-radius: 30px;
-  font-weight: 600;
+
+#esfw-color-pair-row .esfw-color-field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
 }
 
-.esfw-custom-badge-text-field {
-  display: none;
+
+#esfw-color-pair-row #esfw-badge-shadow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#esfw-color-pair-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 30px;
+}
+
+#esfw-color-pair-row>.esfw-setting-row,
+#esfw-color-pair-row>.esfw-lf-field {
+  flex: 1;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#esfw-color-pair-row>.esfw-setting-row>label,
+#esfw-color-pair-row>.esfw-lf-field>label:first-child {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Color picker + hex */
+#esfw-color-pair-row .esfw-color-field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Shadow toggle */
+#esfw-color-pair-row #esfw-badge-shadow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .esfw-badge-image-settings,
@@ -261,11 +330,13 @@
 }
 
 .esfw-save-wrap {
-    display: none;
+  display: none;
 }
+
 .esfw-save-wrap.active {
-    display: block;
+  display: block;
 }
+
 .esfw-right-sidebar {
   width: 250px;
 }
@@ -294,6 +365,7 @@
   align-items: center;
   width: fit-content;
 }
+
 .esfw-status {
   display: inline-block;
   padding: 6px 14px;
@@ -346,13 +418,14 @@
   transition: 0.3s ease;
 }
 
-.esfw-switch input:checked + .esfw-slider {
+.esfw-switch input:checked+.esfw-slider {
   background: #7c3aed;
 }
 
-.esfw-switch input:checked + .esfw-slider:before {
+.esfw-switch input:checked+.esfw-slider:before {
   transform: translateX(20px);
 }
+
 .esfw-tab-content {
   display: none;
 }
@@ -360,18 +433,18 @@
 .esfw-tab-content.active {
   display: block;
 }
+
 .esfw-display-card {
   background-color: #fff;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
   padding: 10px 12px;
-  margin-bottom: 20px;  
+  margin-bottom: 20px;
 }
 
 
 
 .esfw-display-card p {
-  margin: 0 0 18px;
   color: #6b7280;
   font-size: 13px;
 }
@@ -398,7 +471,8 @@
   margin: 0;
   font-weight: 500;
 }
-.esfw-badges-privew-sidebar{
+
+.esfw-badges-privew-sidebar {
   display: none;
 }
 
@@ -406,8 +480,7 @@
 .esfw-admin-wrap .tooltip {
   position: relative;
   cursor: pointer;
-  text-align: left;
-  margin-left: 1px;
+  text-align: start;
 }
 
 .esfw-admin-wrap .tooltip:after,
@@ -434,10 +507,14 @@
   white-space: nowrap;
   margin-bottom: 11px;
 }
+
 .esfw-admin-wrap .help-icon {
   color: #727272;
   font-size: 13px;
+  text-align: start;
+
 }
+
 .esfw-admin-wrap .tooltip:before {
   width: 0;
   height: 0;
@@ -553,46 +630,49 @@
 .esfw-admin-wrap [data-tooltip-length="fit"]:after {
   width: 450px;
 }
+
 .esfw-admin-wrap .manual-margin {
   margin-top: 10px !important;
 }
+
 /*Tooltip CSS*/
 
 /* Barcode preview (product and variation edit pages) */
 .esfw-barcode-preview-field {
-  display: flex !important;
-  align-items: flex-start;
-  gap: 14px;
+  display: block !important;
   margin: 15px 0 !important;
   clear: both;
 }
 
-.esfw-barcode-preview-field label {
-  flex: 0 0 150px;
-  margin: 0 !important;
-  padding-top: 4px;
+.esfw-barcode-preview-field .esfw-barcode-preview-label {
+  display: block;
+  width: auto;
+  padding: 0 !important;
 }
 
 .esfw-barcode-preview-body {
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.esfw-barcode-preview-image-wrap {
+  display: block;
 }
 
 .esfw-barcode-preview-image {
-  display: inline-block;
+  display: block;
   max-width: 260px;
 }
-
 
 .esfw-barcode-preview-image .esfw-barcode {
   width: auto;
   height: auto;
-  padding: 10px;
+
 }
 
-.esfw-barcode-print-link {  
+.esfw-barcode-print-link {
   white-space: nowrap;
 }
 
@@ -601,9 +681,7 @@
   content: "\f105";
 }
 
-/*--------------------------------------------------------------
-# Barcode Print Page
---------------------------------------------------------------*/
+/* Barcode Print Page-*/
 
 body.esfw-print-page {
   font-family: Arial, sans-serif;
@@ -623,7 +701,7 @@ body.esfw-print-page {
 
 .esfw-labels {
   display: flex;
-  
+
   flex-wrap: wrap;
   gap: 12px;
 }
@@ -638,13 +716,15 @@ body.esfw-print-page {
   page-break-inside: avoid;
 }
 
-.esfw-label .esfw-barcode { 
+.esfw-label .esfw-barcode {
   max-width: 100%;
   height: auto;
 }
-.esfw-barcode{
+
+.esfw-barcode {
   overflow: visible;
 }
+
 .esfw-label-name {
   margin-bottom: 8px;
   font-size: 12px;
@@ -673,38 +753,12 @@ body.esfw-print-page {
   width: 220px;
   height: 180px;
   border-radius: 10px;
-  background: repeating-conic-gradient(#f3f4f6 0% 25%, #ffffff 0% 50%) 50% /
-    20px 20px;
+  background: repeating-conic-gradient(#f3f4f6 0% 25%, #ffffff 0% 50%) 50% / 20px 20px;
   border: 1px solid #ced0d1;
   overflow: hidden;
   display: flex;
   justify-content: center;
   align-self: center;
-}
-
-.esfw-badge-preset-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.esfw-badge-preset-btn {
-  padding: 8px 16px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  background: #fff;
-  color: #111827;
-  font-weight: 600;
-  font-size: 13px;
-  cursor: pointer;
-  transition:
-    border-color 0.15s ease,
-    transform 0.15s ease;
-}
-
-.esfw-badge-preset-btn:hover {
-  border-color: #7c3aed;
-  transform: translateY(-1px);
 }
 
 .esfw-badge-preview-image-mode {
@@ -724,8 +778,828 @@ body.esfw-print-page {
   object-fit: contain;
 }
 
+/* Shared badge-design renderer used by the admin Live Preview */
+#esfw-badge-preview-badge .esfw-product-badge-design {
+  line-height: 0;
+  max-width: 100%;
+}
+
+#esfw-badge-preview-badge .esfw-product-badge-design-text {
+  font-size: var(--esfw-badge-font-size, 13px);
+}
+
+.esfw-badge-design-gallery {
+  max-width: 100%;
+}
+
+.esfw-badge-design-gallery .esfw-product-badge-design-text {
+  font-size: 11px;
+  font-weight: 600;
+}
+
 
 /* Product Badge: Badge Type / Image Source radio choices */
+/* Premium skin: Badge Appearance tab */
+#badge-appearance {
+  --esfw-p-accent: #7c3aed;
+  --esfw-p-accent-end: #4C1D95;
+  --esfw-p-soft: #F5F3FF;
+  --esfw-p-border: #E5E7EB;
+  --esfw-p-border-hover: #C4B5FD;
+  --esfw-p-ink: #111827;
+  --esfw-p-muted: #6B7280;
+  --esfw-p-radius: 14px;
+}
+
+#badge-appearance .esfw-display-card {
+  border-radius: var(--esfw-p-radius);
+  border: 1px solid var(--esfw-p-border);
+  padding: 15px 20px;
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+
+#badge-appearance .heading-three {
+  font-size: 16px;
+  letter-spacing: -.01em;
+  color: var(--esfw-p-ink);
+  position: relative;
+}
+
+#badge-appearance .esfw-display-card>p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--esfw-p-muted);
+}
+
+/* Info banner shown near Custom Image / Badge Content Type settings while
+   they're disabled because Automatic Badge is on. */
+.esfw-locked-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--esfw-p-soft, #F5F3FF);
+  border: 1px solid #E9D8FD;
+  color: #7c3aed;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.esfw-locked-notice .dashicons {
+  font-size: 16px;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+#badge-appearance .heading-four {
+  color: var(--esfw-p-accent);
+  letter-spacing: .06em;
+}
+
+/*  Text / Image radio cards  */
+#badge-appearance .esfw-radio-row {
+  gap: 16px;
+}
+
+#badge-appearance .esfw-radio-option {
+  flex: 1 1 220px;
+  padding: 0;
+  align-items: stretch;
+  position: relative;
+}
+
+#badge-appearance .esfw-radio-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+#badge-appearance .esfw-radio-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 16px 18px;
+  border: 1.5px solid var(--esfw-p-border);
+  border-radius: 12px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease, background .18s ease;
+}
+
+
+#badge-appearance .esfw-radio-option:hover .esfw-radio-card {
+  border-color: var(--esfw-p-border-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -10px rgba(190, 161, 233, 0.25);
+}
+
+#badge-appearance .esfw-radio-input:checked+.esfw-radio-card {
+  border-color: var(--esfw-p-accent);
+  background: var(--esfw-p-soft);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, .12), 0 10px 24px -10px #f2ecf8;
+}
+
+#badge-appearance .esfw-radio-input:checked+.esfw-radio-card::before {
+  opacity: 1;
+}
+
+#badge-appearance .esfw-radio-input:focus-visible+.esfw-radio-card {
+  outline: 2px solid var(--esfw-p-accent);
+  outline-offset: 2px;
+}
+
+#badge-appearance .esfw-radio-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--esfw-p-soft);
+  color: var(--esfw-p-accent);
+  font-size: 18px;
+  flex-shrink: 0;
+  transition: background .18s ease, color .18s ease;
+}
+
+#badge-appearance .esfw-radio-input:checked+.esfw-radio-card .esfw-radio-icon {
+  background: linear-gradient(135deg, var(--esfw-p-accent), var(--esfw-p-accent-end));
+  color: #fff;
+}
+
+#badge-appearance .esfw-radio-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+#badge-appearance .esfw-radio-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--esfw-p-ink);
+}
+
+#badge-appearance .esfw-radio-card-desc {
+  font-size: 12px;
+  color: var(--esfw-p-muted);
+  font-weight: 400;
+}
+
+#badge-appearance .esfw-radio-check {
+  color: var(--esfw-p-accent);
+  font-size: 20px;
+  opacity: 0;
+  transform: scale(.6);
+  transition: opacity .18s ease, transform .18s ease;
+}
+
+#badge-appearance .esfw-radio-input:checked+.esfw-radio-card .esfw-radio-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/*  Text style block (Badge Text + Colors)  */
+#badge-appearance .esfw-badge-text-setting {
+  padding-top: 4px;
+}
+
+#badge-appearance .esfw-color-field {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid var(--esfw-p-border);
+  border-radius: 10px;
+  padding: 6px 10px;
+  background: #fff;
+  width: fit-content;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+#badge-appearance .esfw-color-field:hover {
+  border-color: var(--esfw-p-border-hover);
+}
+
+#badge-appearance .esfw-color-field:focus-within {
+  border-color: var(--esfw-p-accent);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, .12);
+}
+
+#badge-appearance .esfw-color-field .esfw-color-input {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+#badge-appearance .esfw-color-hex {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  color: var(--esfw-p-muted);
+  text-transform: uppercase;
+}
+
+/*  Custom Image upload dropzone  */
+#badge-appearance .esfw-badge-custom-upload-card {
+  max-width: 100%;
+  border: 1.5px dashed var(--esfw-p-border-hover);
+  border-radius: var(--esfw-p-radius);
+  background: linear-gradient(180deg, #FAFAFF, #F5F3FF);
+  text-align: center;
+  transition: border-color .18s ease, background .18s ease;
+}
+
+#badge-appearance .esfw-badge-custom-upload-card:hover {
+  border-color: var(--esfw-p-accent);
+}
+
+#badge-appearance .esfw-badge-custom-preview {
+  margin: 0 auto 18px;
+  border-radius: 14px;
+  border: 2px dashed var(--esfw-p-border-hover);
+  background: repeating-conic-gradient(#F5F3FF 0% 25%, #ffffff 0% 50%) 50% / 18px 18px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .6);
+}
+
+#badge-appearance .esfw-badge-custom-preview.esfw-is-empty::before {
+  color: var(--esfw-p-accent);
+}
+
+#badge-appearance .esfw-upload-actions {
+  justify-content: center;
+}
+
+#badge-appearance .esfw-badge-custom-upload-card .button {
+  border-radius: 8px;
+  border: 1px solid var(--esfw-p-border);
+  background: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 6px 14px;
+  transition: all .18s ease;
+}
+
+#badge-appearance #esfw-badge-upload-btn,
+#badge-appearance #esfw-badge-replace-btn {
+  background: linear-gradient(135deg, var(--esfw-p-accent), var(--esfw-p-accent-end));
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 6px 16px -6px rgba(76, 29, 149, .5);
+}
+
+#badge-appearance #esfw-badge-upload-btn:hover,
+#badge-appearance #esfw-badge-replace-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px -8px rgba(76, 29, 149, .55);
+}
+
+#badge-appearance #esfw-badge-remove-btn {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+#badge-appearance #esfw-badge-remove-btn:hover {
+  background: #fef2f2;
+}
+
+/*  Image Badge: Icon Library / Custom Upload sub-tabs  */
+/* Badge Content Sub-tabs */
+#badge-appearance .esfw-subtabs {
+  display: flex;
+  gap: 8px;
+  margin: 4px 0 12px;
+  padding: 4px;
+  background: var(--esfw-p-soft);
+  border-radius: 10px;
+  width: fit-content;
+}
+
+#badge-appearance .esfw-subtab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--esfw-p-muted);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease, box-shadow .18s ease;
+}
+
+#badge-appearance .esfw-subtab .dashicons {
+  font-size: 16px;
+  width: 16px;
+  height: 16px;
+}
+
+#badge-appearance .esfw-subtab:hover {
+  color: var(--esfw-p-ink);
+}
+
+#badge-appearance .esfw-subtab.active {
+  background: #fff;
+  color: var(--esfw-p-accent);
+  box-shadow: 0 2px 8px -3px rgba(76, 29, 149, .35);
+}
+
+
+/* Sub-tab Panels */
+#badge-appearance .esfw-subtab-panel {
+  display: none;
+}
+
+#badge-appearance .esfw-subtab-panel.active {
+  display: block;
+}
+
+
+.esfw-custom-badge-design-field {
+  display: block;
+  margin: 8px 0 0;
+}
+
+.esfw-custom-badge-design-field>label {
+  display: block;
+  float: none;
+  width: auto;
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+
+/* Badge Designs */
+.badge-style-wrapper {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+/* Custom Badge Design Grid  */
+
+.esfw-custom-badge-design-grid {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(110px, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin-top: 12px;
+  align-items: stretch;
+}
+
+
+/*  Custom Badge Design Car */
+
+.esfw-custom-badge-design-grid .esfw-custom-badge-design-option {
+  position: relative;
+  box-sizing: border-box;
+
+  width: 100%;
+  min-width: 0;
+  height: 100px;
+
+  margin: 0 !important;
+  padding: 10px !important;
+
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #dcdcde;
+  border-radius: 10px;
+
+  background: #fff;
+
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+/* Hover */
+
+.esfw-custom-badge-design-grid .esfw-custom-badge-design-option:hover {
+  border-color: #8c8f94;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+/* Hide Radio */
+
+.esfw-custom-badge-design-grid .esfw-custom-badge-design-option>input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* SVG Preview Container  */
+
+.esfw-custom-badge-design-grid .esfw-badge-design-preview {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  line-height: 0;
+}
+
+
+/*  SVG */
+
+.esfw-custom-badge-design-grid .esfw-badge-design-preview>svg {
+  display: block;
+
+  width: 90px;
+  height: 70px;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  flex: 0 0 auto;
+
+  /* Preserve SVG's own colors */
+  color: initial;
+
+
+}
+
+
+/* =========================================
+   Never override SVG internal colors
+   ========================================= */
+#badge-appearance .badge-style,
+.esfw-custom-badge-design-field .badge-style {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1px solid var(--esfw-p-border, #e5e7eb);
+  border-radius: 12px;
+  background: #ffffff;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+#badge-appearance .badge-style:hover,
+.esfw-custom-badge-design-field .badge-style:hover {
+  transform: translateY(-1px);
+}
+
+.esfw-custom-badge-design-field .badge-style {
+  min-height: 82px;
+  padding: 10px;
+  overflow: visible;
+}
+
+#badge-appearance .badge-style svg,
+.esfw-custom-badge-design-field .badge-style svg {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 56px;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+#badge-appearance .badge-style .esfw-badge-design-preview,
+.esfw-custom-badge-design-field .badge-style .esfw-badge-design-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  width: 100%;
+  height: 56px;
+  min-height: 56px;
+  line-height: 0;
+}
+
+#badge-appearance .badge-style .esfw-badge-design-preview svg,
+.esfw-custom-badge-design-field .badge-style .esfw-badge-design-preview svg {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 56px;
+  overflow: visible;
+  flex: 0 0 auto;
+}
+
+#badge-appearance .badge-style .esfw-design-svg-text,
+.esfw-custom-badge-design-field .badge-style .esfw-design-svg-text {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  pointer-events: none;
+  overflow: visible;
+}
+
+#badge-appearance .badge-style .esfw-design-svg-tspan,
+.esfw-custom-badge-design-field .badge-style .esfw-design-svg-tspan {
+  text-anchor: middle;
+}
+
+
+/*
+ * Main Badge Designs gallery live text.
+ * The SVG remains the source for the badge artwork; this overlay guarantees
+ * the text entered in Badge Text is visible on every design, including SVGs
+ * that contain masks/patterns.
+ */
+#badge-appearance .badge-style .esfw-badge-design-preview {
+  position: relative;
+}
+
+#badge-appearance .badge-style .esfw-badge-design-live-text {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: 76%;
+  max-width: 76%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  font-family: Poppins, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.08;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  pointer-events: none;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .12);
+}
+
+#badge-appearance .badge-style .esfw-badge-design-preview > svg .esfw-design-svg-text {
+  visibility: hidden;
+}
+
+/*
+ * Product Edit > Custom Badge: render the live custom text as an HTML
+ * overlay. The SVG still supplies the exact badge shape, while this layer
+ * guarantees that the text is visible and updates immediately as the admin
+ * types. The SVG's internal text is hidden only in this product-edit grid so
+ * it cannot duplicate the overlay.
+ */
+.esfw-custom-badge-design-field .esfw-badge-design-preview {
+  position: relative;
+}
+
+.esfw-custom-badge-design-field .esfw-badge-design-preview>svg .esfw-design-svg-text {
+  visibility: hidden;
+}
+
+.esfw-custom-badge-design-field .esfw-custom-badge-design-text {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: 76%;
+  max-width: 76%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1.08;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  pointer-events: none;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .12);
+}
+
+.esfw-custom-badge-design-field .esfw-badge-design-03 .esfw-custom-badge-design-text,
+.esfw-custom-badge-design-field .esfw-badge-design-04 .esfw-custom-badge-design-text,
+.esfw-custom-badge-design-field .esfw-badge-design-05 .esfw-custom-badge-design-text,
+.esfw-custom-badge-design-field .esfw-badge-design-06 .esfw-custom-badge-design-text,
+.esfw-custom-badge-design-field .esfw-badge-design-07 .esfw-custom-badge-design-text {
+  width: 68%;
+  max-width: 68%;
+}
+
+
+.esfw-design-svg {
+  display: block;
+
+  width: auto;
+  height: auto;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+}
+
+#badge-appearance .badge-style input[type="radio"],
+.esfw-custom-badge-design-field .badge-style input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#badge-appearance .badge-style img,
+.esfw-custom-badge-design-field .badge-style img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+#badge-appearance .badge-style:hover,
+.esfw-custom-badge-design-field .badge-style:hover {
+  border-color: var(--esfw-p-border-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -10px rgba(190, 161, 233, .25);
+}
+
+#badge-appearance .badge-style:has(input[type="radio"]:checked),
+.esfw-custom-badge-design-field .badge-style:has(input[type="radio"]:checked) {
+  border-color: var(--esfw-p-accent);
+  background: var(--esfw-p-soft);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, .12);
+}
+
+/* Custom Badge Designs */
+.esfw-product-badge[class*="esfw-badge-design-"] {
+  background-color: transparent;
+  background-image: none;
+  border-radius: 0;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+
+  width: 110px;
+  height: 60px;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  color: #ffffff;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Badge Text Fields: text + both colors sit in a single compact row */
+#badge-appearance .esfw-text-style-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+#badge-appearance .esfw-ts-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#badge-appearance .esfw-ts-field label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  color: var(--esfw-p-muted);
+}
+
+#badge-appearance .esfw-ts-text {
+  flex: 1 1 220px;
+}
+
+#badge-appearance .esfw-ts-text input[type="text"] {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--esfw-p-border);
+  font-weight: 500;
+  font-size: 13px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+#badge-appearance .esfw-ts-text input[type="text"]:focus {
+  border-color: var(--esfw-p-accent);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, .12);
+  outline: none;
+}
+
+#badge-appearance .esfw-ts-color {
+  flex: 0 0 auto;
+}
+
+.esfw-badges-apply {
+  width: 100%;
+  max-width: 350px;
+  margin-bottom: 10px;
+}
+
+.badge-content-text {
+  padding: 8px 10px;
+  border: 1.5px solid var(--esfw-p-border) !important;
+}
+
+/* --- Look & Feel: Apply, Size, Position, Animation, Shadow --- */
+#badge-appearance .esfw-lf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+#badge-appearance .esfw-lf-field {
+  display: block;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 10px;
+  background: #fff;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+#badge-appearance .esfw-lf-field label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--esfw-p-ink);
+  flex-shrink: 0;
+}
+
+#badge-appearance .esfw-lf-field select {
+  flex: 1 1 auto;
+  min-width: 100%;
+  border-radius: 8px;
+  border: 1.5px solid var(--esfw-p-border);
+  font-weight: 500;
+  font-size: 13px;
+
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+#badge-appearance .esfw-lf-field-toggle {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  border: 1.5px solid var(--esfw-p-border);
+  padding: 10px
+}
+
+#badge-appearance .esfw-lf-field.esfw-disabled {
+  border-style: dashed;
+}
+
+@media (max-width: 782px) {
+  #badge-appearance .esfw-lf-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .esfw-radio-row {
   display: flex;
   flex-wrap: wrap;
@@ -742,18 +1616,14 @@ body.esfw-print-page {
   cursor: pointer;
 }
 
-.esfw-badge-subsection {
-  margin: 26px 0;
-}
-
-.esfw-display-card > .esfw-badge-subsection:first-child {
+.esfw-display-card>.esfw-badge-subsection:first-child {
   margin-top: 0;
 }
 
 .esfw-badge-divider {
   border: none;
   border-top: 1px solid #eef0f2;
-  margin: 26px 0;
+  margin: 15px 0;
 }
 
 .heading-four {
@@ -767,38 +1637,15 @@ body.esfw-print-page {
 
 .esfw-badge-image-gallery,
 .esfw-badge-custom-upload-card,
-.esfw-badge-image-settings > .esfw-setting-row {
+.esfw-badge-image-settings>.esfw-setting-row {
   margin: 26px 0;
 }
 
-#esfw-badge-image-settings > *:last-child {
+#esfw-badge-image-settings>*:last-child {
   margin-bottom: 0;
 }
 
-.esfw-badge-image-gallery {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 10px;
-  margin-top: 14px;
-}
 
-@media (max-width: 1200px) {
-  .esfw-badge-image-gallery {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-
-@media (max-width: 900px) {
-  .esfw-badge-image-gallery {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .esfw-badge-image-gallery {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
 
 .esfw-badge-image-card {
   position: relative;
@@ -883,7 +1730,7 @@ body.esfw-print-page {
 
 .esfw-badge-custom-upload-card {
   max-width: 460px;
-  padding: 24px;
+  padding: 20px 10px;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
   background: #fafafa;
@@ -897,8 +1744,7 @@ body.esfw-print-page {
   height: 120px;
   border: 2px dashed #d1d5db;
   border-radius: 10px;
-  background: repeating-conic-gradient(#f3f4f6 0% 25%, #ffffff 0% 50%) 50% /
-    16px 16px;
+  background: repeating-conic-gradient(#f3f4f6 0% 25%, #ffffff 0% 50%) 50% / 16px 16px;
   margin-bottom: 16px;
 }
 
@@ -932,13 +1778,21 @@ body.esfw-print-page {
   font-weight: 600;
 }
 
-/* Product Badge: Scheduling tab */
+/************************* Product Badge: Scheduling tab */
 .esfw-badge-schedule-fields input[type="datetime-local"] {
   max-width: 260px;
 }
 
+.esfw-badge-schedule-time {
+  display: flex;
+  justify-content: space-evenly;
+  justify-content: center;
+  gap: 30px;
+}
+
 .esfw-badge-schedule-status {
   display: inline-block;
+  align-items: end;
   padding: 4px 12px;
   border-radius: 999px;
   font-weight: 600;
@@ -962,11 +1816,11 @@ body.esfw-print-page {
 
 /* Product Barcode Generator: Barcode Type card gallery (General Settings tab) */
 .esfw-barcode-type-gallery {
-  padding: 10px;
+  /* padding: 10px; */
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
-  
+
 }
 
 @media (max-width: 900px) {
@@ -974,11 +1828,12 @@ body.esfw-print-page {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 @media (max-width:1024px) {
-   .esfw-barcode-type-gallery {
+  .esfw-barcode-type-gallery {
     grid-template-columns: repeat(2, 1fr);
   }
- 
+
 }
 
 .esfw-barcode-type-card {
@@ -1065,12 +1920,11 @@ body.esfw-print-page {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 150px;  
+  min-height: 150px;
   padding: 20px;
   border-radius: 10px;
   position: relative;
-  background: repeating-conic-gradient(#f3f4f6 0% 25%, #ffffff 0% 50%) 50% /
-    20px 20px;
+  background: repeating-conic-gradient(#f3f4f6 0% 25%, #ffffff 0% 50%) 50% / 20px 20px;
   border: 1px solid #e5e7eb;
   overflow: hidden;
 }
@@ -1098,6 +1952,7 @@ body.esfw-print-page {
   text-align: center;
   max-width: 240px;
 }
+
 .esfw-barcode-caption {
   font-size: 12px;
   color: #374151;
@@ -1119,3 +1974,229 @@ body.esfw-print-page {
   font-weight: 600;
 }
 
+.esfw-disabled {
+  opacity: .45;
+  pointer-events: none;
+  filter: grayscale(100%);
+  position: relative;
+}
+
+/*
+ * Product Edit > Inventory > Product Badge > Custom
+ *
+ * The custom picker renders the same inline SVG markup used by the main
+ * Badge Designs picker. Keep the SVG itself untouched: these rules only
+ * control the card/container geometry and never set fill, stroke, color or
+ * background on SVG descendants.
+ */
+.esfw-custom-badge-design-field .badge-style-wrapper {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.esfw-custom-badge-design-field .badge-style {
+  min-width: 0;
+  min-height: 96px;
+  height: 96px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.esfw-custom-badge-design-field .badge-style .esfw-badge-design-preview {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.esfw-custom-badge-design-field .badge-style .esfw-badge-design-preview>svg.esfw-design-svg {
+  display: block;
+  width: auto;
+  height: 64px;
+  max-width: 100%;
+  max-height: 72px;
+  flex: 0 1 auto;
+  object-fit: contain;
+  object-position: center;
+  /* Preserve the SVG's own fill/stroke/gradient/filter/text styling. */
+}
+
+.esfw-custom-badge-design-field .badge-style:has(input[type="radio"]:checked) {
+  border-color: var(--esfw-p-accent);
+  background: var(--esfw-p-soft);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, .12);
+}
+
+.esfw-custom-badge-design-field .badge-style:hover {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+  .esfw-custom-badge-design-field .badge-style-wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .esfw-custom-badge-design-field .badge-style-wrapper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .esfw-custom-badge-design-field .badge-style {
+    min-height: 88px;
+    height: 88px;
+  }
+
+  .esfw-custom-badge-design-field .badge-style .esfw-badge-design-preview>svg.esfw-design-svg {
+    height: 58px;
+    max-height: 64px;
+  }
+}
+
+
+/* Product Edit: shared Image Badge source picker.
+ * These cards only select the existing badge meanings/designs; they do not
+ * introduce a second badge renderer.
+ */
+.esfw-product-image-badge-source {
+  display: none;
+  margin: 8px 0 18px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.esfw-product-image-badge-source[data-image-mode="yes"] {
+  display: block;
+}
+
+.esfw-product-image-badge-source-title {
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.esfw-product-image-badge-source-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.esfw-product-image-badge-source-option {
+  margin: 0;
+  cursor: pointer;
+}
+
+.esfw-product-image-badge-source-option>input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.esfw-product-image-badge-source-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 112px;
+  padding: 10px 12px;
+  border: 1px solid #dfe3e8;
+  border-radius: 9px;
+  background: #fff;
+  transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.esfw-product-image-badge-source-preview {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.esfw-product-image-badge-source-preview img {
+  display: block;
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.esfw-product-image-badge-source-preview-custom {
+  border: 1px dashed #c4b5fd;
+  border-radius: 10px;
+  background: #faf5ff;
+  color: #7c3aed;
+}
+
+.esfw-product-image-badge-source-preview-custom .dashicons {
+  font-size: 28px;
+  width: 28px;
+  height: 28px;
+}
+
+.esfw-product-image-badge-source-option:hover .esfw-product-image-badge-source-card {
+  border-color: #b7a0df;
+  transform: translateY(-1px);
+}
+
+.esfw-product-image-badge-source-option.is-selected .esfw-product-image-badge-source-card {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, .12);
+}
+
+.esfw-product-image-badge-source-label {
+  font-weight: 600;
+  font-size: 13px;
+  text-align: center;
+}
+
+.esfw-version {
+  display: inline-block;
+  font-size: 12px;
+  vertical-align: middle;
+  color: #6b7280;
+}
+
+@media (max-width: 782px) {
+  .esfw-product-image-badge-source-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+.esfw-barcode-warning {
+  margin: 6px 10px;
+  padding: 6px 8px !important;
+  font-size: 12px;
+  line-height: 1.4;
+  background: #fff8e5;
+  border-left: 3px solid #dba617;
+  color: #50575e
+}
+
+.esfw-barcode-error {
+  margin: 6px 0;
+  padding: 6px 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  background: #fcf0f1;
+  border-left: 3px solid #d63638;
+  color: #50575e
+}

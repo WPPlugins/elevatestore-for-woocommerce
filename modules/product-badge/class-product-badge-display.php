@@ -20,10 +20,8 @@ class ESFW_Product_Badge_Display
         if (get_option('esfw_product_badge') !== 'yes') {
             return;
         }
-
-        if (get_option('esfw_badge_location_cart') === 'yes' || get_option('esfw_badge_location_checkout') === 'yes') {
-            add_filter('woocommerce_cart_item_name', [$this, 'show_cart_item_badge'], 10, 2);
-        }
+        
+      
     }
 
     /**
@@ -37,18 +35,7 @@ class ESFW_Product_Badge_Display
 
     public function show_cart_item_badge($product_name, $cart_item)
     {
-        if (is_cart() && get_option('esfw_badge_location_cart') !== 'yes') {
-            return $product_name;
-        }
-
-        if (is_checkout() && get_option('esfw_badge_location_checkout') !== 'yes') {
-            return $product_name;
-        }
-
-        if (!is_cart() && !is_checkout()) {
-            return $product_name;
-        }
-
+       
         if (empty($cart_item['data']) || !$cart_item['data'] instanceof WC_Product) {
             return $product_name;
         }

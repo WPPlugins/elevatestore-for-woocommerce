@@ -176,7 +176,9 @@ class ESFW_Code128_Generator
             'height'     => 60,
             'show_text'  => true,
             'foreground' => '#000000',
+            'background' => '',
             'quiet_zone' => 0,
+
         ]);
 
         $bar_width = 1;

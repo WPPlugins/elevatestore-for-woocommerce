@@ -33,6 +33,7 @@ class ESFW_Product_Barcode
     {
         // Settings are saved from the shared ESFW settings page regardless of whether the module is currently enabled.
         add_action('admin_init', [$this, 'save_settings']);
+        add_action('admin_notices', [$this, 'admin_bulk_error_notice']);
 
         // The live preview needs to work while configuring the module, even if the master toggle is currently off.
         add_action('wp_ajax_esfw_barcode_preview', [$this, 'ajax_preview']);
@@ -42,17 +43,23 @@ class ESFW_Product_Barcode
         }
 
         // Barcode preview on the product and variation edit pages.
-        add_action('woocommerce_product_options_inventory_product_data', [$this, 'show_barcode_preview'], 20);
+        add_action('woocommerce_product_options_inventory_product_data', [$this, 'show_barcode_preview'], 15);
 
         // Variation barcode preview is added to the pricing section (after the price and sale price fields).
-        add_action('woocommerce_variation_options_pricing', [$this, 'show_variation_barcode_preview'], 20, 3);
+        add_action('woocommerce_variation_options_pricing', [$this, 'show_variation_barcode_preview'], 15, 3);
 
         if (get_option('esfw_barcode_location_labels', 'yes') === 'yes') {
 
             // Bulk action to print barcode labels for selected products.
             add_filter('bulk_actions-edit-product', [$this, 'add_bulk_action']);
 
-            // Handle the bulk action by redirecting to the printable labels page.
+            // Handle the bulk action before WordPress renders edit.php.
+            // This keeps the complete selected-product list intact and uses
+            // WordPress's native bulk-post nonce for the original request.
+            add_action('load-edit.php', [$this, 'handle_admin_bulk_print_request'], 1);
+
+            // Keep the standard WordPress bulk-action filter as a compatibility
+            // path for list-table implementations that dispatch through it.
             add_filter('handle_bulk_actions-edit-product', [$this, 'handle_bulk_action'], 10, 3);
 
             // Standalone printable labels page.
@@ -82,6 +89,11 @@ class ESFW_Product_Barcode
         $type = isset($_POST['esfw_barcode_type']) ? sanitize_key(wp_unslash($_POST['esfw_barcode_type'])) : 'code128';
         update_option('esfw_barcode_type', array_key_exists($type, ESFW_Barcode_Generator::get_types()) ? $type : 'code128');
 
+        $barcode_label = isset($_POST['esfw_barcode_label'])
+            ? sanitize_text_field(wp_unslash($_POST['esfw_barcode_label']))
+            : 'Barcode';
+        update_option('esfw_barcode_label', $barcode_label !== '' ? $barcode_label : 'Barcode');
+
         foreach (self::TOGGLE_FIELDS as $field) {
             update_option($field, isset($_POST[$field]) ? 'yes' : 'no');
         }
@@ -91,9 +103,8 @@ class ESFW_Product_Barcode
     }
 
     /**
-     * AJAX handler for the Advanced Settings live preview. Reuses the exact
-     * same dispatcher/generators used for real barcode output, so the
-     * preview never drifts from what actually renders on the site.
+     * AJAX handler for the Advanced Settings live preview.
+     * Uses the same generators as the final barcode output.
      * @since 1.0.1
      */
 
@@ -111,6 +122,10 @@ class ESFW_Product_Barcode
             $type = 'code128';
         }
         $sample = ESFW_Barcode_Generator::get_types()[$type]['sample'];
+        $args = [
+            'foreground' => '#000000',
+            'background' => '',
+        ];
         $svg = ESFW_Barcode_Generator::generate_svg($sample, $args, $type);
 
         wp_send_json_success([
@@ -174,6 +189,10 @@ class ESFW_Product_Barcode
     /**
      * Build a nonce-protected URL to the printable labels page for the given product IDs.
      *
+     * Product IDs are passed through the URL because the WordPress bulk-action handler
+     * already authenticates the original bulk request. The print page performs its own
+     * capability, nonce, post-type, product, and per-product permission validation.
+     *
      * @param array $product_ids
      * @return string
      * @since 1.0.1
@@ -181,16 +200,21 @@ class ESFW_Product_Barcode
 
     private function get_print_url($product_ids)
     {
-        
-        return wp_nonce_url(
-            add_query_arg(
-                [
-                    'action'   => 'esfw_print_barcode_labels',
-                    'products' => implode(',', array_map('absint', $product_ids)),
-                ],
-                admin_url('admin.php')
-            ),
-            'esfw_print_barcode_labels'
+        $product_ids = array_values(
+            array_unique(
+                array_filter(
+                    array_map('absint', (array) $product_ids)
+                )
+            )
+        );
+
+        return add_query_arg(
+            [
+                'action'   => 'esfw_print_barcode_labels',
+                'products' => implode(',', $product_ids),
+                '_wpnonce' => wp_create_nonce('esfw_print_barcode_labels'),
+            ],
+            admin_url('admin.php')
         );
     }
 
@@ -204,19 +228,31 @@ class ESFW_Product_Barcode
      * @since 1.0.1
      */
 
-    private function render_admin_preview($code)
+    private function render_admin_preview($code, $product_id = 0)
     {
-        $validation = ESFW_Barcode_Generator::validate($code);
+        $resolved = ESFW_Barcode_Generator::get_compatible_value(
+            $code,
+            ESFW_Barcode_Generator::get_current_type(),
+            $product_id
+        );
 
-        if ($validation !== true) {
-            return '<p class="esfw-barcode-error">' . esc_html($validation) . '</p>';
+        if ($resolved['value'] === '') {
+            return '<p class="esfw-barcode-error">' . esc_html($resolved['message']) . '</p>';
         }
 
         $margin = max(0, (int) get_option('esfw_barcode_margin', 10));
-
-        return '<span class="esfw-barcode-preview-image" style="' . esc_attr('padding:' . $margin . 'px;') . '">' .
-            wp_kses(ESFW_Barcode_Generator::generate_svg($code), ESFW_Barcode_Generator::get_allowed_svg_tags()) .
+        $html = '<span class="esfw-barcode-preview-image" style="' . esc_attr('padding:' . $margin . 'px;') . '">' .
+            wp_kses(
+                ESFW_Barcode_Generator::generate_svg($resolved['value'], [], ESFW_Barcode_Generator::get_current_type()),
+                ESFW_Barcode_Generator::get_allowed_svg_tags()
+            ) .
             '</span>';
+
+        if ($resolved['automatic']) {
+            $html .= '<p class="esfw-barcode-warning">' . esc_html($resolved['message']) . '</p>';
+        }
+
+        return $html;
     }
 
     /**
@@ -239,12 +275,17 @@ class ESFW_Product_Barcode
         }
 
         echo '<p class="form-field esfw-barcode-preview-field">';
-        echo '<label>' . esc_html__('Barcode', 'elevatestore-for-woocommerce') . '</label>';
+        echo '<label class="esfw-barcode-preview-label">' . esc_html(get_option('esfw_barcode_label', 'Barcode')) . '</label>';
         echo '<span class="esfw-barcode-preview-body">';
-        echo $this->render_admin_preview($code); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- already escaped/wp_kses()'d in render_admin_preview().
-        echo '<br>';
-        echo '<a href="' . esc_url($this->get_print_url([$post->ID])) . '" class="button esfw-barcode-print-link" target="_blank">' .
-            esc_html__('Print Label', 'elevatestore-for-woocommerce') . '</a>';
+        echo '<span class="esshow_barcode_previewfw-barcode-preview-image-wrap">';
+        echo $this->render_admin_preview($code, $post->ID); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- already escaped/wp_kses()'d in render_admin_preview().
+        echo '</span>';
+
+        if (get_option('esfw_barcode_location_labels', 'yes') === 'yes') {
+            echo '<a href="' . esc_url($this->get_print_url([$post->ID])) . '" class="button esfw-barcode-print-link" target="_blank">' .
+                esc_html__('Print Label', 'elevatestore-for-woocommerce') . '</a>';
+        }
+
         echo '</span>';
         echo '</p>';
     }
@@ -269,8 +310,12 @@ class ESFW_Product_Barcode
         }
 
         echo '<div class="form-row form-row-full esfw-barcode-preview-field">';
-        echo '<label>' . esc_html__('Barcode', 'elevatestore-for-woocommerce') . '</label>';
-        echo $this->render_admin_preview($code); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- already escaped/wp_kses()'d in render_admin_preview().
+        echo '<label class="esfw-barcode-preview-label">' . esc_html(get_option('esfw_barcode_label', 'Barcode')) . '</label>';
+        echo '<span class="esfw-barcode-preview-body">';
+        echo '<span class="esfw-barcode-preview-image-wrap">';
+        echo $this->render_admin_preview($code, $variation_id); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- already escaped/wp_kses()'d in render_admin_preview().
+        echo '</span>';
+        echo '</span>';
         echo '</div>';
     }
 
@@ -290,7 +335,92 @@ class ESFW_Product_Barcode
     }
 
     /**
+     * Handle the Products list bulk action at the edit.php entry point.
+     *
+     * WordPress uses the `bulk-posts` nonce for the native Products list bulk
+     * form. Handling the request here avoids losing the selected IDs before the
+     * normal list-table redirect is built, while preserving WordPress nonce and
+     * capability validation.
+     *
+     * @since 1.0.4
+     */
+    public function handle_admin_bulk_print_request()
+    {
+        if (!is_admin()) {
+            return;
+        }
+
+        $post_type = isset($_REQUEST['post_type'])
+            ? sanitize_key(wp_unslash($_REQUEST['post_type']))
+            : '';
+
+        if ('product' !== $post_type) {
+            return;
+        }
+
+        $action = isset($_REQUEST['action'])
+            ? sanitize_key(wp_unslash($_REQUEST['action']))
+            : '';
+
+        if ('esfw_print_barcode_labels' !== $action) {
+            $action = isset($_REQUEST['action2'])
+                ? sanitize_key(wp_unslash($_REQUEST['action2']))
+                : '';
+        }
+
+        if ('esfw_print_barcode_labels' !== $action) {
+            return;
+        }
+
+        // Authenticate the original WordPress Products bulk-action request.
+        check_admin_referer('bulk-posts');
+
+        if (!current_user_can('edit_products')) {
+            wp_die(
+                esc_html__('You are not allowed to print barcode labels.', 'elevatestore-for-woocommerce'),
+                esc_html__('Barcode Labels', 'elevatestore-for-woocommerce'),
+                ['response' => 403]
+            );
+        }
+
+        $raw_ids = isset($_REQUEST['post'])
+            ? array_map('absint', (array) wp_unslash($_REQUEST['post']))
+            : [];
+        $product_ids = array_values(array_unique(array_filter(array_map('absint', $raw_ids))));
+
+        if (empty($product_ids)) {
+            wp_safe_redirect(add_query_arg(
+                'esfw_barcode_error',
+                'no_products',
+                admin_url('edit.php?post_type=product')
+            ));
+            exit;
+        }
+
+        foreach ($product_ids as $product_id) {
+            if (
+                'product' !== get_post_type($product_id)
+                || !wc_get_product($product_id)
+                || !current_user_can('edit_post', $product_id)
+            ) {
+                wp_die(
+                    esc_html__('One or more selected products are invalid or you do not have permission to access them.', 'elevatestore-for-woocommerce'),
+                    esc_html__('Barcode Labels', 'elevatestore-for-woocommerce'),
+                    ['response' => 403]
+                );
+            }
+        }
+
+        wp_safe_redirect($this->get_print_url($product_ids));
+        exit;
+    }
+
+    /**
      * Handle the "Print Barcode Labels" bulk action by redirecting to the printable labels page.
+     *
+     * WordPress has already verified the Products list bulk-action nonce before this
+     * filter runs. We create a separate nonce for the standalone print request so the
+     * redirect has its own, exact-purpose security token.
      *
      * @param string $redirect_to
      * @param string $action
@@ -305,7 +435,79 @@ class ESFW_Product_Barcode
             return $redirect_to;
         }
 
-        return $this->get_print_url($post_ids);
+        if (!current_user_can('manage_woocommerce')) {
+            return add_query_arg('esfw_barcode_error', 'permission', $redirect_to);
+        }
+
+        $product_ids = array_values(
+            array_unique(
+                array_filter(
+                    array_map('absint', (array) $post_ids)
+                )
+            )
+        );
+
+        if (empty($product_ids)) {
+            return add_query_arg('esfw_barcode_error', 'no_products', $redirect_to);
+        }
+
+        // Validate every ID before putting it into the print URL. Never trust the
+        // product IDs received from the request or a modified browser URL.
+        foreach ($product_ids as $product_id) {
+            if (get_post_type($product_id) !== 'product' || !wc_get_product($product_id)) {
+                return add_query_arg('esfw_barcode_error', 'invalid_product', $redirect_to);
+            }
+
+            if (!current_user_can('edit_post', $product_id)) {
+                return add_query_arg('esfw_barcode_error', 'permission', $redirect_to);
+            }
+        }
+
+        return $this->get_print_url($product_ids);
+    }
+
+    /**
+     * Show a safe validation message when a bulk barcode request could not be created.
+     * @since 1.0.4
+     */
+    public function admin_bulk_error_notice()
+    {
+        if (!is_admin() || !isset($_GET['esfw_barcode_error'])) {
+            return;
+        }
+
+        $notice_nonce = isset($_GET['esfw_barcode_notice_nonce'])
+            ? sanitize_text_field(wp_unslash($_GET['esfw_barcode_notice_nonce']))
+            : '';
+
+        if (
+            $notice_nonce === ''
+            || !wp_verify_nonce($notice_nonce, 'esfw_barcode_error_notice')
+        ) {
+            return;
+        }
+
+        $screen = get_current_screen();
+
+        if (!$screen || $screen->id !== 'edit-product') {
+            return;
+        }
+
+        $error = sanitize_key(wp_unslash($_GET['esfw_barcode_error']));
+
+        $messages = [
+            'no_products'     => __('Please select at least one product to print barcode labels.', 'elevatestore-for-woocommerce'),
+            'invalid_product' => __('One or more selected products are invalid. Please select the products again and try printing the barcode labels.', 'elevatestore-for-woocommerce'),
+            'permission'      => __('You are not allowed to print barcode labels for one or more selected products.', 'elevatestore-for-woocommerce'),
+        ];
+
+        if (!isset($messages[$error])) {
+            return;
+        }
+
+        echo '<div class="notice notice-error is-dismissible"><p>' .
+            esc_html($messages[$error]) .
+            '</p></div>';
     }
 
     /**
@@ -316,14 +518,63 @@ class ESFW_Product_Barcode
     public function render_print_labels_page()
     {
         if (!current_user_can('manage_woocommerce')) {
-            wp_die(esc_html__('You are not allowed to do this.', 'elevatestore-for-woocommerce'));
+            wp_die(
+                esc_html__('You are not allowed to do this.', 'elevatestore-for-woocommerce'),
+                esc_html__('Barcode Labels', 'elevatestore-for-woocommerce'),
+                ['response' => 403]
+            );
         }
 
-        check_admin_referer('esfw_print_barcode_labels');
+        // The print page is a separate admin request. Verify the exact-purpose
+        // WordPress nonce generated by get_print_url(). Do not use an AJAX nonce.
+        if (
+            !isset($_GET['_wpnonce']) ||
+            !check_admin_referer('esfw_print_barcode_labels', '_wpnonce')
+        ) {
+            wp_die(
+                esc_html__('Security check failed. Please return to the Products page and try printing the barcode labels again.', 'elevatestore-for-woocommerce'),
+                esc_html__('Barcode Labels', 'elevatestore-for-woocommerce'),
+                ['response' => 403]
+            );
+        }
 
-        $product_ids = isset($_GET['products'])
-            ? array_filter(array_map('absint', explode(',', sanitize_text_field(wp_unslash($_GET['products'])))))
+        $raw_product_ids = isset($_GET['products'])
+            ? sanitize_text_field(wp_unslash($_GET['products']))
+            : '';
+
+        $product_ids = $raw_product_ids !== ''
+            ? array_values(
+                array_unique(
+                    array_filter(
+                        array_map('absint', explode(',', $raw_product_ids))
+                    )
+                )
+            )
             : [];
+
+        if (empty($product_ids)) {
+            wp_die(
+                esc_html__('No products were selected for barcode printing. Please return to the Products page and select at least one product.', 'elevatestore-for-woocommerce'),
+                esc_html__('Barcode Labels', 'elevatestore-for-woocommerce'),
+                ['response' => 400]
+            );
+        }
+
+        // Validate every received product ID and its access rights before any
+        // product data is rendered. A tampered URL cannot print another user's products.
+        foreach ($product_ids as $product_id) {
+            if (
+                get_post_type($product_id) !== 'product'
+                || !wc_get_product($product_id)
+                || !current_user_can('edit_post', $product_id)
+            ) {
+                wp_die(
+                    esc_html__('One or more selected products are invalid or you do not have permission to access them.', 'elevatestore-for-woocommerce'),
+                    esc_html__('Barcode Labels', 'elevatestore-for-woocommerce'),
+                    ['response' => 403]
+                );
+            }
+        }
 
         require ESFW_PATH . 'modules/product-barcode/print-labels-page.php';
 

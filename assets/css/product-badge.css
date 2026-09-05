@@ -5,7 +5,7 @@
  * settings without editing this file.
  */
 
-.woocommerce div.product,
+/* .woocommerce div.product,
 .woocommerce-page div.product,
 .woocommerce ul.products li.product,
 .woocommerce-page ul.products li.product,
@@ -14,8 +14,15 @@ li.wc-block-product,
 .wp-block-woocommerce-product-image-gallery,
 .woocommerce-product-gallery {
   position: relative;
+} */
+.woocommerce div.product,
+.woocommerce-page div.product,
+li.wc-block-product,
+.wc-block-components-product-image,
+.wp-block-woocommerce-product-image-gallery,
+.woocommerce-product-gallery {
+    position: relative;
 }
-
 .esfw-badge-position-wrap {
   position: absolute;
   z-index: 5;
@@ -24,6 +31,13 @@ li.wc-block-product,
   gap: 8px;
   pointer-events: none;
   max-width: calc(100% - 24px);
+}
+
+.esfw-badge-position-wrap.esfw-badge-has-multiple {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
 }
 
 .esfw-badge-pos-top-left {
@@ -58,47 +72,217 @@ li.wc-block-product,
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow: visible;
   max-width: 240px;
-  min-width: 64px;
+  min-width: 40px;
   min-height: var(--esfw-badge-min-height, 42px);
+
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
     sans-serif;
+
   font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.2;
+
   font-size: var(--esfw-badge-font-size, 15px);
-  padding: var(--esfw-badge-pad-v, 12px) var(--esfw-badge-pad-h, 22px);
+
+  padding:
+    var(--esfw-badge-pad-v, 12px) var(--esfw-badge-pad-h, 22px);
+
   color: var(--esfw-badge-color, #ffffff);
-  background-color: var(--esfw-badge-bg, #7c3aed);
-  background-image: linear-gradient(
-    135deg,
-    var(--esfw-badge-bg, #7c3aed),
-    var(--esfw-badge-bg-end, #5b21b6)
-  );
+
+  /* background-color: var(--esfw-badge-bg, #7c3aed); */
+
+  background-image: linear-gradient(135deg,
+      var(--esfw-badge-bg, #7c3aed),
+      var(--esfw-badge-bg-end, #5b21b6));
+
   border-radius: var(--esfw-badge-radius, 12px);
+
+}
+
+/*
+ * Badge Designs:
+ * The SVG is the shape/background only. Dynamic badge text is a separate
+ * HTML layer above it so text styling and visibility do not depend on SVG
+ * <text> nodes.
+ */
+.esfw-product-badge-design {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  line-height: 0;
+  overflow: visible;
+  pointer-events: auto;
   transition:
     transform 0.2s ease,
-    box-shadow 0.2s ease;
+    filter 0.2s ease;
 }
 
-.esfw-product-badge-inline .esfw-product-badge {
-  margin-inline-start: 6px;
+.esfw-product-badge-design-shape {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+}
+
+.esfw-product-badge-design-text {
+  position: absolute;
+  left: var(--esfw-badge-text-x, 50%);
+  top: var(--esfw-badge-text-y, 50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--esfw-badge-text-max-width, 80%);
+  max-width: var(--esfw-badge-text-max-width, 80%);
   min-width: 0;
-  min-height: 0;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transform: translate(-50%, -50%);
+  color: var(--esfw-badge-color, #ffffff);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  font-size: var(--esfw-badge-font-size, 15px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  pointer-events: none;
 }
 
-.esfw-product-badge:hover {
+.esfw-product-badge-design.esfw-badge-design-01 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 50.00%;
+  --esfw-badge-text-max-width: 79.17%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-02 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 50.00%;
+  --esfw-badge-text-max-width: 79.17%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-03 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 48.00%;
+  --esfw-badge-text-max-width: 69.39%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-04 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 53.27%;
+  --esfw-badge-text-max-width: 71.70%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-05 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 51.46%;
+  --esfw-badge-text-max-width: 75.00%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-06 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 42.83%;
+  --esfw-badge-text-max-width: 73.33%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-07 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 46.17%;
+  --esfw-badge-text-max-width: 72.13%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-11 {
+  --esfw-badge-text-x: 46.77%;
+  --esfw-badge-text-y: 40.65%;
+  --esfw-badge-text-max-width: 70.97%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-12 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 44.75%;
+  --esfw-badge-text-max-width: 71.67%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-13 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 44.41%;
+  --esfw-badge-text-max-width: 71.93%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-14 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 41.73%;
+  --esfw-badge-text-max-width: 69.23%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-15 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 50.17%;
+  --esfw-badge-text-max-width: 62.07%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-16 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 46.03%;
+  --esfw-badge-text-max-width: 68.97%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-17 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 46.72%;
+  --esfw-badge-text-max-width: 68.97%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-18 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 50.17%;
+  --esfw-badge-text-max-width: 68.97%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-19 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 48.91%;
+  --esfw-badge-text-max-width: 67.80%;
+}
+
+.esfw-product-badge-design.esfw-badge-design-20 {
+  --esfw-badge-text-x: 50.00%;
+  --esfw-badge-text-y: 41.17%;
+  --esfw-badge-text-max-width: 68.97%;
+}
+
+.esfw-product-badge-design:hover {
   transform: translateY(-2px);
+}
+
+/* SVG shapes have transparent corners, so follow the shape with a drop shadow. */
+.esfw-product-badge-design.esfw-badge-shadow {
+  box-shadow: none;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.2));
+}
+
+.esfw-product-badge-design.esfw-badge-shadow:hover {
+  filter: drop-shadow(0 9px 14px rgba(0, 0, 0, 0.24));
 }
 
 .esfw-product-badge-image {
   display: block;
   height: auto;
   object-fit: contain;
+  flex-shrink: 0;
   transition:
     transform 0.2s ease,
     filter 0.2s ease;
@@ -117,216 +301,60 @@ li.wc-block-product,
   filter: drop-shadow(0 9px 14px rgba(0, 0, 0, 0.24));
 }
 
+
 .esfw-badge-image-small {
-  width: 48px;
+  width: 45px !important;
+  max-width: 45px !important;
+  height: auto !important;
 }
 
 .esfw-badge-image-medium {
-  width: 72px;
+  width: 50px !important;
+  max-width: 50px !important;
+  height: auto !important;
 }
 
 .esfw-badge-image-large {
-  width: 100px;
+
+  width: 58px !important;
+  max-width: 58px !important;
+  height: auto !important;
 }
 
-.esfw-badge-image-auto {  
-  width: auto;
-  min-width: 72px;
-  max-width: 140px;
-  max-height: 72px;
+.esfw-badge-image-auto {
+  width: auto !important;
+  min-width: 0;
+  max-width: 100px !important;
+  max-height: 60px;
+  height: auto !important;
 }
+
 
 @media (max-width: 768px) {
-  /* .esfw-badge-image-small {
-    width: 40px;
+  .esfw-product-badge-design-text {
+    font-size: calc(var(--esfw-badge-font-size, 15px) * 0.9);
+  }
+
+  .esfw-badge-image-small {
+    width: 40px !important;
+    max-width: 40px !important;
   }
 
   .esfw-badge-image-medium {
-    width: 56px;
+    width: 50px !important;
+    max-width: 50px !important;
   }
 
   .esfw-badge-image-large {
-    width: 76px;
+    /* Same subtle Large step as the desktop rule above, scaled for mobile. */
+    width: 60px !important;
+    max-width: 60px !important;
   }
 
   .esfw-badge-image-auto {
-    max-width: 110px;
+    max-width: 110px !important;
     max-height: 56px;
   }
-}    */
-
-.esfw-badge-shape-rectangle {
-  border-radius: var(--esfw-badge-rect-radius, 4px);
-}
-
-.esfw-badge-shape-pill {
-  border-radius: var(--esfw-badge-pill-radius, 22px);
-  padding-inline: calc(var(--esfw-badge-pad-h, 22px) * 1.15);
-}
-
-.esfw-badge-shape-circle {
-  border-radius: 50%;
-  width: var(--esfw-badge-min-height, 42px);
-  height: var(--esfw-badge-min-height, 42px);
-  min-width: var(--esfw-badge-min-height, 42px);
-  min-height: var(--esfw-badge-min-height, 42px);
-  max-width: var(--esfw-badge-min-height, 42px);
-  padding: 4px;
-  white-space: normal;
-  word-break: break-word;
-  text-align: center;
-  font-size: calc(var(--esfw-badge-font-size, 15px) * 0.72);
-  line-height: 1.05;
-}
-
-.esfw-badge-shape-ribbon {
-  border-radius: 0;
-  padding-inline: calc(var(--esfw-badge-pad-h, 22px) * 1.3);
-  clip-path: polygon(4% 0%, 96% 0%, 100% 50%, 96% 100%, 4% 100%, 0% 50%);
-}
-
-.esfw-badge-shape-corner-ribbon {
-  border-radius: 0;
-  min-width: 150px;
-  width: 150px;
-  padding: calc(var(--esfw-badge-pad-v, 12px) * 0.75) 0;
-  text-align: center;
-  transform: rotate(-45deg);
-  margin: 10px -40px 0 -40px;
-  box-shadow: none !important;
-}
-
-.esfw-badge-shape-corner-ribbon:hover {
-  transform: rotate(-45deg);
-}
-
-.esfw-badge-pos-top-right .esfw-badge-shape-corner-ribbon,
-.esfw-badge-pos-bottom-left .esfw-badge-shape-corner-ribbon {
-  transform: rotate(45deg);
-}
-
-.esfw-badge-pos-top-right .esfw-badge-shape-corner-ribbon:hover,
-.esfw-badge-pos-bottom-left .esfw-badge-shape-corner-ribbon:hover {
-  transform: rotate(45deg);
-}
-
-.esfw-badge-shape-diamond {
-  background-color: transparent;
-  background-image: none;
-  width: calc(var(--esfw-badge-min-height, 42px) * 1.05);
-  height: calc(var(--esfw-badge-min-height, 42px) * 1.05);
-  min-width: calc(var(--esfw-badge-min-height, 42px) * 1.05);
-  min-height: calc(var(--esfw-badge-min-height, 42px) * 1.05);
-  max-width: calc(var(--esfw-badge-min-height, 42px) * 1.05);
-  padding: 0;
-  border-radius: 0;
-  font-size: calc(var(--esfw-badge-font-size, 15px) * 0.7);
-}
-
-.esfw-badge-shape-diamond::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: 4px;
-  background-color: var(--esfw-badge-bg, #7c3aed);
-  background-image: linear-gradient(
-    135deg,
-    var(--esfw-badge-bg, #7c3aed),
-    var(--esfw-badge-bg-end, #5b21b6)
-  );
-  transform: rotate(45deg);
-}
-
-.esfw-badge-shape-hexagon {
-  background-color: transparent;
-  background-image: none;
-  border-radius: 0;
-  padding: var(--esfw-badge-pad-v, 12px)
-    calc(var(--esfw-badge-pad-h, 22px) * 1.5);
-}
-
-.esfw-badge-shape-hexagon::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-color: var(--esfw-badge-bg, #7c3aed);
-  background-image: linear-gradient(
-    135deg,
-    var(--esfw-badge-bg, #7c3aed),
-    var(--esfw-badge-bg-end, #5b21b6)
-  );
-  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
-}
-
-.esfw-badge-shape-flag {
-  border-radius: 0;
-  padding-inline: calc(var(--esfw-badge-pad-h, 22px) * 0.9)
-    calc(var(--esfw-badge-pad-h, 22px) * 1.6);
-  clip-path: polygon(0% 0%, 82% 0%, 100% 50%, 82% 100%, 0% 100%);
-}
-
-.esfw-badge-shape-outline {
-  background-color: transparent;
-  background-image: none;
-  color: var(--esfw-badge-bg, #7c3aed);
-  border: 2px solid var(--esfw-badge-bg, #7c3aed);
-  padding: calc(var(--esfw-badge-pad-v, 12px) - 2px)
-    calc(var(--esfw-badge-pad-h, 22px) - 2px);
-}
-
-.esfw-badge-shape-glass {
-  background-color: rgba(255, 255, 255, 0.16);
-  background-image: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.35),
-    rgba(255, 255, 255, 0.05)
-  );
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  color: var(--esfw-badge-color, #ffffff);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-}
-
-.esfw-badge-shape-tag {
-  border-radius: 0;
-  padding: var(--esfw-badge-pad-v, 12px)
-    calc(var(--esfw-badge-pad-h, 22px) * 0.9) var(--esfw-badge-pad-v, 12px)
-    calc(var(--esfw-badge-pad-h, 22px) * 1.4);
-  clip-path: polygon(18% 0%, 100% 0%, 100% 100%, 18% 100%, 0% 50%);
-}
-
-.esfw-badge-shape-tag::after {
-  content: "";
-  position: absolute;
-  left: 12px;
-  top: 50%;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.85);
-  transform: translateY(-50%);
-}
-
-.esfw-badge-shadow.esfw-badge-shape-ribbon,
-.esfw-badge-shadow.esfw-badge-shape-tag,
-.esfw-badge-shadow.esfw-badge-shape-flag,
-.esfw-badge-shadow.esfw-badge-shape-corner-ribbon {
-  box-shadow: none !important;
-  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.2));
-}
-
-.esfw-badge-shadow.esfw-badge-shape-ribbon:hover,
-.esfw-badge-shadow.esfw-badge-shape-tag:hover,
-.esfw-badge-shadow.esfw-badge-shape-flag:hover,
-.esfw-badge-shadow.esfw-badge-shape-corner-ribbon:hover {
-  filter: drop-shadow(0 9px 14px rgba(0, 0, 0, 0.24));
-}
-
-.esfw-badge-shadow.esfw-badge-shape-diamond::before,
-.esfw-badge-shadow.esfw-badge-shape-hexagon::before {
-  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
 }
 
 .esfw-badge-shadow {
@@ -337,52 +365,38 @@ li.wc-block-product,
   box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
 }
 
-@media (max-width: 768px) {
-  .esfw-badge-hide-mobile {
-    display: none;
-  }
-
-  .esfw-product-badge {
-    font-size: calc(var(--esfw-badge-font-size, 15px) * 0.9);
-    padding: calc(var(--esfw-badge-pad-v, 12px) * 0.85)
-      calc(var(--esfw-badge-pad-h, 22px) * 0.85);
-    min-height: calc(var(--esfw-badge-min-height, 42px) * 0.9);
-  }
-
-  .esfw-badge-shape-circle {
-    width: calc(var(--esfw-badge-min-height, 42px) * 0.85);
-    height: calc(var(--esfw-badge-min-height, 42px) * 0.85);
-    min-width: calc(var(--esfw-badge-min-height, 42px) * 0.85);
-    min-height: calc(var(--esfw-badge-min-height, 42px) * 0.85);
-    max-width: calc(var(--esfw-badge-min-height, 42px) * 0.85);
-  }
-}
 
 @keyframes esfw-badge-fade {
+
   0%,
   100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0.35;
   }
 }
 
 @keyframes esfw-badge-bounce {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-4px);
   }
 }
 
 @keyframes esfw-badge-pulse {
+
   0%,
   100% {
     transform: scale(1);
   }
+
   50% {
     transform: scale(1.08);
   }
@@ -399,7 +413,26 @@ li.wc-block-product,
 .esfw-badge-anim-pulse {
   animation: esfw-badge-pulse 1.2s ease-in-out infinite;
 }
+/*
+ * Theme-independent shop-loop image anchor.
+ * The badge is moved into this wrapper by product-badge.js so all four
+ * position settings are calculated from the product image, not the full card.
+ */
+.esfw-product-image-badge-anchor {
+  position: relative !important;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: visible;
+}
 
-.esfw-badge-shape-corner-ribbon.esfw-badge-anim-bounce {
-  animation: none;
+.esfw-product-image-badge-anchor > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.esfw-product-image-badge-anchor > .esfw-badge-position-wrap {
+  position: absolute !important;
+  z-index: 999 !important;
 }

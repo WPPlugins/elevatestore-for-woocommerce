@@ -60,9 +60,6 @@ class ESFW_Product_Code
             add_action('woocommerce_single_product_summary', [$this, 'show_frontend'], 25);
         }
 
-        // Add action to automatically generate product code when a product is saved
-        add_action('save_post_product', [$this, 'auto_generate_code'], 20, 3);
-
         // Add action to generate product code for duplicated products
         add_action('woocommerce_product_duplicate', [$this, 'generate_duplicate_product_code'], 10, 2);
 
@@ -74,62 +71,61 @@ class ESFW_Product_Code
 
         // Add action to filter products by product code in the admin product list
         add_action('pre_get_posts', [$this, 'filter_products_by_code']);
-
     }
 
 
     /**
- * AJAX handler: toggle the "Advanced Product Code" module on/off and
- * persist it immediately, without requiring the full settings form save.
+     * AJAX handler: toggle the "Advanced Product Code" module on/off and
+     * persist it immediately, without requiring the full settings form save.
  
- */
+     */
 
 
-public function ajax_update_status()
-{
-    check_ajax_referer('esfw_module_toggle', 'nonce');
+    public function ajax_update_status()
+    {
+        check_ajax_referer('esfw_module_toggle', 'nonce');
 
-    if (!current_user_can('manage_woocommerce')) {
-        wp_send_json_error();
+        if (!current_user_can('manage_woocommerce')) {
+            wp_send_json_error();
+        }
+
+        $module = isset($_POST['module'])
+            ? sanitize_text_field(wp_unslash($_POST['module']))
+            : '';
+
+        $status = (isset($_POST['status']) && $_POST['status'] === 'yes')
+            ? 'yes'
+            : 'no';
+
+        switch ($module) {
+
+            case 'product_code':
+                update_option('esfw_product_code', $status);
+                break;
+
+            case 'product_badge':
+                update_option('esfw_product_badge', $status);
+                break;
+
+            case 'product_barcode':
+                update_option('esfw_product_barcode', $status);
+                break;
+
+            case 'order_duplicator':
+                update_option('esfw_order_duplicator', $status);
+                break;
+
+            default:
+                wp_send_json_error([
+                    'message' => 'Invalid module'
+                ]);
+        }
+
+        wp_send_json_success([
+            'status' => $status,
+            'module' => $module,
+        ]);
     }
-
-    $module = isset($_POST['module'])
-        ? sanitize_text_field($_POST['module'])
-        : '';
-
-    $status = (isset($_POST['status']) && $_POST['status'] === 'yes')
-        ? 'yes'
-        : 'no';
-
-    switch ($module) {
-
-        case 'product_code':
-            update_option('esfw_product_code', $status);
-            break;
-
-        case 'product_badge':
-            update_option('esfw_product_badge', $status);
-            break;
-
-        case 'product_barcode':
-            update_option('esfw_product_barcode', $status);
-            break;
-
-        case 'order_duplicator':
-            update_option('esfw_order_duplicator', $status);
-            break;
-
-        default:
-            wp_send_json_error([
-                'message' => 'Invalid module'
-            ]);
-    }
-
-    wp_send_json_success([
-        'status' => $status,
-        'module' => $module,
-    ]);
-}
 
     /**
      * Get the product code for a given product ID and optional variation ID.
@@ -450,8 +446,12 @@ public function ajax_update_status()
 
     public function bulk_notice()
     {
-        if (isset($_GET['esfw_bulk_generated'])) {
-            $count = absint($_GET['esfw_bulk_generated']);
+        $generated_key = 'esfw_bulk_generated_' . get_current_user_id();
+        $generated_count = get_transient($generated_key);
+
+        if (false !== $generated_count) {
+            delete_transient($generated_key);
+            $count = absint($generated_count);
 
             printf(
                 '<div class="notice notice-success is-dismissible"><p>%s</p></div>',
@@ -462,11 +462,15 @@ public function ajax_update_status()
                         $count
                     )
                 )
-            );  
+            );
         }
 
-        if (isset($_GET['esfw_bulk_deleted'])) {
-            $count = absint($_GET['esfw_bulk_deleted']);
+        $deleted_key = 'esfw_bulk_deleted_' . get_current_user_id();
+        $deleted_count = get_transient($deleted_key);
+
+        if (false !== $deleted_count) {
+            delete_transient($deleted_key);
+            $count = absint($deleted_count);
 
             printf(
                 '<div class="notice notice-success is-dismissible"><p>%s</p></div>',
@@ -619,6 +623,10 @@ public function ajax_update_status()
 
     public function add_bulk_action($bulk_actions)
     {
+        if (get_option('esfw_show_bulk_code_actions', 'yes') !== 'yes') {
+            return $bulk_actions;
+        }
+
         $bulk_actions['esfw_generate_product_code'] =
             __('Generate Product Codes', 'elevatestore-for-woocommerce');
 
@@ -661,16 +669,42 @@ public function ajax_update_status()
                 );
             }
 
-            return add_query_arg(
-                'esfw_bulk_deleted',
-                count($post_ids),
-                $redirect_to
-            );
+          
+            set_transient('esfw_bulk_deleted_' . get_current_user_id(), count($post_ids), MINUTE_IN_SECONDS);
+
+            return $redirect_to;
         }
+      
+        if (get_option('esfw_enable_auto_product_code', 'no') !== 'yes') {
+            return $redirect_to;
+        }
+
+        $generated_count = 0;
+
+        $enabled_types = [
+            'simple'   => get_option('esfw_auto_product_code', 'no'),
+            'variable' => get_option('esfw_auto_variation_product_code', 'no'),
+            'grouped'  => get_option('esfw_auto_grouped_product_code', 'no'),
+            'external' => get_option('esfw_auto_external_product_code', 'no'),
+        ];
+
         foreach ($post_ids as $post_id) {
 
             $product = wc_get_product($post_id);
-            $product_type = $product ? $product->get_type() : 'simple';
+
+            if (!$product) {
+                continue;
+            }
+
+           
+            $product_type = $product->get_type();
+
+            if (
+                !isset($enabled_types[$product_type]) ||
+                $enabled_types[$product_type] !== 'yes'
+            ) {
+                continue;
+            }
 
             $prefixes = [
                 'simple'   => get_option('esfw_prefix_simple', 'SIM-'),
@@ -696,13 +730,14 @@ public function ajax_update_status()
                 $product_type,
                 'bulk'
             );
+
+            $generated_count++;
         }
 
-        return add_query_arg(
-            'esfw_bulk_generated',
-            count($post_ids),
-            $redirect_to
-        );
+        
+        set_transient('esfw_bulk_generated_' . get_current_user_id(), $generated_count, MINUTE_IN_SECONDS);
+
+        return $redirect_to;
     }
 
     /**
@@ -726,7 +761,31 @@ public function ajax_update_status()
 
         return $new_columns;
     }
+    /**
+     * Read a single value from the product list's search/filter GET request,
+     * only after verifying the nonce that add_product_code_filter() renders
+     * inside that same #posts-filter form.
+     *
+     * @param string $key GET parameter name to read.
+     * @return string Sanitized value, or '' if unset/unverified.
+     * @since 1.0.0
+     */
 
+    private static function get_verified_get_value($key)
+    {
+        if (!isset($_GET[$key])) {
+            return '';
+        }
+
+        if (
+            !isset($_GET['esfw_filter_nonce']) ||
+            !wp_verify_nonce(sanitize_text_field(wp_unslash($_GET['esfw_filter_nonce'])), 'esfw_product_list_filter')
+        ) {
+            return '';
+        }
+
+        return sanitize_text_field(wp_unslash($_GET[$key]));
+    }
     /**
      * Search for products by product code in the WooCommerce admin product list.
      *
@@ -745,16 +804,13 @@ public function ajax_update_status()
             return;
         }
 
-        if (
-            !isset($_GET['post_type']) ||
-            sanitize_text_field(wp_unslash($_GET['post_type'])) !== 'product'
-        ) {
+      
+
+        if (self::get_verified_get_value('post_type') !== 'product') {
             return;
         }
 
-        $search_term = isset($_GET['s'])
-            ? sanitize_text_field(wp_unslash($_GET['s']))
-            : '';
+        $search_term = self::get_verified_get_value('s');
 
         if (empty($search_term)) {
             return;
@@ -805,6 +861,19 @@ public function ajax_update_status()
     {
         global $product;
 
+        $hide_empty_product_code = get_option(
+            'esfw_hide_empty_product_code',
+            'yes'
+        );
+        $show_product_page = get_option(
+            'esfw_show_product_code_product_page',
+            'yes'
+        );
+
+        if ('yes' !== $show_product_page) {
+            return;
+        }
+
         $field_title = get_option(
             'esfw_field_title',
             'Product Code'
@@ -816,7 +885,10 @@ public function ajax_update_status()
                 $product->get_id()
             );
 
-            if (!empty($parent_code)) {
+            if (
+                !empty($parent_code) ||
+                'no' === $hide_empty_product_code
+            ) {
                 echo '<p id="esfw-variation-product-code" data-label="' .
                     esc_attr($field_title) .
                     '">
@@ -830,7 +902,10 @@ public function ajax_update_status()
                 $product->get_id()
             );
 
-            if (!empty($code)) {
+            if (
+                !empty($code) ||
+                'no' === $hide_empty_product_code
+            ) {
                 echo '<p>
                 <strong>' . esc_html($field_title) . ':</strong> ' .
                     esc_html($code) .
@@ -867,73 +942,6 @@ public function ajax_update_status()
         $data['esfw_product_code'] = $variation_code;
 
         return $data;
-    }
-
-    /**
-     * Automatically generate a product code when a product is saved.
-     *
-     * @param int $post_id The ID of the post being saved.
-     * @param WP_Post $post The post object being saved.
-     * @param bool $update Whether this is an existing post being updated or not.
-     * @since 1.0.0
-     */
-
-    public function auto_generate_code($post_id, $post, $update)
-    {
-        if (wp_is_post_revision($post_id)) {
-            return;
-        }
-
-        if (defined('DOING_AUTOSAVE') && DOING_AUTOSAVE) {
-            return;
-        }
-
-        if (get_option('esfw_auto_product_code') !== 'yes') {
-            return;
-        }
-        $existing_code = $this->get_product_code($post_id);
-
-        global $wpdb;
-
-        $manually_deleted = $wpdb->get_var(
-            $wpdb->prepare(
-                "SELECT status
-        FROM {$wpdb->prefix}esfw_product_codes
-        WHERE product_id = %d",
-                $post_id
-            )
-        );
-
-        if ($manually_deleted === 'deleted') {
-            return;
-        }
-
-        if (!empty($existing_code)) {
-            return;
-        }
-        $product = wc_get_product($post_id);
-
-        $product_type = $product ? $product->get_type() : 'simple';
-
-        $prefixes = [
-            'simple'   => get_option('esfw_prefix_simple', 'SIM-'),
-            'variable' => get_option('esfw_prefix_variable', 'VAR-'),
-            'grouped'  => get_option('esfw_prefix_grouped', 'GRP-'),
-            'external' => get_option('esfw_prefix_external', 'EXT-'),
-        ];
-
-        $prefix = isset($prefixes[$product_type])
-            ? $prefixes[$product_type]
-            : get_option('esfw_prefix_simple', 'SIM-');
-
-        $product_code = $prefix . $post_id;
-
-        $this->save_product_code(
-            $post_id,
-            $product_code,
-            $product_type,
-            'auto'
-        );
     }
 
     /**
@@ -985,19 +993,18 @@ public function ajax_update_status()
             return;
         }
 
-        $selected = isset($_GET['esfw_product_code_filter'])
-            ? sanitize_text_field(wp_unslash($_GET['esfw_product_code_filter']))
-            : '';
+        $selected = self::get_verified_get_value('esfw_product_code_filter');
 
 ?>
+        <?php wp_nonce_field('esfw_product_list_filter', 'esfw_filter_nonce', false); ?>
         <select name="esfw_product_code_filter">
             <option value=""><?php esc_html_e('All Product Codes', 'elevatestore-for-woocommerce'); ?></option>
-            <option value="has_code" <?php selected($selected, 'has_code'); ?>>
+            <opti on value="has_code" <?php selected($selected, 'has_code'); ?>>
                 <?php esc_html_e('Has Product Code', 'elevatestore-for-woocommerce'); ?>
-            </option>
-            <option value="no_code" <?php selected($selected, 'no_code'); ?>>
-                <?php esc_html_e('No Product Code', 'elevatestore-for-woocommerce'); ?>
-            </option>
+                </option>
+                <option value="no_code" <?php selected($selected, 'no_code'); ?>>
+                    <?php esc_html_e('No Product Code', 'elevatestore-for-woocommerce'); ?>
+                </option>
         </select>
 <?php
     }
@@ -1021,16 +1028,11 @@ public function ajax_update_status()
             return;
         }
 
-        if (
-            !isset($_GET['post_type']) ||
-            sanitize_text_field(wp_unslash($_GET['post_type'])) !== 'product'
-        ) {
+        if (self::get_verified_get_value('post_type') !== 'product') {
             return;
         }
 
-        $filter = isset($_GET['esfw_product_code_filter'])
-            ? sanitize_text_field(wp_unslash($_GET['esfw_product_code_filter']))
-            : '';
+        $filter = self::get_verified_get_value('esfw_product_code_filter');
 
         if (empty($filter)) {
             return;

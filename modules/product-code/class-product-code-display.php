@@ -116,43 +116,44 @@ class ESFW_Product_Code_Display
      */
 
     public function handle_order_and_email_product_code($item_id, $item, $order, $plain_text)
-    {
-        if (is_admin()) {
-            return;
+{
+    if (is_admin()) {
+        return;
+    }
+
+    $field_title = get_option('esfw_field_title', 'Product Code');
+    $product_id = $item->get_product_id();
+
+    if (!$product_id) {
+        return;
+    }
+
+    $product_code = $this->get_product_code($product_id);
+
+    if (empty($product_code)) {
+        return;
+    }
+
+    // Email output
+    if (did_action('woocommerce_email_header')) {
+        if (get_option('esfw_show_product_code_order_emails') === 'yes') {
+            echo '<p><strong>' .
+                esc_html($field_title) .
+                ':</strong> ' .
+                esc_html($product_code) .
+                '</p>';
         }
-        $field_title = get_option('esfw_field_title', 'Product Code');
-        $product_id = $item->get_product_id();
-
-        if (!$product_id) {
-            return;
-        }
-
-        $product_code = $this->get_product_code($product_id);
-
-        if (empty($product_code)) {
-            return;
-        }
-
-        // Email output
-        if (did_action('woocommerce_email_header')) {
-            if (get_option('esfw_show_product_code_order_emails') === 'yes') {
-                echo '<p><strong>' .
-                    esc_html($field_title) .
-                    ':</strong> ' .
-                    esc_html($product_code) .
-                    '</p>';
-            }
-        } else {
-            // Frontend order details / thank you page
-            if (get_option('esfw_show_product_code_order_details') === 'yes') {
-                echo '<p><strong>' .
-                    esc_html($field_title) .
-                    ':</strong> ' .
-                    esc_html($product_code) .
-                    '</p>';
-            }
+    } else {
+        // Frontend order details / thank you page
+        if (get_option('esfw_show_product_code_order_details') === 'yes') {
+            echo '<p><strong>' .
+                esc_html($field_title) .
+                ':</strong> ' .
+                esc_html($product_code) .
+                '</p>';
         }
     }
+}
 
     /**
      * Show the product code in the checkout page.
@@ -220,20 +221,43 @@ class ESFW_Product_Code_Display
 
     public function show_invoice_product_code($template_type, $item, $order)
     {
-        if (!isset($item['product_id'])) {
+        if (!is_object($order) || !is_array($item)) {
             return;
         }
-        $field_title = get_option('esfw_field_title', 'Product Code');
-        $product_id = $item['product_id'];
-        $product_code = $this->get_product_code($product_id);
 
-        if (!empty($product_code)) {
-            echo '<div><strong>' .
-                esc_html($field_title) .
-                ':</strong> ' .
-                esc_html($product_code) .
-                '</div>';
+        $product_id = isset($item['product_id']) ? absint($item['product_id']) : 0;
+        $variation_id = isset($item['variation_id']) ? absint($item['variation_id']) : 0;
+
+        // Variation-specific Product Codes must win over the parent product code.
+        $product_code = $variation_id
+            ? $this->get_product_code($variation_id)
+            : '';
+
+        if ($product_code === '' && $product_id) {
+            $product_code = $this->get_product_code($product_id);
         }
+
+        // Keep invoices useful for products that do not have an ESFW Product
+        // Code, while never overriding an existing ESFW Product Code.
+        if ($product_code === '') {
+            $product = $variation_id ? wc_get_product($variation_id) : wc_get_product($product_id);
+
+            if ($product) {
+                $product_code = (string) $product->get_sku();
+            }
+        }
+
+        if ($product_code === '') {
+            return;
+        }
+
+        $field_title = get_option('esfw_field_title', 'Product Code');
+
+        echo '<div><strong>' .
+            esc_html($field_title) .
+            ':</strong> ' .
+            esc_html($product_code) .
+            '</div>';
     }
 
     /**
@@ -247,24 +271,37 @@ class ESFW_Product_Code_Display
      */
 
     public function show_admin_order_product_code($item_id, $item, $product)
-    {
-        if (!is_a($item, 'WC_Order_Item_Product')) {
-            return;
-        }
-        $field_title = get_option('esfw_field_title', 'Product Code');
-        $product_id = $item->get_product_id();
-
-        if (!$product_id) {
-            return;
-        }
-
-        $product_code = $this->get_product_code($product_id);
-        if (!empty($product_code)) {
-            echo '<p><strong>' .
-                esc_html($field_title) .
-                ':</strong> ' .
-                esc_html($product_code) .
-                '</p>';
-        }
+{
+    /*
+     * Order Details toggle OFF = absolutely no Product Code
+     * in WooCommerce Admin Order Details.
+     */
+    if (get_option('esfw_show_product_code_order_details') !== 'yes') {
+        return;
     }
+
+    if (!is_a($item, 'WC_Order_Item_Product')) {
+        return;
+    }
+
+    $field_title = get_option('esfw_field_title', 'Product Code');
+    $product_id  = $item->get_product_id();
+
+    if (!$product_id) {
+        return;
+    }
+
+    $product_code = $this->get_product_code($product_id);
+
+    if (empty($product_code)) {
+        return;
+    }
+
+    echo '<p class="esfw-admin-order-product-code">';
+    echo '<strong>' .
+        esc_html($field_title) .
+        ':</strong> ' .
+        esc_html($product_code);
+    echo '</p>';
+}
 }

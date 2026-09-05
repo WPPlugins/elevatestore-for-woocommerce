@@ -6,6 +6,7 @@ if (!defined('ABSPATH')) {
 
 $esfw_product_barcode = get_option('esfw_product_barcode', 'no');
 $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
+$esfw_barcode_label = get_option('esfw_barcode_label', 'Barcode');
 $esfw_barcode_show_text = get_option('esfw_barcode_show_text', 'yes');
 $esfw_barcode_show_name = get_option('esfw_barcode_show_name', 'no');
 $esfw_barcode_alignment = get_option('esfw_barcode_alignment', 'center');
@@ -47,22 +48,49 @@ $esfw_barcode_location_labels = get_option('esfw_barcode_location_labels', 'yes'
 
     <!-- Tabs -->
     <div class="esfw-tabs">
-        <button type="button" class="esfw-tab active" data-tab="barcode-general-settings">
+        <button
+                type="button"
+                class="esfw-tab<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'barcode-general-settings' ? ' active' : ''; ?>"
+                data-tab="barcode-general-settings">
             <?php esc_html_e('General Settings', 'elevatestore-for-woocommerce'); ?>
         </button>
-        <button type="button" class="esfw-tab" data-tab="barcode-display-settings">
+        <button
+                type="button"
+                class="esfw-tab<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'barcode-display-settings' ? ' active' : ''; ?>"
+                data-tab="barcode-display-settings">
             <?php esc_html_e('Display Settings', 'elevatestore-for-woocommerce'); ?>
         </button>
-        <button type="button" class="esfw-tab" data-tab="barcode-advanced-settings">
+        <button
+                type="button"
+                class="esfw-tab<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'barcode-advanced-settings' ? ' active' : ''; ?>"
+                data-tab="barcode-advanced-settings">
             <?php esc_html_e('Advanced Settings', 'elevatestore-for-woocommerce'); ?>
         </button>
     </div>
 
     <!-- General Settings -->
-    <div class="esfw-settings-box esfw-tab-content active" id="barcode-general-settings">
+    <div
+        class="esfw-settings-box esfw-tab-content<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'barcode-general-settings' ? ' active' : ''; ?>"
+        id="barcode-general-settings">
         <p>
             <?php esc_html_e('Barcodes are generated from the Product Code stored by the Advanced Product Code module, so make sure a product has a code assigned before expecting a barcode.', 'elevatestore-for-woocommerce'); ?>
         </p>
+
+        <div class="esfw-display-card esfw-mt-20">
+            <div class="heading-three"><?php esc_html_e('Barcode Label', 'elevatestore-for-woocommerce'); ?></div>
+            <p><?php esc_html_e('Set the label shown above the barcode on the Product Edit and Variation Edit pages. The default label is Barcode.', 'elevatestore-for-woocommerce'); ?></p>
+            <div class="esfw-setting-row">
+                <label for="esfw_barcode_label"><?php esc_html_e('Label Text', 'elevatestore-for-woocommerce'); ?></label>
+                <input
+                    type="text"
+                    name="esfw_barcode_label"
+                    id="esfw_barcode_label"
+                    value="<?php echo esc_attr($esfw_barcode_label); ?>"
+                    maxlength="100"
+                    class="regular-text"
+                >
+            </div>
+        </div>
 
         <div class="esfw-display-card esfw-mt-20">
             <div class="heading-three"><?php esc_html_e('Barcode Type', 'elevatestore-for-woocommerce'); ?></div>
@@ -98,7 +126,9 @@ $esfw_barcode_location_labels = get_option('esfw_barcode_location_labels', 'yes'
     </div>
 
     <!-- Display Settings -->
-    <div class="esfw-settings-box esfw-tab-content" id="barcode-display-settings">
+    <div
+        class="esfw-settings-box esfw-tab-content<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'barcode-display-settings' ? ' active' : ''; ?>"
+        id="barcode-display-settings">
         <div class="esfw-display-card">
             <div class="heading-three"><?php esc_html_e('Where to Show Barcodes', 'elevatestore-for-woocommerce'); ?></div>
             <p><?php esc_html_e('Choose where barcodes are allowed to appear across your store.', 'elevatestore-for-woocommerce'); ?></p>
@@ -138,7 +168,9 @@ $esfw_barcode_location_labels = get_option('esfw_barcode_location_labels', 'yes'
     </div>
 
     <!-- Advanced Settings -->
-    <div class="esfw-settings-box esfw-tab-content" id="barcode-advanced-settings">
+    <div
+        class="esfw-settings-box esfw-tab-content<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'barcode-advanced-settings' ? ' active' : ''; ?>"
+        id="barcode-advanced-settings">
 
         <!-- Text & Labels -->
         <div class="esfw-display-card esfw-mt-20">

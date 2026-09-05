@@ -125,9 +125,9 @@ class ESFW_Code39_Generator
             'height'     => 60,
             'show_text'  => true,
             'foreground' => '#000000',
+            'background' => '',
             'quiet_zone' => 10,
         ]);
-
         $bar_width = 1;
         $height = 60;
         $quiet_zone = 10;

@@ -92,7 +92,7 @@ class ESFW_Loader
             'esfw-frontend-script',
             ESFW_URL . 'assets/js/admin.js',
             ['jquery'],
-            ESFW_VERSION,
+            ESFW_VERSION . '-' . filemtime(ESFW_PATH . 'assets/js/admin.js'),
             true
         );
     }
@@ -141,7 +141,7 @@ class ESFW_Loader
                 'esfw-admin-script',
                 ESFW_URL . 'assets/js/admin.js',
                 ['jquery'],
-                ESFW_VERSION,
+                ESFW_VERSION . '-' . filemtime(ESFW_PATH . 'assets/js/admin.js'),
                 true
             );
 
@@ -149,11 +149,30 @@ class ESFW_Loader
         }
 
         if (($hook === 'post.php' || $hook === 'post-new.php') && $typenow === 'product') {
+            // The Custom Badge Design grid on the product/variation edit
+            // screen (badge-style-wrapper / .badge-style cards) is styled
+            // entirely by admin.css. Without it enqueued here, the design
+            // cards render as unstyled, unpositioned inline elements instead
+            // of the intended 5-column grid.
+            wp_enqueue_style(
+                'esfw-admin-style',
+                ESFW_URL . 'assets/css/admin.css',
+                ['dashicons'],
+                ESFW_VERSION
+            );
+
+            wp_enqueue_style(
+                'esfw-responsive-style',
+                ESFW_URL . 'assets/css/responsive.css',
+                ['esfw-admin-style'],
+                ESFW_VERSION
+            );
+
             wp_enqueue_script(
                 'esfw-admin-script',
                 ESFW_URL . 'assets/js/admin.js',
                 ['jquery'],
-                ESFW_VERSION,
+                ESFW_VERSION . '-' . filemtime(ESFW_PATH . 'assets/js/admin.js'),
                 true
             );
 
@@ -179,10 +198,29 @@ class ESFW_Loader
                 'scheduled' => '🟡 ' . __('Scheduled', 'elevatestore-for-woocommerce'),
                 'expired'   => '🔴 ' . __('Expired', 'elevatestore-for-woocommerce'),
             ],
+            'siteTimezone'                => get_option('timezone_string', 'UTC'),
             'barcodePreviewNonce'         => wp_create_nonce('esfw_barcode_preview'),
             'barcodePreviewError'         => __('Could not update the barcode preview.', 'elevatestore-for-woocommerce'),
-            'ajaxUrl'           => admin_url('admin-ajax.php'),
-            'moduleToggleNonce' => wp_create_nonce('esfw_module_toggle'),
+            'ajaxUrl'                     => admin_url('admin-ajax.php'),
+            'moduleToggleNonce'           => wp_create_nonce('esfw_module_toggle'),
+
+            'badgeAutomaticImageMap'      => $this->get_badge_automatic_image_map(),
+            'badgeAutomaticPriority'      => array_map(function ($rule) {
+                return 'esfw_badge_rule_' . $rule;
+            }, array_keys(ESFW_Product_Badge::AUTOMATIC_RULES)),
         ]);
+    }
+    private function get_badge_automatic_image_map()
+    {
+        $map = [];
+
+        foreach (array_keys(ESFW_Product_Badge::AUTOMATIC_RULES) as $rule) {
+            $meaning  = isset(ESFW_Product_Badge::MEANING_GROUPS[$rule]) ? ESFW_Product_Badge::MEANING_GROUPS[$rule] : $rule;
+            $filename = isset(ESFW_Product_Badge::IMAGE_MEANING_MAP[$meaning]) ? ESFW_Product_Badge::IMAGE_MEANING_MAP[$meaning] : 'sale.svg';
+
+            $map['esfw_badge_rule_' . $rule] = ESFW_URL . 'assets/images/badges/' . $filename;
+        }
+
+        return $map;
     }
 }

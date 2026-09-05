@@ -14,6 +14,39 @@ class ESFW_Admin_Menu
     {
         //Register the menu page
         add_action('admin_menu', [$this, 'menu']);
+        add_filter(
+            'plugin_action_links_' . plugin_basename(ESFW_PATH . 'elevatestore-for-woocommerce.php'),
+            [$this, 'plugin_action_links']
+        );
+        
+    }
+
+    /**
+     * Add a Settings action link to the plugin row on the Plugins page.
+     *
+     * The link opens the existing ElevateStore settings page instead of
+     * creating a second settings screen or duplicating any settings logic.
+     *
+     * @param array $links Existing plugin action links.
+     * @return array
+     * @since 1.0.4
+     */
+    public function plugin_action_links($links)
+    {
+        if (!current_user_can('manage_woocommerce')) {
+            return $links;
+        }
+
+        $settings_url = admin_url('admin.php?page=elevatestore');
+        $settings_link = sprintf(
+            '<a href="%1$s">%2$s</a>',
+            esc_url($settings_url),
+            esc_html__('Settings', 'elevatestore-for-woocommerce')
+        );
+
+        array_unshift($links, $settings_link);
+
+        return $links;
     }
 
     /**

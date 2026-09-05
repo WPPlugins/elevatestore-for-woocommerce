@@ -12,6 +12,7 @@ $esfw_render_args = [
 ];
 
 $esfw_show_name = get_option('esfw_barcode_show_name') === 'yes';
+$esfw_show_code = get_option('esfw_barcode_show_text', 'yes') === 'yes';
 
 $esfw_labels = [];
 
@@ -53,7 +54,7 @@ foreach ($product_ids as $esfw_product_id) {
     <title><?php esc_html_e('Print Barcode Labels', 'elevatestore-for-woocommerce'); ?> - <?php bloginfo('name'); ?></title>
     <?php
 
-    // This is a standalone document (rendered via admin_action_esfw_print_barcode_labels, then exit) that never calls wp_head(), so the stylesheet must be enqueued and explicitly printed here rather than output as a raw <link> tag.
+    // Print-label pages do not call wp_head(), so print the required stylesheet here.
     wp_enqueue_style('esfw-admin-style', ESFW_URL . 'assets/css/admin.css', [], ESFW_VERSION);
     wp_print_styles('esfw-admin-style');
     ?>
@@ -77,15 +78,52 @@ foreach ($product_ids as $esfw_product_id) {
                 <div class="esfw-label">
                     <div class="esfw-label-name"><?php echo esc_html($esfw_label['name']); ?></div>
                     <?php
-                    $esfw_validation = ESFW_Barcode_Generator::validate($esfw_label['code']);
+                    $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
+                    $esfw_barcode_value = $esfw_label['code'];
 
-                    if ($esfw_validation !== true) :
+                    if ($esfw_barcode_type === 'qrcode') {
+                        $esfw_qr_product = wc_get_product($esfw_product_id);
+
+                        if ($esfw_qr_product && $esfw_qr_product->is_type('variation')) {
+                            $esfw_qr_product = wc_get_product($esfw_qr_product->get_parent_id());
+                        }
+
+                        $esfw_qr_url = $esfw_qr_product ? $esfw_qr_product->get_permalink() : '';
+
+                        if ($esfw_qr_url && ESFW_QRCode_Generator::validate($esfw_qr_url) === true) {
+                            $esfw_barcode_value = $esfw_qr_url;
+                        } else {
+                            $esfw_barcode_value = '';
+                        }
+                    }
+
+                    $esfw_resolved = ESFW_Barcode_Generator::get_compatible_value(
+                        $esfw_barcode_value,
+                        $esfw_barcode_type,
+                        $esfw_product_id
+                    );
+
+                    if ($esfw_resolved['value'] === '') :
                     ?>
-                        <p class="esfw-barcode-error"><?php echo esc_html($esfw_validation); ?></p>
+                        <p class="esfw-barcode-error"><?php echo esc_html($esfw_resolved['message']); ?></p>
                         <?php
                     else :
+                        if ($esfw_resolved['automatic']) :
+                        ?>
+                            <p class="esfw-barcode-warning"><?php echo esc_html($esfw_resolved['message']); ?></p>
+                        <?php
+                        endif;
+
                         echo wp_kses(
-                            ESFW_Barcode_Generator::generate_svg($esfw_label['code'], $esfw_render_args),
+                            ESFW_Barcode_Generator::generate_svg(
+                                $esfw_resolved['value'],
+                                [
+                                    'show_text' => $esfw_barcode_type === 'qrcode'
+                                        ? false
+                                        : $esfw_render_args['show_text'],
+                                ],
+                                $esfw_barcode_type
+                            ),
                             ESFW_Barcode_Generator::get_allowed_svg_tags()
                         );
 

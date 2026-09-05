@@ -13,9 +13,13 @@ if (isset($_POST['esfw_save'])) {
     }
 
     update_option('esfw_product_code', isset($_POST['product_code']) ? 'yes' : 'no');
-    update_option('esfw_auto_product_code', isset($_POST['auto_product_code']) ? 'yes' : 'no');
-    update_option('esfw_auto_variation_product_code', isset($_POST['auto_variation_product_code']) ? 'yes' : 'no');
+    update_option('esfw_enable_auto_product_code', isset($_POST['esfw_enable_auto_product_code']) ? 'yes' : 'no');
+    update_option('esfw_auto_product_code', isset($_POST['esfw_auto_product_code']) ? 'yes' : 'no');
+    update_option('esfw_auto_variation_product_code', isset($_POST['esfw_auto_variation_product_code']) ? 'yes' : 'no');
+    update_option('esfw_auto_grouped_product_code', isset($_POST['esfw_auto_grouped_product_code']) ? 'yes' : 'no');
+    update_option('esfw_auto_external_product_code', isset($_POST['esfw_auto_external_product_code']) ? 'yes' : 'no');
 
+    
     update_option(
         'esfw_field_title',
         isset($_POST['esfw_field_title'])
@@ -67,37 +71,53 @@ if (isset($_POST['esfw_save'])) {
 
     update_option('esfw_show_product_code_product_page', isset($_POST['show_product_code_product_page']) ? 'yes' : 'no');
     update_option('esfw_show_product_code_admin_column', isset($_POST['show_product_code_admin_column']) ? 'yes' : 'no');
+    update_option('esfw_hide_empty_product_code',isset($_POST['esfw_hide_empty_product_code']) ? 'yes' : 'no');
     update_option('esfw_show_product_code_checkout', isset($_POST['show_product_code_checkout']) ? 'yes' : 'no');
     update_option('esfw_show_product_code_order_details', isset($_POST['show_product_code_order_details']) ? 'yes' : 'no');
     update_option('esfw_show_product_code_order_emails', isset($_POST['show_product_code_order_emails']) ? 'yes' : 'no');
     update_option('esfw_show_product_code_invoice', isset($_POST['show_product_code_invoice']) ? 'yes' : 'no');
     update_option('esfw_show_product_code_cart', isset($_POST['show_product_code_cart']) ? 'yes' : 'no');
+    update_option('esfw_show_bulk_code_actions', isset($_POST['esfw_show_bulk_code_actions']) ? 'yes' : 'no');
 }
 
-$esfw_valid_cards = ['product-code-card', 'order-duplicator-card', 'product-barcode-card', 'product-badge-card'];
-$esfw_valid_tabs = ['general-settings', 'display-settings', 'code-labels'];
+$esfw_card_tabs = [
+    'product-code-card' => ['code-labels', 'general-settings', 'display-settings'],
+    'order-duplicator-card' => [''],
+    'product-barcode-card' => ['barcode-general-settings', 'barcode-display-settings', 'barcode-advanced-settings'],
+    'product-badge-card' => ['badge-general-settings', 'badge-appearance', 'badge-display-locations', 'badge-scheduling'],
+];
+$esfw_valid_cards = array_keys($esfw_card_tabs);
 
 $esfw_active_card = isset($_POST['esfw_active_card'])
     ? sanitize_key(wp_unslash($_POST['esfw_active_card']))
-    : 'product-code-card';
+    : (isset($_GET['esfw_card']) ? sanitize_key(wp_unslash($_GET['esfw_card'])) : 'product-code-card');
 
-$esfw_active_tab = isset($_POST['esfw_active_tab'])
-    ? sanitize_key(wp_unslash($_POST['esfw_active_tab']))
-    : 'code-labels';
-
-if (!in_array($esfw_active_card, $esfw_valid_cards, true)) {
+if (!isset($esfw_card_tabs[$esfw_active_card])) {
     $esfw_active_card = 'product-code-card';
 }
 
-if (!in_array($esfw_active_tab, $esfw_valid_tabs, true)) {
-    $esfw_active_tab = 'general-settings';
-}
+$esfw_requested_tab = isset($_POST['esfw_active_tab'])
+    ? sanitize_key(wp_unslash($_POST['esfw_active_tab']))
+    : (isset($_GET['esfw_tab']) ? sanitize_key(wp_unslash($_GET['esfw_tab'])) : '');
 
-$esfw_product_code = get_option('esfw_product_code', 'no');
-$esfw_auto_product_code = get_option('esfw_auto_product_code', 'no');
-$esfw_auto_variation_product_code = get_option('esfw_auto_variation_product_code', 'no');
+// A tab belongs to exactly one feature card. Never allow a Badge tab to be
+// restored inside Barcode (or vice versa). This prevents the exact UI mix-up
+// where the URL says product-barcode-card while Badge Appearance is visible.
+$esfw_active_tab = in_array($esfw_requested_tab, $esfw_card_tabs[$esfw_active_card], true)
+    ? $esfw_requested_tab
+    : ($esfw_card_tabs[$esfw_active_card][0] ?? '');
+
+$esfw_product_code = get_option('esfw_product_code','no');
+
+$esfw_enable_auto_product_code = get_option('esfw_enable_auto_product_code', 'no');
+$esfw_auto_product_code = get_option('esfw_auto_product_code','no');
+$esfw_auto_variation_product_code = get_option('esfw_auto_variation_product_code','no');
+$esfw_auto_grouped_product_code = get_option('esfw_auto_grouped_product_code','no');
+$esfw_auto_external_product_code = get_option('esfw_auto_external_product_code','no');
+
 $esfw_show_product_code_cart = get_option('esfw_show_product_code_cart', 'no');
 $esfw_show_product_code_product_page = get_option('esfw_show_product_code_product_page', 'yes');
+$esfw_hide_empty_product_code = get_option('esfw_hide_empty_product_code','yes');
 $esfw_show_product_code_admin_column = get_option('esfw_show_product_code_admin_column', 'yes');
 $esfw_show_product_code_checkout = get_option('esfw_show_product_code_checkout', 'no');
 $esfw_show_product_code_order_details = get_option('esfw_show_product_code_order_details', 'no');
@@ -105,6 +125,7 @@ $esfw_show_product_code_order_emails = get_option('esfw_show_product_code_order_
 $esfw_show_product_code_invoice = get_option('esfw_show_product_code_invoice', 'no');
 $esfw_field_title  = get_option('esfw_field_title', 'Product Code');
 $esfw_column_title = get_option('esfw_column_title', 'Product Code');
+$esfw_show_bulk_code_actions = get_option('esfw_show_bulk_code_actions', 'yes');
 
 ?>
 
@@ -115,10 +136,14 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
             <div>
                 <div class="heading-one">
                     <?php esc_html_e('ElevateStore for WooCommerce', 'elevatestore-for-woocommerce'); ?>
+                    
                 </div>
                 <p>
                     <?php esc_html_e('Powerful enhancements for your store and admin productivity.', 'elevatestore-for-woocommerce'); ?>
                 </p>
+                <span class="esfw-version">
+                        <?php echo esc_html('Version : ' . ESFW_VERSION); ?>
+                 </span>
             </div>
         </div>
     </div>
@@ -166,7 +191,7 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                                     type="checkbox"
                                     name="product_code"
                                     class="esfw-product-code-toggle"
-                                    data-module="product_code"
+                                    data-module="product_code" 
                                     <?php checked($esfw_product_code, 'yes'); ?>>
                                 <span class="esfw-slider"></span>
                             </label>
@@ -207,6 +232,13 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                             <div class="esfw-setting-row">
                                 <label>
                                     <?php esc_html_e('Field Title', 'elevatestore-for-woocommerce'); ?>
+                                    <span
+                                        class="tooltip"
+                                        data-tooltip="<?php echo esc_attr__('Displayed as the Product Code label on the product edit page.', 'elevatestore-for-woocommerce'); ?>"
+                                        data-tooltip-pos="right"
+                                        data-tooltip-length="medium">
+                                        <span class="dashicons dashicons-editor-help help-icon"></span>
+                                    </span>
                                 </label>
                                 <input
                                     type="text"
@@ -219,6 +251,13 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                             <div class="esfw-setting-row">
                                 <label>
                                     <?php esc_html_e('Products Column Title', 'elevatestore-for-woocommerce'); ?>
+                                    <span
+                                        class="tooltip"
+                                        data-tooltip="<?php echo esc_attr__('Displayed as the Product Code column heading in the WooCommerce Products list.', 'elevatestore-for-woocommerce'); ?>"
+                                        data-tooltip-pos="right"
+                                        data-tooltip-length="medium">
+                                        <span class="dashicons dashicons-editor-help help-icon"></span>
+                                    </span>
                                 </label>
                                 <input
                                     type="text"
@@ -229,47 +268,52 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                         </div>
                     </div>
 
+                    
                     <!-- General Settings -->
-                    <div
-                        class="esfw-settings-box esfw-tab-content<?php echo $esfw_active_tab === 'general-settings' ? ' active' : ''; ?>"
-                        id="general-settings">
-
-                        <div class="esfw-setting-row">
+                    <div class="esfw-settings-box esfw-tab-content<?php echo $esfw_active_tab === 'general-settings' ? ' active' : ''; ?>" id="general-settings">
+                        <!--  Master Auto Toggle -->
+                        <div class="esfw-setting-row esfw-master-toggle">
                             <div class="esfw-setting-toggle">
                                 <label>
-                                    <?php esc_html_e('Enable Auto Generate Product Code', 'elevatestore-for-woocommerce'); ?>
+                                    <?php esc_html_e('Enable Automatic Product Codes', 'elevatestore-for-woocommerce'); ?>
+                                    <span
+                                        class="tooltip"
+                                        data-tooltip="<?php echo esc_attr__('Automatic product codes are generated using the "Generate Product Codes" bulk action on the Products page.', 'elevatestore-for-woocommerce'); ?>"
+                                        data-tooltip-pos="right"
+                                        data-tooltip-length="medium">
+                                        <span class="dashicons dashicons-editor-help help-icon"></span>
+                                    </span>
                                 </label>
 
                                 <label class="esfw-switch">
                                     <input
                                         type="checkbox"
-                                        name="auto_product_code"
+                                        name="esfw_enable_auto_product_code"
+                                        <?php checked($esfw_enable_auto_product_code, 'yes'); ?>>
+                                    <span class="esfw-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                <div id="esfw-auto-settings">
+                        <!-- 1. Enable Auto Generate Product Code -->
+                        <div class="esfw-setting-row"  id="simple-prefix-field">
+                            
+                            <div class="esfw-setting-toggle">
+                                <label>
+                                    <?php esc_html_e('Enable Auto Generate Simple Product Code', 'elevatestore-for-woocommerce'); ?>
+                                </label>
+
+                                <label class="esfw-switch">
+                                    <input
+                                        type="checkbox"
+                                        name="esfw_auto_product_code"
                                         <?php checked($esfw_auto_product_code, 'yes'); ?>>
                                     <span class="esfw-slider"></span>
                                 </label>
                             </div>
-
                         </div>
-
-                        <div class="esfw-setting-row">
-                            <div class="esfw-setting-toggle">
-                                <label>
-                                    <?php esc_html_e('Enable Auto Generate Variation Product Code', 'elevatestore-for-woocommerce'); ?>
-                                </label>
-
-                                <label class="esfw-switch">
-                                    <input
-                                        type="checkbox"
-                                        name="auto_variation_product_code"
-                                        <?php checked($esfw_auto_variation_product_code, 'yes'); ?>>
-                                    <span class="esfw-slider"></span>
-                                </label>
-                            </div>
-
-                        </div>
-
-                        <div class="esfw-prefix-fields">
-                            <div class="esfw-setting-row">
+                        <div class="esfw-setting-row"id="esfw-simple-prefix">
                                 <label>
                                     <?php echo esc_html__('Simple Product Code Prefix', 'elevatestore-for-woocommerce'); ?>
                                     <span
@@ -285,9 +329,26 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                                     name="esfw_prefix_simple"
                                     value="<?php echo esc_attr(get_option('esfw_prefix_simple', 'SIM-')); ?>"
                                     class="regular-text">
+                        </div>
+                        
+                        <!-- 2. Enable Auto Generate Variation Product Code -->
+                        <div class="esfw-setting-row" >
+                            <div class="esfw-setting-toggle">
+                                <label>
+                                    <?php esc_html_e('Enable Auto Generate Variation Product Code', 'elevatestore-for-woocommerce'); ?>
+                                </label>
+
+                                <label class="esfw-switch">
+                                    <input
+                                        type="checkbox"
+                                        name="esfw_auto_variation_product_code"
+                                        <?php checked($esfw_auto_variation_product_code, 'yes'); ?>>
+                                    <span class="esfw-slider"></span>
+                                </label>
                             </div>
 
-                            <div class="esfw-setting-row">
+                        </div>
+                        <div class="esfw-setting-row"id="variable-prefix-field">
                                 <label>
                                     <?php echo esc_html__('Variable Product Code Prefix', 'elevatestore-for-woocommerce'); ?>
                                     <span
@@ -303,9 +364,24 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                                     name="esfw_prefix_variable"
                                     value="<?php echo esc_attr(get_option('esfw_prefix_variable', 'VAR-')); ?>"
                                     class="regular-text">
-                            </div>
+                         </div>
+                         <!-- 3. Enable Auto Generate Grouped Product Code -->
+                        <div class="esfw-setting-row">
+                            <div class="esfw-setting-toggle">
+                                <label>
+                                    <?php esc_html_e('Enable Auto Generate Grouped Product Code', 'elevatestore-for-woocommerce'); ?>
+                                </label>
 
-                            <div class="esfw-setting-row">
+                                <label class="esfw-switch">
+                                    <input
+                                        type="checkbox"
+                                        name="esfw_auto_grouped_product_code"
+                                        <?php checked($esfw_auto_grouped_product_code, 'yes'); ?>>
+                                    <span class="esfw-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="esfw-setting-row"id="grouped-prefix-field">
                                 <label>
                                     <?php echo esc_html__('Grouped Product Code Prefix', 'elevatestore-for-woocommerce'); ?>
                                     <span
@@ -321,9 +397,24 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                                     name="esfw_prefix_grouped"
                                     value="<?php echo esc_attr(get_option('esfw_prefix_grouped', 'GRP-')); ?>"
                                     class="regular-text">
-                            </div>
+                        </div>
+                        <!-- 4. Enable Auto Generate External Product Code -->
+                         <div class="esfw-setting-row">
+                            <div class="esfw-setting-toggle">
+                            <label>
+                                <?php esc_html_e('Enable Auto Generate External Product Code', 'elevatestore-for-woocommerce'); ?>
+                            </label>
 
-                            <div class="esfw-setting-row">
+                            <label class="esfw-switch">
+                                <input
+                                    type="checkbox"
+                                    name="esfw_auto_external_product_code"
+                                    <?php checked($esfw_auto_external_product_code, 'yes'); ?>>
+                                <span class="esfw-slider"></span>
+                            </label>
+                        </div>
+                        </div>
+                     <div class="esfw-setting-row" id="external-prefix-field">
                                 <label>
                                     <?php echo esc_html__('External Product Code Prefix', 'elevatestore-for-woocommerce'); ?>
                                     <span
@@ -339,14 +430,16 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                                     name="esfw_prefix_external"
                                     value="<?php echo esc_attr(get_option('esfw_prefix_external', 'EXT-')); ?>"
                                     class="regular-text">
-                            </div>
                         </div>
+                </div>
+            
                     </div>
 
                     <!-- Display Settings -->
                     <div
                         class="esfw-settings-box esfw-tab-content<?php echo $esfw_active_tab === 'display-settings' ? ' active' : ''; ?>"
                         id="display-settings">
+                      
                         <div class="esfw-display-card">
                             <div class="heading-three">
                                 <?php esc_html_e('Where to Show Product Codes', 'elevatestore-for-woocommerce'); ?>
@@ -358,6 +451,21 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                             <div class="esfw-display-list">
                                 <div class="esfw-display-item">
                                     <label>
+                                        <?php esc_html_e('Show Bulk Code Actions', 'elevatestore-for-woocommerce'); ?>
+                                        <span class="tooltip"
+                                            data-tooltip="<?php echo esc_attr__('Show or hide the Generate a Code and Delete Code bulk actions.', 'elevatestore-for-woocommerce'); ?>"
+                                            data-tooltip-pos="right" data-tooltip-length="medium">
+                                            <span class="dashicons dashicons-editor-help help-icon"></span>
+                                        </span>
+                                    </label>
+                                    <label class="esfw-switch">
+                                        <input type="checkbox" name="esfw_show_bulk_code_actions"
+                                            <?php checked($esfw_show_bulk_code_actions, 'yes'); ?>>
+                                        <span class="esfw-slider"></span>
+                                    </label>
+                                </div>
+                                <div class="esfw-display-item">
+                                    <label>
                                         <?php esc_html_e('Product Page', 'elevatestore-for-woocommerce'); ?>
                                     </label>
                                     <label class="esfw-switch">
@@ -365,6 +473,19 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                                             type="checkbox"
                                             name="show_product_code_product_page"
                                             <?php checked($esfw_show_product_code_product_page, 'yes'); ?>>
+                                        <span class="esfw-slider"></span>
+                                    </label>
+                                </div>
+                                <div class="esfw-display-item">
+                                    <label>
+                                        <?php esc_html_e('Hide Product Code When Empty', 'elevatestore-for-woocommerce'); ?>
+                                    </label>
+
+                                    <label class="esfw-switch">
+                                        <input
+                                            type="checkbox"
+                                            name="esfw_hide_empty_product_code"
+                                            <?php checked($esfw_hide_empty_product_code, 'yes'); ?>>
                                         <span class="esfw-slider"></span>
                                     </label>
                                 </div>
@@ -504,8 +625,14 @@ $esfw_column_title = get_option('esfw_column_title', 'Product Code');
                     <p><?php esc_html_e('Updates instantly as you change any setting below — no need to save first.', 'elevatestore-for-woocommerce'); ?></p>
                     <div class="esfw-badge-preview-stage">
 
-                        <div id="esfw-badge-preview-wrap" class="esfw-badge-position-wrap esfw-badge-pos-top-left">
-                            <span id="esfw-badge-preview-badge" class="esfw-product-badge esfw-badge-shape-<?php echo esc_attr($esfw_badge_shape); ?>"><?php echo esc_html($esfw_badge_text ? $esfw_badge_text : 'Sale'); ?></span>
+                        <div id="esfw-badge-preview-wrap"
+                            class="esfw-badge-position-wrap esfw-badge-pos-top-left">
+
+                            <span
+                                id="esfw-badge-preview-badge"
+                                  class="esfw-product-badge esfw-badge-design-<?php echo esc_attr($esfw_badge_style); ?>">
+                            <?php echo esc_html($esfw_badge_text ? $esfw_badge_text : 'Sale'); ?>
+                            </span>
 
                         </div>
 

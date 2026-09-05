@@ -1,37 +1,89 @@
 /*
- * This Function is used to handle the tab functionality in the admin settings page of the ElevateStore for WooCommerce plugin.
- * @since 1.0.0
- */
-
+* This Function is used to handle the tab functionality in the admin settings page of the ElevateStore for WooCommerce plugin.
+* @since 1.0.0
+*/
 document.addEventListener("DOMContentLoaded", function () {
   const tabs = document.querySelectorAll(".esfw-tab");
-  const contents = document.querySelectorAll(".esfw-tab-content");
+  const cards = document.querySelectorAll(".esfw-feature-card");
   const activeTabInput = document.getElementById("esfw_active_tab");
+  const activeCardInput = document.getElementById("esfw_active_card");
 
+  const cardDefaults = {
+    "product-code-card": "code-labels",
+    "order-duplicator-card": "",
+    "product-barcode-card": "barcode-general-settings",
+    "product-badge-card": "badge-general-settings",
+  };
+
+  function cardForTab(tab) {
+    return tab ? tab.closest(".esfw-feature-card") : null;
+  }
+
+  function tabInCard(card, tabId) {
+    if (!card || !tabId) return null;
+    return Array.from(card.querySelectorAll(".esfw-tab")).find(
+      (tab) => tab.getAttribute("data-tab") === tabId,
+    ) || null;
+  }
+
+  function activateCardTab(card, tab) {
+    if (!card) return;
+
+    cards.forEach((c) => c.classList.toggle("active", c === card));
+
+    card.querySelectorAll(".esfw-tab").forEach((t) => t.classList.toggle("active", t === tab));
+    card.querySelectorAll(".esfw-tab-content").forEach((content) => {
+      content.classList.toggle("active", !!tab && content.id === tab.getAttribute("data-tab"));
+    });
+
+    if (activeCardInput) activeCardInput.value = card.id;
+    if (activeTabInput) activeTabInput.value = tab ? tab.getAttribute("data-tab") : "";
+  }
+
+  function persistTabState(cardId, tabId) {
+    if (cardId) {
+      window.localStorage.setItem("esfw_tab_" + cardId, tabId || "");
+    }
+    if (!window.history || !window.history.replaceState || !cardId) return;
+
+    const url = new URL(window.location.href);
+    url.searchParams.set("esfw_card", cardId);
+    if (tabId) url.searchParams.set("esfw_tab", tabId);
+    else url.searchParams.delete("esfw_tab");
+    window.history.replaceState({}, document.title, url.toString());
+  }
+
+  // Restore the card first, then resolve the tab ONLY inside that card.
+  // This is critical: a Badge tab must never be applied to the Barcode card.
+  const params = new URLSearchParams(window.location.search);
+  const requestedCard = params.get("esfw_card") || (activeCardInput && activeCardInput.value) || "product-code-card";
+  const card = document.getElementById(requestedCard) || document.getElementById("product-code-card");
+  const requestedTab = params.get("esfw_tab") || (activeTabInput && activeTabInput.value) || "";
+  const localTab = card ? window.localStorage.getItem("esfw_tab_" + card.id) : "";
+  const tabId = requestedTab && tabInCard(card, requestedTab)
+    ? requestedTab
+    : (localTab && tabInCard(card, localTab) ? localTab : (cardDefaults[card ? card.id : ""] || ""));
+  const targetTab = tabInCard(card, tabId) || (card ? card.querySelector(".esfw-tab") : null);
+
+  activateCardTab(card, targetTab);
 
   tabs.forEach((tab) => {
     tab.addEventListener("click", function () {
-      const target = this.getAttribute("data-tab");
+      const targetCard = cardForTab(this);
+      if (!targetCard) return;
 
-      tabs.forEach((t) => t.classList.remove("active"));
-      contents.forEach((c) => c.classList.remove("active"));
-
-      this.classList.add("active");
-      document.getElementById(target).classList.add("active");
-
-      if (activeTabInput) {
-        activeTabInput.value = target;
-      }
+      activateCardTab(targetCard, this);
+      persistTabState(targetCard.id, this.getAttribute("data-tab"));
     });
   });
 });
 
 /*
- * This Function is used to handle switching between module cards (Advanced
- * Product Code, Order Duplicator, ...) via the sidebar menu in the admin
- * settings page of the ElevateStore for WooCommerce plugin.
- * @since 1.0.1
- */
+* This Function is used to handle switching between module cards via the
+* sidebar menu in the admin settings page of the ElevateStore for WooCommerce plugin.
+* settings page of the ElevateStore for WooCommerce plugin.
+* @since 1.0.1
+*/
 
 document.addEventListener("DOMContentLoaded", function () {
   const menuItems = document.querySelectorAll(
@@ -39,6 +91,7 @@ document.addEventListener("DOMContentLoaded", function () {
   );
   const cards = document.querySelectorAll(".esfw-feature-card");
   const activeCardInput = document.getElementById("esfw_active_card");
+  const activeTabInput = document.getElementById("esfw_active_tab");
 
   const previewSidebar = document.querySelector(".esfw-badge-preview-sidebar");
   const PreviewBarcod = document.querySelector(".esfw-barcode-preview-card");
@@ -52,7 +105,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const activeItem = document.querySelector(".esfw-sidebar-menu .active");
     return activeItem ? activeItem.getAttribute("data-target") : null;
   }
-  //update-Status 
+
   function updateStatusCard() {
     const statusEl = document.querySelector(".esfw-status");
     if (!statusEl) return;
@@ -74,50 +127,74 @@ document.addEventListener("DOMContentLoaded", function () {
     statusEl.textContent = isEnabled ? "Enabled" : "Disabled";
   }
 
-  function updatePreviewSidebar() {
-    if (!previewSidebar) return;
+  function syncModulePreview() {
+    // There must be exactly ONE module preview visible at a time.
+    // Preview visibility follows the currently opened sidebar card, not the
+    // saved module value, so switching between Barcode and Badge immediately
+    // switches the preview even before Save is pressed.
+    const activeTarget = getActiveTarget() || (activeCardInput ? activeCardInput.value : null);
 
-    const activeTarget = getActiveTarget();
+    // The Live Preview must follow BOTH the selected module card and its
+    // master toggle. If the module is disabled, its preview must be hidden
+    // even when that module's card is currently open.
     const badgeEnabled = productBadgeToggle ? productBadgeToggle.checked : false;
+    const barcodeEnabled = Barcodetoggle ? Barcodetoggle.checked : false;
+    const showBadge = activeTarget === "product-badge-card" && badgeEnabled;
+    const showBarcode = activeTarget === "product-barcode-card" && barcodeEnabled;
 
-    previewSidebar.style.display =
-      activeTarget === "product-badge-card" && badgeEnabled ? "" : "none";
+    if (previewSidebar) {
+      previewSidebar.style.setProperty("display", showBadge ? "" : "none", "important");
+    }
+
+    if (PreviewBarcod) {
+      PreviewBarcod.style.setProperty("display", showBarcode ? "" : "none", "important");
+    }
+
+    if (barcodeImagePreview) {
+      barcodeImagePreview.style.display = showBarcode ? "" : "none";
+    }
+  }
+
+  // Keep the old function names available for the existing toggle handlers,
+  // but route both through the single active-card preview controller.
+  function updatePreviewSidebar() {
+    syncModulePreview();
   }
 
   function updatePreviewBarcode() {
-    if (!PreviewBarcod) return;
-
-    const activeTarget = getActiveTarget();
-    const barcodeEnabled = Barcodetoggle ? Barcodetoggle.checked : false;
-    const shouldShow = activeTarget === "product-barcode-card" && barcodeEnabled;
-
-    PreviewBarcod.style.display = shouldShow ? "" : "none";
-
-    if (barcodeImagePreview) {
-      barcodeImagePreview.style.display = shouldShow ? "" : "none";
-    }
+    syncModulePreview();
   }
 
   menuItems.forEach((item) => {
     item.addEventListener("click", function () {
       const target = this.getAttribute("data-target");
       const targetCard = document.getElementById(target);
-
-      if (!targetCard) {
-        return;
-      }
+      if (!targetCard) return;
 
       menuItems.forEach((i) => i.classList.remove("active"));
       cards.forEach((c) => c.classList.remove("active"));
-
       this.classList.add("active");
       targetCard.classList.add("active");
 
-      if (activeCardInput) {
-        activeCardInput.value = target;
-      }
-      updatePreviewSidebar();
-      updatePreviewBarcode();
+      const savedTab = window.localStorage.getItem("esfw_tab_" + target);
+      const savedTabEl = savedTab
+        ? Array.from(targetCard.querySelectorAll(".esfw-tab")).find((t) => t.getAttribute("data-tab") === savedTab)
+        : null;
+      const activeTab = savedTabEl || targetCard.querySelector(".esfw-tab.active") || targetCard.querySelector(".esfw-tab");
+
+      targetCard.querySelectorAll(".esfw-tab").forEach((t) => t.classList.toggle("active", t === activeTab));
+      targetCard.querySelectorAll(".esfw-tab-content").forEach((c) => c.classList.toggle("active", !!activeTab && c.id === activeTab.getAttribute("data-tab")));
+
+      const tab = activeTab ? activeTab.getAttribute("data-tab") : "";
+      if (activeCardInput) activeCardInput.value = target;
+      if (activeTabInput) activeTabInput.value = tab;
+      window.localStorage.setItem("esfw_tab_" + target, tab || "");
+      const url = new URL(window.location.href);
+      url.searchParams.set("esfw_card", target);
+      if (tab) url.searchParams.set("esfw_tab", tab); else url.searchParams.delete("esfw_tab");
+      window.history.replaceState({}, document.title, url.toString());
+
+      syncModulePreview();
       updateStatusCard();
     });
   });
@@ -129,21 +206,25 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   if (Barcodetoggle) {
-    Barcodetoggle.addEventListener("change", updatePreviewBarcode); 
+    Barcodetoggle.addEventListener("change", updatePreviewBarcode);
     updatePreviewBarcode();
     updateStatusCard();
   }
-  updatePreviewBarcode();
-  updatePreviewSidebar();
+
+  // Final initial sync: PHP/URL/localStorage may have restored a card before
+  // this script runs. The visible preview must match that restored card.
+  syncModulePreview();
+  window.setTimeout(syncModulePreview, 0);
+  updateStatusCard();
 });
 
 /*
- * This Function is used to handle the variation product code (and, on the
- * frontend product page, the matching barcode and badge) functionality when a
- * variation is selected/reset. The barcode and badge reuse these same
- * found_variation/reset_data handlers instead of a separate JS block.
- * @since 1.0.0
- */
+* This Function is used to handle the variation product code (and, on the
+* frontend product page, the matching barcode and badge) functionality when a
+* variation is selected/reset. The barcode and badge reuse these same
+* found_variation/reset_data handlers instead of a separate JS block.
+* @since 1.0.0
+*/
 
 jQuery(function ($) {
   const $variationCode = $("#esfw-variation-product-code");
@@ -209,13 +290,17 @@ jQuery(function ($) {
 });
 
 /*
- * This Function is used to handle the product code and auto product code toggle functionality in the admin settings page of the ElevateStore for WooCommerce plugin.
- * @since 1.0.0
- */
+* This Function is used to handle the product code and auto product code toggle functionality in the admin settings page of the ElevateStore for WooCommerce plugin.
+* @since 1.0.0
+*/
 
 jQuery(function ($) {
   const productToggle = $('input[name="product_code"]');
-  const autoToggle = $('input[name="auto_product_code"]');
+  const autoMasterToggle = $('input[name="esfw_enable_auto_product_code"]');
+  const autoToggle = $('input[name="esfw_auto_product_code"]');
+  const variationToggle = $('input[name="esfw_auto_variation_product_code"]');
+  const groupedToggle = $('input[name="esfw_auto_grouped_product_code"]');
+  const externalToggle = $('input[name="esfw_auto_external_product_code"]');
 
   function toggleMainSections(resetTab) {
     if (productToggle.is(":checked")) {
@@ -242,25 +327,34 @@ jQuery(function ($) {
 
   function togglePrefixFields() {
     $(".esfw-prefix-fields").toggle(autoToggle.is(":checked"));
+    $("#esfw-auto-settings").toggle(autoMasterToggle.is(":checked"));
+    $("#esfw-simple-prefix").toggle(autoToggle.is(":checked"));
+    $("#variable-prefix-field").toggle(variationToggle.is(":checked"));
+    $("#grouped-prefix-field").toggle(groupedToggle.is(":checked"));
+    $("#external-prefix-field").toggle(externalToggle.is(":checked"));   
   }
-
+ 
   productToggle.on("change", function () {
-    toggleMainSections(true);
+    // Do not reset the user's selected Product Code tab.
+    toggleMainSections(false);
   });
+  autoMasterToggle.on("change", togglePrefixFields);
   autoToggle.on("change", togglePrefixFields);
-
+  variationToggle.on("change", togglePrefixFields);
+  groupedToggle.on("change", togglePrefixFields);
+  externalToggle.on("change", togglePrefixFields);
   toggleMainSections(false);
   togglePrefixFields();
+
 });
 
 /*
- * This Function is used to handle the master toggle show/hide behavior for
- * module cards that wrap their settings in a `.esfw-module-body` container
- * (Order Duplicator, Product Barcode Generator, Product Badge, ...) in the
- * admin settings page of the ElevateStore for WooCommerce plugin.
- * @since 1.0.1
- */
-
+* This Function is used to handle the master toggle show/hide behavior for
+* module cards that wrap their settings in a `.esfw-module-body` container
+* (Order Duplicator, Product Barcode Generator, Product Badge, ...) in the
+* admin settings page of the ElevateStore for WooCommerce plugin.
+* @since 1.0.1
+*/
 jQuery(function ($) {
   function toggleModuleBody(card) {
     const $card = $(card);
@@ -269,7 +363,15 @@ jQuery(function ($) {
       .first()
       .is(":checked");
 
-    $card.find("> .esfw-module-body").toggle(isEnabled);
+    const $body = $card.find(".esfw-module-body");
+    $body.toggle(isEnabled);
+
+    if (isEnabled && $body.find(".esfw-tab").length && !$body.find(".esfw-tab.active").length) {
+      $body.find(".esfw-tab-content").removeClass("active");
+      $body.find(".esfw-tab-content:first").addClass("active");
+      $body.find(".esfw-tab").removeClass("active");
+      $body.find(".esfw-tab:first").addClass("active");
+    }
   }
 
   $(".esfw-feature-card").each(function () {
@@ -280,52 +382,228 @@ jQuery(function ($) {
     "change",
     ".esfw-feature-header .esfw-switch input[type='checkbox']",
     function () {
-      toggleModuleBody($(this).closest(".esfw-feature-card"));
+      const $card = $(this).closest(".esfw-feature-card");
+      const wasEnabled = !$card.find("> .esfw-module-body").is(":hidden");
+      toggleModuleBody($card);
+
+      if ($(this).is(":checked") && !wasEnabled) {
+        const firstTab = $card.find(".esfw-tab").first();
+        const target = firstTab.attr("data-tab");
+        $card.find(".esfw-tab, .esfw-tab-content").removeClass("active");
+        firstTab.addClass("active");
+        if (target) {
+          $card.find("#" + CSS.escape(target)).addClass("active");
+        }
+        const activeTabInput = document.getElementById("esfw_active_tab");
+        if (activeTabInput && target) {
+          activeTabInput.value = target;
+        }
+      }
     },
   );
 });
 
-/*
- * This Function is used to show/hide the "Custom Badge Text" field on the
- * product and variation edit screens based on the selected Product Badge
- * type, for the Product Badge module of the ElevateStore for WooCommerce plugin.
- * @since 1.0.3
- */
-
 jQuery(function ($) {
-  function toggleCustomBadgeTextField($select) {
-    $select
-      .closest(".form-field")
-      .nextAll(".esfw-custom-badge-text-field")
-      .first()
-      .toggle($select.val() === "custom");
+  function customTextField($select) {
+    return $select.closest(".form-field, .form-row").nextAll(".esfw-custom-badge-text-field").first();
   }
 
-  $(document)
-    .on(
-      "change",
-      "#_esfw_product_badge_type, select[id^='_esfw_variation_product_badge_type']",
-      function () {
-        toggleCustomBadgeTextField($(this));
-      },
-    )
-    .on(
-      "woocommerce_variations_loaded woocommerce_variations_added",
-      function () {
-        $("select[id^='_esfw_variation_product_badge_type']").each(function () {
-          toggleCustomBadgeTextField($(this));
-        });
-      },
-    );
+  function customDesignField($select) {
+    return $select.closest(".form-field, .form-row").nextAll(".esfw-custom-badge-design-field").first();
+  }
 
-  toggleCustomBadgeTextField($("#_esfw_product_badge_type"));
+  function toggleCustomBadgeFields($select) {
+    const isCustom = $select.val() === "custom";
+    customTextField($select).toggle(isCustom);
+    customDesignField($select).toggle(isCustom);
+  }
+
+  function updateCustomBadgeDesignGallery($field, $textInput) {
+    const $customField = $field && $field.length
+      ? $field
+      : $(".esfw-custom-badge-design-field").first();
+
+    if (!$customField.length) {
+      return;
+    }
+
+    // The text input is outside the gallery; resolve it explicitly for live preview.
+    let $input = $textInput && $textInput.length ? $textInput : $();
+    if (!$input.length) {
+      const $select = $customField.prevAll(".esfw-custom-badge-text-field").first();
+      $input = $select.find("input[id$='_product_badge_custom_text']").first();
+    }
+    if (!$input.length) {
+      $input = $("#_esfw_product_badge_custom_text, input[id^='_esfw_variation_product_badge_custom_text']").first();
+    }
+
+    const text = (($input.val() || "").trim()) || "Sale";
+
+    // Product Edit uses a dedicated HTML text layer over each SVG. Update it
+    // immediately so the badge always shows exactly what is in the input.
+    $customField.find(".esfw-custom-badge-design-text").text(text);
+
+    $customField.find(".badge-style").each(function () {
+      const $svg = $(this).find(".esfw-badge-design-preview > svg").first();
+      if (!$svg.length) {
+        return;
+      }
+
+      const $textNode = $svg.find(".esfw-design-svg-text").first();
+      if (!$textNode.length) {
+        return;
+      }
+
+      const $firstTspan = $textNode.find(".esfw-design-svg-tspan").first();
+      if (!$firstTspan.length) {
+        return;
+      }
+
+      const originalX = parseFloat($firstTspan.attr("x")) || 50;
+      const originalY = parseFloat($firstTspan.attr("y")) || 50;
+      const baseFontSize = parseFloat($textNode.attr("data-esfw-base-font-size"))
+        || parseFloat($textNode.attr("font-size"))
+        || 12;
+      $textNode.attr("data-esfw-base-font-size", baseFontSize);
+
+      // Remove every previous line before adding the current input value.
+      // This is the important part that prevents "Custom" + entered text
+      // (or stale wrapped lines) from appearing together.
+      $textNode.find(".esfw-design-svg-tspan").remove();
+      $textNode.attr("font-size", baseFontSize);
+
+      const $measureTspan = $("<tspan>", {
+        class: "esfw-design-svg-tspan",
+        x: originalX,
+        y: originalY,
+        text: text,
+      }).appendTo($textNode);
+
+      const viewBox = ($svg.attr("viewBox") || "0 0 100 100")
+        .trim().split(/\s+/).map(Number);
+      const viewBoxWidth = Number.isFinite(viewBox[2]) ? viewBox[2] : 100;
+      const maxWidth = viewBoxWidth * 0.78;
+      const minFontSize = 4;
+      let fontSize = baseFontSize;
+
+      const measure = () => {
+        try {
+          return $measureTspan[0].getComputedTextLength();
+        } catch (e) {
+          return text.length * fontSize * 0.6;
+        }
+      };
+
+      while (fontSize > minFontSize && measure() > maxWidth) {
+        fontSize = Math.max(minFontSize, fontSize - 0.25);
+        $textNode.attr("font-size", fontSize);
+      }
+
+      const words = text.split(/\s+/).filter(Boolean);
+      let lines = [text];
+
+      if (words.length > 1 && measure() > maxWidth) {
+        lines = [];
+        let line = "";
+        words.forEach(function (word) {
+          const candidate = line ? line + " " + word : word;
+          $measureTspan.text(candidate);
+          if (line && $measureTspan[0].getComputedTextLength() > maxWidth) {
+            lines.push(line);
+            line = word;
+          } else {
+            line = candidate;
+          }
+        });
+        if (line) {
+          lines.push(line);
+        }
+      }
+
+      // Rebuild exactly one/two/three current lines. Never append the old
+      // sample text or a previous input value.
+      $textNode.find(".esfw-design-svg-tspan").remove();
+      const lineHeight = fontSize * 1.15;
+      const firstY = originalY - ((lines.length - 1) * lineHeight) / 2;
+
+      lines.slice(0, 3).forEach(function (lineText, index) {
+        $("<tspan>", {
+          class: "esfw-design-svg-tspan",
+          x: originalX,
+          y: firstY + index * lineHeight,
+          text: lineText,
+        }).appendTo($textNode);
+      });
+
+      $textNode.attr("text-anchor", "middle");
+    });
+  }
+
+
+
+  $(document)
+    .on("change", "#_esfw_product_badge_type, select[id^='_esfw_variation_product_badge_type']", function () {
+      toggleCustomBadgeFields($(this));
+      updateCustomBadgeDesignGallery(customDesignField($(this)), $(this).closest(".esfw-custom-badge-text-field").find("input[id$='_product_badge_custom_text']").first());
+    })
+    .on("input change", "#_esfw_product_badge_custom_text, input[id^='_esfw_variation_product_badge_custom_text']", function () {
+      updateCustomBadgeDesignGallery($(this).closest(".esfw-custom-badge-text-field").nextAll(".esfw-custom-badge-design-field").first(), $(this));
+    })
+    .on("woocommerce_variations_loaded woocommerce_variations_added", function () {
+      $("select[id^='_esfw_variation_product_badge_type']").each(function () {
+        toggleCustomBadgeFields($(this));
+      });
+      $(".esfw-custom-badge-design-field").each(function () {
+        updateCustomBadgeDesignGallery($(this), $(this).prevAll(".esfw-custom-badge-text-field").first().find("input[id$='_product_badge_custom_text']").first());
+      });
+    });
+
+  toggleCustomBadgeFields($("#_esfw_product_badge_type"));
+  $(".esfw-custom-badge-design-field").each(function () {
+    updateCustomBadgeDesignGallery($(this));
+  });
 });
 
+
+
 /*
- * Product Badge: live preview + one-click presets on the Badge Appearance
- * tab of the admin settings page. The preview reuses the exact same classes
- * and CSS custom properties as the frontend (see product-badge.css), so it
- * updates instantly as any control changes, without needing to save first.
+ * whene user click automatic badse role show and hide
+ * */
+jQuery(function ($) {
+  function toggleAutomaticBadgeRules($checkbox) {
+    $('#esgfw-automatic-badge-role').toggle($checkbox.is(':checked'));
+  }
+
+  $(document).on('change', '.esfw-automatic-badse-showhide', function () {
+    toggleAutomaticBadgeRules($(this));
+  });
+  toggleAutomaticBadgeRules($('.esfw-automatic-badse-showhide'));
+});
+
+/**
+ * Automatic Badge and Badge Content are mutually exclusive global sources.
+ * Turning one ON immediately turns the other OFF in the UI, so what the
+ * admin sees always matches what save_settings() will actually persist -
+ * no separate "Save" round trip needed to discover the conflict.
+ * @since 1.0.4
+ */
+jQuery(function ($) {
+  const $sourceToggles = $('.esfw-global-source-toggle');
+
+  if (!$sourceToggles.length) {
+    return;
+  }
+
+  $(document).on('change', '.esfw-global-source-toggle', function () {
+    if (!this.checked) {
+      return;
+    }
+
+   $sourceToggles.not(this).filter(':checked').prop('checked', false).trigger('change');
+  });
+});
+/*
+ * Product Badge live preview and presets for the Badge Appearance tab.
  * @since 1.0.3
  */
 
@@ -338,66 +616,189 @@ jQuery(function ($) {
   }
 
   const $stage = $previewWrap.closest(".esfw-badge-preview-stage");
+ const SIZES = {
+  small: {
+    fontSize: "10px",
+    padV: "4px",
+    padH: "8px",
+    minHeight: "22px",
+    pillRadius: "11px",
+    roundedRadius: "5px",
+    rectRadius: "2px",
+    imageWidth: "40px",
+  },
 
-  const SIZES = {
-    small: {
-      fontSize: "14px",
-      padV: "10px",
-      padH: "18px",
-      minHeight: "36px",
-      pillRadius: "18px",
-      roundedRadius: "10px",
-      rectRadius: "3px",
-    },
-    medium: {
-      fontSize: "15px",
-      padV: "12px",
-      padH: "22px",
-      minHeight: "42px",
-      pillRadius: "22px",
-      roundedRadius: "12px",
-      rectRadius: "4px",
-    },
-    large: {
-      fontSize: "16px",
-      padV: "14px",
-      padH: "28px",
-      minHeight: "48px",
-      pillRadius: "26px",
-      roundedRadius: "14px",
-      rectRadius: "5px",
-    },
-  };
+  medium: {
+    fontSize: "11px",
+    padV: "5px",
+    padH: "9px",
+    minHeight: "24px",
+    pillRadius: "12px",
+    roundedRadius: "6px",
+    rectRadius: "2px",
+    imageWidth: "45px",
+  },
 
-  const SHAPES = [
-    "rectangle",
-    "rounded-rectangle",
-    "pill",
-    "circle",
-    "ribbon",
-    "corner-ribbon",
-    "tag",
-    "flag",
-    "diamond",
-    "hexagon",
-    "outline",
-    "glass",
-  ];
+  large: {
+    fontSize: "12px",
+    padV: "6px",
+    padH: "10px",
+    minHeight: "25px",
+    pillRadius: "13px",
+    roundedRadius: "6px",
+    rectRadius: "3px",
+    imageWidth: "50px",
+  },
+};
+ 
   const POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"];
   const ANIMATIONS = ["fade", "bounce", "pulse"];
+  // Shared shape values used by the existing badge preview renderer.
+  const SHAPES = ["pill", "rounded", "rect"];
+  const $shape = $("#esfw_badge_shape");
 
   const $text = $("#esfw_badge_text");
+
+  // Use "Sale" as the preview fallback when Badge Text is empty.
+  if ($text.length && !$text.val().trim()) {
+    $text.val("Sale");
+  }
   const $bg = $("#esfw_badge_bg_color");
   const $color = $("#esfw_badge_text_color");
-  const $shape = $("#esfw_badge_shape");
   const $size = $("#esfw_badge_size");
   const $position = $("#esfw_badge_position");
   const $animation = $("#esfw_badge_animation");
   const $shadow = $("#esfw_badge_shadow");
   const $badgeType = $('input[name="esfw_badge_type"]');
   const $imageSource = $('input[name="esfw_badge_image_source"]');
-  const $builtinImage = $('input[name="esfw_badge_builtin_image"]');
   const $customImageId = $("#esfw_badge_custom_image_id");
+
+  const AUTO_IMAGE_MAP = (window.esfwAdminL10n && esfwAdminL10n.badgeAutomaticImageMap) || {};
+  const AUTO_IMAGE_PRIORITY = (window.esfwAdminL10n && esfwAdminL10n.badgeAutomaticPriority) || [];
+
+  const $automaticRuleInputs = $('#esgfw-automatic-badge-role input[type="checkbox"]');
+
+  const $ruleCheckboxes = $(".esfw-automatic-rule-checkbox");
+  let $error = $("#esfw-auto-rule-error");
+
+  if (!$error.length) {
+    $("#esgfw-automatic-badge-role").prepend(
+      '<div id="esfw-auto-rule-error" class="notice notice-error inline" style="display:none;margin-bottom:15px;"><p>You can select only one Automatic Badge Rule.</p></div>'
+    );
+
+    $error = $("#esfw-auto-rule-error");
+  }
+
+  $(document).on('change', '.esfw-automatic-rule-checkbox', function () {
+
+    const checked = $ruleCheckboxes.filter(':checked');
+
+    if (checked.length > 1) {
+
+      $(this).prop('checked', false);
+
+      $error.stop(true, true).fadeIn(200);
+
+      setTimeout(function () {
+        $error.fadeOut();
+      }, 3000);
+
+      return;
+    }
+
+
+    updatePreview();
+
+    toggleAutomaticMode();
+  });
+  $(document).on('change', '.esfw-automatic-badse-showhide', function () {
+    toggleAutomaticMode();
+  });
+
+  function toggleAutomaticMode() {
+
+    // Automatic Badge and Badge Content are mutually exclusive (see
+    // ESFW_Product_Badge::get_active_global_source()). Badge Content's
+    // config (Text/Image type, text, colors, shape, custom image, ...) is
+    // locked out purely based on the Automatic toggle itself - not on
+    // whether a rule happens to be checked - so the admin UI never implies
+    // Badge Content is still "live" when Automatic is the active source.
+    const automaticEnabled = $('#esfw_badge_enable_automatic').is(':checked');
+
+    // When Automatic Badges are active, keep the main "Enable Badge Content"
+    // source toggle visible in General Settings, but hide the Badge Content
+    // configuration itself in Badge Appearance. Do not grey it out: these
+    // controls are irrelevant while Automatic is the active source.
+    $("#esfw-badge-content-wrapper").toggle(!automaticEnabled);
+    $("#esfw-badge-apply-field").toggle(!automaticEnabled);
+
+    // Keep the existing field-level disabled state for non-automatic
+    // Badge Content, but never use it as the automatic-mode UI.
+    $("#esfw-automatic-locked-notice").hide();
+    $("#esfw-custom-image-locked-notice").hide();
+
+    // Badge text/color/shape controls are only relevant to Badge Content.
+    $("#esfw-badge-text-row").toggleClass("esfw-disabled", automaticEnabled);
+    $("#esfw-badge-bg-row").toggleClass("esfw-disabled", automaticEnabled);
+    $("#esfw-badge-color-row").toggleClass("esfw-disabled", automaticEnabled);
+    $("#esfw-badge-shape-row").toggleClass("esfw-disabled", automaticEnabled);
+    $("#esfw-badge-shadow").toggleClass("esfw-disabled", automaticEnabled);
+
+    if (automaticEnabled) {
+      $('input[name="esfw_badge_type"]').filter('[value="image"]')
+        .prop("checked", true);
+      $('input[name="esfw_badge_type"]').filter('[value="text"]')
+        .prop("disabled", true);
+    } else {
+      $('input[name="esfw_badge_type"]').filter('[value="text"]')
+        .prop("disabled", false);
+    }
+
+    if (!automaticEnabled) {
+      $("#esfw-badge-content-wrapper").show();
+      $("#esfw-badge-apply-field").show();
+      $("#esfw-badge-text-row").removeClass("esfw-disabled");
+      $("#esfw-badge-bg-row").removeClass("esfw-disabled");
+      $("#esfw-badge-color-row").removeClass("esfw-disabled");
+      $("#esfw-badge-shape-row").removeClass("esfw-disabled");
+      $("#esfw-badge-shadow").removeClass("esfw-disabled");
+
+      $('input[name="esfw_badge_type"]')
+        .prop("disabled", false);
+    }
+
+    toggleBadgeContentDisabledMode();
+  }
+
+  /**
+   * Separately from the Automatic lock above: if Badge Content itself is
+   * turned off (and Automatic is also off, so there is no global source at
+   * all), grey out its configuration too, so it's clear it won't render.
+   * @since 1.0.4
+   */
+  function toggleBadgeContentDisabledMode() {
+    const automaticEnabled = $('#esfw_badge_enable_automatic').is(':checked');
+    const contentEnabled = $('#esfw_badge_enable_content').is(':checked');
+    const contentLocked = !automaticEnabled && !contentEnabled;
+
+    
+    $("#esfw-badge-content-wrapper").toggle(!automaticEnabled);
+    $("#esfw-badge-apply-field").toggle(!automaticEnabled);
+
+    const contentDisabled = !automaticEnabled && contentLocked;
+    $("#esfw-badge-content-wrapper").toggleClass("esfw-disabled", contentDisabled);
+    $("#esfw-badge-text-row").toggleClass("esfw-disabled", contentDisabled);
+    $("#esfw-badge-bg-row").toggleClass("esfw-disabled", contentDisabled);
+    $("#esfw-badge-color-row").toggleClass("esfw-disabled", contentDisabled);
+    $("#esfw-badge-shape-row").toggleClass("esfw-disabled", contentDisabled);
+    $("#esfw-badge-shadow").toggleClass("esfw-disabled", contentDisabled);
+    $("#esfw-content-disabled-notice").toggle(contentDisabled);
+  }
+
+  $(document).on('change', '#esfw_badge_enable_content', toggleAutomaticMode);
+
+  toggleAutomaticMode();
+
 
   // Mirrors ESFW_Product_Badge::darken_hex_color() (class-product-badge.php) so the preview's gradient end stop matches the real frontend badge.
 
@@ -420,20 +821,53 @@ jQuery(function ($) {
   }
 
   function currentBuiltinImageUrl() {
-    const $card = $builtinImage
-      .filter(":checked")
-      .closest(".esfw-badge-image-card");
+    for (let i = 0; i < AUTO_IMAGE_PRIORITY.length; i++) {
+      const ruleName = AUTO_IMAGE_PRIORITY[i];
+      const $input = $('input[name="' + ruleName + '"]');
 
-    return $card.length ? $card.find("img").attr("src") : "";
+      if ($input.length && $input.is(":checked") && AUTO_IMAGE_MAP[ruleName]) {
+        return AUTO_IMAGE_MAP[ruleName];
+      }
+    }
+
+    return AUTO_IMAGE_MAP["esfw_badge_rule_sale"] || "";
+  }
+
+
+  function createDesignBadge($svg, designKey, text, extraClass) {
+    const $wrapper = $("<span>", {
+      class: "esfw-product-badge-design esfw-badge-design-" + designKey + (extraClass ? " " + extraClass : ""),
+      role: "img",
+      "aria-label": String(text || "Sale"),
+    });
+
+    const $shape = $svg.clone();
+    $shape
+      .removeClass("esfw-design-svg-text")
+      .addClass("esfw-product-badge-design-shape")
+      .find(".esfw-design-svg-text")
+      .remove();
+
+    $wrapper.append($shape);
+
+    $("<span>", {
+      class: "esfw-product-badge-design-text",
+      text: String(text || "Sale"),
+    }).appendTo($wrapper);
+
+    return $wrapper;
   }
 
   function updatePreview() {
     const isImage = $badgeType.filter(":checked").val() === "image";
-
-    $preview.toggleClass("esfw-badge-preview-image-mode", isImage);
+    let showsDesignSvg = false;
 
     if (isImage) {
-      const useCustom = $imageSource.filter(":checked").val() === "custom";
+      const automaticPreviewActive =
+        $('.esfw-automatic-badse-showhide').is(':checked') &&
+        $('.esfw-automatic-rule-checkbox:checked').length > 0;
+
+      const useCustom = !automaticPreviewActive && Boolean($customImageId.val());
       const customUrl = $("#esfw-badge-custom-preview img").attr("src") || "";
       const url = useCustom ? customUrl : currentBuiltinImageUrl();
 
@@ -443,15 +877,39 @@ jQuery(function ($) {
           : "",
       );
     } else {
-      $preview.text($text.val().trim() || "Sale");
+      const $selectedBadge = $('input[name="esfw_badge_style"]:checked');
+      const designKey = $selectedBadge.val();
+      const $svg = $selectedBadge.siblings(".esfw-badge-design-preview").find("svg").first();
+
+      $preview
+        .removeClass(function (index, className) {
+          return (className.match(/esfw-badge-design-\d+/g) || []).join(" ");
+        })
+        .empty();
+
+      showsDesignSvg = $svg.length > 0;
+
+      if (showsDesignSvg) {
+        const $svgClone = $svg.clone();
+
+        $svgClone
+          .find(".esfw-design-svg-bg")
+          .attr("fill", $bg.val());
+
+        $preview.append(
+          createDesignBadge($svgClone, designKey, $text.val().trim() || "Sale", "esfw-badge-image-" + $size.val())
+        );
+      }
     }
+
+    $preview.toggleClass("esfw-badge-preview-image-mode", isImage || showsDesignSvg);
+
+    const sizeConfig = SIZES[$size.val()] || SIZES.medium;
 
     if ($stage.length) {
       $stage.css("--esfw-badge-bg", $bg.val());
       $stage.css("--esfw-badge-bg-end", darkenHexColor($bg.val(), 0.22));
       $stage.css("--esfw-badge-color", $color.val());
-
-      const sizeConfig = SIZES[$size.val()] || SIZES.medium;
       $stage.css("--esfw-badge-font-size", sizeConfig.fontSize);
       $stage.css("--esfw-badge-radius", sizeConfig.roundedRadius);
       $stage.css("--esfw-badge-pill-radius", sizeConfig.pillRadius);
@@ -461,10 +919,24 @@ jQuery(function ($) {
       $stage.css("--esfw-badge-min-height", sizeConfig.minHeight);
     }
 
+    const $previewImage = $preview.find(".esfw-badge-preview-img");
+
+    if ($previewImage.length) {
+      $previewImage.css({
+        width: sizeConfig.imageWidth,
+        maxWidth: sizeConfig.imageWidth,
+        height: "auto",
+        maxHeight: "100%",
+        objectFit: "contain",
+      });
+    }
+
     SHAPES.forEach((shape) =>
       $preview.removeClass("esfw-badge-shape-" + shape),
     );
-    $preview.addClass("esfw-badge-shape-" + $shape.val());
+    if ($shape.length && $shape.val()) {
+      $preview.addClass("esfw-badge-shape-" + $shape.val());
+    }
 
     ANIMATIONS.forEach((anim) =>
       $preview.removeClass("esfw-badge-anim-" + anim),
@@ -481,149 +953,207 @@ jQuery(function ($) {
     $previewWrap.addClass("esfw-badge-pos-" + $position.val());
   }
 
-  $text
-    .add($bg)
+  function updateDesignGalleryPreview() {
+    const text = $text.val().trim() || "Sale";
+    const textColor = $color.val() || "#FFFFFF";
+
+    /*
+     * Badge Text is the single source of truth for the complete design gallery.
+     * Keep SVG text synchronized and use an HTML overlay for complex designs.
+     */
+    $("#badge-appearance .badge-style").each(function () {
+      const $card = $(this);
+      const $svg = $card.find(".esfw-badge-design-preview > svg").first();
+
+      // Update the visible fallback/overlay text on every design.
+      let $liveText = $card.find(".esfw-badge-design-live-text").first();
+      if (!$liveText.length) {
+        $liveText = $('<span class="esfw-badge-design-live-text" aria-hidden="true"></span>');
+        $card.find(".esfw-badge-design-preview").first().append($liveText);
+      }
+      $liveText.text(text).css("color", textColor);
+
+      // Keep the SVG text in sync with the visible preview.
+      if (!$svg.length) {
+        return;
+      }
+
+      const $textNode = $svg.find(".esfw-design-svg-text").first();
+      if (!$textNode.length) {
+        return;
+      }
+
+      $textNode.attr("fill", textColor);
+      $textNode.attr("text-anchor", "middle");
+
+      const $existingTspan = $textNode.find(".esfw-design-svg-tspan").first();
+      const originalX = $existingTspan.length
+        ? (parseFloat($existingTspan.attr("x")) || 50)
+        : 50;
+      const originalY = $existingTspan.length
+        ? (parseFloat($existingTspan.attr("y")) || 50)
+        : 50;
+
+      const baseFontSize =
+        parseFloat($textNode.attr("data-esfw-base-font-size")) ||
+        parseFloat($textNode.attr("font-size")) ||
+        12;
+
+      $textNode.attr("data-esfw-base-font-size", baseFontSize);
+
+      const viewBox = ($svg.attr("viewBox") || "0 0 100 100")
+        .trim()
+        .split(/\s+/)
+        .map(Number);
+      const viewBoxWidth = Number.isFinite(viewBox[2]) ? viewBox[2] : 100;
+      const maxWidth = viewBoxWidth * 0.78;
+      const minFontSize = 4;
+
+      let fontSize = baseFontSize;
+      const words = text.split(/\s+/).filter(Boolean);
+      let lines = [text];
+
+      const $measureTspan = $("<tspan>", {
+        class: "esfw-design-svg-tspan esfw-design-svg-measure",
+        x: originalX,
+        y: originalY,
+        text: text,
+      }).appendTo($textNode);
+
+      const measure = () => {
+        try {
+          return $measureTspan[0].getComputedTextLength();
+        } catch (e) {
+          return text.length * fontSize * 0.6;
+        }
+      };
+
+      while (fontSize > minFontSize && measure() > maxWidth) {
+        fontSize = Math.max(minFontSize, fontSize - 0.25);
+        $textNode.attr("font-size", fontSize);
+      }
+
+      if (words.length > 1 && measure() > maxWidth) {
+        lines = [];
+        let line = "";
+
+        words.forEach(function (word) {
+          const candidate = line ? line + " " + word : word;
+          $measureTspan.text(candidate);
+
+          if (line && $measureTspan[0].getComputedTextLength() > maxWidth) {
+            lines.push(line);
+            line = word;
+          } else {
+            line = candidate;
+          }
+        });
+
+        if (line) {
+          lines.push(line);
+        }
+      }
+
+      $textNode.find(".esfw-design-svg-tspan").remove();
+
+      const lineHeight = fontSize * 1.15;
+      const firstY =
+        originalY - ((Math.min(lines.length, 3) - 1) * lineHeight) / 2;
+
+      lines.slice(0, 3).forEach(function (lineText, index) {
+        $("<tspan>", {
+          class: "esfw-design-svg-tspan",
+          x: originalX,
+          y: firstY + index * lineHeight,
+          text: lineText,
+        }).appendTo($textNode);
+      });
+    });
+  }
+
+  /*
+   * Apply the selected design's default colors when the design changes.
+   * @since 1.0.3
+   */
+  // Badge Text is the live source for all design previews.
+  $text.off("input.esfwBadgeTextSync change.esfwBadgeTextSync paste.esfwBadgeTextSync").on(
+    "input.esfwBadgeTextSync change.esfwBadgeTextSync paste.esfwBadgeTextSync",
+    function () {
+      updatePreview();
+      updateDesignGalleryPreview();
+    }
+  );
+
+  $bg
     .add($color)
-    .add($shape)
     .add($size)
     .add($position)
     .add($animation)
     .add($shadow)
     .add($badgeType)
     .add($imageSource)
-    .add($builtinImage)
+    .add($automaticRuleInputs)
     .on("input change", updatePreview);
 
+  $bg.on("input change", function () {
+    syncColorHexLabel($bg);
+  });
+  $color.on("input change", function () {
+    syncColorHexLabel($color);
+  });
+
+  updateDesignGalleryPreview();
+
+  $('input[name="esfw_badge_style"]').on("change", function () {
+    const defaultBg = $(this).data("default-bg");
+    const defaultColor = $(this).data("default-color");
+
+    if (defaultBg) {
+      $bg.val(defaultBg).trigger("input");
+    }
+
+    if (defaultColor) {
+      $color.val(defaultColor).trigger("input");
+    }
+
+    updateDesignGalleryPreview();
+    updatePreview();
+  });
   /*
-   * The custom image ID field is updated by the wp.media uploader flow, so
-   * listen for its change event to refresh the preview when a new image is
-   * uploaded or removed.
-   * @since 1.0.3
-   */
+  * The custom image ID field is updated by the wp.media uploader flow, so
+  * listen for its change event to refresh the preview when a new image is
+  * uploaded or removed.
+  * @since 1.0.3
+  */
 
   $customImageId.on("change", updatePreview);
   $(document).on("esfw:badge-preview-refresh", updatePreview);
 
   updatePreview();
 
-  const PRESETS = {
-    classic: {
-      bg: "#7c3aed",
-      color: "#ffffff",
-      shape: "rounded-rectangle",
-      size: "medium",
-      shadow: true,
-      animation: "none",
-    },
-    modern: {
-      bg: "#2563eb",
-      color: "#ffffff",
-      shape: "pill",
-      size: "medium",
-      shadow: true,
-      animation: "fade",
-    },
-    minimal: {
-      bg: "#111827",
-      color: "#ffffff",
-      shape: "rectangle",
-      size: "small",
-      shadow: false,
-      animation: "none",
-    },
-    luxury: {
-      bg: "#b8860b",
-      color: "#1a1a1a",
-      shape: "ribbon",
-      size: "medium",
-      shadow: true,
-      animation: "none",
-    },
-    bold: {
-      bg: "#dc2626",
-      color: "#ffffff",
-      shape: "tag",
-      size: "large",
-      shadow: true,
-      animation: "pulse",
-    },
-    glass: {
-      bg: "#ffffff",
-      color: "#ffffff",
-      shape: "glass",
-      size: "medium",
-      shadow: true,
-      animation: "none",
-    },
-    gradient: {
-      bg: "#d946ef",
-      color: "#ffffff",
-      shape: "pill",
-      size: "medium",
-      shadow: true,
-      animation: "none",
-    },
-    dark: {
-      bg: "#1f2937",
-      color: "#f9fafb",
-      shape: "rounded-rectangle",
-      size: "medium",
-      shadow: true,
-      animation: "none",
-    },
-    outline: {
-      bg: "#111827",
-      color: "#111827",
-      shape: "outline",
-      size: "medium",
-      shadow: false,
-      animation: "none",
-    },
-  };
-
-  /*
-   * One-click presets for the badge appearance controls, to give users a
-   * starting point for their own customizations.
-   * @since 1.0.3
-   */
-
-  $(document).on("click", ".esfw-badge-preset-btn", function () {
-    const preset = PRESETS[$(this).data("preset")];
-
-    if (!preset) {
-      return;
-    }
-
-    $bg.val(preset.bg);
-    $color.val(preset.color);
-    $shape.val(preset.shape);
-    $size.val(preset.size);
-    $shadow.prop("checked", preset.shadow);
-    $animation.val(preset.animation);
-
-    updatePreview();
-  });
 });
 
 /*
- * Product Badge: Image Badge / Custom Upload controls on the Badge
- * Appearance tab - showing/hiding the relevant sub-sections, selecting a
- * built-in image card, and the wp.media Upload/Replace/Remove flow for a
- * custom badge image. No custom uploader is built here; wp.media is the
- * WordPress Media Library itself.
- * @since 1.0.3
- */
+* Product Badge: Image Badge / Custom Upload controls on the Badge
+* Appearance tab - showing/hiding the relevant sub-sections, selecting a
+* built-in image card, and the wp.media Upload/Replace/Remove flow for a
+* custom badge image. No custom uploader is built here; wp.media is the
+* WordPress Media Library itself.
+* @since 1.0.3
+*/
 
 jQuery(function ($) {
   const $badgeType = $('input[name="esfw_badge_type"]');
   const $imageSettings = $("#esfw-badge-image-settings");
+  const $textSettings = $("#esfw-badge-text-setting");
 
   if (!$imageSettings.length) {
     return;
   }
 
   const $imageSource = $('input[name="esfw_badge_image_source"]');
-  const $gallery = $("#esfw-badge-builtin-gallery");
+
+  const $builtinNote = $("#esfw-badge-builtin-note");
   const $customUpload = $("#esfw-badge-custom-upload");
   const $customImageId = $("#esfw_badge_custom_image_id");
   const $customPreview = $("#esfw-badge-custom-preview");
@@ -640,21 +1170,16 @@ jQuery(function ($) {
   ];
 
   function toggleImageSections() {
-    $imageSettings.toggle($badgeType.filter(":checked").val() === "image");
 
-    const useCustom = $imageSource.filter(":checked").val() === "custom";
-    $gallery.toggle(!useCustom);
-    $customUpload.toggle(useCustom);
+    $imageSettings.toggle($badgeType.filter(":checked").val() === "image");
+    $textSettings.toggle($badgeType.filter(":checked").val() === "text");
+    $customUpload.show();
+
   }
 
   $badgeType.on("change", toggleImageSections);
   $imageSource.on("change", toggleImageSections);
   toggleImageSections();
-
-  $(document).on("click", ".esfw-badge-image-card", function () {
-    $(".esfw-badge-image-card").removeClass("selected");
-    $(this).addClass("selected");
-  });
 
   function showUploadError(message) {
     $uploadError.text(message).show();
@@ -666,13 +1191,18 @@ jQuery(function ($) {
 
   function setCustomImage(attachment) {
     clearUploadError();
-    $customImageId.val(attachment.id).trigger("change");
+
+    // Update the upload area first, then notify the existing live-preview
+    // renderer. This keeps the attachment field and preview synchronized in
+    // the same event cycle and avoids the preview briefly reading the old
+    // image URL.
     $customPreview
       .removeClass("esfw-is-empty")
       .html($("<img>").attr("src", attachment.url).attr("alt", ""));
     $uploadBtn.hide();
     $replaceBtn.show();
     $removeBtn.show();
+    $customImageId.val(attachment.id).trigger("change");
     $(document).trigger("esfw:badge-preview-refresh");
   }
 
@@ -737,23 +1267,28 @@ jQuery(function ($) {
   $removeBtn.on("click", function (event) {
     event.preventDefault();
     clearUploadError();
-    $customImageId.val("").trigger("change");
+
+    // Clear the visible upload state before firing the existing preview
+    // refresh event, so no stale thumbnail/source can be read by the live
+    // preview during the change event.
     $customPreview.addClass("esfw-is-empty").empty();
     $uploadBtn.show();
     $replaceBtn.hide();
     $removeBtn.hide();
+    $customImageId.val("").trigger("change");
+
     $(document).trigger("esfw:badge-preview-refresh");
   });
 });
 
 /*
- * Product Badge: Badge Scheduling controls on the Scheduling tab - showing
- * the Start/End Date fields only once scheduling is enabled, and keeping the
- * "Current Status" indicator in sync as those fields change (a client-side
- * convenience; the server always re-checks with current_time() before a
- * badge is actually rendered).
- * @since 1.0.3
- */
+* Product Badge: Badge Scheduling controls on the Scheduling tab - showing
+* the Start/End Date fields only once scheduling is enabled, and keeping the
+* "Current Status" indicator in sync as those fields change (a client-side
+* convenience; the server always re-checks with current_time() before a
+* badge is actually rendered).
+* @since 1.0.3
+*/
 
 jQuery(function ($) {
   const $enabled = $("#esfw_badge_schedule_enabled");
@@ -780,6 +1315,87 @@ jQuery(function ($) {
     $fields.toggle($enabled.is(":checked"));
   }
 
+  // datetime-local values represent the WordPress site's wall-clock time,
+  // not the browser's local timezone. Convert the entered value using the
+  // site's timezone so the admin status matches the server-side scheduler.
+  function parseSiteDateTime(value) {
+    if (!value) {
+      return null;
+    }
+
+    const match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(value);
+
+    if (!match) {
+      return null;
+    }
+
+    const parts = {
+      year: Number(match[1]),
+      month: Number(match[2]),
+      day: Number(match[3]),
+      hour: Number(match[4]),
+      minute: Number(match[5]),
+    };
+
+    const guess = Date.UTC(
+      parts.year,
+      parts.month - 1,
+      parts.day,
+      parts.hour,
+      parts.minute
+    );
+
+    const timeZone =
+      (typeof esfwAdminL10n !== "undefined" && esfwAdminL10n.siteTimezone) ||
+      Intl.DateTimeFormat().resolvedOptions().timeZone;
+
+    // WordPress may return a fixed numeric offset (for example +05:30)
+    // instead of an IANA timezone name. Handle that directly because
+    // Intl.DateTimeFormat only accepts named timezones.
+    if (/^[+-]\d{2}:\d{2}$/.test(timeZone)) {
+      const sign = timeZone.charAt(0) === "-" ? -1 : 1;
+      const offsetParts = timeZone.slice(1).split(":");
+      const offsetMinutes =
+        sign * (Number(offsetParts[0]) * 60 + Number(offsetParts[1]));
+
+      return new Date(guess - offsetMinutes * 60 * 1000);
+    }
+
+    try {
+      const formatter = new Intl.DateTimeFormat("en-US", {
+        timeZone: timeZone,
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hourCycle: "h23",
+      });
+
+      const formatted = formatter.formatToParts(new Date(guess));
+      const values = {};
+      formatted.forEach(function (part) {
+        if (part.type !== "literal") {
+          values[part.type] = Number(part.value);
+        }
+      });
+
+      const asSiteUtc = Date.UTC(
+        values.year,
+        values.month - 1,
+        values.day,
+        values.hour,
+        values.minute,
+        values.second || 0
+      );
+
+      return new Date(guess - (asSiteUtc - guess));
+    } catch (e) {
+      return new Date(value);
+    }
+  }
+
   function updateStatus() {
     if (!$enabled.is(":checked")) {
       $status
@@ -793,16 +1409,14 @@ jQuery(function ($) {
     }
 
     const now = new Date();
-    const startVal = $start.val();
-    const endVal = $end.val();
-    const start = startVal ? new Date(startVal) : null;
-    const end = endVal ? new Date(endVal) : null;
+    const start = parseSiteDateTime($start.val());
+    const end = parseSiteDateTime($end.val());
 
     let status = "active";
 
     if (start && now < start) {
       status = "scheduled";
-    } else if (end && now > end) {
+    } else if (end && now >= end) {
       status = "expired";
     }
 
@@ -821,12 +1435,13 @@ jQuery(function ($) {
   $start.add($end).on("input change", updateStatus);
 
   toggleScheduleFields();
+  updateStatus();
 });
 
 /*
- * Handle product code deletion confirmation for variable products
- * @since 1.0.0
- */
+* Handle product code deletion confirmation for variable products
+* @since 1.0.0
+*/
 
 jQuery(function ($) {
   $(document).on("blur", "#_esfw_product_code", function () {
@@ -852,13 +1467,13 @@ jQuery(function ($) {
 });
 
 /*
- * This function is used to handle the Barcode Type card selector (General
- * Settings tab) and the AJAX-backed live preview (Advanced Settings tab) for
- * the Product Barcode Generator module. The preview re-renders through the
- * same PHP generators used for real output (via wp_ajax_esfw_barcode_preview),
- * instead of duplicating any encoding logic in JavaScript.
- * @since 1.0.3
- */
+* This function is used to handle the Barcode Type card selector (General
+* Settings tab) and the AJAX-backed live preview for
+* the Product Barcode Generator module. The preview re-renders through the
+* same PHP generators used for real output (via wp_ajax_esfw_barcode_preview),
+* instead of duplicating any encoding logic in JavaScript.
+* @since 1.0.3
+*/
 
 jQuery(function ($) {
   const $card = $("#product-barcode-card");
@@ -963,7 +1578,6 @@ jQuery(function ($) {
     });
   });
 });
-//when click main toggle status will be change enable/desable
 jQuery(document).on(
   "change",
   ".esfw-product-code-toggle, .esfw-product-badge-toggle, .esfw-product-barcode-toggle, .esfw-product-duplicate-toggle",
@@ -1016,35 +1630,82 @@ jQuery(document).on(
     });
   });
 
-//show hide save button and static one text when click main toggle
 function esfwResetCardToFirstTab(cardEl) {
-  if (!cardEl) return;
-  const tabs = cardEl.querySelectorAll('.esfw-tab');
-  const tabContents = cardEl.querySelectorAll('.esfw-tab-content');
-  if (!tabs.length || !tabContents.length) return;
-  tabs.forEach((t) => t.classList.remove('active'));
-  tabContents.forEach((c) => c.classList.remove('active'));
-  tabs[0].classList.add('active');
-  tabContents[0].classList.add('active');
-}
+    if (!cardEl) {
+        return;
+    }
 
+    const tabs = cardEl.querySelectorAll(".esfw-tab");
+    const tabContents = cardEl.querySelectorAll(".esfw-tab-content");
+
+    if (!tabs.length || !tabContents.length) {
+        return;
+    }
+
+    // Remove the active state from all tabs and contents
+    tabs.forEach(function (tab) {
+        tab.classList.remove("active");
+    });
+
+    tabContents.forEach(function (content) {
+        content.classList.remove("active");
+    });
+
+    // Always activate the first available tab/content
+    const firstTab = tabs[0];
+    const firstTabTarget = firstTab.getAttribute("data-tab");
+    const firstContent = firstTabTarget
+        ? cardEl.querySelector("#" + CSS.escape(firstTabTarget))
+        : tabContents[0];
+
+    firstTab.classList.add("active");
+
+    if (firstContent) {
+        firstContent.classList.add("active");
+    } else {
+        tabContents[0].classList.add("active");
+    }
+}
 function esfwBindMasterToggle(toggleSelector, cardSelector, saveWrapSelector) {
   const toggleEl = document.querySelector(toggleSelector);
   const cardEl = document.querySelector(cardSelector);
-  const saveWrapEl = saveWrapSelector ? document.querySelector(saveWrapSelector) : null;
-  if (!toggleEl || !cardEl) return;
+  const saveWrapEl = saveWrapSelector
+    ? document.querySelector(saveWrapSelector)
+    : null;
 
-  if (toggleEl.checked) {
-    if (saveWrapEl) saveWrapEl.classList.add('active');
-    esfwResetCardToFirstTab(cardEl);
+  if (!toggleEl || !cardEl) {
+    return;
   }
 
-  toggleEl.addEventListener('change', function () {
+  /*
+   * Preserve the tab restored by PHP/URL/localStorage. Never reset it on
+   * initial page load; doing so was the reason Badge/Barcode tabs jumped
+   * back to the first tab after refresh/save.
+   */
+  if (toggleEl.checked && saveWrapEl) {
+    saveWrapEl.classList.add("active");
+  }
+
+  /*
+   * Existing master toggle handler.
+   */
+  toggleEl.addEventListener("change", function () {
     if (this.checked) {
-      if (saveWrapEl) saveWrapEl.classList.add('active');
-      esfwResetCardToFirstTab(cardEl);
+      if (saveWrapEl) {
+        saveWrapEl.classList.add("active");
+      }
+
+      // ON => keep the currently selected/restored setting tab.
+      const activeTab = cardEl.querySelector(".esfw-tab.active");
+      const activeContent = cardEl.querySelector(".esfw-tab-content.active");
+      if (!activeTab || !activeContent) {
+        const firstTab = cardEl.querySelector(".esfw-tab");
+        if (firstTab) firstTab.click();
+      }
     } else {
-      if (saveWrapEl) saveWrapEl.classList.remove('active');
+      if (saveWrapEl) {
+        saveWrapEl.classList.remove("active");
+      }
     }
   });
 }
@@ -1053,4 +1714,143 @@ document.addEventListener("DOMContentLoaded", function () {
   esfwBindMasterToggle('.esfw-product-code-toggle', '#product-code-card', '.esfw-save-wrap');
   esfwBindMasterToggle('input[name="product_barcode"]', '#product-barcode-card', null);
   esfwBindMasterToggle('input[name="product_badge"]', '#product-badge-card', null);
+});
+
+/*
+* Product Badge: Text Badge sub-tabs (Badge Designs / Badge Text).
+* @since 1.0.4
+*/
+jQuery(function ($) {
+  const $tabField = $("#esfw_text_content_tab");
+  const $subtabs = $("#esfw-text-content-subtabs .esfw-subtab");
+  const $panels = $("#esfw-text-design-panel, #esfw-text-fields-panel");
+
+  if (!$tabField.length) {
+    return;
+  }
+
+  function activateTextTab(target) {
+    $subtabs.removeClass("active");
+    $subtabs.filter('[data-subtab-target="' + target + '"]').addClass("active");
+
+    $panels.removeClass("active");
+    $("#" + target).addClass("active");
+
+    $tabField
+      .val(target === "esfw-text-fields-panel" ? "text" : "design")
+      .trigger("change");
+  }
+
+  $subtabs.on("click", function () {
+    activateTextTab($(this).data("subtab-target"));
+  });
+
+  activateTextTab("esfw-text-design-panel");
+});
+
+
+/*
+ * Badge Appearance: switch Text Badge/Image Badge immediately.
+ * Use delegated events as the controls can be redrawn by the admin UI.
+ * The active panel is updated in the same click/change event; Save/Update is
+ * never involved.
+ */
+jQuery(function ($) {
+  function syncBadgeContentType() {
+    const value = $('input[name="esfw_badge_type"]:checked').val();
+    const isImage = value === "image";
+
+    $("#esfw-badge-image-settings").stop(true, true).toggle(isImage);
+    $("#esfw-badge-text-setting").stop(true, true).toggle(!isImage);
+  }
+
+  $(document).on("change", 'input[name="esfw_badge_type"]', syncBadgeContentType);
+  $(document).on("click", '#esfw_badge_type_text, #esfw_badge_type_image, label[for="esfw_badge_type_text"], label[for="esfw_badge_type_image"]', function () {
+    window.setTimeout(syncBadgeContentType, 0);
+  });
+
+  syncBadgeContentType();
+});
+
+
+/*
+ * Product Edit → Inventory → Badge: reuse the existing Automatic Badge image
+ * mapping for the predefined manual badge selector. This only updates the
+ * existing product-edit preview; save/load continues to use the existing
+ * manual badge field mechanism.
+ * @since 1.0.4
+ */
+jQuery(function ($) {
+  const automaticImageMap =
+    (window.esfwAdminL10n && esfwAdminL10n.badgeAutomaticImageMap) || {};
+
+  const automaticRuleByManualType = {
+    sale: "sale",
+    new: "new_arrival",
+    featured: "featured",
+    bestseller: "best_seller",
+    low_stock: "low_stock",
+    trending: "trending",
+    recently_added: "recently_added",
+    out_of_stock: "out_of_stock",
+  };
+
+  function updateManualBadgeImagePreview($select) {
+    if (!$select.length) {
+      return;
+    }
+
+    const $preview = $select
+      .closest(".form-field, .form-row")
+      .next(".esfw-manual-badge-image-preview");
+
+    if (!$preview.length) {
+      return;
+    }
+
+    const type = $select.val();
+    const rule = automaticRuleByManualType[type];
+    const url = rule ? automaticImageMap["esfw_badge_rule_" + rule] || "" : "";
+
+    if (url) {
+      let $image = $preview.find("img.esfw-badge-preview-img");
+      if (!$image.length) {
+        $image = $("<img>", {
+          class: "esfw-badge-preview-img",
+          alt: "",
+          css: {
+            width: "100px",
+            height: "auto",
+            maxHeight: "120px",
+            objectFit: "contain",
+          },
+        }).appendTo($preview);
+      }
+      $image.attr("src", url).show();
+    } else {
+      $preview.find("img.esfw-badge-preview-img").hide();
+    }
+  }
+
+  $(document).on(
+    "change",
+    "#_esfw_product_badge_type, select[id^='_esfw_variation_product_badge_type']",
+    function () {
+      updateManualBadgeImagePreview($(this));
+    }
+  );
+
+  updateManualBadgeImagePreview($("#_esfw_product_badge_type"));
+  $("select[id^='_esfw_variation_product_badge_type']").each(function () {
+    updateManualBadgeImagePreview($(this));
+  });
+
+  $(document).on(
+    "woocommerce_variations_loaded woocommerce_variations_added",
+    function () {
+      $("select[id^='_esfw_variation_product_badge_type']").each(function () {
+        updateManualBadgeImagePreview($(this));
+      });
+    }
+  );
 });

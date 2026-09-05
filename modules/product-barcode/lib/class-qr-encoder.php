@@ -13,7 +13,7 @@ if (!defined('ABSPATH')) {
  * - Byte mode only (works for any input, including URLs - slightly less
  *   space-efficient than numeric/alphanumeric mode for pure-digit/upper-case
  *   data, which is an acceptable trade-off for "any barcode value").
- * - Versions 1-3 at error-correction level L only, which keeps every version
+ * - Versions 1-6 at error-correction level L only, which keeps every version
  *   single-block (no codeword interleaving tables needed) and keeps the
  *   Reed-Solomon generator polynomial computed algorithmically from GF(256)
  *   arithmetic rather than a memorized per-version table.
@@ -25,16 +25,20 @@ if (!defined('ABSPATH')) {
  *   for scan reliability, not for validity.
  *
  * Byte capacity per version (mode indicator + 8-bit count header included):
- * version 1 = 17 bytes, version 2 = 32 bytes, version 3 = 53 bytes.
+ * version 1 = 17 bytes, version 2 = 32 bytes, version 3 = 53 bytes,
+ * version 4 = 78 bytes, version 5 = 106 bytes, version 6 = 134 bytes.
  */
 
 class ESFW_QR_Encoder
 {
 
     const VERSIONS = [
-        1 => ['size' => 21, 'total_codewords' => 26, 'ec_codewords' => 7, 'capacity_bytes' => 17, 'remainder_bits' => 0],
-        2 => ['size' => 25, 'total_codewords' => 44, 'ec_codewords' => 10, 'capacity_bytes' => 32, 'remainder_bits' => 7, 'alignment' => 18],
-        3 => ['size' => 29, 'total_codewords' => 70, 'ec_codewords' => 15, 'capacity_bytes' => 53, 'remainder_bits' => 7, 'alignment' => 22],
+        1 => ['size' => 21, 'total_codewords' => 26, 'ec_codewords' => 7, 'capacity_bytes' => 17, 'remainder_bits' => 0, 'alignment_centers' => []],
+        2 => ['size' => 25, 'total_codewords' => 44, 'ec_codewords' => 10, 'capacity_bytes' => 32, 'remainder_bits' => 7, 'alignment_centers' => [6, 18]],
+        3 => ['size' => 29, 'total_codewords' => 70, 'ec_codewords' => 15, 'capacity_bytes' => 53, 'remainder_bits' => 7, 'alignment_centers' => [6, 22]],
+        4 => ['size' => 33, 'total_codewords' => 100, 'ec_codewords' => 20, 'capacity_bytes' => 78, 'remainder_bits' => 7, 'alignment_centers' => [6, 26]],
+        5 => ['size' => 37, 'total_codewords' => 134, 'ec_codewords' => 26, 'capacity_bytes' => 106, 'remainder_bits' => 7, 'alignment_centers' => [6, 30]],
+        6 => ['size' => 41, 'total_codewords' => 172, 'ec_codewords' => 36, 'capacity_bytes' => 134, 'remainder_bits' => 7, 'alignment_centers' => [6, 34]],
     ];
 
     /**
@@ -336,26 +340,36 @@ class ESFW_QR_Encoder
 
     private static function place_format_info(&$matrix, $size, $bits)
     {
-        $b = str_split($bits);
+        $value = bindec($bits);
 
-        $col_positions = [0, 1, 2, 3, 4, 5, 7, 8];
-        foreach ($col_positions as $i => $col) {
-            $matrix[8][$col] = ($b[$i] === '1');
+        // Match the QR specification's least-significant-bit placement used
+        // by standard QR implementations.
+        for ($i = 0; $i < 15; $i++) {
+            $mod = (($value >> $i) & 1) === 1;
+
+            if ($i < 6) {
+                $matrix[$i][8] = $mod;
+            } elseif ($i < 8) {
+                $matrix[$i + 1][8] = $mod;
+            } else {
+                $matrix[$size - 15 + $i][8] = $mod;
+            }
         }
 
-        // Row 8 (module (8,8)) was already written above as the last entry of $col_positions - only 7 bits (indices 8-14) remain for this column.
-        $row_positions = [7, 5, 4, 3, 2, 1, 0];
-        foreach ($row_positions as $i => $row) {
-            $matrix[$row][8] = ($b[8 + $i] === '1');
+        for ($i = 0; $i < 15; $i++) {
+            $mod = (($value >> $i) & 1) === 1;
+
+            if ($i < 8) {
+                $matrix[8][$size - $i - 1] = $mod;
+            } elseif ($i < 9) {
+                $matrix[8][15 - $i - 1 + 1] = $mod;
+            } else {
+                $matrix[8][15 - $i - 1] = $mod;
+            }
         }
 
-        for ($i = 0; $i < 8; $i++) {
-            $matrix[$size - 1 - $i][8] = ($b[$i] === '1');
-        }
-
-        for ($i = 0; $i < 7; $i++) {
-            $matrix[8][$size - 7 + $i] = ($b[8 + $i] === '1');
-        }
+        // Fixed dark module.
+        $matrix[$size - 8][8] = true;
     }
 
     /**
@@ -448,18 +462,32 @@ class ESFW_QR_Encoder
             $matrix[$i][6] = ($i % 2 === 0);
         }
 
-        // Alignment pattern (versions 2-3 only, single pattern at bottom-right).
-        if (isset($info['alignment'])) {
-            $center = $info['alignment'];
+        // Alignment patterns. For versions 2-6 the center coordinates are
+        // defined by the QR specification. Skip positions that overlap a
+        // finder pattern (6,6), (6,last) and (last,6).
+        if (!empty($info['alignment_centers'])) {
+            $centers = $info['alignment_centers'];
 
-            for ($r = -2; $r <= 2; $r++) {
-                for ($c = -2; $c <= 2; $c++) {
-                    $row = $center + $r;
-                    $col = $center + $c;
-                    $reserved[$row][$col] = true;
-                    $is_border = (abs($r) === 2 || abs($c) === 2);
-                    $is_core = ($r === 0 && $c === 0);
-                    $matrix[$row][$col] = $is_border || $is_core;
+            foreach ($centers as $center_row) {
+                foreach ($centers as $center_col) {
+                    if (
+                        ($center_row === 6 && $center_col === 6)
+                        || ($center_row === 6 && $center_col === $size - 7)
+                        || ($center_row === $size - 7 && $center_col === 6)
+                    ) {
+                        continue;
+                    }
+
+                    for ($r = -2; $r <= 2; $r++) {
+                        for ($c = -2; $c <= 2; $c++) {
+                            $row = $center_row + $r;
+                            $col = $center_col + $c;
+                            $reserved[$row][$col] = true;
+                            $is_border = (abs($r) === 2 || abs($c) === 2);
+                            $is_core = ($r === 0 && $c === 0);
+                            $matrix[$row][$col] = $is_border || $is_core;
+                        }
+                    }
                 }
             }
         }

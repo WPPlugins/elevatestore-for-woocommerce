@@ -4,7 +4,7 @@
  * Plugin Name: ElevateStore for WooCommerce
  * Plugin URI: https://www.westerndeal.com/
  * Description: Enhance your WooCommerce store with additional features.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: westerndeal
  * Author URI: https://www.westerndeal.com/
  * License: GPLv2 or later
@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('ESFW_VERSION', '1.0.3');
+define('ESFW_VERSION', '1.0.4');
 define('ESFW_PATH', plugin_dir_path(__FILE__));
 define('ESFW_URL', plugin_dir_url(__FILE__));
 
@@ -95,16 +95,47 @@ function esfw_init()
 
 function esfw_maybe_upgrade()
 {
-    if (get_option('esfw_version') === ESFW_VERSION) {
+    global $wpdb;
+
+    require_once ESFW_PATH . 'includes/class-install.php';
+
+    $badges_table_name = $wpdb->prefix . 'esfw_product_badges';
+
+    // Check if the Product Badges table exists.
+    $table_exists = $wpdb->get_var(
+        $wpdb->prepare(
+            "SHOW TABLES LIKE %s",
+            $badges_table_name
+        )
+    );
+
+    // If table does not exist, create all plugin tables.
+    if ($table_exists !== $badges_table_name) {
+        ESFW_Install::create_tables();
+        update_option('esfw_version', ESFW_VERSION);
         return;
     }
 
-    require_once ESFW_PATH . 'includes/class-install.php';
-    ESFW_Install::create_tables();
+    // Check whether badge_design column exists.
+    $badge_design_exists = $wpdb->get_var(
+        $wpdb->prepare(
+            'SHOW COLUMNS FROM `' . esc_sql($badges_table_name) . '` LIKE %s',
+            'badge_design'
+        )
+    );
 
+    // Add badge_design column for old database versions.
+    if (!$badge_design_exists) {
+        $wpdb->query(
+            'ALTER TABLE `' . esc_sql($badges_table_name) . '`
+         ADD COLUMN `badge_design` VARCHAR(32) DEFAULT \'01\'
+         AFTER `custom_text`'
+        );
+    }
+
+    // Store the current database/plugin version.
     update_option('esfw_version', ESFW_VERSION);
 }
-
 /**
  * Show an admin notice when WooCommerce is missing or inactive.
  * @since 1.0.0
