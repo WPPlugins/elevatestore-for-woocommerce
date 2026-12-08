@@ -194,16 +194,18 @@ class ESFW_Product_Barcode_Display
     public function __construct()
     {
         // Allow Invoice Product Code to enable barcode output in PDF invoices.
+        if (get_option('esfw_product_barcode') !== 'yes') {
+            return;
+        }
+
         if (
             get_option('esfw_barcode_location_invoice') === 'yes'
-            || get_option('esfw_show_product_code_invoice') === 'yes'
+
         ) {
             add_action('wpo_wcpdf_after_item_meta', [$this, 'show_invoice_barcode'], 10, 3);
         }
 
-        if (get_option('esfw_product_barcode') !== 'yes') {
-            return;
-        }
+
 
         if (get_option('esfw_barcode_location_product', 'yes') === 'yes') {
             add_action('woocommerce_single_product_summary', [$this, 'show_frontend_barcode'], 26);

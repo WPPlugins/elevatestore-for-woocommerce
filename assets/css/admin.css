@@ -433,6 +433,10 @@
 .esfw-tab-content.active {
   display: block;
 }
+#product-code-card:has(input[name="product_code"]:not(:checked)) .esfw-tabs,
+#product-code-card:has(input[name="product_code"]:not(:checked)) .esfw-tab-content {
+  display: none !important;
+}
 
 .esfw-display-card {
   background-color: #fff;
@@ -710,7 +714,7 @@ body.esfw-print-page {
   border: 1px solid #ccc;
   border-radius: 4px;
   padding: 12px;
-  width: 220px;
+  width: 240px;
   box-sizing: border-box;
   text-align: center;
   page-break-inside: avoid;

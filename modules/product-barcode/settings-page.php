@@ -4,7 +4,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-$esfw_product_barcode = get_option('esfw_product_barcode', 'no');
+    $esfw_product_barcode = get_option('esfw_product_barcode', 'no');
 $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
 $esfw_barcode_label = get_option('esfw_barcode_label', 'Barcode');
 $esfw_barcode_show_text = get_option('esfw_barcode_show_text', 'yes');

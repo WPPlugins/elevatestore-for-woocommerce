@@ -144,7 +144,7 @@ class ESFW_Product_Code_Display
                 '</p>';
         }
     } else {
-        // Frontend order details / thank you page
+        // Frontend order details
         if (get_option('esfw_show_product_code_order_details') === 'yes') {
             echo '<p><strong>' .
                 esc_html($field_title) .

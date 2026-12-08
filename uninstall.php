@@ -6,11 +6,16 @@ if (!defined('WP_UNINSTALL_PLUGIN')) {
 
 global $wpdb;
 
+// Remove plugin tables.
 $wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}esfw_product_codes");
 $wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}esfw_product_badges");
+$wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}esfw_delivery_datetime");
 
+// Remove plugin options.
 $esfw_options = [
     'esfw_version',
+
+    // Product Code
     'esfw_product_code',
     'esfw_auto_product_code',
     'esfw_auto_variation_product_code',
@@ -27,6 +32,8 @@ $esfw_options = [
     'esfw_show_product_code_order_emails',
     'esfw_show_product_code_invoice',
     'esfw_show_product_code_cart',
+
+    // Barcode
     'esfw_product_barcode',
     'esfw_barcode_type',
     'esfw_barcode_show_text',
@@ -37,6 +44,8 @@ $esfw_options = [
     'esfw_barcode_location_admin_orders',
     'esfw_barcode_location_invoice',
     'esfw_barcode_location_labels',
+
+    // Product Badge
     'esfw_product_badge',
     'esfw_badge_enable_manual',
     'esfw_badge_enable_automatic',
@@ -77,12 +86,49 @@ $esfw_options = [
     'esfw_badge_schedule_enabled',
     'esfw_badge_schedule_start',
     'esfw_badge_schedule_end',
+
+    
+    // Delivery Date & Time
+    'esfw_delivery_date_enabled',
+    'esfw_processing_days',
+    'esfw_shipping_days',
+    'esfw_allow_delivery_date_change',
+    'esfw_earlier_date_limit',
+    'esfw_later_date_limit',
+    'esfw_disabled_weekdays',
+    'esfw_custom_delivery_time',
+    'esfw_delivery_custom_start_time',
+    'esfw_delivery_custom_end_time',
+
+    // Delivery Display Locations
+    'esfw_delivery_location_product',
+    'esfw_delivery_location_cart',
+    'esfw_delivery_location_checkout',
+    'esfw_delivery_location_my_account',
+    'esfw_delivery_location_order_details',
+    'esfw_delivery_location_invoice',
+
+    // Pickup Date & Time
+    'esfw_delivery_pickup_scheduling',
+    'esfw_pickup_enabled',
+    'esfw_pickup_days',
+    'esfw_pickup_additional_days',
+    'esfw_pickup_disabled_weekdays',
+    'esfw_pickup_custom_time',
+    'esfw_pickup_custom_start_time',
+    'esfw_pickup_custom_end_time',
+    'esfw_pickup_message',
+
+    // Quick Delivery
+    'esfw_quick_delivery',
+    'esfw_quick_delivery_options',
 ];
 
 foreach ($esfw_options as $esfw_option) {
     delete_option($esfw_option);
 }
 
+// Remove plugin transients.
 $esfw_transients = [
     'esfw_badge_avg_total_sales',
     'esfw_badge_top_selling_ids',

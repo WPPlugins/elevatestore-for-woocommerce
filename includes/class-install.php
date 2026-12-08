@@ -76,5 +76,27 @@ class ESFW_Install
          AFTER `custom_text`'
             );
         }
+
+        /**
+         * Create the Delivery and Pickup Date & Time database table.
+         *
+         * @since 1.0.5
+         */
+        $delivery_datetime_table_name = $wpdb->prefix . 'esfw_delivery_datetime';
+
+        $delivery_datetime_sql = "CREATE TABLE $delivery_datetime_table_name (
+          id BIGINT(20) UNSIGNED NOT NULL AUTO_INCREMENT,
+            order_id BIGINT(20) UNSIGNED NOT NULL,
+            type VARCHAR(20) NOT NULL,              
+            date DATE NOT NULL,                    
+            custom_time_start TIME DEFAULT NULL,    
+            custom_time_end TIME DEFAULT NULL,     
+            created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+            PRIMARY KEY (id),
+            KEY order_id (order_id),
+            KEY type (type),
+            KEY date (date)
+        ) $charset_collate;";
+        dbDelta($delivery_datetime_sql);
     }
 }

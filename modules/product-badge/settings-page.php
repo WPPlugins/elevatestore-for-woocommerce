@@ -110,7 +110,7 @@ $esfw_badge_schedule_status = ESFW_Product_Badge::get_schedule_status();
             type="button"
             class="esfw-tab<?php echo isset($esfw_active_tab) && $esfw_active_tab === 'badge-display-locations' ? ' active' : ''; ?>"
             data-tab="badge-display-locations">
-            <?php esc_html_e('Display Locations', 'elevatestore-for-woocommerce'); ?>
+            <?php esc_html_e('Display Settings', 'elevatestore-for-woocommerce'); ?>
         </button>
 
 
@@ -404,7 +404,7 @@ $esfw_badge_schedule_status = ESFW_Product_Badge::get_schedule_status();
                 <!-- Panel 1: Designs -->
                 <div id="esfw-text-design-panel" class="esfw-subtab-panel active">
                     <div class="badge-style-wrapper">
-                                                  <?php foreach (ESFW_Product_Badge::get_badge_design_keys() as $esfw_design_key) :
+                        <?php foreach (ESFW_Product_Badge::get_badge_design_keys() as $esfw_design_key) :
                             $esfw_defaults = ESFW_Product_Badge::BADGE_DESIGN_DEFAULTS[$esfw_design_key];
                             $esfw_svg = ESFW_Product_Badge::get_badge_design_svg(
                                 $esfw_design_key,
@@ -419,12 +419,13 @@ $esfw_badge_schedule_status = ESFW_Product_Badge::get_schedule_status();
                                     data-default-color="<?php echo esc_attr($esfw_defaults['text']); ?>"
                                     <?php checked($esfw_badge_style, $esfw_design_key); ?>>
                                 <span class="esfw-badge-design-preview esfw-badge-design-<?php echo esc_attr($esfw_design_key); ?>">
-                                    <?php echo $esfw_svg; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- generated from trusted plugin SVG templates. ?>
+                                    <?php echo $esfw_svg; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- generated from trusted plugin SVG templates. 
+                                    ?>
                                     <span class="esfw-badge-design-live-text" aria-hidden="true"><?php echo esc_html($esfw_badge_text ? $esfw_badge_text : 'Sale'); ?></span>
                                 </span>
                             </label>
-                        <?php endforeach; ?>                
-                        </div>
+                        <?php endforeach; ?>
+                    </div>
                 </div>
 
                 <!-- Panel 2: Badge Text + Colors -->

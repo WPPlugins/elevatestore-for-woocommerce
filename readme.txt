@@ -2,10 +2,10 @@
 Contributors: westerndeal, abdullah17
 Tags: woocommerce, product code, barcode, product badges, duplicate orders
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WooCommerce toolkit for product codes, barcode generation, product badges, duplicate orders, and essential store management tools.
@@ -17,6 +17,8 @@ ElevateStore for WooCommerce is a growing WooCommerce store management toolkit t
 Manage custom product identifiers beyond the standard WooCommerce SKU, generate and print product barcodes, duplicate WooCommerce orders, and display customizable product badges — all from one plugin.
 
 ElevateStore is designed for WooCommerce store owners, administrators, warehouse teams, and developers who want practical tools to simplify everyday product and order management.
+
+ElevateStore also includes Delivery Date & Time Scheduling for configurable delivery and pickup dates, working days, date changes, quick delivery options, and supported store display locations.
 
 = WooCommerce Product Codes =
 
@@ -203,6 +205,44 @@ Badge Scheduling
 • View the configured timezone and current time.
 • Automatically activate and expire badges according to the configured schedule.
 
+= WooCommerce Delivery Date & Time Scheduling =
+
+Give customers more control over when they receive or collect their orders with flexible Delivery Date & Time Scheduling.
+
+ElevateStore allows store owners to configure delivery and pickup scheduling directly from WooCommerce settings. Customers can select an available delivery or pickup date during checkout, while store administrators can control processing time, shipping time, disabled weekdays, date changes, quick delivery options, and display locations.
+
+Delivery & Pickup Scheduling Features
+
+• Enable or disable Delivery Date & Time Scheduling.
+• Configure processing days for order preparation.
+• Configure shipping days for delivery calculation.
+• Automatically calculate the available delivery date.
+• Configure disabled weekdays.
+• Allow customers to change their delivery date.
+• Configure the allowed previous delivery days.
+• Display an interactive delivery date calendar.
+• Show the selected delivery date in the order summary.
+• Add Pickup Date & Time Scheduling.
+• Enable or disable pickup scheduling independently.
+• Allow customers to select a pickup date.
+• Allow customers to change the selected pickup date.
+• Support Delivery and Pickup selection during checkout.
+• Support Quick Delivery options.
+• Configure multiple Quick Delivery options.
+• Configure Quick Delivery charges.
+• Display delivery and pickup information in supported store locations.
+
+Delivery & Pickup Display Locations
+
+• Product Page.
+• Cart Page.
+• Checkout Page.
+• My Account Page.
+• Order Details.
+• Admin Order.
+• Email.
+• Invoice / Packing Slip.
+
 = Plugin Settings =
 
 ElevateStore provides a central settings page for configuring its WooCommerce management modules.
@@ -307,6 +347,34 @@ Yes. Enable Product Barcode in settings to generate barcodes from Product Codes.
 
 Yes. Enable Product Badge in settings to add manual or automatic badges to products, choose supported display locations, customize badge text, designs, sizes, positions, animations, and shadows, use text or image badges, select custom badge designs, and schedule badge visibility.
 
+= Does ElevateStore support Delivery Date & Time Scheduling? =
+
+Yes. Enable Delivery Date & Time Scheduling to calculate available delivery dates and allow customers to select their preferred delivery date.
+
+= Can I configure processing and shipping days? =
+
+Yes. Processing days and shipping days can be configured from the Delivery Date & Time settings.
+
+= Can I disable specific weekdays? =
+
+Yes. Store administrators can disable specific weekdays so they are not available for delivery or pickup selection.
+
+= Can customers change their delivery date? =
+
+Yes. When the delivery date change option is enabled, customers can select another available delivery date from the date calendar.
+
+= Does ElevateStore support pickup dates? =
+
+Yes. Pickup Date & Time Scheduling can be enabled separately from delivery scheduling.
+
+= Can customers choose Delivery or Pickup during checkout? =
+
+Yes. Customers can select the available Delivery or Pickup option during checkout and select the corresponding date.
+
+= Does ElevateStore support Quick Delivery? =
+
+Yes. Quick Delivery options can be configured from the Delivery Date & Time settings.
+
 == Screenshots ==
 
 1. Plugin settings page
@@ -317,8 +385,40 @@ Yes. Enable Product Badge in settings to add manual or automatic badges to produ
 6. Order Duplicator settings and order actions
 7. Product Barcode preview and printable labels
 8. Product Badge settings
+9. Delivery Date & Time settings
+10. Delivery date calendar
+11. Pickup Date & Time settings
+12. Delivery and Pickup selector during checkout
+13. Quick Delivery settings
+14. Delivery and Pickup information in order summary
 
 == Changelog ==
+
+= 1.0.5 = 26 September 2026
+
+* Added: Product Code generation now automatically detects the selected product type when creating a new product.
+* Improved: New Product Codes now use the configured prefix for the selected product type, including Simple, Variable, Grouped, and External/Affiliate products.
+* Improved: Updated the Automatic Product Code setting name to make its purpose clearer.
+* Added: Delivery Date & Time Scheduling functionality.
+* Added: Configurable processing and shipping days for delivery date calculation.
+* Added: Delivery date calendar with configurable available and disabled weekdays.
+* Added: Delivery date change functionality.
+* Added: Pickup Date & Time Scheduling.
+* Added: Delivery and Pickup selection during checkout.
+* Added: Quick Delivery options with configurable delivery charges.
+* Added: Delivery and Pickup display locations.
+* Improved: Delivery and pickup dates are synchronized with the checkout order summary.
+* Improved: Delivery and pickup date selections are saved with the order.
+* Added: WhatsApp Support module with customizable floating button and Chat Window.
+* Added: WhatsApp contact number, button text, tooltip text, and button position settings.
+* Added: WhatsApp Chat Window with customizable chat message and Chat Button text.
+* Added: Customer opt-in and approval settings for WhatsApp conversations.
+* Added: Auto Open with configurable delay and minimum pages visited.
+* Added: WhatsApp Notification Bubble with customizable text and display delay.
+* Added: WhatsApp page visibility settings for product, shop, cart, checkout, and general pages.
+* Added: Mobile and desktop visibility controls for WhatsApp.
+* Added: WhatsApp live preview for Floating Button and Chat Window.
+* Added: Real-time live preview updates for WhatsApp settings.
 
 = 1.0.4 = 22 August 2026
 

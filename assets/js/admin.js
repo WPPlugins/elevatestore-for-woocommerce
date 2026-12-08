@@ -13,6 +13,8 @@ document.addEventListener("DOMContentLoaded", function () {
     "order-duplicator-card": "",
     "product-barcode-card": "barcode-general-settings",
     "product-badge-card": "badge-general-settings",
+    "delivery-date-time": "delivery-date-time-settings",
+    "whatsapp-card": "whatsapp-general-settings",
   };
 
   function cardForTab(tab) {
@@ -30,10 +32,17 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!card) return;
 
     cards.forEach((c) => c.classList.toggle("active", c === card));
+    const masterToggle = card.querySelector(
+      ".esfw-feature-header .esfw-switch input[type='checkbox']",
+    );
+    const moduleEnabled = masterToggle ? masterToggle.checked : true;
 
     card.querySelectorAll(".esfw-tab").forEach((t) => t.classList.toggle("active", t === tab));
     card.querySelectorAll(".esfw-tab-content").forEach((content) => {
-      content.classList.toggle("active", !!tab && content.id === tab.getAttribute("data-tab"));
+      content.classList.toggle(
+        "active",
+        moduleEnabled && !!tab && content.id === tab.getAttribute("data-tab"),
+      );
     });
 
     if (activeCardInput) activeCardInput.value = card.id;
@@ -95,11 +104,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const previewSidebar = document.querySelector(".esfw-badge-preview-sidebar");
   const PreviewBarcod = document.querySelector(".esfw-barcode-preview-card");
+  const PreviewWhatsapp = document.querySelector(".esfw-whatsapp-preview-card");
 
   const barcodeImagePreview = document.getElementById("esfw-barcode-preview-image");
 
   const productBadgeToggle = document.querySelector('input[name="product_badge"]');
   const Barcodetoggle = document.querySelector('input[name="product_barcode"]');
+  const WhatsappToggle = document.querySelector('input[name="whatsapp"]');
 
   function getActiveTarget() {
     const activeItem = document.querySelector(".esfw-sidebar-menu .active");
@@ -117,6 +128,8 @@ document.addEventListener("DOMContentLoaded", function () {
       "order-duplicator-card": document.querySelector('input[name="order_duplicator"]'),
       "product-barcode-card": document.querySelector('input[name="product_barcode"]'),
       "product-badge-card": document.querySelector('input[name="product_badge"]'),
+      "delivery-date-time": document.querySelector('input[name="esfw_delivery_pickup_scheduling"]'),
+      "whatsapp-card": document.querySelector('input[name="whatsapp"]'),
     };
 
     const toggle = toggles[target];
@@ -139,8 +152,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // even when that module's card is currently open.
     const badgeEnabled = productBadgeToggle ? productBadgeToggle.checked : false;
     const barcodeEnabled = Barcodetoggle ? Barcodetoggle.checked : false;
+    const whatsappEnabled = WhatsappToggle ? WhatsappToggle.checked : false;
     const showBadge = activeTarget === "product-badge-card" && badgeEnabled;
     const showBarcode = activeTarget === "product-barcode-card" && barcodeEnabled;
+    const showWhatsapp = activeTarget === "whatsapp-card" && whatsappEnabled;
 
     if (previewSidebar) {
       previewSidebar.style.setProperty("display", showBadge ? "" : "none", "important");
@@ -148,6 +163,97 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (PreviewBarcod) {
       PreviewBarcod.style.setProperty("display", showBarcode ? "" : "none", "important");
+    }
+    if (PreviewWhatsapp) {
+
+      // WhatsApp preview card should only be visible
+      // when WhatsApp card is active and enabled.
+      PreviewWhatsapp.style.setProperty(
+        "display",
+        showWhatsapp ? "" : "none",
+        "important"
+      );
+
+      const activeWhatsappTab = activeTabInput
+        ? activeTabInput.value
+        : "";
+
+      const previewBoxes = PreviewWhatsapp.querySelectorAll(
+        ".esfw-whatsapp-preview-box"
+      );
+
+      const previewSettings = PreviewWhatsapp.querySelector(
+        ".esfw-whatsapp-preview-settings"
+      );
+
+      // If WhatsApp card is not active, hide all WhatsApp preview parts.
+      if (!showWhatsapp || !activeWhatsappTab) {
+
+        previewBoxes.forEach(function (box) {
+          box.style.setProperty(
+            "display",
+            "none",
+            "important"
+          );
+        });
+
+        if (previewSettings) {
+          previewSettings.style.setProperty(
+            "display",
+            "none",
+            "important"
+          );
+        }
+
+      } else {
+
+        const showWhatsappGeneral =
+          activeWhatsappTab === "whatsapp-general-settings" ||
+          activeWhatsappTab === "whatsapp-visibility";
+
+        const showWhatsappChat =
+          activeWhatsappTab === "whatsapp-chat-window";
+
+        if (previewBoxes[0]) {
+          previewBoxes[0].style.setProperty(
+            "display",
+            showWhatsappGeneral ? "" : "none",
+            "important"
+          );
+        }
+
+        if (previewBoxes[1]) {
+          previewBoxes[1].style.setProperty(
+            "display",
+            showWhatsappChat ? "" : "none",
+            "important"
+          );
+        }
+
+        if (previewSettings) {
+          previewSettings.style.setProperty(
+            "display",
+            showWhatsappGeneral ? "" : "none",
+            "important"
+          );
+        }
+      }
+    }
+    const whatsappPreviewText = document.getElementById(
+      "esfw-whatsapp-preview-text"
+    );
+
+    const whatsappPreviewFloating = document.getElementById(
+      "esfw-whatsapp-preview-floating"
+    );
+
+    if (whatsappPreviewText && whatsappPreviewFloating) {
+      const text = whatsappPreviewText.textContent.trim();
+
+      whatsappPreviewFloating.classList.toggle(
+        "esfw-whatsapp-preview-icon-only",
+        text === ""
+      );
     }
 
     if (barcodeImagePreview) {
@@ -164,6 +270,15 @@ document.addEventListener("DOMContentLoaded", function () {
   function updatePreviewBarcode() {
     syncModulePreview();
   }
+  const whatsappTabs = document.querySelectorAll(
+    '[data-tab="whatsapp-general-settings"], [data-tab="whatsapp-chat-window"], [data-tab="whatsapp-visibility"]'
+  );
+
+  whatsappTabs.forEach((tab) => {
+    tab.addEventListener("click", function () {
+      window.setTimeout(syncModulePreview, 0);
+    });
+  });
 
   menuItems.forEach((item) => {
     item.addEventListener("click", function () {
@@ -209,6 +324,9 @@ document.addEventListener("DOMContentLoaded", function () {
     Barcodetoggle.addEventListener("change", updatePreviewBarcode);
     updatePreviewBarcode();
     updateStatusCard();
+  }
+  if (WhatsappToggle) {
+    WhatsappToggle.addEventListener("change", syncModulePreview);
   }
 
   // Final initial sync: PHP/URL/localStorage may have restored a card before
@@ -331,9 +449,9 @@ jQuery(function ($) {
     $("#esfw-simple-prefix").toggle(autoToggle.is(":checked"));
     $("#variable-prefix-field").toggle(variationToggle.is(":checked"));
     $("#grouped-prefix-field").toggle(groupedToggle.is(":checked"));
-    $("#external-prefix-field").toggle(externalToggle.is(":checked"));   
+    $("#external-prefix-field").toggle(externalToggle.is(":checked"));
   }
- 
+
   productToggle.on("change", function () {
     // Do not reset the user's selected Product Code tab.
     toggleMainSections(false);
@@ -599,7 +717,7 @@ jQuery(function ($) {
       return;
     }
 
-   $sourceToggles.not(this).filter(':checked').prop('checked', false).trigger('change');
+    $sourceToggles.not(this).filter(':checked').prop('checked', false).trigger('change');
   });
 });
 /*
@@ -616,41 +734,41 @@ jQuery(function ($) {
   }
 
   const $stage = $previewWrap.closest(".esfw-badge-preview-stage");
- const SIZES = {
-  small: {
-    fontSize: "10px",
-    padV: "4px",
-    padH: "8px",
-    minHeight: "22px",
-    pillRadius: "11px",
-    roundedRadius: "5px",
-    rectRadius: "2px",
-    imageWidth: "40px",
-  },
+  const SIZES = {
+    small: {
+      fontSize: "10px",
+      padV: "4px",
+      padH: "8px",
+      minHeight: "22px",
+      pillRadius: "11px",
+      roundedRadius: "5px",
+      rectRadius: "2px",
+      imageWidth: "40px",
+    },
 
-  medium: {
-    fontSize: "11px",
-    padV: "5px",
-    padH: "9px",
-    minHeight: "24px",
-    pillRadius: "12px",
-    roundedRadius: "6px",
-    rectRadius: "2px",
-    imageWidth: "45px",
-  },
+    medium: {
+      fontSize: "11px",
+      padV: "5px",
+      padH: "9px",
+      minHeight: "24px",
+      pillRadius: "12px",
+      roundedRadius: "6px",
+      rectRadius: "2px",
+      imageWidth: "45px",
+    },
 
-  large: {
-    fontSize: "12px",
-    padV: "6px",
-    padH: "10px",
-    minHeight: "25px",
-    pillRadius: "13px",
-    roundedRadius: "6px",
-    rectRadius: "3px",
-    imageWidth: "50px",
-  },
-};
- 
+    large: {
+      fontSize: "12px",
+      padV: "6px",
+      padH: "10px",
+      minHeight: "25px",
+      pillRadius: "13px",
+      roundedRadius: "6px",
+      rectRadius: "3px",
+      imageWidth: "50px",
+    },
+  };
+
   const POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"];
   const ANIMATIONS = ["fade", "bounce", "pulse"];
   // Shared shape values used by the existing badge preview renderer.
@@ -781,7 +899,7 @@ jQuery(function ($) {
     const contentEnabled = $('#esfw_badge_enable_content').is(':checked');
     const contentLocked = !automaticEnabled && !contentEnabled;
 
-    
+
     $("#esfw-badge-content-wrapper").toggle(!automaticEnabled);
     $("#esfw-badge-apply-field").toggle(!automaticEnabled);
 
@@ -1580,7 +1698,8 @@ jQuery(function ($) {
 });
 jQuery(document).on(
   "change",
-  ".esfw-product-code-toggle, .esfw-product-badge-toggle, .esfw-product-barcode-toggle, .esfw-product-duplicate-toggle",
+  ".esfw-product-code-toggle, .esfw-product-badge-toggle, .esfw-product-barcode-toggle, .esfw-product-duplicate-toggle, .esfw-delivery-pickup-scheduling-toggle,.esfw-whatsapp-toggle",
+
   function () {
     const $toggle = jQuery(this);
     const module = jQuery(this).data("module");
@@ -1601,6 +1720,7 @@ jQuery(document).on(
         module: module,
         status: status,
         nonce: esfwAdminL10n.moduleToggleNonce,
+
       },
       success: function (response) {
         if (response.success) {
@@ -1631,40 +1751,40 @@ jQuery(document).on(
   });
 
 function esfwResetCardToFirstTab(cardEl) {
-    if (!cardEl) {
-        return;
-    }
+  if (!cardEl) {
+    return;
+  }
 
-    const tabs = cardEl.querySelectorAll(".esfw-tab");
-    const tabContents = cardEl.querySelectorAll(".esfw-tab-content");
+  const tabs = cardEl.querySelectorAll(".esfw-tab");
+  const tabContents = cardEl.querySelectorAll(".esfw-tab-content");
 
-    if (!tabs.length || !tabContents.length) {
-        return;
-    }
+  if (!tabs.length || !tabContents.length) {
+    return;
+  }
 
-    // Remove the active state from all tabs and contents
-    tabs.forEach(function (tab) {
-        tab.classList.remove("active");
-    });
+  // Remove the active state from all tabs and contents
+  tabs.forEach(function (tab) {
+    tab.classList.remove("active");
+  });
 
-    tabContents.forEach(function (content) {
-        content.classList.remove("active");
-    });
+  tabContents.forEach(function (content) {
+    content.classList.remove("active");
+  });
 
-    // Always activate the first available tab/content
-    const firstTab = tabs[0];
-    const firstTabTarget = firstTab.getAttribute("data-tab");
-    const firstContent = firstTabTarget
-        ? cardEl.querySelector("#" + CSS.escape(firstTabTarget))
-        : tabContents[0];
+  // Always activate the first available tab/content
+  const firstTab = tabs[0];
+  const firstTabTarget = firstTab.getAttribute("data-tab");
+  const firstContent = firstTabTarget
+    ? cardEl.querySelector("#" + CSS.escape(firstTabTarget))
+    : tabContents[0];
 
-    firstTab.classList.add("active");
+  firstTab.classList.add("active");
 
-    if (firstContent) {
-        firstContent.classList.add("active");
-    } else {
-        tabContents[0].classList.add("active");
-    }
+  if (firstContent) {
+    firstContent.classList.add("active");
+  } else {
+    tabContents[0].classList.add("active");
+  }
 }
 function esfwBindMasterToggle(toggleSelector, cardSelector, saveWrapSelector) {
   const toggleEl = document.querySelector(toggleSelector);
@@ -1853,4 +1973,168 @@ jQuery(function ($) {
       });
     }
   );
+});
+
+/*
+ * Whatsapp Live Preview
+ * General whatsapp preview
+ */
+jQuery(function ($) {
+
+  function updateWhatsappGeneralPreview() {
+
+    const tooltipText =
+      $('input[name="esfw_whatsapp_tooltip_text"]').val() || '';
+
+    const buttonText =
+      $('input[name="esfw_whatsapp_button_text"]').val() || '';
+
+    const position =
+      $('input[name="esfw_whatsapp_button_position"]:checked').val();
+
+    // Tooltip Text
+    $('#esfw-whatsapp-preview-tooltip').text(tooltipText);
+
+    // Floating Button Text
+    $('#esfw-whatsapp-preview-text').text(buttonText);
+
+    // Floating Button Position
+    const previewFloating =
+      $('#esfw-whatsapp-preview-floating');
+
+    if (previewFloating.length) {
+
+      previewFloating.removeClass(
+        'esfw-whatsapp-preview-position-left ' +
+        'esfw-whatsapp-preview-position-right'
+      );
+
+      if (position === 'left') {
+        previewFloating.addClass(
+          'esfw-whatsapp-preview-position-left'
+        );
+      }
+
+      if (position === 'right') {
+        previewFloating.addClass(
+          'esfw-whatsapp-preview-position-right'
+        );
+      }
+    }
+  }
+
+  $(document).on(
+    'input change',
+    'input[name="esfw_whatsapp_tooltip_text"], ' +
+    'input[name="esfw_whatsapp_button_text"], ' +
+    'input[name="esfw_whatsapp_button_position"]',
+    updateWhatsappGeneralPreview
+  );
+
+  updateWhatsappGeneralPreview();
+
+});
+/*
+ * Chat Message Live Preview
+ */
+jQuery(function ($) {
+
+  function updateWhatsappChatMessagePreview() {
+
+    const chatMessage =
+      $('#esfw-whatsapp-chat-message').val() || '';
+
+    $('#esfw-whatsapp-preview-chat-message')
+      .text(chatMessage);
+  }
+
+  $(document).on(
+    'input',
+    '#esfw-whatsapp-chat-message',
+    updateWhatsappChatMessagePreview
+  );
+
+  updateWhatsappChatMessagePreview();
+});
+
+/*
+ * Chat Button Text Live Preview
+ */
+jQuery(function ($) {
+
+  function updateWhatsappChatButtonTextPreview() {
+    const buttonText =
+      $('input[name="esfw_whatsapp_chat_button_text"]').val() || '';
+
+    $('#esfw-whatsapp-preview-chat-button')
+      .find('.esfw-whatsapp-preview-chat-button-text')
+      .text(buttonText);
+  }
+
+  $(document).on(
+    'input',
+    'input[name="esfw_whatsapp_chat_button_text"]',
+    updateWhatsappChatButtonTextPreview
+  );
+
+  updateWhatsappChatButtonTextPreview();
+});
+/*
+ * Opt-in Text Live Preview
+ */
+jQuery(function ($) {
+
+  function updateWhatsappOptinPreview() {
+
+    const optinText =
+      $('textarea[name="esfw_whatsapp_optin_text"]').val() || '';
+
+    $('#esfw-whatsapp-preview-optin-text')
+      .text(optinText);
+  }
+
+  $(document).on(
+    'input',
+    'textarea[name="esfw_whatsapp_optin_text"]',
+    updateWhatsappOptinPreview
+  );
+
+  updateWhatsappOptinPreview();
+});
+/*
+ * Auto Open and Notification Bubble
+ * Mutually exclusive settings
+ */
+jQuery(function ($) {
+
+  const autoOpenToggle =
+    $('input[name="esfw_whatsapp_auto_open"]');
+
+  const notificationBubbleToggle =
+    $('input[name="esfw_whatsapp_notification_bubble"]');
+
+  autoOpenToggle.on('change', function () {
+
+    if ($(this).is(':checked')) {
+
+      notificationBubbleToggle
+        .prop('checked', false)
+        .trigger('change');
+
+    }
+
+  });
+
+  notificationBubbleToggle.on('change', function () {
+
+    if ($(this).is(':checked')) {
+
+      autoOpenToggle
+        .prop('checked', false)
+        .trigger('change');
+
+    }
+
+  });
+
 });
