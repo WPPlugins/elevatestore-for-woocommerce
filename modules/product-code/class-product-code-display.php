@@ -25,7 +25,7 @@ class ESFW_Product_Code_Display
 
         global $wpdb;
 
-        $cache[$product_id] = $wpdb->get_var(
+        $cache[$product_id] = $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
             $wpdb->prepare(
                 "SELECT product_code
             FROM {$wpdb->prefix}esfw_product_codes
@@ -116,44 +116,44 @@ class ESFW_Product_Code_Display
      */
 
     public function handle_order_and_email_product_code($item_id, $item, $order, $plain_text)
-{
-    if (is_admin()) {
-        return;
-    }
-
-    $field_title = get_option('esfw_field_title', 'Product Code');
-    $product_id = $item->get_product_id();
-
-    if (!$product_id) {
-        return;
-    }
-
-    $product_code = $this->get_product_code($product_id);
-
-    if (empty($product_code)) {
-        return;
-    }
-
-    // Email output
-    if (did_action('woocommerce_email_header')) {
-        if (get_option('esfw_show_product_code_order_emails') === 'yes') {
-            echo '<p><strong>' .
-                esc_html($field_title) .
-                ':</strong> ' .
-                esc_html($product_code) .
-                '</p>';
+    {
+        if (is_admin()) {
+            return;
         }
-    } else {
-        // Frontend order details
-        if (get_option('esfw_show_product_code_order_details') === 'yes') {
-            echo '<p><strong>' .
-                esc_html($field_title) .
-                ':</strong> ' .
-                esc_html($product_code) .
-                '</p>';
+
+        $field_title = get_option('esfw_field_title', 'Product Code');
+        $product_id = $item->get_product_id();
+
+        if (!$product_id) {
+            return;
+        }
+
+        $product_code = $this->get_product_code($product_id);
+
+        if (empty($product_code)) {
+            return;
+        }
+
+        // Email output
+        if (did_action('woocommerce_email_header')) {
+            if (get_option('esfw_show_product_code_order_emails') === 'yes') {
+                echo '<p><strong>' .
+                    esc_html($field_title) .
+                    ':</strong> ' .
+                    esc_html($product_code) .
+                    '</p>';
+            }
+        } else {
+            // Frontend order details
+            if (get_option('esfw_show_product_code_order_details') === 'yes') {
+                echo '<p><strong>' .
+                    esc_html($field_title) .
+                    ':</strong> ' .
+                    esc_html($product_code) .
+                    '</p>';
+            }
         }
     }
-}
 
     /**
      * Show the product code in the checkout page.
@@ -271,37 +271,37 @@ class ESFW_Product_Code_Display
      */
 
     public function show_admin_order_product_code($item_id, $item, $product)
-{
-    /*
+    {
+        /*
      * Order Details toggle OFF = absolutely no Product Code
      * in WooCommerce Admin Order Details.
      */
-    if (get_option('esfw_show_product_code_order_details') !== 'yes') {
-        return;
+        if (get_option('esfw_show_product_code_order_details') !== 'yes') {
+            return;
+        }
+
+        if (!is_a($item, 'WC_Order_Item_Product')) {
+            return;
+        }
+
+        $field_title = get_option('esfw_field_title', 'Product Code');
+        $product_id  = $item->get_product_id();
+
+        if (!$product_id) {
+            return;
+        }
+
+        $product_code = $this->get_product_code($product_id);
+
+        if (empty($product_code)) {
+            return;
+        }
+
+        echo '<p class="esfw-admin-order-product-code">';
+        echo '<strong>' .
+            esc_html($field_title) .
+            ':</strong> ' .
+            esc_html($product_code);
+        echo '</p>';
     }
-
-    if (!is_a($item, 'WC_Order_Item_Product')) {
-        return;
-    }
-
-    $field_title = get_option('esfw_field_title', 'Product Code');
-    $product_id  = $item->get_product_id();
-
-    if (!$product_id) {
-        return;
-    }
-
-    $product_code = $this->get_product_code($product_id);
-
-    if (empty($product_code)) {
-        return;
-    }
-
-    echo '<p class="esfw-admin-order-product-code">';
-    echo '<strong>' .
-        esc_html($field_title) .
-        ':</strong> ' .
-        esc_html($product_code);
-    echo '</p>';
-}
 }

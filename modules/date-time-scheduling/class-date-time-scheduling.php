@@ -2035,7 +2035,7 @@ class ESFW_Date_Time_Scheduling
 
         // Save the same delivery details in the custom table.
         $table = $wpdb->prefix . 'esfw_delivery_datetime';
-
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Reads or updates the plugin's own delivery date/time table; no WordPress API exists for it.
         $row_id = $wpdb->get_var(
             $wpdb->prepare(
                 "SELECT id FROM {$wpdb->prefix}esfw_delivery_datetime WHERE order_id = %d ORDER BY id DESC LIMIT 1",
@@ -2051,6 +2051,7 @@ class ESFW_Date_Time_Scheduling
         );
 
         if ($row_id) {
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Updates the plugin's own delivery date/time table.
             $wpdb->update(
                 $table,
                 $row_data,
@@ -2058,7 +2059,8 @@ class ESFW_Date_Time_Scheduling
             );
         } else {
             $row_data['order_id'] = $order->get_id();
-            $wpdb->insert($table, $row_data);
+            $wpdb->insert($table, $row_data); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery -- Insert into the plugin's custom table.
+
         }
 
         return array(

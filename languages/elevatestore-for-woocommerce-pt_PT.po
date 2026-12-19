@@ -1,0 +1,4506 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elevatestore-for-woocommerce\n"
+"POT-Creation-Date: 2026-12-16T11:48:31+00:00\n"
+"PO-Revision-Date: 2026-12-18 15:45+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: elevatestore-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: elevatestore-for-woocommerce.php admin/views/settings-page.php:124
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore para WooCommerce"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: elevatestore-for-woocommerce.php
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+#. Description of the plugin
+#: elevatestore-for-woocommerce.php
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "Melhore a sua loja WooCommerce com funcionalidades adicionais."
+
+#. Author of the plugin
+#: elevatestore-for-woocommerce.php
+msgid "westerndeal"
+msgstr "westerndeal"
+
+#: admin/class-admin-menu.php:44
+#: modules/bulk-product-editor/settings-page.php:135
+msgid "Settings"
+msgstr "Configurações"
+
+#: admin/views/settings-page.php:14
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:173
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:669
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1436
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1486
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2711
+#: modules/order-duplicator/class-order-duplicator.php:310
+#: modules/product-barcode/class-product-barcode.php:522
+msgid "You are not allowed to do this."
+msgstr "Não tem permissão para fazer isso."
+
+#: admin/views/settings-page.php:133
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr "Melhorias poderosas para a sua loja e produtividade administrativa."
+
+#: admin/views/settings-page.php:178 modules/product-code/setting-page.php:37
+msgid "Advanced Product Code"
+msgstr "Código de Produto Avançado"
+
+#: admin/views/settings-page.php:189
+#: modules/order-duplicator/settings-page.php:20
+msgid "Order Duplicator"
+msgstr "Duplicador de Pedido"
+
+#: admin/views/settings-page.php:200
+#: modules/product-barcode/settings-page.php:27
+msgid "Product Barcode Generator"
+msgstr "Gerador de Código de Barras de Produto"
+
+#: admin/views/settings-page.php:211
+#: modules/product-badge/class-product-badge.php:1032
+#: modules/product-badge/class-product-badge.php:1082
+#: modules/product-badge/settings-page.php:71
+msgid "Product Badge"
+msgstr "Insígnia do Produto"
+
+#: admin/views/settings-page.php:222
+#: modules/date-time-scheduling/settings-page.php:253
+msgid "Delivery & Pickup Scheduling"
+msgstr "Agendamento de Entrega e Retirada"
+
+#: admin/views/settings-page.php:233 modules/whatsapp/settings-page.php:46
+msgid "WhatsApp Support"
+msgstr "Suporte WhatsApp"
+
+#: admin/views/settings-page.php:244
+msgid " Product Cost Price"
+msgstr " Preço de Custo do Produto"
+
+#: admin/views/settings-page.php:256
+#: modules/bulk-product-editor/settings-page.php:97
+msgid "Bulk Product Editor"
+msgstr "Editor de Produtos em Massa"
+
+#: admin/views/settings-page.php:268
+#: modules/invoice-delivery-note/settings-page.php:141
+msgid "Invoice & Delivery Note"
+msgstr "Fatura e Nota de Entrega"
+
+#: admin/views/settings-page.php:363
+msgid "Status"
+msgstr "Status"
+
+#: admin/views/settings-page.php:426
+#: modules/bulk-product-editor/settings-page.php:105
+msgid "Enabled"
+msgstr "Ativado"
+
+#: admin/views/settings-page.php:430
+#: modules/bulk-product-editor/settings-page.php:105
+msgid "Disabled"
+msgstr "Desativado"
+
+#: admin/views/settings-page.php:446 admin/views/settings-page.php:495
+#: admin/views/settings-page.php:556 admin/views/settings-page.php:880
+msgid "Live Preview"
+msgstr "Pré-visualização Ao Vivo"
+
+#: admin/views/settings-page.php:455 admin/views/settings-page.php:565
+msgid ""
+"Updates instantly as you change any setting below — no need to save first."
+msgstr ""
+"As atualizações ocorrem instantaneamente assim que altera qualquer "
+"configuração abaixo — não é necessário guardar primeiro."
+
+#: admin/views/settings-page.php:504
+msgid ""
+"Updates instantly as you change any setting below - no need to save first."
+msgstr ""
+"As atualizações ocorrem instantaneamente assim que altera qualquer "
+"configuração abaixo - não é necessário guardar primeiro."
+
+#: admin/views/settings-page.php:583
+msgid "Product Page (Closed State)"
+msgstr "Página do Produto (Estado Fechado)"
+
+#: admin/views/settings-page.php:592
+msgid "Floating Button"
+msgstr "Botão Flutuante"
+
+#: admin/views/settings-page.php:640 admin/views/settings-page.php:696
+#: admin/views/settings-page.php:703
+#: modules/whatsapp/class-whatsapp-display.php:230
+#: modules/whatsapp/class-whatsapp-display.php:312
+#: modules/whatsapp/class-whatsapp-display.php:529
+#: modules/whatsapp/class-whatsapp-display.php:592
+#: modules/whatsapp/class-whatsapp-display.php:776
+#: modules/whatsapp/class-whatsapp-display.php:831
+#: modules/whatsapp/class-whatsapp-display.php:1025
+#: modules/whatsapp/class-whatsapp-display.php:1075
+#: modules/whatsapp/class-whatsapp-display.php:1288
+#: modules/whatsapp/class-whatsapp-display.php:1344
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: admin/views/settings-page.php:670
+msgid "Chat Window (Open State)"
+msgstr "Janela de Chat (Estado Aberto)"
+
+#: admin/views/settings-page.php:679
+msgid "Chat Interface"
+msgstr "Interface de Chat"
+
+#: admin/views/settings-page.php:793
+msgid "Preview Settings"
+msgstr "Configurações de Pré-visualização"
+
+#: admin/views/settings-page.php:804
+msgid "Position"
+msgstr "Posição"
+
+#: admin/views/settings-page.php:827
+msgid "Button Text"
+msgstr "Texto do Botão"
+
+#: admin/views/settings-page.php:850 modules/whatsapp/settings-page.php:422
+msgid "Tooltip Text"
+msgstr "Texto do Tooltip"
+
+#: admin/views/settings-page.php:884
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr "Pré-visualize sua fatura ou nota de entrega antes de gerar o PDF."
+
+#: admin/views/settings-page.php:929
+msgid "Open Full Preview"
+msgstr "Abrir Pré-visualização Completa"
+
+#: admin/views/settings-page.php:946
+msgid "Document Preview"
+msgstr "Pré-visualização do Documento"
+
+#: admin/views/settings-page.php:954
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1466
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1436
+#: modules/product-barcode/print-labels-page.php:67
+msgid "Print"
+msgstr "Imprimir"
+
+#: admin/views/settings-page.php:961
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1467
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1437
+msgid "Download PDF"
+msgstr "Transferir PDF"
+
+#: admin/views/settings-page.php:969
+msgid "Close Preview"
+msgstr "Fechar Pré-visualização"
+
+#: admin/views/settings-page.php:1015
+msgid "Need Help?"
+msgstr "Precisa de Ajuda?"
+
+#: admin/views/settings-page.php:1024
+msgid "Documentation coming soon."
+msgstr "Documentação em breve."
+
+#: elevatestore-for-woocommerce.php:74
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and "
+"active."
+msgstr ""
+"ElevateStore para WooCommerce requer que o WooCommerce esteja instalado e "
+"ativo."
+
+#: elevatestore-for-woocommerce.php:75
+msgid "Plugin activation error"
+msgstr "Erro na ativação do plugin"
+
+#: elevatestore-for-woocommerce.php:237
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and "
+"active. Please install/activate WooCommerce."
+msgstr ""
+"ElevateStore para WooCommerce requer que o WooCommerce esteja instalado e "
+"ativo. Por favor, instale/ative o WooCommerce."
+
+#: includes/class-loader.php:168
+msgid "Your estimated delivery date"
+msgstr "Sua data estimada de entrega"
+
+#: includes/class-loader.php:376
+msgid "Reset this tab to its default settings?"
+msgstr "Repor as predefinições deste separador?"
+
+#: includes/class-loader.php:377
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr ""
+"Anular todo este lote? Todas as alterações nele contidas serão restauradas."
+
+#: includes/class-loader.php:378
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1992
+msgid "This SKU is already used by another product."
+msgstr "Este SKU já é utilizado por outro produto."
+
+#: includes/class-loader.php:379
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1697
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1790
+msgid "Sale price cannot be higher than regular price."
+msgstr "O preço promocional não pode ser superior ao preço normal."
+
+#: includes/class-loader.php:380
+msgid "Fix the highlighted rows before saving."
+msgstr "Corrija as linhas destacadas antes de guardar."
+
+#: includes/class-loader.php:381
+msgid "Design preview: this action is connected in a later step."
+msgstr ""
+"Pré-visualização do design: esta ação será ligada numa fase posterior."
+
+#: includes/class-loader.php:547
+msgid "Delete all variation product codes too?"
+msgstr "Eliminar todos os códigos de produtos de variação também?"
+
+#: includes/class-loader.php:548
+msgid "The WordPress media library could not be loaded."
+msgstr "A biblioteca de mídia do WordPress não conseguiu ser carregada."
+
+#: includes/class-loader.php:549
+msgid "Select Badge Image"
+msgstr "Selecionar Imagem do Distintivo"
+
+#: includes/class-loader.php:550
+msgid "Use this image"
+msgstr "Usar esta imagem"
+
+#: includes/class-loader.php:551
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr ""
+"Tipo de ficheiro não suportado. Por favor, escolha uma imagem SVG, PNG, WebP"
+" ou JPEG."
+
+#: includes/class-loader.php:553 modules/product-badge/settings-page.php:683
+msgid "Active"
+msgstr "Ativo"
+
+#: includes/class-loader.php:554 modules/product-badge/settings-page.php:684
+msgid "Scheduled"
+msgstr "Agendado"
+
+#: includes/class-loader.php:555 modules/product-badge/settings-page.php:685
+msgid "Expired"
+msgstr "Expirado"
+
+#: includes/class-loader.php:559
+msgid "Could not update the barcode preview."
+msgstr "Não foi possível atualizar a pré-visualização do código de barras."
+
+#. translators: 1: site name, 2: product name
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:129
+#, php-format
+msgid "[%1$s] Out of stock: %2$s"
+msgstr "[%1$s] Esgotado: %2$s"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:130
+msgid "This product is now out of stock."
+msgstr "Este produto está agora esgotado."
+
+#. translators: 1: site name, 2: product name
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:133
+#, php-format
+msgid "[%1$s] Low stock: %2$s"
+msgstr "[%1$s] Stock baixo: %2$s"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:134
+msgid "This product is running low on stock."
+msgstr "Este produto está com stock baixo."
+
+#. translators: %s: product name
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:141
+#, php-format
+msgid "Product: %s"
+msgstr "Produto: %s"
+
+#. translators: %s: SKU
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:145
+#, php-format
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+#. translators: %s: stock quantity
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:149
+#, php-format
+msgid "Stock left: %s"
+msgstr "Stock restante: %s"
+
+#. translators: %s: edit link
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:154
+#, php-format
+msgid "Edit product: %s"
+msgstr "Editar produto: %s"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:173
+msgid "Stock alerts"
+msgstr "Alertas de stock"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:241
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:628
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1210
+#: modules/bulk-product-editor/settings-page.php:154
+#: modules/bulk-product-editor/settings-page.php:397
+#: modules/bulk-product-editor/settings-page.php:828
+msgid "Out of stock"
+msgstr "Esgotado"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:242
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1213
+#: modules/bulk-product-editor/settings-page.php:150
+#: modules/bulk-product-editor/settings-page.php:394
+#: modules/bulk-product-editor/settings-page.php:826
+msgid "Low stock"
+msgstr "Stock baixo"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:252
+msgid "Nothing here."
+msgstr "Nada aqui."
+
+#. translators: %d: number of products not shown
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:272
+#, php-format
+msgid "+ %d more"
+msgstr "+ %d mais"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-alerts.php:276
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:217
+msgid "Open Bulk Product Editor"
+msgstr "Abrir o Editor de Produtos em Massa"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:33
+#: modules/bulk-product-editor/settings-page.php:85
+#: modules/bulk-product-editor/settings-page.php:86
+msgid "Order placed"
+msgstr "Encomenda efetuada"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:34
+#: modules/bulk-product-editor/settings-page.php:88
+msgid "Order cancelled"
+msgstr "Encomenda cancelada"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:35
+#: modules/invoice-delivery-note/settings-page.php:1317
+msgid "Refunded"
+msgstr "Reembolsado"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:36
+#: modules/bulk-product-editor/settings-page.php:87
+msgid "Manual edit"
+msgstr "Edição manual"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:37
+#: modules/bulk-product-editor/settings-page.php:83
+#: modules/bulk-product-editor/settings-page.php:84
+msgid "Bulk edit"
+msgstr "Edição em massa"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:38
+msgid "Undo"
+msgstr "Anular"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:39
+#: modules/bulk-product-editor/settings-page.php:89
+msgid "Other"
+msgstr "Outro"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:185
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin "
+"once, then try again."
+msgstr ""
+"A tabela de histórico ainda não existe. Desative e volte a ativar o plugin "
+"uma vez e tente novamente."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:316
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr ""
+"Nenhum histórico encontrado. As alterações que guardar em Gerir Produtos "
+"aparecem aqui."
+
+#. translators: %d: product id
+#. translators: %d: image id
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:353
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:432
+#, php-format
+msgid "#%d (deleted)"
+msgstr "#%d (eliminado)"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:370
+#: modules/bulk-product-editor/settings-page.php:85
+#: modules/bulk-product-editor/settings-page.php:86
+#: modules/bulk-product-editor/settings-page.php:88
+#: modules/bulk-product-editor/settings-page.php:89
+msgid "System"
+msgstr "Sistema"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:389
+msgid "Undone"
+msgstr "Anulado"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:391
+msgid "Undo skipped"
+msgstr "Anulação ignorada"
+
+#. translators: %d: number of changes that can be undone
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:407
+#, php-format
+msgid "Undo batch (%d)"
+msgstr "Anular lote (%d)"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:466
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2677
+msgid "Yes"
+msgstr "Sim"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:466
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2677
+msgid "No"
+msgstr "Não"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:584
+msgid "Standard"
+msgstr "Padrão"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:598
+msgid "No shipping class"
+msgstr "Sem classe de envio"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:607
+msgid "No brand"
+msgstr "Sem marca"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:621
+msgid "Published"
+msgstr "Publicado"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:622
+#: modules/order-duplicator/settings-page.php:108
+msgid "Draft"
+msgstr "Rascunho"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:623
+msgid "Pending"
+msgstr "Pendente"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:624
+msgid "Private"
+msgstr "Privado"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:627
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1213
+#: modules/bulk-product-editor/settings-page.php:391
+#: modules/bulk-product-editor/settings-page.php:824
+msgid "In stock"
+msgstr "Em stock"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:629
+msgid "On backorder"
+msgstr "Em encomenda pendente"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:632
+msgid "Do not allow"
+msgstr "Não permitir"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:633
+msgid "Allow, notify"
+msgstr "Permitir, notificar"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:634
+msgid "Allow"
+msgstr "Permitir"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1236
+msgid "No products match your search or filters."
+msgstr "Nenhum produto corresponde à sua pesquisa ou filtros."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1285
+msgid "Select row"
+msgstr "Selecionar linha"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1288
+msgid "Show variations"
+msgstr "Mostrar variações"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1319
+msgid "Edit this on each variation"
+msgstr "Edite isto em cada variação"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1380
+msgid "Choose image"
+msgstr "Escolher imagem"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1383
+msgid "Remove image"
+msgstr "Remover imagem"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1394
+msgid "(no title)"
+msgstr "(sem título)"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1397
+msgid "tag 1, tag 2"
+msgstr "etiqueta 1, etiqueta 2"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1448
+msgid "Nothing to save."
+msgstr "Nada para guardar."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1453
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:3082
+msgid "Too many rows in one request."
+msgstr "Demasiadas linhas num único pedido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1492
+msgid "Invalid batch."
+msgstr "Lote inválido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1505
+msgid "Nothing left to undo in this batch."
+msgstr "Nada mais para anular neste lote."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1509
+msgid "An undo cannot be undone."
+msgstr "Uma anulação não pode ser anulada."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1652
+#: modules/product-cost-price/class-product-cost-price.php:1738
+msgid "Product not found."
+msgstr "Produto não encontrado."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1659
+msgid "You are not allowed to edit this product."
+msgstr "Não tem permissão para editar este produto."
+
+#. translators: %s: field name
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1672
+#, php-format
+msgid "\"%s\" cannot be edited here."
+msgstr "\"%s\" não pode ser editado aqui."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1772
+msgid "This field cannot be edited on this product."
+msgstr "Este campo não pode ser editado neste produto."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1969
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2039
+msgid "Invalid value."
+msgstr "Valor inválido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1978
+msgid "Name cannot be empty."
+msgstr "O nome não pode estar vazio."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:1986
+msgid "Invalid status."
+msgstr "Estado inválido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2003
+msgid "Price must be a number, zero or more."
+msgstr "O preço deve ser um número igual ou superior a zero."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2006
+msgid "Weight must be a number, zero or more."
+msgstr "O peso deve ser um número igual ou superior a zero."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2010
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2017
+msgid "Invalid dimensions."
+msgstr "Dimensões inválidas."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2020
+msgid "Dimensions must be numbers, zero or more."
+msgstr "As dimensões devem ser números iguais ou superiores a zero."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2034
+msgid "Invalid tax class."
+msgstr "Classe de imposto inválida."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2046
+msgid "Stock quantity must be a whole number."
+msgstr "A quantidade em stock deve ser um número inteiro."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2054
+msgid "Invalid stock status."
+msgstr "Estado de stock inválido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2059
+msgid "Invalid backorders value."
+msgstr "Valor de encomendas pendentes inválido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2065
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr ""
+"O limite de stock baixo deve ser um número inteiro igual ou superior a zero."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2072
+msgid "Invalid shipping class."
+msgstr "Classe de envio inválida."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2084
+msgid "Select at least one category."
+msgstr "Selecione pelo menos uma categoria."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2089
+msgid "Invalid category."
+msgstr "Categoria inválida."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2116
+msgid "Invalid brand."
+msgstr "Marca inválida."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2127
+msgid "Invalid image."
+msgstr "Imagem inválida."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2133
+msgid "Invalid field."
+msgstr "Campo inválido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2169
+#: modules/product-code/class-product-code.php:895
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "O Código do Produto só pode conter letras, números e hífens."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2173
+#: modules/product-code/class-product-code.php:903
+msgid "Product Code must be at least 4 characters long."
+msgstr "O Código do Produto deve ter pelo menos 4 caracteres."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2177
+#: modules/product-code/class-product-code.php:911
+msgid "Product Code cannot exceed 20 characters."
+msgstr "O Código do Produto não pode exceder 20 caracteres."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2210
+#: modules/product-code/class-product-code.php:943
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr ""
+"Código de Produto duplicado encontrado. Por favor, use um código único."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2717
+msgid "Bulk editing is turned off in Settings."
+msgstr "A edição em massa está desativada nas Configurações."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2765
+msgid "Choose an action."
+msgstr "Escolha uma ação."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2775
+msgid "Choose a field this action can be used on."
+msgstr "Escolha um campo em que esta ação possa ser utilizada."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2782
+msgid "Enter a valid number."
+msgstr "Introduza um número válido."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2790
+msgid "Choose a value from the list."
+msgstr "Escolha um valor da lista."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2820
+msgid "Enter the text to find."
+msgstr "Introduza o texto a localizar."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2830
+msgid "Enter a prefix or a suffix."
+msgstr "Introduza um prefixo ou um sufixo."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2846
+msgid "Choose two different fields to copy between."
+msgstr "Escolha dois campos diferentes para copiar entre eles."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2857
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to "
+"generate codes."
+msgstr ""
+"O Código de Produto só pode ser limpo aqui. Utilize o módulo Código de "
+"Produto para gerar códigos."
+
+#. translators: %d: most products per bulk edit
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2882
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2913
+#, php-format
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the "
+"filter."
+msgstr ""
+"Demasiados produtos. Uma edição em massa pode alterar no máximo %d produtos:"
+" restrinja o filtro."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2936
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2968
+msgid "The current value is empty."
+msgstr "O valor atual está vazio."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2947
+msgid "Stock would go below 0."
+msgstr "O stock ficaria abaixo de 0."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2954
+msgid "The result would be below 0."
+msgstr "O resultado ficaria abaixo de 0."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2977
+msgid "The source field is empty."
+msgstr "O campo de origem está vazio."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2988
+msgid "Use the Product Code module to generate codes."
+msgstr "Utilize o módulo Código de Produto para gerar códigos."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:2991
+msgid "Unknown action."
+msgstr "Ação desconhecida."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:3015
+#: modules/bulk-product-editor/class-bulk-product-editor-data.php:3078
+msgid "No products to edit."
+msgstr "Nenhum produto para editar."
+
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:45
+msgid "Bulk Product Editor Usage"
+msgstr "Utilização do Editor de Produtos em Massa"
+
+#. translators: %s: number of minutes
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:129
+#, php-format
+msgid "%s min"
+msgid_plural "%s mins"
+msgstr[0] "%s min"
+msgstr[1] "%s min"
+
+#. translators: %s: number of hours
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:133
+#, php-format
+msgid "%s hrs"
+msgstr "%s h"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:143
+msgid "Products changed"
+msgstr "Produtos alterados"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:144
+msgid "Bulk edits"
+msgstr "Edições em massa"
+
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:145
+msgid "Time saved (estimated)"
+msgstr "Tempo poupado (estimado)"
+
+#. translators: %d: number of days
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:188
+#, php-format
+msgid "Last %d day"
+msgid_plural "Last %d days"
+msgstr[0] "Último %d dia"
+msgstr[1] "Últimos %d dias"
+
+#. translators: 1: stock changes from orders, 2: number of bulk edits undone
+#: modules/bulk-product-editor/class-bulk-product-editor-usage.php:209
+#, php-format
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr ""
+"%1$s alterações de stock por encomendas registadas · %2$s edições em massa "
+"anuladas"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:167
+msgid "Basic"
+msgstr "Básico"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:168
+msgid "Identifiers"
+msgstr "Identificadores"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:169
+msgid "Pricing"
+msgstr "Preços"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:170
+#: modules/bulk-product-editor/settings-page.php:418
+#: modules/product-cost-price/class-product-cost-price.php:1667
+#: modules/product-cost-price/class-product-cost-price.php:1852
+#: modules/product-cost-price/class-product-cost-price.php:2059
+msgid "Stock"
+msgstr "Stock"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:171
+msgid "Shipping"
+msgstr "Envio"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:172
+msgid "Content"
+msgstr "Conteúdo"
+
+#: modules/bulk-product-editor/class-bulk-product-editor.php:411
+msgid "Bulk Product Editor settings were reset to default."
+msgstr ""
+"As configurações do Editor de Produtos em Massa foram repostas para o "
+"padrão."
+
+#: modules/bulk-product-editor/settings-page.php:83
+#: modules/bulk-product-editor/settings-page.php:85
+#: modules/bulk-product-editor/settings-page.php:86
+#: modules/bulk-product-editor/settings-page.php:88
+#: modules/bulk-product-editor/settings-page.php:89
+#: modules/bulk-product-editor/settings-page.php:632
+msgid "Stock quantity"
+msgstr "Quantidade em stock"
+
+#: modules/bulk-product-editor/settings-page.php:84
+#: modules/bulk-product-editor/settings-page.php:292
+#: modules/bulk-product-editor/settings-page.php:302
+msgid "Regular price"
+msgstr "Preço normal"
+
+#: modules/bulk-product-editor/settings-page.php:87
+#: modules/bulk-product-editor/settings-page.php:294
+#: modules/bulk-product-editor/settings-page.php:631
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:457
+msgid "SKU"
+msgstr "SKU"
+
+#: modules/bulk-product-editor/settings-page.php:100
+msgid "Edit products, prices and stock in one table."
+msgstr "Edite produtos, preços e stock numa só tabela."
+
+#: modules/bulk-product-editor/settings-page.php:129
+msgid "Manage Products"
+msgstr "Gerir Produtos"
+
+#: modules/bulk-product-editor/settings-page.php:132
+#: modules/product-cost-price/class-product-cost-price.php:1846
+msgid "History"
+msgstr "Histórico"
+
+#: modules/bulk-product-editor/settings-page.php:146
+msgid "Total products"
+msgstr "Total de produtos"
+
+#: modules/bulk-product-editor/settings-page.php:162
+msgid "Search name, SKU or Product Code"
+msgstr "Pesquisar nome, SKU ou Código de Produto"
+
+#: modules/bulk-product-editor/settings-page.php:164
+msgid "Category"
+msgstr "Categoria"
+
+#: modules/bulk-product-editor/settings-page.php:165
+msgid "All categories"
+msgstr "Todas as categorias"
+
+#: modules/bulk-product-editor/settings-page.php:176
+msgid "Product type"
+msgstr "Tipo de produto"
+
+#: modules/bulk-product-editor/settings-page.php:177
+msgid "All types"
+msgstr "Todos os tipos"
+
+#: modules/bulk-product-editor/settings-page.php:178
+msgid "Simple"
+msgstr "Simples"
+
+#: modules/bulk-product-editor/settings-page.php:179
+msgid "Variable"
+msgstr "Variável"
+
+#: modules/bulk-product-editor/settings-page.php:182
+msgid "Product status"
+msgstr "Estado do produto"
+
+#: modules/bulk-product-editor/settings-page.php:183
+msgid "All statuses"
+msgstr "Todos os estados"
+
+#: modules/bulk-product-editor/settings-page.php:193
+msgid "Columns"
+msgstr "Colunas"
+
+#: modules/bulk-product-editor/settings-page.php:199
+#: modules/bulk-product-editor/settings-page.php:266
+msgid "Bulk Edit"
+msgstr "Edição em Massa"
+
+#: modules/bulk-product-editor/settings-page.php:205
+msgid "unsaved"
+msgstr "não guardado"
+
+#: modules/bulk-product-editor/settings-page.php:210
+#: modules/bulk-product-editor/settings-page.php:558
+msgid "Refresh"
+msgstr "Atualizar"
+
+#: modules/bulk-product-editor/settings-page.php:214
+msgid "Save all changes"
+msgstr "Guardar todas as alterações"
+
+#: modules/bulk-product-editor/settings-page.php:222
+msgid "Show or hide columns"
+msgstr "Mostrar ou ocultar colunas"
+
+#: modules/bulk-product-editor/settings-page.php:223
+msgid "Your choice is saved for your user only."
+msgstr "A sua escolha é guardada apenas para o seu utilizador."
+
+#: modules/bulk-product-editor/settings-page.php:227
+#: modules/bulk-product-editor/settings-page.php:689
+#: modules/bulk-product-editor/settings-page.php:749
+#: modules/bulk-product-editor/settings-page.php:836
+#: modules/bulk-product-editor/settings-page.php:861
+msgid "Reset to default"
+msgstr "Repor predefinição"
+
+#: modules/bulk-product-editor/settings-page.php:230
+#: modules/bulk-product-editor/settings-page.php:473
+#: modules/bulk-product-editor/settings-page.php:497
+msgid "Close"
+msgstr "Fechar"
+
+#: modules/bulk-product-editor/settings-page.php:267
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be "
+"undone from History."
+msgstr ""
+"Escolha uma ação, verifique a pré-visualização e depois aplique. Qualquer "
+"edição em massa pode ser anulada no Histórico."
+
+#: modules/bulk-product-editor/settings-page.php:272
+msgid "Action"
+msgstr "Ação"
+
+#: modules/bulk-product-editor/settings-page.php:274
+msgid "Set to a value"
+msgstr "Definir um valor"
+
+#: modules/bulk-product-editor/settings-page.php:275
+msgid "Increase or decrease"
+msgstr "Aumentar ou diminuir"
+
+#: modules/bulk-product-editor/settings-page.php:276
+msgid "Percent change"
+msgstr "Alteração percentual"
+
+#: modules/bulk-product-editor/settings-page.php:277
+msgid "Find and replace"
+msgstr "Localizar e substituir"
+
+#: modules/bulk-product-editor/settings-page.php:278
+msgid "Add prefix or suffix"
+msgstr "Adicionar prefixo ou sufixo"
+
+#: modules/bulk-product-editor/settings-page.php:279
+msgid "Copy one field to another"
+msgstr "Copiar um campo para outro"
+
+#: modules/bulk-product-editor/settings-page.php:280
+msgid "Product Code: clear"
+msgstr "Código de Produto: limpar"
+
+#: modules/bulk-product-editor/settings-page.php:285
+#: modules/bulk-product-editor/settings-page.php:365
+#: modules/bulk-product-editor/settings-page.php:540
+#: modules/bulk-product-editor/settings-page.php:703
+msgid "Field"
+msgstr "Campo"
+
+#: modules/bulk-product-editor/settings-page.php:290
+msgid "Copy from"
+msgstr "Copiar de"
+
+#: modules/bulk-product-editor/settings-page.php:293
+#: modules/bulk-product-editor/settings-page.php:301
+msgid "Sale price"
+msgstr "Preço promocional"
+
+#: modules/bulk-product-editor/settings-page.php:299
+msgid "Copy to"
+msgstr "Copiar para"
+
+#: modules/bulk-product-editor/settings-page.php:303
+#: modules/bulk-product-editor/settings-page.php:308
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:473
+msgid "Product Code"
+msgstr "Código do Produto"
+
+#: modules/bulk-product-editor/settings-page.php:310
+msgid "Clear"
+msgstr "Limpar"
+
+#: modules/bulk-product-editor/settings-page.php:315
+#: modules/bulk-product-editor/settings-page.php:316
+msgid "Value"
+msgstr "Valor"
+
+#: modules/bulk-product-editor/settings-page.php:315
+msgid "Amount (use − to decrease)"
+msgstr "Montante (use − para diminuir)"
+
+#: modules/bulk-product-editor/settings-page.php:315
+msgid "Percent (use − to decrease)"
+msgstr "Percentagem (use − para diminuir)"
+
+#: modules/bulk-product-editor/settings-page.php:323
+msgid "Find"
+msgstr "Localizar"
+
+#: modules/bulk-product-editor/settings-page.php:327
+msgid "Replace with"
+msgstr "Substituir por"
+
+#: modules/bulk-product-editor/settings-page.php:332
+msgid "Prefix"
+msgstr "Prefixo"
+
+#: modules/bulk-product-editor/settings-page.php:336
+msgid "Suffix"
+msgstr "Sufixo"
+
+#: modules/bulk-product-editor/settings-page.php:343
+msgid "Selected rows"
+msgstr "Linhas selecionadas"
+
+#: modules/bulk-product-editor/settings-page.php:346
+msgid "All results of the current filter"
+msgstr "Todos os resultados do filtro atual"
+
+#: modules/bulk-product-editor/settings-page.php:352
+msgid "Preview changes"
+msgstr "Pré-visualizar alterações"
+
+#: modules/bulk-product-editor/settings-page.php:355
+#: modules/bulk-product-editor/settings-page.php:485
+#: modules/bulk-product-editor/settings-page.php:510
+#: modules/date-time-scheduling/class-date-time-display.php:701
+#: modules/date-time-scheduling/class-date-time-display.php:806
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: modules/bulk-product-editor/settings-page.php:364
+#: modules/bulk-product-editor/settings-page.php:566
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:446
+#: modules/product-cost-price/class-product-cost-price.php:1771
+msgid "Product"
+msgstr "Produto"
+
+#: modules/bulk-product-editor/settings-page.php:366
+msgid "Before"
+msgstr "Antes"
+
+#: modules/bulk-product-editor/settings-page.php:367
+msgid "After"
+msgstr "Depois"
+
+#: modules/bulk-product-editor/settings-page.php:373
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the "
+"time of saving."
+msgstr ""
+"Para a quantidade em stock, a alteração é calculada a partir do stock atual "
+"no momento de guardar."
+
+#: modules/bulk-product-editor/settings-page.php:376
+msgid "Large edits are saved in batches."
+msgstr "As edições grandes são guardadas em lotes."
+
+#: modules/bulk-product-editor/settings-page.php:379
+msgid "Apply changes"
+msgstr "Aplicar alterações"
+
+#: modules/bulk-product-editor/settings-page.php:388
+msgid "All"
+msgstr "Todos"
+
+#: modules/bulk-product-editor/settings-page.php:406
+msgid "Select all"
+msgstr "Selecionar tudo"
+
+#: modules/bulk-product-editor/settings-page.php:408
+msgid "Click to sort"
+msgstr "Clique para ordenar"
+
+#: modules/bulk-product-editor/settings-page.php:414
+msgid "View only (set in Settings)"
+msgstr "Apenas visualização (definido nas Configurações)"
+
+#: modules/bulk-product-editor/settings-page.php:424
+msgid "Loading products..."
+msgstr "A carregar produtos..."
+
+#: modules/bulk-product-editor/settings-page.php:472
+msgid "Categories"
+msgstr "Categorias"
+
+#: modules/bulk-product-editor/settings-page.php:475
+msgid "Search categories"
+msgstr "Pesquisar categorias"
+
+#: modules/bulk-product-editor/settings-page.php:486
+#: modules/bulk-product-editor/settings-page.php:511
+#: modules/date-time-scheduling/class-date-time-display.php:807
+#: modules/product-badge/settings-page.php:549
+msgid "Apply"
+msgstr "Aplicar"
+
+#: modules/bulk-product-editor/settings-page.php:496
+msgid "Edit description"
+msgstr "Editar descrição"
+
+#: modules/bulk-product-editor/settings-page.php:522
+msgid "Search product, SKU or batch"
+msgstr "Pesquisar produto, SKU ou lote"
+
+#: modules/bulk-product-editor/settings-page.php:525
+msgid "From"
+msgstr "De"
+
+#: modules/bulk-product-editor/settings-page.php:529
+msgid "To"
+msgstr "Até"
+
+#: modules/bulk-product-editor/settings-page.php:533
+msgid "Movement"
+msgstr "Movimento"
+
+#: modules/bulk-product-editor/settings-page.php:534
+msgid "Any movement"
+msgstr "Qualquer movimento"
+
+#: modules/bulk-product-editor/settings-page.php:535
+msgid "Increased"
+msgstr "Aumentou"
+
+#: modules/bulk-product-editor/settings-page.php:536
+msgid "Decreased"
+msgstr "Diminuiu"
+
+#: modules/bulk-product-editor/settings-page.php:537
+msgid "Manual"
+msgstr "Manual"
+
+#: modules/bulk-product-editor/settings-page.php:541
+msgid "All fields"
+msgstr "Todos os campos"
+
+#: modules/bulk-product-editor/settings-page.php:547
+#: modules/bulk-product-editor/settings-page.php:570
+msgid "Reason"
+msgstr "Motivo"
+
+#: modules/bulk-product-editor/settings-page.php:548
+msgid "Any reason"
+msgstr "Qualquer motivo"
+
+#: modules/bulk-product-editor/settings-page.php:567
+msgid "Field changed"
+msgstr "Campo alterado"
+
+#: modules/bulk-product-editor/settings-page.php:568
+msgid "Old value"
+msgstr "Valor antigo"
+
+#: modules/bulk-product-editor/settings-page.php:569
+msgid "New value"
+msgstr "Novo valor"
+
+#: modules/bulk-product-editor/settings-page.php:571
+msgid "Updated by"
+msgstr "Atualizado por"
+
+#: modules/bulk-product-editor/settings-page.php:572
+msgid "Date and time"
+msgstr "Data e hora"
+
+#: modules/bulk-product-editor/settings-page.php:573
+msgid "Batch"
+msgstr "Lote"
+
+#: modules/bulk-product-editor/settings-page.php:578
+msgid "Loading history..."
+msgstr "A carregar histórico..."
+
+#: modules/bulk-product-editor/settings-page.php:601
+msgid "General"
+msgstr "Geral"
+
+#: modules/bulk-product-editor/settings-page.php:604
+msgid "Fields & Columns"
+msgstr "Campos e Colunas"
+
+#: modules/bulk-product-editor/settings-page.php:607
+msgid "Stock & Alerts"
+msgstr "Stock e Alertas"
+
+#: modules/bulk-product-editor/settings-page.php:610
+msgid "Editing & Permissions"
+msgstr "Edição e Permissões"
+
+#: modules/bulk-product-editor/settings-page.php:619
+msgid "Products per page"
+msgstr "Produtos por página"
+
+#: modules/bulk-product-editor/settings-page.php:624
+msgid "Default sorting"
+msgstr "Ordenação predefinida"
+
+#: modules/bulk-product-editor/settings-page.php:628
+msgid "Name"
+msgstr "Nome"
+
+#: modules/bulk-product-editor/settings-page.php:629
+msgid "Date added"
+msgstr "Data de adição"
+
+#: modules/bulk-product-editor/settings-page.php:630
+#: modules/date-time-scheduling/settings-page.php:988
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:521
+msgid "Price"
+msgstr "Preço"
+
+#: modules/bulk-product-editor/settings-page.php:642
+msgid "Sort direction"
+msgstr "Sentido da ordenação"
+
+#: modules/bulk-product-editor/settings-page.php:644
+msgid "Ascending"
+msgstr "Crescente"
+
+#: modules/bulk-product-editor/settings-page.php:645
+msgid "Descending"
+msgstr "Decrescente"
+
+#: modules/bulk-product-editor/settings-page.php:649
+msgid "History date format"
+msgstr "Formato da data do histórico"
+
+#: modules/bulk-product-editor/settings-page.php:653
+msgid "Site default"
+msgstr "Predefinição do site"
+
+#: modules/bulk-product-editor/settings-page.php:668
+msgid "Bulk editing"
+msgstr "Edição em massa"
+
+#: modules/bulk-product-editor/settings-page.php:669
+msgid "Confirm bulk changes"
+msgstr "Confirmar alterações em massa"
+
+#: modules/bulk-product-editor/settings-page.php:670
+msgid "Warn about unsaved changes"
+msgstr "Avisar sobre alterações não guardadas"
+
+#: modules/bulk-product-editor/settings-page.php:688
+#: modules/bulk-product-editor/settings-page.php:748
+#: modules/bulk-product-editor/settings-page.php:835
+#: modules/bulk-product-editor/settings-page.php:860
+#: modules/date-time-scheduling/settings-page.php:1881
+#: modules/invoice-delivery-note/settings-page.php:1446
+#: modules/order-duplicator/settings-page.php:125
+#: modules/product-badge/settings-page.php:731
+#: modules/product-barcode/settings-page.php:208
+#: modules/product-code/setting-page.php:507
+#: modules/product-cost-price/settings-page.php:1164
+#: modules/whatsapp/settings-page.php:1331
+msgid "Save Changes"
+msgstr "Guardar Alterações"
+
+#: modules/bulk-product-editor/settings-page.php:697
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to "
+"make a field view-only (for example, lock SKU). Each user can still change "
+"their own columns from the table."
+msgstr ""
+"\"Mostrar\" define se uma coluna aparece na tabela. Desative \"Editável\" "
+"para tornar um campo apenas de visualização (por exemplo, bloquear o SKU). "
+"Cada utilizador pode ainda alterar as suas próprias colunas na tabela."
+
+#: modules/bulk-product-editor/settings-page.php:704
+#: modules/product-code/class-product-code.php:987
+msgid "Show"
+msgstr "Mostrar"
+
+#: modules/bulk-product-editor/settings-page.php:705
+msgid "Editable"
+msgstr "Editável"
+
+#: modules/bulk-product-editor/settings-page.php:723
+msgid "Uses the Product Cost Price module"
+msgstr "Utiliza o módulo Preço de Custo do Produto"
+
+#: modules/bulk-product-editor/settings-page.php:724
+msgid "Only shown when the Product Cost Price module is on"
+msgstr ""
+"Apenas apresentado quando o módulo Preço de Custo do Produto está ativo"
+
+#: modules/bulk-product-editor/settings-page.php:759
+msgid "Low stock alerts"
+msgstr "Alertas de stock baixo"
+
+#: modules/bulk-product-editor/settings-page.php:769
+msgid "Out of stock alert"
+msgstr "Alerta de produto esgotado"
+
+#: modules/bulk-product-editor/settings-page.php:779
+msgid "Dashboard widget"
+msgstr "Widget do painel"
+
+#: modules/bulk-product-editor/settings-page.php:789
+msgid "Usage widget"
+msgstr "Widget de utilização"
+
+#: modules/bulk-product-editor/settings-page.php:798
+msgid "Default low stock threshold"
+msgstr "Limite predefinido de stock baixo"
+
+#. translators: 1: threshold number, 2: link opening tag, 3: link closing tag
+#: modules/bulk-product-editor/settings-page.php:804
+#, php-format
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in "
+"%2$sWooCommerce inventory settings%3$s; a product-level threshold overrides "
+"it."
+msgstr ""
+"Utiliza o limite do WooCommerce (atualmente %1$d). Altere-o nas "
+"%2$sconfigurações de inventário do WooCommerce%3$s; um limite definido no "
+"produto tem prioridade."
+
+#: modules/bulk-product-editor/settings-page.php:816
+msgid "Alert email recipients"
+msgstr "Destinatários dos emails de alerta"
+
+#: modules/bulk-product-editor/settings-page.php:818
+msgid "Separate several addresses with commas or new lines."
+msgstr "Separe vários endereços com vírgulas ou novas linhas."
+
+#: modules/bulk-product-editor/settings-page.php:822
+msgid "Status colors"
+msgstr "Cores de estado"
+
+#: modules/bulk-product-editor/settings-page.php:845
+msgid "Roles allowed to edit"
+msgstr "Funções com permissão para editar"
+
+#: modules/bulk-product-editor/settings-page.php:845
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only "
+"admins. Administrators and Shop managers: shop managers too. Everyone with "
+"WooCommerce access can still view the table."
+msgstr ""
+"Quem pode guardar alterações, executar a Edição em Massa e anular "
+"alterações. Administradores: apenas administradores. Administradores e "
+"Gestores da loja: também os gestores da loja. Todos os que têm acesso ao "
+"WooCommerce podem continuar a ver a tabela."
+
+#: modules/bulk-product-editor/settings-page.php:847
+msgid "Administrators"
+msgstr "Administradores"
+
+#: modules/bulk-product-editor/settings-page.php:848
+msgid "Administrators and Shop managers"
+msgstr "Administradores e Gestores da loja"
+
+#: modules/bulk-product-editor/settings-page.php:853
+msgid "Rows saved per batch"
+msgstr "Linhas guardadas por lote"
+
+#: modules/bulk-product-editor/settings-page.php:855
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site "
+"stays responsive."
+msgstr ""
+"Reduza este valor em alojamentos lentos. As edições grandes são guardadas em"
+" lotes para que o site continue a responder."
+
+#: modules/date-time-scheduling/class-date-time-display.php:225
+#: modules/date-time-scheduling/settings-page.php:1192
+msgid "Pickup Date"
+msgstr "Data de Levantamento"
+
+#: modules/date-time-scheduling/class-date-time-display.php:226
+#: modules/date-time-scheduling/class-date-time-display.php:1291
+#: modules/date-time-scheduling/class-date-time-display.php:1571
+#: modules/date-time-scheduling/settings-page.php:350
+msgid "Delivery Date"
+msgstr "Data de Entrega"
+
+#: modules/date-time-scheduling/class-date-time-display.php:239
+#: modules/date-time-scheduling/settings-page.php:1524
+msgid "Pickup Time"
+msgstr "Hora de Levantamento"
+
+#: modules/date-time-scheduling/class-date-time-display.php:240
+#: modules/date-time-scheduling/class-date-time-display.php:1297
+#: modules/date-time-scheduling/class-date-time-display.php:1577
+#: modules/date-time-scheduling/settings-page.php:1058
+msgid "Delivery Time"
+msgstr "Hora de Entrega"
+
+#: modules/date-time-scheduling/class-date-time-display.php:351
+#: modules/date-time-scheduling/class-date-time-display.php:867
+#: modules/date-time-scheduling/class-date-time-display.php:1388
+#: modules/date-time-scheduling/class-date-time-display.php:1791
+#: modules/date-time-scheduling/class-date-time-display.php:1903
+msgid "Delivery Date:"
+msgstr "Data de Entrega:"
+
+#: modules/date-time-scheduling/class-date-time-display.php:363
+#: modules/date-time-scheduling/class-date-time-display.php:890
+#: modules/date-time-scheduling/class-date-time-display.php:1817
+#: modules/date-time-scheduling/class-date-time-display.php:1929
+msgid "Delivery Time:"
+msgstr "Hora de Entrega:"
+
+#: modules/date-time-scheduling/class-date-time-display.php:380
+#: modules/date-time-scheduling/class-date-time-display.php:866
+msgid "Pickup Date:"
+msgstr "Data de Levantamento:"
+
+#: modules/date-time-scheduling/class-date-time-display.php:392
+#: modules/date-time-scheduling/class-date-time-display.php:889
+msgid "Pickup Time:"
+msgstr "Hora de Levantamento:"
+
+#: modules/date-time-scheduling/class-date-time-display.php:577
+msgid "Change delivery date"
+msgstr "Alterar data de entrega"
+
+#: modules/date-time-scheduling/class-date-time-display.php:607
+#: modules/date-time-scheduling/class-date-time-display.php:783
+msgid "Previous month"
+msgstr "Mês anterior"
+
+#: modules/date-time-scheduling/class-date-time-display.php:633
+#: modules/date-time-scheduling/class-date-time-display.php:789
+msgid "Next month"
+msgstr "Próximo mês"
+
+#: modules/date-time-scheduling/class-date-time-display.php:716
+msgid "Apply date"
+msgstr "Aplicar data"
+
+#: modules/date-time-scheduling/class-date-time-display.php:766
+msgid "Change pickup date"
+msgstr "Alterar data de recolha"
+
+#: modules/date-time-scheduling/class-date-time-display.php:1344
+msgid "Pickup"
+msgstr "Recolha"
+
+#: modules/date-time-scheduling/class-date-time-display.php:1345
+#: modules/date-time-scheduling/class-date-time-display.php:1419
+msgid "Delivery"
+msgstr "Entrega"
+
+#: modules/date-time-scheduling/class-date-time-display.php:1484
+msgid "Date:"
+msgstr "Data:"
+
+#: modules/date-time-scheduling/class-date-time-display.php:1510
+msgid "Time:"
+msgstr "Hora:"
+
+#: modules/date-time-scheduling/class-date-time-display.php:1756
+msgid "Delivery Information"
+msgstr "Informações de Entrega"
+
+#. translators: %s = formatted delivery fee.
+#: modules/date-time-scheduling/class-date-time-display.php:1982
+#, php-format
+msgid "Earlier Delivery Fee: %s"
+msgstr "Taxa de Entrega Antecipada: %s"
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:333
+#: modules/date-time-scheduling/class-date-time-scheduling.php:554
+msgid "Changing the delivery date is not allowed."
+msgstr "Alterar a data de entrega não é permitido."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:375
+msgid "That pickup date is not available. Please choose another date."
+msgstr ""
+"Essa data de recolha não está disponível. Por favor, escolha outra data."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:486
+#: modules/date-time-scheduling/class-date-time-scheduling.php:1270
+msgid "Pickup is not available."
+msgstr "Recolha não está disponível."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:498
+#: modules/date-time-scheduling/class-date-time-scheduling.php:511
+msgid "That date is not available. Please choose another date."
+msgstr "Essa data não está disponível. Por favor, escolha outra data."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:548
+msgid "You must be logged in to change this order."
+msgstr "Tem de iniciar sessão para alterar este pedido."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:563
+msgid "This order could not be found."
+msgstr "Este pedido não foi encontrado."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:1262
+msgid "Delivery Date is not available."
+msgstr "Data de Entrega não está disponível."
+
+#. translators: %d = maximum allowed previous delivery days.
+#: modules/date-time-scheduling/class-date-time-scheduling.php:1410
+#, php-format
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater "
+"than the total delivery time (Packaging + Shipping)."
+msgstr ""
+"Os Dias de Entrega Anteriores foram ajustados para %d dias porque não podem "
+"ser superiores ao tempo total de entrega (Embalagem + Envio)."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:2087
+msgid "Unable to update delivery option."
+msgstr "Incapaz de atualizar a opção de entrega."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:2118
+msgid "This delivery option is not available."
+msgstr "Esta opção de entrega não está disponível."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:2134
+msgid "Unable to calculate the delivery date."
+msgstr "Incapaz de calcular a data de entrega."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:2160
+msgid "This delivery date is not available."
+msgstr "Esta data de entrega não está disponível."
+
+#: modules/date-time-scheduling/class-date-time-scheduling.php:2257
+#: modules/date-time-scheduling/settings-page.php:849
+msgid "Quick Delivery"
+msgstr "Entrega Rápida"
+
+#: modules/date-time-scheduling/settings-page.php:262
+msgid "Manage delivery and pickup dates and times."
+msgstr "Gerir datas e horários de entrega e recolha."
+
+#: modules/date-time-scheduling/settings-page.php:301
+msgid "Delivery Date & Time"
+msgstr "Data e Hora da Entrega"
+
+#: modules/date-time-scheduling/settings-page.php:315
+msgid "Pickup Date & Time"
+msgstr "Data e Hora da Recolha"
+
+#: modules/date-time-scheduling/settings-page.php:329
+#: modules/invoice-delivery-note/settings-page.php:218
+#: modules/product-badge/settings-page.php:113
+#: modules/product-barcode/settings-page.php:61
+#: modules/product-code/setting-page.php:77
+#: modules/whatsapp/settings-page.php:115
+#: modules/whatsapp/settings-page.php:1088
+msgid "Display Settings"
+msgstr "Configurações de Exibição"
+
+#: modules/date-time-scheduling/settings-page.php:360
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr ""
+"Configurar os requisitos das datas de entrega e as configurações estimadas "
+"de entrega."
+
+#: modules/date-time-scheduling/settings-page.php:375
+msgid "Enable Delivery Date"
+msgstr "Ativar Data de Entrega"
+
+#: modules/date-time-scheduling/settings-page.php:400
+#: modules/date-time-scheduling/settings-page.php:1286
+msgid "Date Format"
+msgstr "Formato da Data"
+
+#: modules/date-time-scheduling/settings-page.php:408
+#: modules/date-time-scheduling/settings-page.php:1294
+msgid ""
+"The frontend will use the date format configured in WordPress General "
+"Settings."
+msgstr ""
+"O frontend usará o formato de data configurado nas Configurações Gerais do "
+"WordPress."
+
+#: modules/date-time-scheduling/settings-page.php:432
+#: modules/date-time-scheduling/settings-page.php:1318
+msgid "Change Date Format"
+msgstr "Alterar Formato da Data"
+
+#: modules/date-time-scheduling/settings-page.php:455
+msgid "Packaging"
+msgstr "Embalagem"
+
+#: modules/date-time-scheduling/settings-page.php:463
+msgid "Number of working days required to process and package the order."
+msgstr "Número de dias úteis necessários para processar e embalar o pedido."
+
+#: modules/date-time-scheduling/settings-page.php:488
+#: modules/date-time-scheduling/settings-page.php:535
+#: modules/date-time-scheduling/settings-page.php:773
+#: modules/date-time-scheduling/settings-page.php:825
+#: modules/date-time-scheduling/settings-page.php:1375
+#: modules/date-time-scheduling/settings-page.php:1423
+msgid "Days"
+msgstr "Dias"
+
+#: modules/date-time-scheduling/settings-page.php:502
+msgid "Shipping Time"
+msgstr "Tempo de Envio"
+
+#: modules/date-time-scheduling/settings-page.php:510
+msgid "Number of working days required to deliver the order after processing."
+msgstr ""
+"Número de dias úteis necessários para entregar o pedido após o "
+"processamento."
+
+#: modules/date-time-scheduling/settings-page.php:554
+#: modules/date-time-scheduling/settings-page.php:1442
+msgid "Unavailable Days"
+msgstr "Dias Indisponíveis"
+
+#: modules/date-time-scheduling/settings-page.php:562
+#: modules/date-time-scheduling/settings-page.php:1450
+msgid "Select the weekdays when delivery is not available."
+msgstr "Selecione os dias da semana em que a entrega não está disponível."
+
+#: modules/date-time-scheduling/settings-page.php:579
+#: modules/date-time-scheduling/settings-page.php:1467
+msgid "Sunday"
+msgstr "Domingo"
+
+#: modules/date-time-scheduling/settings-page.php:580
+#: modules/date-time-scheduling/settings-page.php:1468
+msgid "Monday"
+msgstr "Segunda-feira"
+
+#: modules/date-time-scheduling/settings-page.php:581
+#: modules/date-time-scheduling/settings-page.php:1469
+msgid "Tuesday"
+msgstr "Terça-feira"
+
+#: modules/date-time-scheduling/settings-page.php:582
+#: modules/date-time-scheduling/settings-page.php:1470
+msgid "Wednesday"
+msgstr "Quarta-feira"
+
+#: modules/date-time-scheduling/settings-page.php:583
+#: modules/date-time-scheduling/settings-page.php:1471
+msgid "Thursday"
+msgstr "Quinta-feira"
+
+#: modules/date-time-scheduling/settings-page.php:584
+#: modules/date-time-scheduling/settings-page.php:1472
+msgid "Friday"
+msgstr "Sexta-feira"
+
+#: modules/date-time-scheduling/settings-page.php:585
+#: modules/date-time-scheduling/settings-page.php:1473
+msgid "Saturday"
+msgstr "Sábado"
+
+#: modules/date-time-scheduling/settings-page.php:626
+msgid "Note:"
+msgstr "Nota:"
+
+#: modules/date-time-scheduling/settings-page.php:649
+msgid "Change Delivery Date"
+msgstr "Alterar Data de Entrega"
+
+#: modules/date-time-scheduling/settings-page.php:659
+msgid ""
+"Allow customers to change their calculated delivery date within a defined "
+"date range."
+msgstr ""
+"Permitir que os clientes mudem a data de entrega calculada dentro de um "
+"intervalo de datas definido."
+
+#: modules/date-time-scheduling/settings-page.php:675
+msgid "Allow Customer to Change Date"
+msgstr "Permitir que o Cliente Altere a Data"
+
+#: modules/date-time-scheduling/settings-page.php:683
+msgid ""
+"Allow customers to change their delivery date within the available date "
+"range"
+msgstr ""
+"Permitir que os clientes mudem sua data de entrega dentro do intervalo de "
+"datas disponível"
+
+#: modules/date-time-scheduling/settings-page.php:722
+msgid "Previous Delivery Days"
+msgstr "Dias de Entrega Anteriores"
+
+#: modules/date-time-scheduling/settings-page.php:730
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer"
+" can select."
+msgstr ""
+"Número máximo de dias antes da data de entrega calculada que o cliente pode "
+"selecionar."
+
+#: modules/date-time-scheduling/settings-page.php:791
+msgid "Delivery Date Limit"
+msgstr "Limite da Data de Entrega"
+
+#: modules/date-time-scheduling/settings-page.php:799
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer "
+"can select."
+msgstr ""
+"Número máximo de dias após a data de entrega calculada que o cliente pode "
+"selecionar."
+
+#: modules/date-time-scheduling/settings-page.php:858
+msgid ""
+"Set an extra fee for delivery dates before the calculated delivery date."
+msgstr ""
+"Defina uma taxa extra para datas de entrega antes da data de entrega "
+"calculada."
+
+#: modules/date-time-scheduling/settings-page.php:870
+msgid "Enable Quick Delivery"
+msgstr "Ativar Entrega Rápida"
+
+#: modules/date-time-scheduling/settings-page.php:894
+msgid "Quick Delivery Options"
+msgstr "Opções de Entrega Rápida"
+
+#: modules/date-time-scheduling/settings-page.php:903
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery "
+"dates are based on the Previous Delivery Days setting. For example, if "
+"Previous Delivery Days is set to 5, the previous 5 available delivery days "
+"will be shown, excluding disabled weekdays."
+msgstr ""
+"Escolha uma data de entrega anterior e insira sua taxa extra. As datas de "
+"Entrega Rápida são baseadas na configuração de Dias de Entrega Anteriores. "
+"Por exemplo, se Dias de Entrega Anteriores estiver definida para 5, os 5 "
+"dias de entrega disponíveis anteriores serão exibidos, excluindo os dias da "
+"semana desativados."
+
+#: modules/date-time-scheduling/settings-page.php:963
+msgid "(Unavailable)"
+msgstr "(Indisponível)"
+
+#: modules/date-time-scheduling/settings-page.php:998
+msgid "Remove"
+msgstr "Remover"
+
+#. translators: %d = Previous Delivery Days.
+#: modules/date-time-scheduling/settings-page.php:1020
+#, php-format
+msgid "You can add a maximum of %d delivery options."
+msgstr "Pode adicionar um máximo de %d opções de entrega."
+
+#: modules/date-time-scheduling/settings-page.php:1037
+msgid "Add Delivery Option"
+msgstr "Adicionar Opção de Entrega"
+
+#: modules/date-time-scheduling/settings-page.php:1069
+msgid "Configure default and custom delivery time ranges."
+msgstr "Configurar intervalos de tempo de entrega padrão e personalizados."
+
+#: modules/date-time-scheduling/settings-page.php:1086
+#: modules/date-time-scheduling/settings-page.php:1552
+msgid "Add Time"
+msgstr "Adicionar Hora"
+
+#: modules/date-time-scheduling/settings-page.php:1094
+msgid "Add a specific delivery time for this delivery date."
+msgstr "Adicionar um horário de entrega específico para esta data de entrega."
+
+#: modules/date-time-scheduling/settings-page.php:1133
+#: modules/date-time-scheduling/settings-page.php:1599
+msgid "Start Time"
+msgstr "Hora de Início"
+
+#: modules/date-time-scheduling/settings-page.php:1155
+#: modules/date-time-scheduling/settings-page.php:1626
+msgid "End Time"
+msgstr "Hora de Fim"
+
+#: modules/date-time-scheduling/settings-page.php:1203
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr ""
+"Configurar requisitos de data de recolha e configurações estimadas de "
+"recolha."
+
+#: modules/date-time-scheduling/settings-page.php:1214
+msgid "Enable Pickup Date & Time"
+msgstr "Ativar Data e Hora de Recolha"
+
+#: modules/date-time-scheduling/settings-page.php:1239
+msgid "Pickup Location"
+msgstr "Local de Recolha"
+
+#: modules/date-time-scheduling/settings-page.php:1247
+msgid ""
+"Manage the pickup locations available to customers from WooCommerce "
+"settings."
+msgstr ""
+"Gerir os locais de recolha disponíveis para os clientes nas configurações do"
+" WooCommerce."
+
+#: modules/date-time-scheduling/settings-page.php:1268
+msgid "Manage Pickup Locations"
+msgstr "Gerir Locais de Recolha"
+
+#: modules/date-time-scheduling/settings-page.php:1341
+#: modules/invoice-delivery-note/settings-page.php:1313
+#: modules/order-duplicator/settings-page.php:114
+msgid "Processing"
+msgstr "Processando"
+
+#: modules/date-time-scheduling/settings-page.php:1349
+msgid ""
+"Number of working days required to prepare the order before it is ready for "
+"pickup."
+msgstr ""
+"Número de dias úteis necessários para preparar o pedido antes de estar "
+"pronto para recolha."
+
+#: modules/date-time-scheduling/settings-page.php:1394
+msgid "Pickup Date Limit"
+msgstr "Limite de Data de Recolha"
+
+#: modules/date-time-scheduling/settings-page.php:1402
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can "
+"select."
+msgstr ""
+"Número de dias extras após a data de recolha calculada que o cliente pode "
+"selecionar."
+
+#: modules/date-time-scheduling/settings-page.php:1535
+msgid "Configure default and custom pickup time ranges."
+msgstr "Configurar intervalos de tempo de recolha padrão e personalizados."
+
+#: modules/date-time-scheduling/settings-page.php:1560
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr ""
+"Adicionar um horário de recolha específico para a data de recolha "
+"selecionada."
+
+#: modules/date-time-scheduling/settings-page.php:1663
+msgid "Where to Show Delivery Information"
+msgstr "Onde Mostrar Informações de Entrega"
+
+#: modules/date-time-scheduling/settings-page.php:1672
+msgid "Choose where delivery date and time information should appear."
+msgstr "Escolha onde as informações de data e hora de entrega devem aparecer."
+
+#: modules/date-time-scheduling/settings-page.php:1686
+#: modules/product-badge/settings-page.php:320
+#: modules/product-code/setting-page.php:395
+msgid "Product Page"
+msgstr "Página do Produto"
+
+#: modules/date-time-scheduling/settings-page.php:1712
+#: modules/product-code/setting-page.php:434
+#: modules/whatsapp/settings-page.php:1168
+msgid "Cart Page"
+msgstr "Página do Carrinho"
+
+#: modules/date-time-scheduling/settings-page.php:1738
+#: modules/product-code/setting-page.php:447
+#: modules/whatsapp/settings-page.php:1197
+msgid "Checkout Page"
+msgstr "Página de Finalização"
+
+#: modules/date-time-scheduling/settings-page.php:1764
+msgid "My Account Page"
+msgstr "Página da Minha Conta"
+
+#: modules/date-time-scheduling/settings-page.php:1790
+#: modules/invoice-delivery-note/settings-page.php:535
+#: modules/invoice-delivery-note/settings-page.php:868
+#: modules/product-code/setting-page.php:460
+#: modules/product-cost-price/settings-page.php:835
+msgid "Order Details"
+msgstr "Detalhes do Pedido"
+
+#: modules/date-time-scheduling/settings-page.php:1798
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View"
+" Order page."
+msgstr ""
+"Mostra a data e hora de entrega ou recolha na página Minha Conta → Pedidos →"
+" Ver Pedido."
+
+#: modules/date-time-scheduling/settings-page.php:1830
+msgid "Admin Order"
+msgstr "Pedido Administrativo"
+
+#: modules/date-time-scheduling/settings-page.php:1852
+#: modules/product-barcode/settings-page.php:153
+#: modules/product-code/setting-page.php:486
+msgid "Invoice / Packing Slip"
+msgstr "Fatura / Nota de Envio"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:645
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:645
+#: modules/invoice-delivery-note/settings-page.php:190
+msgid "Invoice"
+msgstr "Fatura"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:646
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:646
+msgid "Invoice No."
+msgstr "N.º da Fatura"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:652
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:652
+msgid "Delivery Note"
+msgstr "Nota de Entrega"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:653
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:653
+msgid "Delivery Note No."
+msgstr "N.º da Nota de Entrega"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:734
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2406
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:734
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2361
+msgid "Invalid order."
+msgstr "Pedido inválido."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:740
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:740
+#: modules/whatsapp/class-whatsapp.php:219
+msgid "Permission denied."
+msgstr "Permissão negada."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:752
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:752
+msgid "Documents"
+msgstr "Documentos"
+
+#. translators: %s: Document type label, such as Invoice or Delivery Note.
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:803
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:803
+#, php-format
+msgid "Generate %s"
+msgstr "Gerar %s"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:877
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:877
+msgid "generated"
+msgstr "gerado"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:878
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:878
+msgid "already existed (skipped)"
+msgstr "já existia (ignorando)"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:879
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:879
+msgid "removed"
+msgstr "removido"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:880
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:880
+msgid "could not be processed"
+msgstr "não pôde ser processado"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:927
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:948
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2414
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:927
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:948
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2369
+#: modules/order-duplicator/class-order-duplicator.php:491
+msgid "Order not found."
+msgstr "Pedido não encontrado."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:931
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:931
+msgid "This document is switched off in ElevateStore settings."
+msgstr "Este documento está desativado nas configurações do ElevateStore."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:954
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:954
+msgid "This document has not been generated for this order."
+msgstr "Este documento não foi gerado para este pedido."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:997
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:997
+msgid "No documents found for the selected orders."
+msgstr "Nenhum documento encontrado para os pedidos selecionados."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1196
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1190
+msgid "Document is being generated, please try again."
+msgstr "O documento está a ser gerado, por favor tente novamente."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1289
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1259
+msgid "This document is disabled in ElevateStore settings."
+msgstr "Este documento está desativado nas configurações do ElevateStore."
+
+#. translators: %s: Document type label, such as Invoice or Delivery Note.
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1315
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1285
+#, php-format
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1469
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1439
+msgid "Back to Orders"
+msgstr "Voltar aos Pedidos"
+
+#. translators: %d: number of orders
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1475
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1445
+#, php-format
+msgid "%d order(s) could not be processed."
+msgstr "%d pedido(s) não puderam ser processados."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:1677
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:1592
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr ""
+"A biblioteca PDF não está disponível. Por favor, verifique o autoloader do "
+"Composer."
+
+#. translators: %s: document name (Invoice / Delivery Note)
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2301
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2256
+#, php-format
+msgid "Print %s"
+msgstr "Imprimir %s"
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2424
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2436
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2379
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2391
+msgid "You are not allowed to view this document."
+msgstr "Não tem permissão para visualizar este documento."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2445
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2400
+msgid "This document is not available for this order yet."
+msgstr "Este documento ainda não está disponível para este pedido."
+
+#: modules/invoice-delivery-note/class-invoice-delivery-note.php:2453
+#: modules/invoice-delivery-note/lib/dompdf/dompdf/src/Adapter/PDFLib.php:2408
+msgid "The document could not be created."
+msgstr "O documento não pôde ser criado."
+
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:489
+msgid "Barcode"
+msgstr "Código de Barras"
+
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:505
+msgid "Qty"
+msgstr "Qtd"
+
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:537
+msgid "Tax"
+msgstr "Imposto"
+
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:552
+msgid "Discount"
+msgstr "Desconto"
+
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:563
+msgid "Total"
+msgstr "Total"
+
+#: modules/invoice-delivery-note/class-invoice-live-preview.php:795
+msgid "No order products available."
+msgstr "Não há produtos de pedido disponíveis."
+
+#: modules/invoice-delivery-note/lib/sabberworm/php-css-parser/src/RuleSet/DeclarationBlock.php:267
+msgid "Attempt to print declaration block with missing selector"
+msgstr "Tentativa de imprimir bloco de declaração com seletor ausente"
+
+#: modules/invoice-delivery-note/settings-page.php:150
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr "Criar e gerir faturas e notas de entrega para pedidos WooCommerce."
+
+#: modules/invoice-delivery-note/settings-page.php:204
+msgid "Delivery note"
+msgstr "Nota de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:245
+#: modules/invoice-delivery-note/settings-page.php:799
+#: modules/product-badge/settings-page.php:99
+#: modules/product-barcode/settings-page.php:55
+#: modules/product-code/setting-page.php:70
+#: modules/product-cost-price/settings-page.php:86
+#: modules/product-cost-price/settings-page.php:126
+#: modules/whatsapp/settings-page.php:93
+msgid "General Settings"
+msgstr "Configurações Gerais"
+
+#: modules/invoice-delivery-note/settings-page.php:254
+msgid "Enable Invoice"
+msgstr "Ativar Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:271
+msgid "Invoice Title"
+msgstr "Título da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:286
+msgid "Invoice Number Format"
+msgstr "Formato do Número da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:302
+msgid "Next Invoice Number"
+msgstr "Próximo Número da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:329
+msgid "Invoice Detail"
+msgstr "Detalhe da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:343
+msgid "Show Invoice Number"
+msgstr "Mostrar Número da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:354
+msgid "Show Invoice Date"
+msgstr "Mostrar Data da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:365
+#: modules/invoice-delivery-note/settings-page.php:888
+msgid "Show Order Number"
+msgstr "Mostrar Número do Pedido"
+
+#: modules/invoice-delivery-note/settings-page.php:376
+#: modules/invoice-delivery-note/settings-page.php:894
+msgid "Show Order Date"
+msgstr "Mostrar Data do Pedido"
+
+#: modules/invoice-delivery-note/settings-page.php:391
+msgid "store Details"
+msgstr "detalhes da loja"
+
+#: modules/invoice-delivery-note/settings-page.php:404
+msgid "Show Store Details "
+msgstr "Mostrar Detalhes da Loja"
+
+#: modules/invoice-delivery-note/settings-page.php:418
+#: modules/invoice-delivery-note/settings-page.php:988
+msgid "Show Store Logo"
+msgstr "Mostrar Logo da Loja"
+
+#: modules/invoice-delivery-note/settings-page.php:431
+#: modules/invoice-delivery-note/settings-page.php:916
+msgid "Customer Details"
+msgstr "Detalhes do Cliente"
+
+#: modules/invoice-delivery-note/settings-page.php:445
+#: modules/invoice-delivery-note/settings-page.php:925
+msgid "Show Billing Address"
+msgstr "Mostrar Endereço de Cobrança"
+
+#: modules/invoice-delivery-note/settings-page.php:456
+#: modules/invoice-delivery-note/settings-page.php:931
+msgid "Show Shipping Address"
+msgstr "Mostrar Endereço de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:467
+#: modules/invoice-delivery-note/settings-page.php:937
+msgid "Show Customer Phone"
+msgstr "Mostrar Telefone do Cliente"
+
+#: modules/invoice-delivery-note/settings-page.php:478
+#: modules/invoice-delivery-note/settings-page.php:943
+msgid "Show Customer Email"
+msgstr "Mostrar Email do Cliente"
+
+#: modules/invoice-delivery-note/settings-page.php:490
+#: modules/invoice-delivery-note/settings-page.php:1029
+msgid "Delivery Details"
+msgstr "Detalhes da Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:502
+#: modules/invoice-delivery-note/settings-page.php:1037
+msgid "Show Delivery Date"
+msgstr "Mostrar Data de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:513
+#: modules/invoice-delivery-note/settings-page.php:1043
+msgid "Show Delivery Time"
+msgstr "Mostrar Tempo de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:549
+#: modules/invoice-delivery-note/settings-page.php:906
+msgid "Show Payment Method"
+msgstr "Mostrar Método de Pagamento"
+
+#: modules/invoice-delivery-note/settings-page.php:560
+#: modules/invoice-delivery-note/settings-page.php:900
+msgid "Show Shipping Method"
+msgstr "Mostrar Método de Envio"
+
+#: modules/invoice-delivery-note/settings-page.php:571
+#: modules/invoice-delivery-note/settings-page.php:949
+msgid "Show Customer Note"
+msgstr "Mostrar Nota do Cliente"
+
+#: modules/invoice-delivery-note/settings-page.php:586
+msgid "Product Table"
+msgstr "Tabela de Produtos"
+
+#: modules/invoice-delivery-note/settings-page.php:600
+msgid "Show SKU"
+msgstr "Mostrar SKU"
+
+#: modules/invoice-delivery-note/settings-page.php:611
+msgid "Show Product Code"
+msgstr "Mostrar Código do Produto"
+
+#: modules/invoice-delivery-note/settings-page.php:622
+msgid "Show Barcode"
+msgstr "Mostrar Código de Barras"
+
+#: modules/invoice-delivery-note/settings-page.php:633
+#: modules/invoice-delivery-note/settings-page.php:1019
+msgid "Show Quantity"
+msgstr "Mostrar Quantidade"
+
+#: modules/invoice-delivery-note/settings-page.php:644
+msgid "Show Product Price"
+msgstr "Mostrar Preço do Produto"
+
+#: modules/invoice-delivery-note/settings-page.php:655
+#: modules/invoice-delivery-note/settings-page.php:1014
+msgid "Show Discount"
+msgstr "Mostrar Desconto"
+
+#: modules/invoice-delivery-note/settings-page.php:666
+#: modules/invoice-delivery-note/settings-page.php:690
+msgid "Show Tax"
+msgstr "Mostrar Imposto"
+
+#: modules/invoice-delivery-note/settings-page.php:681
+msgid "Tax / GST Details"
+msgstr "Detalhes de Imposto / GST"
+
+#: modules/invoice-delivery-note/settings-page.php:705
+msgid "Show Tax Rate"
+msgstr "Mostrar Taxa de Imposto"
+
+#: modules/invoice-delivery-note/settings-page.php:729
+msgid "Footer & Terms Details"
+msgstr "Detalhes de Rodapé & Termos"
+
+#: modules/invoice-delivery-note/settings-page.php:746
+#: modules/invoice-delivery-note/settings-page.php:1070
+msgid "Show Footer"
+msgstr "Mostrar Rodapé"
+
+#: modules/invoice-delivery-note/settings-page.php:757
+msgid "Show Terms & Conditions"
+msgstr "Mostrar Termos & Condições"
+
+#: modules/invoice-delivery-note/settings-page.php:771
+msgid "Show Return Policy"
+msgstr "Mostrar Política de Retorno"
+
+#: modules/invoice-delivery-note/settings-page.php:805
+msgid "Enable Delivery Note"
+msgstr "Ativar Nota de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:822
+msgid "Document Title"
+msgstr "Título do Documento"
+
+#: modules/invoice-delivery-note/settings-page.php:844
+msgid "Next Delivery Note Number"
+msgstr "Próximo Número da Nota de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:881
+msgid "Show Delivery Note Number"
+msgstr "Mostrar Número da Nota de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:963
+msgid "Store Details"
+msgstr "Detalhes da Loja"
+
+#: modules/invoice-delivery-note/settings-page.php:974
+msgid "Show Store Details"
+msgstr "Mostrar Detalhes da Loja"
+
+#: modules/invoice-delivery-note/settings-page.php:999
+msgid "Product Details"
+msgstr "Detalhes do Produto"
+
+#: modules/invoice-delivery-note/settings-page.php:1008
+msgid "Show Prices"
+msgstr "Mostrar Preços"
+
+#: modules/invoice-delivery-note/settings-page.php:1056
+msgid "Footer Details"
+msgstr "Detalhes do Rodapé"
+
+#: modules/invoice-delivery-note/settings-page.php:1096
+msgid "Company / Store Information"
+msgstr "Informações da Empresa / Loja"
+
+#: modules/invoice-delivery-note/settings-page.php:1121
+msgid "Upload Logo"
+msgstr "Carregar Logotipo"
+
+#: modules/invoice-delivery-note/settings-page.php:1123
+msgid "Recommended size: 200 x 80px"
+msgstr "Tamanho recomendado: 200 x 80px"
+
+#: modules/invoice-delivery-note/settings-page.php:1133
+msgid "Choose Logo"
+msgstr "Escolher Logotipo"
+
+#: modules/invoice-delivery-note/settings-page.php:1142
+msgid "Store Name"
+msgstr "Nome da Loja"
+
+#: modules/invoice-delivery-note/settings-page.php:1155
+msgid "Address"
+msgstr "Endereço"
+
+#: modules/invoice-delivery-note/settings-page.php:1168
+msgid "Primary Color"
+msgstr "Cor Primária"
+
+#: modules/invoice-delivery-note/settings-page.php:1185
+msgid "Paper Size"
+msgstr "Tamanho do Papel"
+
+#: modules/invoice-delivery-note/settings-page.php:1195
+msgid "A4"
+msgstr "A4"
+
+#: modules/invoice-delivery-note/settings-page.php:1204
+msgid "A5"
+msgstr "A5"
+
+#: modules/invoice-delivery-note/settings-page.php:1213
+msgid "Letter"
+msgstr "Carta"
+
+#: modules/invoice-delivery-note/settings-page.php:1223
+msgid "Phone"
+msgstr "Telefone"
+
+#: modules/invoice-delivery-note/settings-page.php:1233
+msgid "Email"
+msgstr "Email"
+
+#: modules/invoice-delivery-note/settings-page.php:1243
+msgid "Website"
+msgstr "Website"
+
+#: modules/invoice-delivery-note/settings-page.php:1270
+msgid "Footer Settings"
+msgstr "Configurações do Rodapé"
+
+#: modules/invoice-delivery-note/settings-page.php:1276
+msgid "Footer Text"
+msgstr "Texto do Rodapé"
+
+#: modules/invoice-delivery-note/settings-page.php:1286
+msgid "Terms & Conditions"
+msgstr "Termos e Condições"
+
+#: modules/invoice-delivery-note/settings-page.php:1297
+msgid "Return Policy"
+msgstr "Política de Devolução"
+
+#: modules/invoice-delivery-note/settings-page.php:1312
+msgid "Pending payment"
+msgstr "Pagamento Pendente"
+
+#: modules/invoice-delivery-note/settings-page.php:1314
+msgid "On hold"
+msgstr "Em Espera"
+
+#: modules/invoice-delivery-note/settings-page.php:1315
+msgid "Completed"
+msgstr "Concluído"
+
+#: modules/invoice-delivery-note/settings-page.php:1316
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: modules/invoice-delivery-note/settings-page.php:1318
+msgid "Failed"
+msgstr "Falhou"
+
+#: modules/invoice-delivery-note/settings-page.php:1335
+msgid "Email Attachments"
+msgstr "Anexos de Email"
+
+#: modules/invoice-delivery-note/settings-page.php:1345
+msgid "Invoice PDF"
+msgstr "PDF da Fatura"
+
+#: modules/invoice-delivery-note/settings-page.php:1346
+msgid "Adds the invoice as a PDF file."
+msgstr "Adiciona a fatura como um ficheiro PDF."
+
+#: modules/invoice-delivery-note/settings-page.php:1361
+msgid "Delivery note PDF"
+msgstr "PDF da Nota de Entrega"
+
+#: modules/invoice-delivery-note/settings-page.php:1362
+msgid "Adds the delivery note as a PDF file."
+msgstr "Adiciona a nota de entrega como um ficheiro PDF."
+
+#: modules/invoice-delivery-note/settings-page.php:1377
+msgid "Customer emails only"
+msgstr "Apenas emails de clientes"
+
+#: modules/invoice-delivery-note/settings-page.php:1378
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr "Emails de administradores e outros internos não receberão os PDFs."
+
+#: modules/invoice-delivery-note/settings-page.php:1393
+msgid "Show download links in email"
+msgstr "Mostrar links de download no email"
+
+#: modules/invoice-delivery-note/settings-page.php:1394
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "Adiciona links de fatura e nota de entrega dentro do corpo do email."
+
+#: modules/invoice-delivery-note/settings-page.php:1412
+#: modules/invoice-delivery-note/settings-page.php:1415
+msgid "Order statuses"
+msgstr "Estados de encomenda"
+
+#: modules/order-duplicator/class-order-duplicator.php:158
+#: modules/order-duplicator/class-order-duplicator.php:187
+msgctxt "Order status"
+msgid "Draft"
+msgstr "Rascunho"
+
+#. translators: %s: Number of orders with Draft status.
+#: modules/order-duplicator/class-order-duplicator.php:168
+#, php-format
+msgid "Draft <span class=\"count\">(%s)</span>"
+msgid_plural "Draft <span class=\"count\">(%s)</span>"
+msgstr[0] "Rascunho <span class=\"count\">(%s)</span>"
+msgstr[1] "Rascunhos <span class=\"count\">(%s)</span>"
+
+#: modules/order-duplicator/class-order-duplicator.php:205
+msgid "Duplicate order"
+msgstr "Encomenda duplicada"
+
+#: modules/order-duplicator/class-order-duplicator.php:257
+msgid "Duplicate Order"
+msgstr "Encomenda Duplicada"
+
+#: modules/order-duplicator/class-order-duplicator.php:346
+msgid "Duplicate"
+msgstr "Duplicar"
+
+#. translators: %d: number of duplicated orders.
+#: modules/order-duplicator/class-order-duplicator.php:426
+#, php-format
+msgid "%d order duplicated successfully."
+msgid_plural "%d orders duplicated successfully."
+msgstr[0] "%d encomenda duplicada com sucesso."
+msgstr[1] "%d encomendas duplicadas com sucesso."
+
+#: modules/order-duplicator/class-order-duplicator.php:453
+#: modules/order-duplicator/class-order-duplicator.php:466
+msgid "Order duplicated successfully."
+msgstr "Encomenda duplicada com sucesso."
+
+#: modules/order-duplicator/class-order-duplicator.php:458
+msgid "View new order"
+msgstr "Ver nova encomenda"
+
+#. translators: %s: original order number.
+#: modules/order-duplicator/class-order-duplicator.php:636
+#, php-format
+msgid "Duplicated from order #%s."
+msgstr "Duplicado da encomenda #%s."
+
+#: modules/order-duplicator/settings-page.php:23
+msgid ""
+"Duplicate WooCommerce orders from the orders list or the single order "
+"screen."
+msgstr ""
+"Duplique as encomendas do WooCommerce a partir da lista de encomendas ou da "
+"tela de encomenda única."
+
+#: modules/order-duplicator/settings-page.php:45
+msgid "Duplicate Order Notes"
+msgstr "Notas da Encomenda Duplicadas"
+
+#: modules/order-duplicator/settings-page.php:60
+msgid "Duplicate Coupons"
+msgstr "Cupons Duplicados"
+
+#: modules/order-duplicator/settings-page.php:75
+msgid "Duplicate Fees"
+msgstr "Taxas Duplicadas"
+
+#: modules/order-duplicator/settings-page.php:90
+msgid "Duplicate Shipping"
+msgstr "Envio Duplicado"
+
+#: modules/order-duplicator/settings-page.php:104
+msgid "Duplicated Order Status"
+msgstr "Estado da Encomenda Duplicada"
+
+#: modules/order-duplicator/settings-page.php:111
+msgid "Pending Payment"
+msgstr "Pagamento Pendente"
+
+#: modules/product-badge/class-product-badge.php:878
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: não foi possível ler o ficheiro enviado."
+
+#: modules/product-badge/class-product-badge.php:884
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr ""
+"ElevateStore: este ficheiro SVG contém scripting e não pode ser enviado."
+
+#: modules/product-badge/class-product-badge.php:1037
+msgid "Choose a badge to display for this product."
+msgstr "Escolha um crachá para exibir para este produto."
+
+#: modules/product-badge/class-product-badge.php:1043
+#: modules/product-badge/class-product-badge.php:1091
+msgid "Custom Badge Text"
+msgstr "Texto do Crachá Personalizado"
+
+#: modules/product-badge/class-product-badge.php:1046
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "Mostrado apenas quando \"Personalizado\" é selecionado acima."
+
+#: modules/product-badge/class-product-badge.php:1113
+#: modules/product-badge/settings-page.php:593
+msgid "None"
+msgstr "Nada"
+
+#: modules/product-badge/class-product-badge.php:1114
+msgid "Sale"
+msgstr "Venda"
+
+#: modules/product-badge/class-product-badge.php:1115
+#: modules/product-badge/class-product-badge.php:1708
+msgid "New"
+msgstr "Novo"
+
+#: modules/product-badge/class-product-badge.php:1116
+#: modules/product-badge/class-product-badge.php:1709
+#: modules/product-badge/settings-page.php:562
+msgid "Featured"
+msgstr "Destaque"
+
+#: modules/product-badge/class-product-badge.php:1117
+#: modules/product-badge/class-product-badge.php:1710
+msgid "Bestseller"
+msgstr "Mais Vendido"
+
+#: modules/product-badge/class-product-badge.php:1118
+#: modules/product-badge/class-product-badge.php:1711
+#: modules/product-badge/settings-page.php:564
+msgid "Low Stock"
+msgstr "Baixo Stock"
+
+#: modules/product-badge/class-product-badge.php:1119
+#: modules/product-badge/class-product-badge.php:1712
+msgid "New Trending"
+msgstr "Novo em Tendência"
+
+#: modules/product-badge/class-product-badge.php:1120
+#: modules/product-badge/class-product-badge.php:1713
+#: modules/product-badge/settings-page.php:567
+msgid "Recently Added"
+msgstr "Adicionado Recentemente"
+
+#: modules/product-badge/class-product-badge.php:1121
+#: modules/product-badge/class-product-badge.php:1714
+#: modules/product-badge/settings-page.php:565
+msgid "Out of Stock"
+msgstr "Esgotado"
+
+#: modules/product-badge/class-product-badge.php:1122
+#: modules/product-badge/class-product-badge.php:1128
+msgid "Custom"
+msgstr "Personalizado"
+
+#: modules/product-badge/class-product-badge.php:1133
+msgid "Badge Design"
+msgstr "Design do Distintivo"
+
+#: modules/product-badge/settings-page.php:74
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control "
+"over appearance and placement."
+msgstr ""
+"Adicione distintivos manuais, automáticos e dinâmicos aos seus produtos com "
+"total controle sobre a aparência e a colocação."
+
+#: modules/product-badge/settings-page.php:106
+msgid "Badge Appearance"
+msgstr "Aparência do Distintivo"
+
+#: modules/product-badge/settings-page.php:121
+msgid "Scheduling"
+msgstr "Agendamento"
+
+#: modules/product-badge/settings-page.php:132
+msgid "Badge Sources"
+msgstr "Fontes de Distintivos"
+
+#: modules/product-badge/settings-page.php:135
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr ""
+"Escolha quais fontes de distintivos estão autorizadas a aparecer nos seus "
+"produtos."
+
+#: modules/product-badge/settings-page.php:139
+msgid "Enable Manual Badges"
+msgstr "Ativar Distintivos Manuais"
+
+#: modules/product-badge/settings-page.php:142
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr ""
+"Ative isto para escolher distintivos para produtos individuais em Edição de "
+"Produto → Stock → Distintivo."
+
+#: modules/product-badge/settings-page.php:157
+msgid "Enable Badge Content"
+msgstr "Ativar Conteúdo do Distintivo"
+
+#: modules/product-badge/settings-page.php:160
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a "
+"custom badge design and customize its text, colors, and appearance from "
+"Badge Appearance."
+msgstr ""
+"Ative isto para exibir o Conteúdo do Distintivo nos seus produtos. Pode "
+"escolher um design de distintivo personalizado e personalizar seu texto, "
+"cores e aparência em Aparência do Distintivo."
+
+#: modules/product-badge/settings-page.php:172
+msgid "Enable Automatic Badges"
+msgstr "Ativar Distintivos Automáticos"
+
+#: modules/product-badge/settings-page.php:175
+msgid ""
+"Turn this on to automatically show badges when products match the selected "
+"badge rules."
+msgstr ""
+"Ative isto para mostrar automaticamente distintivos quando os produtos "
+"corresponderem às regras de distintivo selecionadas."
+
+#: modules/product-badge/settings-page.php:191
+msgid "Automatic Badge Rules"
+msgstr "Regras de Distintivos Automáticos"
+
+#: modules/product-badge/settings-page.php:194
+msgid "Automatically display a badge on products that match these conditions."
+msgstr ""
+"Exiba automaticamente um distintivo em produtos que atendem a essas "
+"condições."
+
+#: modules/product-badge/settings-page.php:198
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current "
+"one first."
+msgstr ""
+"Apenas uma regra de distintivo automático pode estar ativa por vez. Desative"
+" a atual primeiro."
+
+#: modules/product-badge/settings-page.php:204
+msgid "Sale Badge"
+msgstr "Distintivo de Oferta"
+
+#: modules/product-badge/settings-page.php:213
+msgid "New Arrival Badge"
+msgstr "Distintivo de Nova Chegada"
+
+#: modules/product-badge/settings-page.php:221
+msgid "Featured Badge"
+msgstr "Distintivo em Destaque"
+
+#: modules/product-badge/settings-page.php:222
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> "
+"Catalog visibility -> Featured)."
+msgstr ""
+"Exibido automaticamente em produtos marcados como Em Destaque (tela de "
+"edição de produto -> Visibilidade no catálogo -> Em Destaque)."
+
+#: modules/product-badge/settings-page.php:233
+msgid "Best Seller Badge"
+msgstr "Distintivo de Mais Vendido"
+
+#: modules/product-badge/settings-page.php:241
+msgid "Low Stock Badge"
+msgstr "Distintivo de Baixo Stock"
+
+#: modules/product-badge/settings-page.php:244
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). "
+"Requires \"Manage stock?\" to be enabled on the product."
+msgstr ""
+"Exibido automaticamente quando a quantidade em stock de um produto cai para "
+"ou abaixo do seu \"Limite de baixo stock\" do WooCommerce (Configurações -> "
+"Produtos -> Stock). Requer que \"Gerir stock?\" esteja ativado no produto."
+
+#: modules/product-badge/settings-page.php:257
+msgid "Out of Stock Badge"
+msgstr "Distintivo de Esgotado"
+
+#: modules/product-badge/settings-page.php:265
+msgid "Trending Badge"
+msgstr "Distintivo em Alta"
+
+#: modules/product-badge/settings-page.php:273
+msgid "Recently Added Badge"
+msgstr "Distintivo de Recentemente Adicionado"
+
+#: modules/product-badge/settings-page.php:281
+msgid "Popular Badge"
+msgstr "Distintivo Popular"
+
+#: modules/product-badge/settings-page.php:297
+msgid "Where to Show Badges"
+msgstr "Onde Mostrar Distintivos"
+
+#: modules/product-badge/settings-page.php:300
+msgid "Choose where badges are allowed to appear across your store."
+msgstr ""
+"Escolha onde os distintivos estão autorizados a aparecer em toda a sua loja."
+
+#: modules/product-badge/settings-page.php:304
+#: modules/whatsapp/settings-page.php:1139
+msgid "Shop Page"
+msgstr "Página da Loja"
+
+#: modules/product-badge/settings-page.php:312
+msgid "Category Page"
+msgstr "Página de Categoria"
+
+#: modules/product-badge/settings-page.php:328
+msgid "Related Products"
+msgstr "Produtos Relacionados"
+
+#: modules/product-badge/settings-page.php:348
+msgid "Badge Content Type"
+msgstr "Tipo de Conteúdo do Selo"
+
+#: modules/product-badge/settings-page.php:349
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr ""
+"Use um selo de texto colorido ou troque por uma imagem gráfica de selo."
+
+#: modules/product-badge/settings-page.php:353
+#: modules/product-badge/settings-page.php:504
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr ""
+"Estas configurações estão disponíveis quando o Selo Automático está "
+"desativado."
+
+#: modules/product-badge/settings-page.php:358
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under "
+"Badge Sources in General Settings to unlock and use these settings."
+msgstr ""
+"O conteúdo do selo está atualmente desativado. Ative \"Ativar Conteúdo do "
+"Selo\" nas Fontes de Selo nas Configurações Gerais para desbloquear e usar "
+"estas configurações."
+
+#: modules/product-badge/settings-page.php:367
+msgid "Text Badge"
+msgstr "Selo de Texto"
+
+#: modules/product-badge/settings-page.php:368
+msgid "A colored label with your own text"
+msgstr "Um rótulo colorido com seu próprio texto"
+
+#: modules/product-badge/settings-page.php:378
+msgid "Image Badge"
+msgstr "Selo de Imagem"
+
+#: modules/product-badge/settings-page.php:379
+msgid "Upload your own graphic instead"
+msgstr "Carregue sua própria imagem gráfica"
+
+#: modules/product-badge/settings-page.php:396
+msgid "Badge Designs"
+msgstr "Designs de Selo"
+
+#: modules/product-badge/settings-page.php:400
+#: modules/product-badge/settings-page.php:436
+msgid "Badge Text"
+msgstr "Texto do Selo"
+
+#: modules/product-badge/settings-page.php:439
+msgid "Enter the text you want to display on the badge"
+msgstr "Digite o texto que deseja exibir no selo"
+
+#: modules/product-badge/settings-page.php:455
+msgid "Background Color"
+msgstr "Cor de Fundo"
+
+#: modules/product-badge/settings-page.php:469
+msgid "Text Color"
+msgstr "Cor do Texto"
+
+#: modules/product-badge/settings-page.php:481
+msgid "Badge Shadow"
+msgstr "Sombra do Selo"
+
+#: modules/product-badge/settings-page.php:498
+msgid "Custom Image"
+msgstr "Imagem Personalizada"
+
+#: modules/product-badge/settings-page.php:499
+msgid "Upload the image you want to use for this badge."
+msgstr "Carregue a imagem que deseja usar para este selo."
+
+#: modules/product-badge/settings-page.php:518
+msgid "Upload Badge"
+msgstr "Carregar Selo"
+
+#: modules/product-badge/settings-page.php:521
+msgid "Replace Badge"
+msgstr "Substituir Selo"
+
+#: modules/product-badge/settings-page.php:524
+msgid "Remove Badge"
+msgstr "Remover Selo"
+
+#: modules/product-badge/settings-page.php:529
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "Suportado: SVG, PNG, WebP, JPEG"
+
+#: modules/product-badge/settings-page.php:530
+msgid "Recommended: 256×256 transparent image"
+msgstr "Recomendado: imagem transparente 256×256"
+
+#: modules/product-badge/settings-page.php:542
+msgid "Look & Feel"
+msgstr "Aparência"
+
+#: modules/product-badge/settings-page.php:543
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr "Escolha como seu selo se parece e onde aparece nos seus produtos."
+
+#: modules/product-badge/settings-page.php:552
+msgid "Select where you want this badge to appear on your products."
+msgstr "Selecione onde deseja que este selo apareça nos seus produtos."
+
+#: modules/product-badge/settings-page.php:559
+msgid "All Products"
+msgstr "Todos os Produtos"
+
+#: modules/product-badge/settings-page.php:560
+msgid "On Sale"
+msgstr "Em Promoção"
+
+#: modules/product-badge/settings-page.php:561
+msgid "New Arrival"
+msgstr "Nova Chegada"
+
+#: modules/product-badge/settings-page.php:563
+msgid "Best Seller"
+msgstr "Mais Vendido"
+
+#: modules/product-badge/settings-page.php:566
+msgid "Trending"
+msgstr "Tendência"
+
+#: modules/product-badge/settings-page.php:568
+msgid "Popular"
+msgstr "Popular"
+
+#: modules/product-badge/settings-page.php:572
+msgid "Badge Size"
+msgstr "Tamanho do Distintivo"
+
+#: modules/product-badge/settings-page.php:574
+msgid "Small"
+msgstr "Pequeno"
+
+#: modules/product-badge/settings-page.php:575
+msgid "Medium"
+msgstr "Médio"
+
+#: modules/product-badge/settings-page.php:576
+msgid "Large"
+msgstr "Grande"
+
+#: modules/product-badge/settings-page.php:581
+msgid "Badge Position"
+msgstr "Posição do Distintivo"
+
+#: modules/product-badge/settings-page.php:583
+msgid "Top Left"
+msgstr "Canto Superior Esquerdo"
+
+#: modules/product-badge/settings-page.php:584
+msgid "Top Right"
+msgstr "Canto Superior Direito"
+
+#: modules/product-badge/settings-page.php:585
+msgid "Bottom Left"
+msgstr "Canto Inferior Esquerdo"
+
+#: modules/product-badge/settings-page.php:586
+msgid "Bottom Right"
+msgstr "Canto Inferior Direito"
+
+#: modules/product-badge/settings-page.php:591
+msgid "Badge Animation"
+msgstr "Animação do Distintivo"
+
+#: modules/product-badge/settings-page.php:594
+msgid "Fade"
+msgstr "Desvanecer"
+
+#: modules/product-badge/settings-page.php:595
+msgid "Bounce"
+msgstr "Ressalto"
+
+#: modules/product-badge/settings-page.php:596
+msgid "Pulse"
+msgstr "Pulso"
+
+#: modules/product-badge/settings-page.php:612
+msgid "Badge Scheduling"
+msgstr "Agendamento do Distintivo"
+
+#: modules/product-badge/settings-page.php:616
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr ""
+"Defina uma data de início e fim para controlar quando seus distintivos são "
+"exibidos."
+
+#: modules/product-badge/settings-page.php:621
+msgid "Enable Scheduling"
+msgstr "Ativar Agendamento"
+
+#: modules/product-badge/settings-page.php:638
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr ""
+"Seu distintivo será exibido na Data/Hora de Início e oculto na Data/Hora de "
+"Fim automaticamente."
+
+#. translators: 1: WordPress timezone, 2: Current date and time.
+#: modules/product-badge/settings-page.php:653
+#, php-format
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr ""
+"Os horários de agendamento seguem o fuso horário do seu WordPress: %1$s "
+"(%2$s)."
+
+#: modules/product-badge/settings-page.php:667
+msgid "Current Status"
+msgstr "Estado Atual"
+
+#: modules/product-badge/settings-page.php:671
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or "
+"has ended."
+msgstr ""
+"Mostra se o agendamento do seu distintivo está atualmente ativo, aguardando "
+"para começar ou já terminou."
+
+#: modules/product-badge/settings-page.php:698
+msgid "Start Date"
+msgstr "Data de Início"
+
+#: modules/product-badge/settings-page.php:710
+msgid "End Date"
+msgstr "Data de Fim"
+
+#: modules/product-barcode/class-barcode-generator.php:250
+#, php-format
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. "
+"We created a compatible barcode value \"%2$s\" automatically. Your Product "
+"Code remains unchanged."
+msgstr ""
+"Seu Código de Produto \"%1$s\" contém um caractere que %3$s não suporta. "
+"Criamos automaticamente um valor de código de barras compatível \"%2$s\". "
+"Seu Código de Produto permanece inalterado."
+
+#: modules/product-barcode/class-code39-generator.php:105
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 "
+"for codes with other characters."
+msgstr ""
+"Código 39 (neste plugin) suporta apenas caracteres A-Z e 0-9. Use Código 128"
+" para códigos com outros caracteres."
+
+#: modules/product-barcode/class-code128-generator.php:154
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "O valor deve ser caracteres ASCII imprimíveis (32-126)."
+
+#: modules/product-barcode/class-ean8-generator.php:52
+msgid ""
+"EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr ""
+"EAN-8 requer 7 ou 8 dígitos numéricos (o 8º deve ser um dígito verificador "
+"válido)."
+
+#: modules/product-barcode/class-ean13-generator.php:55
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check "
+"digit)."
+msgstr ""
+"EAN-13 requer 12 ou 13 dígitos numéricos (o 13º deve ser um dígito "
+"verificador válido)."
+
+#: modules/product-barcode/class-product-barcode.php:286
+msgid "Print Label"
+msgstr "Imprimir Etiqueta"
+
+#: modules/product-barcode/class-product-barcode.php:332
+#: modules/product-barcode/print-labels-page.php:54
+msgid "Print Barcode Labels"
+msgstr "Imprimir Etiquetas de Código de Barras"
+
+#: modules/product-barcode/class-product-barcode.php:380
+msgid "You are not allowed to print barcode labels."
+msgstr "Não tem permissão para imprimir etiquetas de código de barras."
+
+#: modules/product-barcode/class-product-barcode.php:381
+#: modules/product-barcode/class-product-barcode.php:408
+#: modules/product-barcode/class-product-barcode.php:523
+#: modules/product-barcode/class-product-barcode.php:536
+#: modules/product-barcode/class-product-barcode.php:558
+#: modules/product-barcode/class-product-barcode.php:573
+msgid "Barcode Labels"
+msgstr "Etiquetas de Código de Barras"
+
+#: modules/product-barcode/class-product-barcode.php:407
+#: modules/product-barcode/class-product-barcode.php:572
+msgid ""
+"One or more selected products are invalid or you do not have permission to "
+"access them."
+msgstr ""
+"Um ou mais produtos selecionados são inválidos ou o utilizador não tem "
+"permissão para acessá-los."
+
+#: modules/product-barcode/class-product-barcode.php:499
+msgid "Please select at least one product to print barcode labels."
+msgstr ""
+"Por favor, selecione pelo menos um produto para imprimir etiquetas de código"
+" de barras."
+
+#: modules/product-barcode/class-product-barcode.php:500
+msgid ""
+"One or more selected products are invalid. Please select the products again "
+"and try printing the barcode labels."
+msgstr ""
+"Um ou mais produtos selecionados são inválidos. Por favor, selecione os "
+"produtos novamente e tente imprimir as etiquetas de código de barras."
+
+#: modules/product-barcode/class-product-barcode.php:501
+msgid ""
+"You are not allowed to print barcode labels for one or more selected "
+"products."
+msgstr ""
+"Não tem permissão para imprimir etiquetas de código de barras para um ou "
+"mais produtos selecionados."
+
+#: modules/product-barcode/class-product-barcode.php:535
+msgid ""
+"Security check failed. Please return to the Products page and try printing "
+"the barcode labels again."
+msgstr ""
+"Verificação de segurança falhou. Por favor, volte para a página de Produtos "
+"e tente imprimir as etiquetas de código de barras novamente."
+
+#: modules/product-barcode/class-product-barcode.php:557
+msgid ""
+"No products were selected for barcode printing. Please return to the "
+"Products page and select at least one product."
+msgstr ""
+"Nenhum produto foi selecionado para impressão de código de barras. Por "
+"favor, volte para a página de Produtos e selecione pelo menos um produto."
+
+#: modules/product-barcode/class-qrcode-generator.php:29
+msgid "Value cannot be empty."
+msgstr "O valor não pode estar vazio."
+
+#: modules/product-barcode/class-qrcode-generator.php:33
+msgid ""
+"Value is too long to encode as a QR code (max 134 bytes with this "
+"generator)."
+msgstr ""
+"O valor é muito longo para ser codificado como um código QR (máx. 134 bytes "
+"com este gerador)."
+
+#: modules/product-barcode/class-upca-generator.php:53
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check "
+"digit)."
+msgstr ""
+"UPC-A requer 11 ou 12 dígitos numéricos (o 12º deve ser um dígito de "
+"verificação válido)."
+
+#: modules/product-barcode/class-upce-generator.php:125
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check"
+" digit)."
+msgstr ""
+"UPC-E requer um código numérico de 8 dígitos (dígito do sistema + 6 dígitos "
+"de dados + dígito de verificação)."
+
+#: modules/product-barcode/print-labels-page.php:73
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code "
+"assigned."
+msgstr ""
+"Nenhum código de barras para imprimir. Certifique-se de que os produtos "
+"selecionados têm um Código de Produto atribuído."
+
+#: modules/product-barcode/settings-page.php:30
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your "
+"choice."
+msgstr ""
+"Gerar um código de barras a partir do Código de Produto de cada produto, no "
+"formato de sua escolha."
+
+#: modules/product-barcode/settings-page.php:67
+msgid "Advanced Settings"
+msgstr "Configurações Avançadas"
+
+#: modules/product-barcode/settings-page.php:76
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product "
+"Code module, so make sure a product has a code assigned before expecting a "
+"barcode."
+msgstr ""
+"Os códigos de barras são gerados a partir do Código de Produto armazenado "
+"pelo módulo Avançado de Código de Produto, portanto, certifique-se de que um"
+" produto tenha um código atribuído antes de esperar um código de barras."
+
+#: modules/product-barcode/settings-page.php:80
+msgid "Barcode Label"
+msgstr "Etiqueta de Código de Barras"
+
+#: modules/product-barcode/settings-page.php:81
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit"
+" pages. The default label is Barcode."
+msgstr ""
+"Defina a etiqueta exibida acima do código de barras nas páginas de Edição de"
+" Produto e Edição de Variação. A etiqueta padrão é Código de Barras."
+
+#: modules/product-barcode/settings-page.php:83
+msgid "Label Text"
+msgstr "Texto da Etiqueta"
+
+#: modules/product-barcode/settings-page.php:96
+msgid "Barcode Type"
+msgstr "Tipo de Código de Barras"
+
+#: modules/product-barcode/settings-page.php:97
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every "
+"barcode the plugin generates."
+msgstr ""
+"Escolha um tipo de código de barras para toda a sua loja. Alterá-lo atualiza"
+" todos os códigos de barras que o plugin gera."
+
+#: modules/product-barcode/settings-page.php:133
+msgid "Where to Show Barcodes"
+msgstr "Onde Mostrar Códigos de Barras"
+
+#: modules/product-barcode/settings-page.php:134
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr ""
+"Escolha onde os códigos de barras são permitidos aparecer em sua loja."
+
+#: modules/product-barcode/settings-page.php:137
+msgid "Single Product Page"
+msgstr "Página de Produto Único"
+
+#: modules/product-barcode/settings-page.php:146
+msgid "Admin Orders"
+msgstr "Pedidos de Admin"
+
+#: modules/product-barcode/settings-page.php:160
+msgid "Barcode Labels (Bulk Print)"
+msgstr "Etiquetas de Código de Barras (Impressão em Lote)"
+
+#: modules/product-barcode/settings-page.php:177
+msgid "Text & Labels"
+msgstr "Texto & Etiquetas"
+
+#: modules/product-barcode/settings-page.php:180
+msgid "Show Human Readable Text"
+msgstr "Mostrar Texto Legível por Humanos"
+
+#: modules/product-barcode/settings-page.php:189
+msgid "Show Product Name"
+msgstr "Mostrar Nome do Produto"
+
+#. translators: %s: The option name whose prefix is invalid.
+#: modules/product-code/class-product-code.php:177
+#, php-format
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr ""
+"Prefixo inválido para %s. Apenas letras, números e hífens são permitidos."
+
+#: modules/product-code/class-product-code.php:491
+msgid "Enter unique product code."
+msgstr "Introduza um código de produto único."
+
+#. translators: %d: number of product codes generated.
+#: modules/product-code/class-product-code.php:675
+#, php-format
+msgid "%d product code generated successfully."
+msgid_plural "%d product codes generated successfully."
+msgstr[0] "%d código de produto gerado com sucesso."
+msgstr[1] "%d códigos de produto gerados com sucesso."
+
+#. translators: %d: number of product codes deleted.
+#: modules/product-code/class-product-code.php:694
+#, php-format
+msgid "%d product code deleted successfully."
+msgid_plural "%d product codes deleted successfully."
+msgstr[0] "%d código de produto eliminado com sucesso."
+msgstr[1] "%d códigos de produto eliminados com sucesso."
+
+#: modules/product-code/class-product-code.php:978
+msgid "No code"
+msgstr "Sem código"
+
+#: modules/product-code/class-product-code.php:979
+msgid "No change"
+msgstr "Sem alteração"
+
+#: modules/product-code/class-product-code.php:980
+msgid "Set the first number to fill all variations"
+msgstr "Defina o primeiro número para preencher todas as variações"
+
+#: modules/product-code/class-product-code.php:981
+msgid "Loading variations…"
+msgstr "A carregar variações…"
+
+#: modules/product-code/class-product-code.php:982
+msgid "Could not load variations"
+msgstr "Não foi possível carregar as variações"
+
+#: modules/product-code/class-product-code.php:983
+msgid "No variations"
+msgstr "Sem variações"
+
+#. translators: %d: Number of variations of the variable product.
+#: modules/product-code/class-product-code.php:984
+#, php-format
+msgid "%d variations"
+msgstr "%d variações"
+
+#. translators: %d: Number of variations whose code will change.
+#: modules/product-code/class-product-code.php:985
+#, php-format
+msgid "%d will change"
+msgstr "%d serão alterados"
+
+#. translators: %d: Number of variations whose code will change.
+#: modules/product-code/class-product-code.php:986
+msgid "Fill all variations from:"
+msgstr "Preencher todas as variações a partir de:"
+
+#: modules/product-code/class-product-code.php:988
+msgid "Hide"
+msgstr "Ocultar"
+
+#: modules/product-code/class-product-code.php:989
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "Prefixo inválido (apenas letras, números e hífens)"
+
+#: modules/product-code/class-product-code.php:990
+msgid "Enter a number"
+msgstr "Introduza um número"
+
+#: modules/product-code/class-product-code.php:991
+msgid "Same code used twice in this list"
+msgstr "O mesmo código foi usado duas vezes nesta lista"
+
+#: modules/product-code/class-product-code.php:992
+msgid "Select products to edit their codes."
+msgstr "Selecione produtos para editar os respetivos códigos."
+
+#: modules/product-code/class-product-code.php:994
+msgid "Product Code – Bulk Edit"
+msgstr "Código de Produto – Edição em Massa"
+
+#: modules/product-code/class-product-code.php:999
+msgid "Product (current code)"
+msgstr "Produto (código atual)"
+
+#: modules/product-code/class-product-code.php:1000
+msgid "New Prefix"
+msgstr "Novo Prefixo"
+
+#: modules/product-code/class-product-code.php:1001
+msgid "New Code Number"
+msgstr "Novo Número de Código"
+
+#: modules/product-code/class-product-code.php:1002
+msgid "Preview"
+msgstr "Pré-visualização"
+
+#: modules/product-code/class-product-code.php:1009
+msgid ""
+"Leave a row unchanged if you do not want to modify that product's code."
+msgstr ""
+"Deixe uma linha inalterada se não pretender modificar o código desse "
+"produto."
+
+#: modules/product-code/class-product-code.php:1093
+#: modules/product-code/class-product-code.php:1311
+msgid ""
+"Please enter a code number for every product you change. Those products were"
+" skipped."
+msgstr ""
+"Introduza um número de código para cada produto que alterar. Esses produtos "
+"foram ignorados."
+
+#: modules/product-code/class-product-code.php:1110
+#: modules/product-code/class-product-code.php:1320
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr "Prefixo inválido. Apenas são permitidas letras, números e hífens."
+
+#: modules/product-code/class-product-code.php:1224
+#: modules/product-code/class-product-code.php:1417
+msgid "Some product codes could not be saved."
+msgstr "Alguns códigos de produto não puderam ser guardados."
+
+#. translators: %d: Number of products whose Product Code was updated.
+#: modules/product-code/class-product-code.php:1507
+#, php-format
+msgid "Product Code updated for %d product."
+msgid_plural "Product Code updated for %d products."
+msgstr[0] "Código de Produto atualizado para %d produto."
+msgstr[1] "Código de Produto atualizado para %d produtos."
+
+#. translators: %d: Number of variations whose Product Code was updated.
+#: modules/product-code/class-product-code.php:1516
+#, php-format
+msgid "Product Code updated for %d variation."
+msgid_plural "Product Code updated for %d variations."
+msgstr[0] "Código de Produto atualizado para %d variação."
+msgstr[1] "Código de Produto atualizado para %d variações."
+
+#. translators: %s: Comma separated list of codes that already exist.
+#: modules/product-code/class-product-code.php:1526
+#, php-format
+msgid "Skipped because the code already exists: %s"
+msgstr "Ignorado porque o código já existe: %s"
+
+#. translators: %d: Number of variable products that were skipped.
+#: modules/product-code/class-product-code.php:1536
+#, php-format
+msgid "%d variable product was skipped."
+msgid_plural "%d variable products were skipped."
+msgstr[0] "%d produto variável foi ignorado."
+msgstr[1] "%d produtos variáveis foram ignorados."
+
+#: modules/product-code/class-product-code.php:1563
+msgid "Generate Product Codes"
+msgstr "Gerar Códigos de Produto"
+
+#: modules/product-code/class-product-code.php:1566
+msgid "Delete Product Codes"
+msgstr "Eliminar Códigos de Produto"
+
+#: modules/product-code/class-product-code.php:1933
+msgid "All Product Codes"
+msgstr "Todos os Códigos de Produto"
+
+#: modules/product-code/class-product-code.php:1935
+msgid "Has Product Code"
+msgstr "Tem Código de Produto"
+
+#: modules/product-code/class-product-code.php:1938
+msgid "No Product Code"
+msgstr "Sem Código de Produto"
+
+#: modules/product-code/setting-page.php:40
+msgid "Add and manage product codes with auto generation support."
+msgstr ""
+"Adicionar e gerir códigos de produto com suporte à geração automática."
+
+#: modules/product-code/setting-page.php:64
+msgid "Code Labels"
+msgstr "Rótulos de Códigos"
+
+#: modules/product-code/setting-page.php:89
+msgid "Field Title"
+msgstr "Título do Campo"
+
+#: modules/product-code/setting-page.php:92
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr ""
+"Exibido como o rótulo do Código do Produto na página de edição do produto."
+
+#: modules/product-code/setting-page.php:108
+msgid "Products Column Title"
+msgstr "Título da Coluna de Produtos"
+
+#: modules/product-code/setting-page.php:111
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products "
+"list."
+msgstr ""
+"Exibido como o cabeçalho da coluna Código do Produto na lista de Produtos do"
+" WooCommerce."
+
+#: modules/product-code/setting-page.php:133
+msgid "Auto-Generate Product Code for New Products"
+msgstr "Gerar Automaticamente Código do Produto para Novos Produtos"
+
+#: modules/product-code/setting-page.php:136
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr ""
+"Gera automaticamente um Código do Produto único quando um novo produto é "
+"criado sem um Código do Produto inserido manualmente. O Prefixo configurado "
+"é usado quando disponível."
+
+#: modules/product-code/setting-page.php:157
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "Gerar Automaticamente Códigos de Produto em Massa"
+
+#: modules/product-code/setting-page.php:160
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" "
+"bulk action on the Products page."
+msgstr ""
+"Códigos de produtos automáticos são gerados usando a ação em massa \"Gerar "
+"Códigos de Produto\" na página de Produtos."
+
+#: modules/product-code/setting-page.php:183
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "Ativar Geração Automática de Código de Produto Simples"
+
+#: modules/product-code/setting-page.php:197
+msgid "Simple Product Code Prefix"
+msgstr "Prefixo do Código de Produto Simples"
+
+#: modules/product-code/setting-page.php:200
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes "
+"like SIM-{Product ID}."
+msgstr ""
+"Usado apenas para códigos de produto gerados automaticamente. Exemplo: SIM- "
+"→ gera códigos como SIM-{Product ID}."
+
+#: modules/product-code/setting-page.php:217
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "Ativar Geração Automática de Código de Produto de Variação"
+
+#: modules/product-code/setting-page.php:232
+msgid "Variable Product Code Prefix"
+msgstr "Prefixo do Código de Produto Variável"
+
+#: modules/product-code/setting-page.php:235
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes "
+"like VAR-{Product ID}."
+msgstr ""
+"Usado apenas para códigos de produto gerados automaticamente. Exemplo: VAR- "
+"→ gera códigos como VAR-{Product ID}."
+
+#: modules/product-code/setting-page.php:251
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "Ativar Geração Automática de Código de Produto Agrupado"
+
+#: modules/product-code/setting-page.php:265
+msgid "Grouped Product Code Prefix"
+msgstr "Prefixo do Código de Produto Agrupado"
+
+#: modules/product-code/setting-page.php:268
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes "
+"like GRP-{Product ID}."
+msgstr ""
+"Usado apenas para códigos de produtos gerados automaticamente. Exemplo: GRP-"
+" → gera códigos como GRP-{Product ID}."
+
+#: modules/product-code/setting-page.php:284
+msgid "Enable Auto Generate External Product Code"
+msgstr "Ativar Geração Automática de Código de Produto Externo"
+
+#: modules/product-code/setting-page.php:298
+msgid "External Product Code Prefix"
+msgstr "Prefixo do Código de Produto Externo"
+
+#: modules/product-code/setting-page.php:301
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes "
+"like EXT-{Product ID}."
+msgstr ""
+"Usado apenas para códigos de produtos gerados automaticamente. Exemplo: EXT-"
+" → gera códigos como EXT-{Product ID}."
+
+#: modules/product-code/setting-page.php:319
+msgid "Enable Bulk Edit for Product Code"
+msgstr "Ativar Edição em Massa para o Código de Produto"
+
+#: modules/product-code/setting-page.php:322
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the "
+"Products page, so you can change the prefix or number of the selected "
+"products."
+msgstr ""
+"Adiciona uma secção Código de Produto ao painel de Edição em Massa do "
+"WooCommerce na página de Produtos, para poder alterar o prefixo ou o número "
+"dos produtos selecionados."
+
+#: modules/product-code/setting-page.php:341
+msgid "Bulk Edit Code Letter Case"
+msgstr "Maiúsculas/Minúsculas do Código na Edição em Massa"
+
+#: modules/product-code/setting-page.php:344
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns"
+" item-243 into ITEM-243."
+msgstr ""
+"Controla as letras dos códigos guardados a partir da Edição em Massa. "
+"Exemplo: Maiúsculas transforma item-243 em ITEM-243."
+
+#: modules/product-code/setting-page.php:352
+msgid "Keep as typed"
+msgstr "Manter como escrito"
+
+#: modules/product-code/setting-page.php:355
+msgid "UPPERCASE"
+msgstr "MAIÚSCULAS"
+
+#: modules/product-code/setting-page.php:358
+msgid "lowercase"
+msgstr "minúsculas"
+
+#: modules/product-code/setting-page.php:371
+msgid "Where to Show Product Codes"
+msgstr "Onde Mostrar Códigos de Produtos"
+
+#: modules/product-code/setting-page.php:374
+msgid "Choose where you want to display product codes."
+msgstr "Escolha onde deseja exibir os códigos de produtos."
+
+#: modules/product-code/setting-page.php:380
+msgid "Show Bulk Code Actions"
+msgstr "Mostrar Ações de Código em Massa"
+
+#: modules/product-code/setting-page.php:382
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr ""
+"Mostrar ou ocultar as ações em massa Gerar um Código e Excluir Código."
+
+#: modules/product-code/setting-page.php:407
+msgid "Hide Product Code When Empty"
+msgstr "Ocultar Código do Produto Quando Vazio"
+
+#: modules/product-code/setting-page.php:421
+msgid "Product Admin Column"
+msgstr "Coluna de Administração de Produtos"
+
+#: modules/product-code/setting-page.php:473
+msgid "Order Emails"
+msgstr "Emails de Pedido"
+
+#: modules/product-cost-price/class-product-cost-price-analytics.php:497
+msgid "Recalculate old orders"
+msgstr "Recalcular encomendas antigas"
+
+#. translators: %d: number of orders.
+#: modules/product-cost-price/class-product-cost-price-analytics.php:505
+#, php-format
+msgid "Done: %d orders updated."
+msgstr "Concluído: %d encomendas atualizadas."
+
+#. translators: %d: number of orders.
+#: modules/product-cost-price/class-product-cost-price-analytics.php:551
+#, php-format
+msgid "Processing... %d orders done."
+msgstr "A processar... %d encomendas concluídas."
+
+#: modules/product-cost-price/class-product-cost-price-display.php:57
+#: modules/product-cost-price/class-product-cost-price-display.php:399
+#: modules/product-cost-price/class-product-cost-price.php:1670
+#: modules/product-cost-price/class-product-cost-price.php:1853
+msgid "Cost"
+msgstr "Custo"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:61
+#: modules/product-cost-price/class-product-cost-price-display.php:443
+#: modules/product-cost-price/class-product-cost-price-display.php:482
+msgid "Gross Profit"
+msgstr "Lucro Bruto"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:65
+#: modules/product-cost-price/class-product-cost-price.php:167
+#: modules/product-cost-price/class-product-cost-price.php:343
+msgid "Profit Margin"
+msgstr "Margem de Lucro"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:438
+msgid "(incl. tax)"
+msgstr "(com imposto)"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:439
+msgid "(excl. tax)"
+msgstr "(sem imposto)"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:442
+msgid "Gross Loss"
+msgstr "Prejuízo Bruto"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:445
+msgid "Total Cost of Goods"
+msgstr "Custo Total das Mercadorias"
+
+#: modules/product-cost-price/class-product-cost-price-display.php:478
+msgid "Cost Total"
+msgstr "Custo Total"
+
+#: modules/product-cost-price/class-product-cost-price.php:91
+#: modules/product-cost-price/class-product-cost-price.php:1654
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "Introduza o preço de custo deste produto, sem imposto."
+
+#: modules/product-cost-price/class-product-cost-price.php:144
+#: modules/product-cost-price/class-product-cost-price.php:331
+msgid "Profitability Overview"
+msgstr "Resumo de Rentabilidade"
+
+#: modules/product-cost-price/class-product-cost-price.php:147
+#: modules/product-cost-price/class-product-cost-price.php:355
+msgid "Live"
+msgstr "Em direto"
+
+#: modules/product-cost-price/class-product-cost-price.php:155
+#: modules/product-cost-price/class-product-cost-price.php:336
+msgid "Profit"
+msgstr "Lucro"
+
+#: modules/product-cost-price/class-product-cost-price.php:179
+#: modules/product-cost-price/class-product-cost-price.php:350
+msgid "Markup"
+msgstr "Margem sobre o custo"
+
+#: modules/product-cost-price/class-product-cost-price.php:931
+msgid "— No change —"
+msgstr "— Sem alteração —"
+
+#: modules/product-cost-price/class-product-cost-price.php:932
+msgid "Change to:"
+msgstr "Alterar para:"
+
+#: modules/product-cost-price/class-product-cost-price.php:933
+msgid "Increase by (fixed amount):"
+msgstr "Aumentar em (montante fixo):"
+
+#: modules/product-cost-price/class-product-cost-price.php:934
+msgid "Increase by (%):"
+msgstr "Aumentar em (%):"
+
+#: modules/product-cost-price/class-product-cost-price.php:935
+msgid "Decrease by (fixed amount):"
+msgstr "Diminuir em (montante fixo):"
+
+#: modules/product-cost-price/class-product-cost-price.php:936
+msgid "Decrease by (%):"
+msgstr "Diminuir em (%):"
+
+#: modules/product-cost-price/class-product-cost-price.php:942
+msgid "Enter value"
+msgstr "Introduza o valor"
+
+#: modules/product-cost-price/class-product-cost-price.php:1098
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr ""
+"O Modelo HTML de Lucro não foi guardado. Utilize pelo menos 1 marcador: "
+"%profit%, %profit_margin% ou %markup%."
+
+#: modules/product-cost-price/class-product-cost-price.php:1116
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit,"
+" turn on both \"Variation Cost\" and \"Replace Variation Cost\" in the "
+"ElevateStore Product Cost Price settings."
+msgstr ""
+"O Preço de Custo não foi alterado nos produtos variáveis. Para o alterar na "
+"Edição em Massa, ative \"Custo da Variação\" e \"Substituir Custo da "
+"Variação\" nas configurações do Preço de Custo do Produto do ElevateStore."
+
+#: modules/product-cost-price/class-product-cost-price.php:1139
+msgid "(all variations)"
+msgstr "(todas as variações)"
+
+#: modules/product-cost-price/class-product-cost-price.php:1142
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it"
+" as it is to keep each variation cost."
+msgstr ""
+"Alterar este valor e guardar substitui o custo de TODAS as variações. "
+"Deixe-o como está para manter o custo de cada variação."
+
+#: modules/product-cost-price/class-product-cost-price.php:1247
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the "
+"new units."
+msgstr ""
+"Stock adicionado. O custo não foi alterado porque não foi introduzido nenhum"
+" custo para as novas unidades."
+
+#: modules/product-cost-price/class-product-cost-price.php:1266
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost "
+"yet."
+msgstr ""
+"Stock adicionado. O custo não foi recalculado porque este produto ainda não "
+"tem custo."
+
+#: modules/product-cost-price/class-product-cost-price.php:1291
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation "
+"Expression in the settings is not valid."
+msgstr ""
+"Stock adicionado. O custo não foi recalculado porque a Expressão de Cálculo "
+"do Custo nas configurações não é válida."
+
+#: modules/product-cost-price/class-product-cost-price.php:1508
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "Adicionar Stock: a quantidade deve ser superior a 0."
+
+#: modules/product-cost-price/class-product-cost-price.php:1515
+msgid "Add Stock: the cost can not be negative."
+msgstr "Adicionar Stock: o custo não pode ser negativo."
+
+#: modules/product-cost-price/class-product-cost-price.php:1543
+#: modules/product-cost-price/class-product-cost-price.php:1634
+#: modules/product-cost-price/class-product-cost-price.php:1929
+msgid "Add stock"
+msgstr "Adicionar stock"
+
+#: modules/product-cost-price/class-product-cost-price.php:1547
+#: modules/product-cost-price/class-product-cost-price.php:1668
+msgid ""
+"Units received. The stock goes up by this number when you update the "
+"product."
+msgstr ""
+"Unidades recebidas. O stock aumenta este número quando atualizar o produto."
+
+#: modules/product-cost-price/class-product-cost-price.php:1556
+#: modules/product-cost-price/class-product-cost-price.php:1773
+#: modules/product-cost-price/class-product-cost-price.php:1942
+msgid "Cost of added stock"
+msgstr "Custo do stock adicionado"
+
+#: modules/product-cost-price/class-product-cost-price.php:1560
+#: modules/product-cost-price/class-product-cost-price.php:1671
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with "
+"the formula from the settings."
+msgstr ""
+"Custo de UMA unidade nova (sem imposto). O custo do produto é recalculado "
+"com a fórmula das configurações."
+
+#: modules/product-cost-price/class-product-cost-price.php:1612
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr "Adicionar Stock: ative primeiro \"Gerir stock?\" neste produto."
+
+#: modules/product-cost-price/class-product-cost-price.php:1662
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr ""
+"Ative \"Gerir stock?\" no separador Inventário para utilizar Adicionar "
+"stock."
+
+#: modules/product-cost-price/class-product-cost-price.php:1683
+msgid "Weighted average"
+msgstr "Média ponderada"
+
+#: modules/product-cost-price/class-product-cost-price.php:1684
+msgid "Latest cost"
+msgstr "Último custo"
+
+#: modules/product-cost-price/class-product-cost-price.php:1685
+msgid "Simple average"
+msgstr "Média simples"
+
+#: modules/product-cost-price/class-product-cost-price.php:1686
+msgid "Keep current cost"
+msgstr "Manter o custo atual"
+
+#: modules/product-cost-price/class-product-cost-price.php:1691
+msgid "Custom formula"
+msgstr "Fórmula personalizada"
+
+#: modules/product-cost-price/class-product-cost-price.php:1698
+msgid "Formula:"
+msgstr "Fórmula:"
+
+#: modules/product-cost-price/class-product-cost-price.php:1699
+msgid "stock before adding"
+msgstr "stock antes de adicionar"
+
+#: modules/product-cost-price/class-product-cost-price.php:1700
+msgid "current Cost Price"
+msgstr "Preço de Custo atual"
+
+#: modules/product-cost-price/class-product-cost-price.php:1701
+msgid "stock you add"
+msgstr "stock que adiciona"
+
+#: modules/product-cost-price/class-product-cost-price.php:1702
+msgid "cost of one new unit"
+msgstr "custo de uma unidade nova"
+
+#: modules/product-cost-price/class-product-cost-price.php:1703
+msgid "total stock after adding"
+msgstr "stock total após adicionar"
+
+#: modules/product-cost-price/class-product-cost-price.php:1705
+msgid "Cost method:"
+msgstr "Método de custo:"
+
+#: modules/product-cost-price/class-product-cost-price.php:1728
+msgid "This link has expired. Please reload the product page and try again."
+msgstr ""
+"Esta ligação expirou. Volte a carregar a página do produto e tente "
+"novamente."
+
+#: modules/product-cost-price/class-product-cost-price.php:1732
+msgid "You are not allowed to download this history."
+msgstr "Não tem permissão para transferir este histórico."
+
+#: modules/product-cost-price/class-product-cost-price.php:1770
+#: modules/product-cost-price/class-product-cost-price.php:1851
+#: modules/product-cost-price/class-product-cost-price.php:2056
+msgid "Date"
+msgstr "Data"
+
+#: modules/product-cost-price/class-product-cost-price.php:1772
+msgid "Stock added"
+msgstr "Stock adicionado"
+
+#: modules/product-cost-price/class-product-cost-price.php:1774
+msgid "Stock before"
+msgstr "Stock antes"
+
+#: modules/product-cost-price/class-product-cost-price.php:1775
+msgid "Stock after"
+msgstr "Stock depois"
+
+#: modules/product-cost-price/class-product-cost-price.php:1776
+msgid "Cost price before"
+msgstr "Preço de custo antes"
+
+#: modules/product-cost-price/class-product-cost-price.php:1777
+msgid "Cost price after"
+msgstr "Preço de custo depois"
+
+#: modules/product-cost-price/class-product-cost-price.php:1778
+msgid "Added by"
+msgstr "Adicionado por"
+
+#: modules/product-cost-price/class-product-cost-price.php:1847
+msgid "Download history (CSV)"
+msgstr "Transferir histórico (CSV)"
+
+#: modules/product-cost-price/class-product-cost-price.php:1867
+msgid "Delete this history line"
+msgstr "Eliminar esta linha do histórico"
+
+#: modules/product-cost-price/class-product-cost-price.php:2054
+msgid "Restock history"
+msgstr "Histórico de reposição de stock"
+
+#: modules/product-cost-price/class-product-cost-price.php:2057
+msgid "Added"
+msgstr "Adicionado"
+
+#: modules/product-cost-price/class-product-cost-price.php:2058
+msgid "Unit cost"
+msgstr "Custo unitário"
+
+#: modules/product-cost-price/class-product-cost-price.php:2060
+msgid "Cost price"
+msgstr "Preço de custo"
+
+#: modules/product-cost-price/settings-page.php:38
+msgid "Product Cost Price"
+msgstr "Preço de Custo do Produto"
+
+#: modules/product-cost-price/settings-page.php:47
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "Gira custos de produtos, custos de encomendas e análises de lucro."
+
+#: modules/product-cost-price/settings-page.php:98
+#: modules/product-cost-price/settings-page.php:813
+msgid "Order Settings"
+msgstr "Configurações de Encomenda"
+
+#: modules/product-cost-price/settings-page.php:110
+msgid "Analytics"
+msgstr "Análises"
+
+#: modules/product-cost-price/settings-page.php:130
+msgid "Manage cost prices associated with your products."
+msgstr "Gira os preços de custo associados aos seus produtos."
+
+#: modules/product-cost-price/settings-page.php:151
+msgid "Cost Field"
+msgstr "Campo de Custo"
+
+#: modules/product-cost-price/settings-page.php:157
+msgid "Cost Field Title"
+msgstr "Título do Campo de Custo"
+
+#: modules/product-cost-price/settings-page.php:176
+msgid "Profit Calculation Settings"
+msgstr "Configurações de Cálculo do Lucro"
+
+#: modules/product-cost-price/settings-page.php:186
+msgid "Profit HTML Template"
+msgstr "Modelo HTML de Lucro"
+
+#: modules/product-cost-price/settings-page.php:193
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert"
+" it."
+msgstr ""
+"Personalize a forma como a informação de lucro é apresentada. Clique num "
+"marcador para o inserir."
+
+#: modules/product-cost-price/settings-page.php:221
+msgid "Available placeholders"
+msgstr "Marcadores disponíveis"
+
+#: modules/product-cost-price/settings-page.php:228
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "Clique num marcador para o inserir na posição do cursor."
+
+#: modules/product-cost-price/settings-page.php:266
+msgid "Get Price Method"
+msgstr "Método de Obtenção do Preço"
+
+#: modules/product-cost-price/settings-page.php:282
+msgid "Excluding tax"
+msgstr "Sem imposto"
+
+#: modules/product-cost-price/settings-page.php:294
+msgid "Including tax"
+msgstr "Com imposto"
+
+#: modules/product-cost-price/settings-page.php:307
+msgid "Cost Decimals"
+msgstr "Casas Decimais do Custo"
+
+#: modules/product-cost-price/settings-page.php:342
+msgid "Product List Columns"
+msgstr "Colunas da Lista de Produtos"
+
+#: modules/product-cost-price/settings-page.php:347
+msgid "Show Cost"
+msgstr "Mostrar Custo"
+
+#: modules/product-cost-price/settings-page.php:363
+#: modules/product-cost-price/settings-page.php:884
+#: modules/product-cost-price/settings-page.php:936
+msgid "Show Gross Profit"
+msgstr "Mostrar Lucro Bruto"
+
+#: modules/product-cost-price/settings-page.php:379
+msgid "Show Profit Margin"
+msgstr "Mostrar Margem de Lucro"
+
+#: modules/product-cost-price/settings-page.php:399
+msgid "Variation Cost"
+msgstr "Custo da Variação"
+
+#: modules/product-cost-price/settings-page.php:405
+msgid "Enable Variation Cost"
+msgstr "Ativar Custo da Variação"
+
+#: modules/product-cost-price/settings-page.php:426
+msgid "Quick & Bulk Edit"
+msgstr "Edição Rápida e em Massa"
+
+#: modules/product-cost-price/settings-page.php:433
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr ""
+"Gira os preços de custo diretamente a partir da lista de produtos do "
+"WooCommerce."
+
+#: modules/product-cost-price/settings-page.php:450
+msgid "Enable Cost Price in Quick Edit"
+msgstr "Ativar Preço de Custo na Edição Rápida"
+
+#: modules/product-cost-price/settings-page.php:476
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "Ativar Preço de Custo na Edição em Massa"
+
+#: modules/product-cost-price/settings-page.php:502
+msgid "Replace all variations from the main variable product"
+msgstr "Substituir todas as variações a partir do produto variável principal"
+
+#: modules/product-cost-price/settings-page.php:534
+msgid "Stock Management"
+msgstr "Gestão de Stock"
+
+#: modules/product-cost-price/settings-page.php:544
+msgid "Add Stock"
+msgstr "Adicionar Stock"
+
+#: modules/product-cost-price/settings-page.php:550
+msgid "Enable stock addition functionality on the product edit page."
+msgstr ""
+"Ativar a funcionalidade de adição de stock na página de edição do produto."
+
+#: modules/product-cost-price/settings-page.php:579
+msgid "Format Decimals"
+msgstr "Formatar Casas Decimais"
+
+#: modules/product-cost-price/settings-page.php:585
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "Calcular o custo utilizando a opção Casas Decimais do Custo."
+
+#: modules/product-cost-price/settings-page.php:614
+msgid "Cost Calculation Expression"
+msgstr "Expressão de Cálculo do Custo"
+
+#: modules/product-cost-price/settings-page.php:620
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to "
+"insert it."
+msgstr ""
+"Como o novo custo é calculado quando se adiciona stock. Clique num marcador "
+"para o inserir."
+
+#: modules/product-cost-price/settings-page.php:643
+msgid "Available placeholders:"
+msgstr "Marcadores disponíveis:"
+
+#: modules/product-cost-price/settings-page.php:661
+msgid "Empty Cost Field"
+msgstr "Campo de Custo Vazio"
+
+#: modules/product-cost-price/settings-page.php:667
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr "Escolha como um custo de produto vazio é tratado durante o cálculo."
+
+#: modules/product-cost-price/settings-page.php:687
+msgid "Prevent calculation"
+msgstr "Impedir o cálculo"
+
+#: modules/product-cost-price/settings-page.php:699
+msgid "Treat empty cost as zero"
+msgstr "Tratar custo vazio como zero"
+
+#: modules/product-cost-price/settings-page.php:714
+msgid "History Date Format"
+msgstr "Formato da Data do Histórico"
+
+#: modules/product-cost-price/settings-page.php:756
+msgid "History Date Order"
+msgstr "Ordem das Datas do Histórico"
+
+#: modules/product-cost-price/settings-page.php:772
+msgid "Descending (Newest First)"
+msgstr "Decrescente (Mais Recentes Primeiro)"
+
+#: modules/product-cost-price/settings-page.php:784
+msgid "Ascending (Oldest First)"
+msgstr "Crescente (Mais Antigos Primeiro)"
+
+#: modules/product-cost-price/settings-page.php:822
+msgid "Manage cost and profit information displayed in orders."
+msgstr "Gira a informação de custo e lucro apresentada nas encomendas."
+
+#: modules/product-cost-price/settings-page.php:852
+msgid "Show Cost per Order Item"
+msgstr "Mostrar Custo por Artigo da Encomenda"
+
+#: modules/product-cost-price/settings-page.php:868
+msgid "Show Total Cost of Goods"
+msgstr "Mostrar Custo Total das Mercadorias"
+
+#: modules/product-cost-price/settings-page.php:904
+msgid "Order List Columns"
+msgstr "Colunas da Lista de Encomendas"
+
+#: modules/product-cost-price/settings-page.php:920
+msgid "Show Cost Total"
+msgstr "Mostrar Custo Total"
+
+#: modules/product-cost-price/settings-page.php:966
+msgid "Analytics Settings"
+msgstr "Configurações de Análises"
+
+#: modules/product-cost-price/settings-page.php:975
+msgid "Configure reports and profitability analytics for your store."
+msgstr "Configure relatórios e análises de rentabilidade para a sua loja."
+
+#: modules/product-cost-price/settings-page.php:989
+msgid "Profitability Reports"
+msgstr "Relatórios de Rentabilidade"
+
+#: modules/product-cost-price/settings-page.php:1005
+msgid "Product-wise Report"
+msgstr "Relatório por Produto"
+
+#: modules/product-cost-price/settings-page.php:1009
+msgid ""
+"Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr ""
+"Adiciona colunas de Custo, Lucro e Margem às Análises do WooCommerce, "
+"Produtos."
+
+#: modules/product-cost-price/settings-page.php:1029
+msgid "Category-wise Report"
+msgstr "Relatório por Categoria"
+
+#: modules/product-cost-price/settings-page.php:1033
+msgid ""
+"Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr ""
+"Adiciona colunas de Custo, Lucro e Margem às Análises do WooCommerce, "
+"Categorias."
+
+#: modules/product-cost-price/settings-page.php:1053
+msgid "Date-wise Report"
+msgstr "Relatório por Data"
+
+#: modules/product-cost-price/settings-page.php:1057
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr ""
+"Adiciona Custo, Lucro e Margem a cada linha de dia, semana ou mês nas "
+"Análises do WooCommerce, Receitas."
+
+#: modules/product-cost-price/settings-page.php:1081
+msgid "Analytics Dashboard"
+msgstr "Painel de Análises"
+
+#: modules/product-cost-price/settings-page.php:1097
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "Mostrar Cartões e Gráfico de Custo e Lucro"
+
+#: modules/product-cost-price/settings-page.php:1101
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, "
+"Orders, Products and Categories reports."
+msgstr ""
+"Mostra os cartões de Custo e Lucro e o respetivo gráfico no topo dos "
+"relatórios de Receitas, Encomendas, Produtos e Categorias."
+
+#: modules/product-cost-price/settings-page.php:1120
+msgid "Show Profitability Table"
+msgstr "Mostrar Tabela de Rentabilidade"
+
+#: modules/product-cost-price/settings-page.php:1124
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, "
+"Orders."
+msgstr ""
+"Adiciona colunas de Custo e Lucro à lista de encomendas nas Análises do "
+"WooCommerce, Encomendas."
+
+#: modules/whatsapp/class-whatsapp-display.php:273
+#: modules/whatsapp/class-whatsapp-display.php:554
+#: modules/whatsapp/class-whatsapp-display.php:797
+#: modules/whatsapp/class-whatsapp-display.php:1045
+#: modules/whatsapp/class-whatsapp-display.php:1310
+msgid "Close notification"
+msgstr "Fechar notificação"
+
+#: modules/whatsapp/class-whatsapp-display.php:324
+#: modules/whatsapp/class-whatsapp-display.php:604
+#: modules/whatsapp/class-whatsapp-display.php:842
+#: modules/whatsapp/class-whatsapp-display.php:1086
+#: modules/whatsapp/class-whatsapp-display.php:1356
+msgid "Close chat"
+msgstr "Fechar chat"
+
+#: modules/whatsapp/class-whatsapp.php:246
+msgid "Invalid module."
+msgstr "Módulo inválido."
+
+#: modules/whatsapp/settings-page.php:50
+msgid ""
+"Allow customers to contact or place product enquiries through WhatsApp."
+msgstr ""
+"Permitir que os clientes entrem em contacto ou façam consultas sobre "
+"produtos através do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:104
+msgid "Chat Window"
+msgstr "Janela de Chat"
+
+#: modules/whatsapp/settings-page.php:139
+msgid "Floating WhatsApp Button"
+msgstr "Botão Flutuante do WhatsApp"
+
+#: modules/whatsapp/settings-page.php:143
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp "
+"button."
+msgstr ""
+"Configure a aparência, mensagem e posição do seu botão flutuante do "
+"WhatsApp."
+
+#: modules/whatsapp/settings-page.php:154
+msgid "Enable Floating Button"
+msgstr "Ativar Botão Flutuante"
+
+#: modules/whatsapp/settings-page.php:218
+msgid "WhatsApp Number"
+msgstr "Número do WhatsApp"
+
+#: modules/whatsapp/settings-page.php:221
+msgid "Enter your WhatsApp number with country code."
+msgstr "Insira seu número do WhatsApp com o código do país."
+
+#: modules/whatsapp/settings-page.php:251
+msgid "Default Message"
+msgstr "Mensagem Padrão"
+
+#: modules/whatsapp/settings-page.php:255
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr ""
+"Esta mensagem será preenchida automaticamente quando o WhatsApp abrir."
+
+#: modules/whatsapp/settings-page.php:265
+msgid "You can use vars"
+msgstr "Pode usar variáveis"
+
+#: modules/whatsapp/settings-page.php:269
+msgid "Click a variable to insert it into the message."
+msgstr "Clique em uma variável para inseri-la na mensagem."
+
+#: modules/whatsapp/settings-page.php:315
+msgid "Pre-filled text in the first message the user will send you."
+msgstr ""
+"Texto preenchido automaticamente na primeira mensagem que o utilizador lhe "
+"enviará."
+
+#: modules/whatsapp/settings-page.php:333
+msgid "Floating Button Text"
+msgstr "Texto do Botão Flutuante"
+
+#: modules/whatsapp/settings-page.php:337
+msgid "Text displayed on the WhatsApp button."
+msgstr "Texto exibido no botão do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:370
+#: modules/whatsapp/settings-page.php:392
+msgid "WhatsApp Icon"
+msgstr "Ícone do WhatsApp"
+
+#: modules/whatsapp/settings-page.php:374
+msgid "Default icon used for the WhatsApp button."
+msgstr "Ícone padrão usado para o botão do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:397
+msgid "Default WhatsApp Icon"
+msgstr "Ícone Padrão do WhatsApp"
+
+#: modules/whatsapp/settings-page.php:401
+msgid "Used for the floating WhatsApp button."
+msgstr "Usado para o botão flutuante do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:425
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr ""
+"Texto mostrado quando o cliente passa o cursor sobre o botão do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:472
+msgid "Button Position"
+msgstr "Posição do Botão"
+
+#: modules/whatsapp/settings-page.php:476
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "Escolha onde o botão flutuante do WhatsApp aparece no site."
+
+#: modules/whatsapp/settings-page.php:498
+msgid "Left"
+msgstr "Esquerda"
+
+#: modules/whatsapp/settings-page.php:513
+msgid "Right"
+msgstr "Direita"
+
+#: modules/whatsapp/settings-page.php:538
+msgid "Chat Window Settings"
+msgstr "Configurações da Janela de Chat"
+
+#: modules/whatsapp/settings-page.php:542
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr "Configure o popup de chat que aparece antes do WhatsApp abrir."
+
+#: modules/whatsapp/settings-page.php:554
+msgid "Enable Chat Window"
+msgstr "Ativar Janela de Chat"
+
+#: modules/whatsapp/settings-page.php:596
+msgid "Call to Action"
+msgstr "Chamada à Ação"
+
+#: modules/whatsapp/settings-page.php:600
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "Mensagem exibida antes do utilizador abrir o WhatsApp."
+
+#: modules/whatsapp/settings-page.php:618
+msgid "Hi! How can we help you today?"
+msgstr "Olá! Como podemos ajudá-lo hoje?"
+
+#: modules/whatsapp/settings-page.php:629
+msgid "Define an attractive message that encourages users to contact you."
+msgstr ""
+"Defina uma mensagem atraente que incentive os utilizadores a entrar em "
+"contacto."
+
+#: modules/whatsapp/settings-page.php:636
+msgid "Available variables:"
+msgstr "Variáveis disponíveis:"
+
+#: modules/whatsapp/settings-page.php:676
+msgid "Chat Button Text"
+msgstr "Texto do Botão de Chat"
+
+#: modules/whatsapp/settings-page.php:680
+msgid "Text displayed on the Chat Window button."
+msgstr "Texto exibido no botão da Janela de Chat."
+
+#: modules/whatsapp/settings-page.php:716
+msgid "User Approval"
+msgstr "Aprovação do Usuário"
+
+#: modules/whatsapp/settings-page.php:741
+msgid "User approval is required before enabling the contact button."
+msgstr ""
+"A aprovação do utilizador é necessária antes de ativar o botão de contacto."
+
+#: modules/whatsapp/settings-page.php:760
+msgid "Opt-in Text"
+msgstr "Texto de Consentimento"
+
+#: modules/whatsapp/settings-page.php:770
+msgid "I agree to be contacted through WhatsApp."
+msgstr "Eu concordo em ser contatado através do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:781
+msgid ""
+"Add legal or consent information about how the user’s contact will be used."
+msgstr ""
+"Adicione informações legais ou de consentimento sobre como o contacto do "
+"utilizador será utilizado."
+
+#: modules/whatsapp/settings-page.php:799
+msgid "Auto Open"
+msgstr "Abertura Automática"
+
+#: modules/whatsapp/settings-page.php:824
+msgid "Automatically show the Chat Window after a delay."
+msgstr "Mostrar automaticamente a Janela de Chat após um atraso."
+
+#: modules/whatsapp/settings-page.php:844
+msgid "Auto Open Delay"
+msgstr "Atraso na Abertura Automática"
+
+#: modules/whatsapp/settings-page.php:862
+#: modules/whatsapp/settings-page.php:1056
+msgid "seconds"
+msgstr "segundos"
+
+#: modules/whatsapp/settings-page.php:878
+msgid "Minimum Pages Visited"
+msgstr "Mínimo de Páginas Visitadas"
+
+#: modules/whatsapp/settings-page.php:896
+msgid "pages"
+msgstr "páginas"
+
+#: modules/whatsapp/settings-page.php:915
+msgid "Notification Bubble"
+msgstr "Bolha de Notificação"
+
+#: modules/whatsapp/settings-page.php:944
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "Mostrar uma bolha de notificação perto do botão do WhatsApp."
+
+#: modules/whatsapp/settings-page.php:965
+msgid "Notification Text"
+msgstr "Texto de Notificação"
+
+#: modules/whatsapp/settings-page.php:972
+#: modules/whatsapp/settings-page.php:999
+msgid "Text displayed inside the notification bubble."
+msgstr "Texto exibido dentro da bolha de notificação."
+
+#: modules/whatsapp/settings-page.php:1020
+msgid "Display Delay"
+msgstr "Atraso na Exibição"
+
+#: modules/whatsapp/settings-page.php:1027
+#: modules/whatsapp/settings-page.php:1063
+msgid "Time before the notification bubble appears."
+msgstr "Tempo antes que a bolha de notificação apareça."
+
+#: modules/whatsapp/settings-page.php:1092
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr ""
+"Escolha onde e em quais dispositivos o botão do WhatsApp deve aparecer."
+
+#: modules/whatsapp/settings-page.php:1101
+msgid "Show On"
+msgstr "Mostrar em"
+
+#: modules/whatsapp/settings-page.php:1110
+msgid "Product Pages"
+msgstr "Páginas de Produto"
+
+#: modules/whatsapp/settings-page.php:1224
+msgid "General Pages"
+msgstr "Páginas Gerais"
+
+#: modules/whatsapp/settings-page.php:1257
+msgid "Devices"
+msgstr "Dispositivos"
+
+#: modules/whatsapp/settings-page.php:1266
+msgid "Show on Mobile"
+msgstr "Mostrar no Telemóvel"
+
+#: modules/whatsapp/settings-page.php:1295
+msgid "Show on Desktop"
+msgstr "Mostrar em Desktop"

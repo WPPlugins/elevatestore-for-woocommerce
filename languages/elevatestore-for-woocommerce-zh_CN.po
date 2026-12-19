@@ -1,0 +1,3055 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 12:41:59+0000\n"
+"PO-Revision-Date: 2026-12-18 14:37+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid "Search name, SKU or Product Code"
+msgstr "搜索名称、SKU 或产品代码"
+
+msgid "Category"
+msgstr "分类"
+
+msgid "All categories"
+msgstr "所有分类"
+
+msgid "Product type"
+msgstr "产品类型"
+
+msgid "All types"
+msgstr "所有类型"
+
+msgid "Simple"
+msgstr "简单"
+
+msgid "Variable"
+msgstr "可变"
+
+msgid "Product status"
+msgstr "产品状态"
+
+msgid "All statuses"
+msgstr "所有状态"
+
+msgid "Columns"
+msgstr "列"
+
+msgid "Bulk Edit"
+msgstr "批量编辑"
+
+msgid "unsaved"
+msgstr "未保存"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Save all changes"
+msgstr "保存所有更改"
+
+msgid "Show or hide columns"
+msgstr "显示或隐藏列"
+
+msgid "Your choice is saved for your user only."
+msgstr "您的选择仅为您的用户保存。"
+
+msgid "Reset to default"
+msgstr "重置为默认值"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be "
+"undone from History."
+msgstr "选择一个操作，查看预览，然后应用。每次批量编辑都可以从历史记录中撤销。"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Set to a value"
+msgstr "设置为某个值"
+
+msgid "Increase or decrease"
+msgstr "增加或减少"
+
+msgid "Percent change"
+msgstr "百分比变化"
+
+msgid "Find and replace"
+msgstr "查找并替换"
+
+msgid "Add prefix or suffix"
+msgstr "添加前缀或后缀"
+
+msgid "Copy one field to another"
+msgstr "将一个字段复制到另一个"
+
+msgid "Product Code: clear"
+msgstr "产品代码：清除"
+
+msgid "Field"
+msgstr "字段"
+
+msgid "Copy from"
+msgstr "从这里复制"
+
+msgid "Sale price"
+msgstr "销售价格"
+
+msgid "Copy to"
+msgstr "复制到"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Amount (use − to decrease)"
+msgstr "金额（使用−减少）"
+
+msgid "Percent (use − to decrease)"
+msgstr "百分比（使用−减少）"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "Replace with"
+msgstr "替换为"
+
+msgid "Prefix"
+msgstr "前缀"
+
+msgid "Suffix"
+msgstr "后缀"
+
+msgid "Selected rows"
+msgstr "选中的行"
+
+msgid "All results of the current filter"
+msgstr "当前过滤器的所有结果"
+
+msgid "Preview changes"
+msgstr "预览更改"
+
+msgid "Before"
+msgstr "之前"
+
+msgid "After"
+msgstr "之后"
+
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the "
+"time of saving."
+msgstr "对于库存数量，变更是从保存时的当前库存计算的。"
+
+msgid "Large edits are saved in batches."
+msgstr "大规模编辑以批处理方式保存。"
+
+msgid "Apply changes"
+msgstr "应用更改"
+
+msgid "All"
+msgstr "所有"
+
+msgid "Select all"
+msgstr "全选"
+
+msgid "Click to sort"
+msgstr "点击排序"
+
+msgid "View only (set in Settings)"
+msgstr "仅查看（在设置中设置）"
+
+msgid "Loading products..."
+msgstr "加载产品..."
+
+msgid "Search categories"
+msgstr "搜索类别"
+
+msgid "Edit description"
+msgstr "编辑描述"
+
+msgid "Search product, SKU or batch"
+msgstr "搜索产品、SKU或批次"
+
+msgid "From"
+msgstr "从"
+
+msgid "To"
+msgstr "到"
+
+msgid "Movement"
+msgstr "移动"
+
+msgid "Any movement"
+msgstr "任何移动"
+
+msgid "Increased"
+msgstr "增加"
+
+msgid "Decreased"
+msgstr "减少"
+
+msgid "Manual"
+msgstr "手动"
+
+msgid "All fields"
+msgstr "所有字段"
+
+msgid "Reason"
+msgstr "原因"
+
+msgid "Any reason"
+msgstr "任何原因"
+
+msgid "Field changed"
+msgstr "字段已更改"
+
+msgid "Old value"
+msgstr "旧值"
+
+msgid "New value"
+msgstr "新值"
+
+msgid "Updated by"
+msgstr "更新者"
+
+msgid "Date and time"
+msgstr "日期和时间"
+
+msgid "Batch"
+msgstr "批次"
+
+msgid "Loading history..."
+msgstr "加载历史记录..."
+
+msgid "General"
+msgstr "常规"
+
+msgid "Fields & Columns"
+msgstr "字段与列"
+
+msgid "Stock & Alerts"
+msgstr "库存与提醒"
+
+msgid "Editing & Permissions"
+msgstr "编辑与权限"
+
+msgid "Products per page"
+msgstr "每页产品"
+
+msgid "Default sorting"
+msgstr "默认排序"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Date added"
+msgstr "添加日期"
+
+msgid "Sort direction"
+msgstr "排序方向"
+
+msgid "Ascending"
+msgstr "升序"
+
+msgid "Descending"
+msgstr "降序"
+
+msgid "History date format"
+msgstr "历史日期格式"
+
+msgid "Site default"
+msgstr "站点默认"
+
+msgid "Bulk editing"
+msgstr "批量编辑"
+
+msgid "Confirm bulk changes"
+msgstr "确认批量更改"
+
+msgid "Warn about unsaved changes"
+msgstr "警告未保存的更改"
+
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to "
+"make a field view-only (for example, lock SKU). Each user can still change "
+"their own columns from the table."
+msgstr "显示决定列是否出现在表中。关闭可编辑以使字段仅可查看（例如，锁定SKU）。每个用户仍然可以从表中更改自己的列。"
+
+msgid "Show"
+msgstr "显示"
+
+msgid "Editable"
+msgstr "可编辑的"
+
+msgid "Uses the Product Cost Price module"
+msgstr "使用产品成本价模块"
+
+msgid "Only shown when the Product Cost Price module is on"
+msgstr "仅在产品成本价模块开启时显示"
+
+msgid "Low stock alerts"
+msgstr "低库存警报"
+
+msgid "Out of stock alert"
+msgstr "缺货警报"
+
+msgid "Dashboard widget"
+msgstr "仪表板小部件"
+
+msgid "Usage widget"
+msgstr "使用情况小部件"
+
+msgid "Default low stock threshold"
+msgstr "默认低库存阈值"
+
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in "
+"%2$sWooCommerce inventory settings%3$s; a product-level threshold overrides "
+"it."
+msgstr ""
+"使用 WooCommerce 阈值（当前为 %1$d）。在 %2$sWooCommerce 库存设置%3$s 中更改；产品级别阈值会覆盖此设置。"
+
+msgid "Alert email recipients"
+msgstr "警报邮件接收者"
+
+msgid "Separate several addresses with commas or new lines."
+msgstr "用逗号或新行分隔多个地址。"
+
+msgid "Status colors"
+msgstr "状态颜色"
+
+msgid "Roles allowed to edit"
+msgstr "允许编辑的角色"
+
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only "
+"admins. Administrators and Shop managers: shop managers too. Everyone with "
+"WooCommerce access can still view the table."
+msgstr ""
+"谁可以保存更改、运行批量编辑和撤消更改。管理员：仅限管理员。管理员和商店经理：商店经理也可以。所有具有 WooCommerce "
+"访问权限的人仍可以查看表格。"
+
+msgid "Administrators"
+msgstr "管理员"
+
+msgid "Administrators and Shop managers"
+msgstr "管理员和商店经理"
+
+msgid "Rows saved per batch"
+msgstr "每批保存的行数"
+
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site "
+"stays responsive."
+msgstr "在慢速主机上降低此值。大的编辑操作会分批保存，以便网站保持响应。"
+
+msgid "No code"
+msgstr "无代码"
+
+msgid "Set the first number to fill all variations"
+msgstr "设置第一个数字以填充所有变体"
+
+msgid "Loading variations…"
+msgstr "加载变体中…"
+
+msgid "Could not load variations"
+msgstr "无法加载变体"
+
+msgid "No variations"
+msgstr "没有变体"
+
+msgid "%d variations"
+msgstr "%d 个变体"
+
+msgid "%d will change"
+msgstr "%d 将被更改"
+
+msgid "Fill all variations from:"
+msgstr "从以下内容填充所有变体："
+
+msgid "Hide"
+msgstr "隐藏"
+
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "无效的前缀（仅限字母、数字和连字符）"
+
+msgid "Enter a number"
+msgstr "输入一个数字"
+
+msgid "Same code used twice in this list"
+msgstr "该列表中使用了相同的代码两次"
+
+msgid "Select products to edit their codes."
+msgstr "选择要编辑代码的产品。"
+
+msgid "Product Code – Bulk Edit"
+msgstr "产品代码 – 批量编辑"
+
+msgid "Product (current code)"
+msgstr "产品（当前代码）"
+
+msgid "New Prefix"
+msgstr "新前缀"
+
+msgid "New Code Number"
+msgstr "新代码编号"
+
+msgid "Preview"
+msgstr "预览"
+
+msgid ""
+"Leave a row unchanged if you do not want to modify that product's code."
+msgstr "如果不想修改该产品的代码，请保持该行不变。"
+
+msgid ""
+"Please enter a code number for every product you change. Those products were"
+" skipped."
+msgstr "请为每个您更改的产品输入一个代码编号。这些产品被跳过。"
+
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr "无效的前缀。仅允许字母、数字和连字符。"
+
+msgid "Some product codes could not be saved."
+msgstr "某些产品代码无法保存。"
+
+msgid "Product Code updated for %d product."
+msgstr "已更新 %d 个产品的产品代码。"
+
+msgid "Product Code updated for %d variation."
+msgstr "已更新 %d 个变体的产品代码。"
+
+msgid "Skipped because the code already exists: %s"
+msgstr "因代码已存在而跳过：%s"
+
+msgid "%d variable product was skipped."
+msgstr "%d 个可变产品被跳过。"
+
+msgid "Enable Bulk Edit for Product Code"
+msgstr "启用产品代码的批量编辑"
+
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the "
+"Products page, so you can change the prefix or number of the selected "
+"products."
+msgstr "在产品页面的 WooCommerce 批量编辑面板中添加产品代码部分，以便您可以更改所选产品的前缀或编号。"
+
+msgid "Bulk Edit Code Letter Case"
+msgstr "批量编辑代码字母大小写"
+
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns"
+" item-243 into ITEM-243."
+msgstr "控制从批量编辑中保存的代码字母。示例：大写将 item-243 转换为 ITEM-243。"
+
+msgid "Keep as typed"
+msgstr "保持原样"
+
+msgid "UPPERCASE"
+msgstr "大写"
+
+msgid "lowercase"
+msgstr "小写"
+
+msgid "Recalculate old orders"
+msgstr "重新计算旧订单"
+
+msgid "Done: %d orders updated."
+msgstr "完成：%d 个订单已更新。"
+
+msgid "Processing... %d orders done."
+msgstr "处理中... %d 个订单完成。"
+
+msgid "Cost"
+msgstr "成本"
+
+msgid "Gross Profit"
+msgstr "毛利"
+
+msgid "Profit Margin"
+msgstr "利润率"
+
+msgid "(incl. tax)"
+msgstr "（包括税）"
+
+msgid "(excl. tax)"
+msgstr "（不包括税）"
+
+msgid "Gross Loss"
+msgstr "毛损失"
+
+msgid "Total Cost of Goods"
+msgstr "商品总成本"
+
+msgid "Cost Total"
+msgstr "成本总计"
+
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "请输入此产品的成本价，不包括税。"
+
+msgid "Profitability Overview"
+msgstr "盈利概述"
+
+msgid "Live"
+msgstr "实时"
+
+msgid "Profit"
+msgstr "利润"
+
+msgid "Markup"
+msgstr "加价"
+
+msgid "— No change —"
+msgstr "— 无变化 —"
+
+msgid "Change to:"
+msgstr "更改为："
+
+msgid "Increase by (fixed amount):"
+msgstr "增加（固定金额）："
+
+msgid "Increase by (%):"
+msgstr "增加（%）： "
+
+msgid "Decrease by (fixed amount):"
+msgstr "减少（固定金额）： "
+
+msgid "Decrease by (%):"
+msgstr "减少（%）： "
+
+msgid "Enter value"
+msgstr "输入值"
+
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr "利润 HTML 模板未保存。请使用至少 1 个占位符：%profit%、%profit_margin% 或 %markup%。"
+
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit,"
+" turn on both \"Variation Cost\" and \"Replace Variation Cost\" in the "
+"ElevateStore Product Cost Price settings."
+msgstr "可变产品的成本价未更改。要在批量编辑中更改它，请在 ElevateStore 产品成本价设置中同时开启 \"变化成本\" 和 \"替换变化成本\"。"
+
+msgid "(all variations)"
+msgstr "(所有变体)"
+
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it"
+" as it is to keep each variation cost."
+msgstr "更改此值并保存将替换所有变体的成本。保持原样以保留每个变体的成本。"
+
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the "
+"new units."
+msgstr "库存已添加。成本未更改，因为新单位未输入成本。"
+
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost "
+"yet."
+msgstr "库存已添加。成本未重新计算，因为此产品尚未有成本。"
+
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation "
+"Expression in the settings is not valid."
+msgstr "库存已添加。成本未重新计算，因为设置中的成本计算表达式无效。"
+
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "添加库存：数量必须大于 0。"
+
+msgid "Add Stock: the cost can not be negative."
+msgstr "添加库存：成本不能为负。"
+
+msgid "Add stock"
+msgstr "添加库存"
+
+msgid ""
+"Units received. The stock goes up by this number when you update the "
+"product."
+msgstr "收到单位。更新产品时，库存将增加此数量。"
+
+msgid "Cost of added stock"
+msgstr "新增库存的成本"
+
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with "
+"the formula from the settings."
+msgstr "一个新单位的成本（不包括税）。产品成本是根据设置中的公式重新计算的。"
+
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr "添加库存：请先为此产品开启 \"管理库存？\""
+
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr "在库存选项卡中开启 \"管理库存？\" 以使用添加库存。"
+
+msgid "Weighted average"
+msgstr "加权平均"
+
+msgid "Latest cost"
+msgstr "最新成本"
+
+msgid "Simple average"
+msgstr "简单平均"
+
+msgid "Keep current cost"
+msgstr "保持当前成本"
+
+msgid "Custom formula"
+msgstr "自定义公式"
+
+msgid "Formula:"
+msgstr "公式："
+
+msgid "stock before adding"
+msgstr "添加前库存"
+
+msgid "current Cost Price"
+msgstr "当前成本价格"
+
+msgid "stock you add"
+msgstr "您添加的库存"
+
+msgid "cost of one new unit"
+msgstr "单个新单位的成本"
+
+msgid "total stock after adding"
+msgstr "添加后总库存"
+
+msgid "Cost method:"
+msgstr "成本方法："
+
+msgid "This link has expired. Please reload the product page and try again."
+msgstr "该链接已过期。请重新加载产品页面并重试。"
+
+msgid "You are not allowed to download this history."
+msgstr "您没有权限下载此历史记录。"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Stock added"
+msgstr "添加的库存"
+
+msgid "Stock before"
+msgstr "之前的库存"
+
+msgid "Stock after"
+msgstr "之后的库存"
+
+msgid "Cost price before"
+msgstr "之前的成本价格"
+
+msgid "Cost price after"
+msgstr "之后的成本价格"
+
+msgid "Added by"
+msgstr "添加者"
+
+msgid "Download history (CSV)"
+msgstr "下载历史记录（CSV）"
+
+msgid "Delete this history line"
+msgstr "删除此历史记录行"
+
+msgid "Restock history"
+msgstr "库存历史"
+
+msgid "Added"
+msgstr "已添加"
+
+msgid "Unit cost"
+msgstr "单位成本"
+
+msgid "Cost price"
+msgstr "成本价格"
+
+msgid "Product Cost Price"
+msgstr "产品成本价格"
+
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "管理产品成本、订单成本和利润分析。"
+
+msgid "Order Settings"
+msgstr "订单设置"
+
+msgid "Analytics"
+msgstr "分析"
+
+msgid "Manage cost prices associated with your products."
+msgstr "管理与您的产品相关的成本价格。"
+
+msgid "Cost Field"
+msgstr "成本字段"
+
+msgid "Cost Field Title"
+msgstr "成本字段标题"
+
+msgid "Profit Calculation Settings"
+msgstr "利润计算设置"
+
+msgid "Profit HTML Template"
+msgstr "利润 HTML 模板"
+
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert"
+" it."
+msgstr "定制利润信息的显示方式。点击占位符插入。"
+
+msgid "Available placeholders"
+msgstr "可用占位符"
+
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "点击占位符在光标位置插入。"
+
+msgid "Get Price Method"
+msgstr "获取价格方法"
+
+msgid "Excluding tax"
+msgstr "不含税"
+
+msgid "Including tax"
+msgstr "含税"
+
+msgid "Cost Decimals"
+msgstr "成本小数位"
+
+msgid "Product List Columns"
+msgstr "产品列表列"
+
+msgid "Show Cost"
+msgstr "显示成本"
+
+msgid "Show Gross Profit"
+msgstr "显示毛利润"
+
+msgid "Show Profit Margin"
+msgstr "显示利润率"
+
+msgid "Variation Cost"
+msgstr "变体成本"
+
+msgid "Enable Variation Cost"
+msgstr "启用变体成本"
+
+msgid "Quick & Bulk Edit"
+msgstr "快速与批量编辑"
+
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr "直接从 WooCommerce 产品列表管理产品成本价格。"
+
+msgid "Enable Cost Price in Quick Edit"
+msgstr "在快速编辑中启用成本价格"
+
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "在批量编辑中启用成本价格"
+
+msgid "Replace all variations from the main variable product"
+msgstr "从主变量产品替换所有变体"
+
+msgid "Stock Management"
+msgstr "库存管理"
+
+msgid "Add Stock"
+msgstr "添加库存"
+
+msgid "Enable stock addition functionality on the product edit page."
+msgstr "在产品编辑页面上启用库存添加功能。"
+
+msgid "Format Decimals"
+msgstr "格式化小数"
+
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "使用成本小数位选项计算成本。"
+
+msgid "Cost Calculation Expression"
+msgstr "成本计算表达式"
+
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to "
+"insert it."
+msgstr "在添加库存时，如何计算新成本。点击占位符插入。"
+
+msgid "Available placeholders:"
+msgstr "可用占位符："
+
+msgid "Empty Cost Field"
+msgstr "空成本字段"
+
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr "选择在计算过程中如何处理空的产品成本。"
+
+msgid "Prevent calculation"
+msgstr "防止计算"
+
+msgid "Treat empty cost as zero"
+msgstr "将空成本视为零"
+
+msgid "History Date Format"
+msgstr "历史日期格式"
+
+msgid "History Date Order"
+msgstr "历史日期顺序"
+
+msgid "Descending (Newest First)"
+msgstr "降序（最新优先）"
+
+msgid "Ascending (Oldest First)"
+msgstr "升序（最旧优先）"
+
+msgid "Manage cost and profit information displayed in orders."
+msgstr "管理订单中显示的成本和利润信息。"
+
+msgid "Show Cost per Order Item"
+msgstr "显示每个订单项的成本"
+
+msgid "Show Total Cost of Goods"
+msgstr "显示商品总成本"
+
+msgid "Order List Columns"
+msgstr "订单列表列"
+
+msgid "Show Cost Total"
+msgstr "显示成本总计"
+
+msgid "Analytics Settings"
+msgstr "分析设置"
+
+msgid "Configure reports and profitability analytics for your store."
+msgstr "为您的商店配置报告和盈利能力分析。"
+
+msgid "Profitability Reports"
+msgstr "盈利能力报告"
+
+msgid "Product-wise Report"
+msgstr "产品报告"
+
+msgid ""
+"Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr "在 WooCommerce 分析、产品中添加成本、利润和利润率列。"
+
+msgid "Category-wise Report"
+msgstr "类别报告"
+
+msgid ""
+"Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr "在 WooCommerce 分析、类别中添加成本、利润和利润率列。"
+
+msgid "Date-wise Report"
+msgstr "日期报告"
+
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr "在 WooCommerce 分析、收入中为每天、每周或每月的行添加成本、利润和利润率。"
+
+msgid "Analytics Dashboard"
+msgstr "分析仪表板"
+
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "显示成本和利润卡片和图表"
+
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, "
+"Orders, Products and Categories reports."
+msgstr "在收入、订单、产品和类别报告的顶部显示成本和利润卡片及其图表。"
+
+msgid "Show Profitability Table"
+msgstr "显示盈利能力表"
+
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, "
+"Orders."
+msgstr "在 WooCommerce 分析、订单中的订单列表中添加成本和利润列。"
+
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "通过额外功能增强您的 WooCommerce 商店。"
+
+msgid "westerndeal"
+msgstr "westerndeal"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "You are not allowed to do this."
+msgstr "您没有权限这样做。"
+
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore for WooCommerce"
+
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr "为您的商店和管理员生产力提供强大的增强功能。"
+
+msgid "Advanced Product Code"
+msgstr "高级产品代码"
+
+msgid "Order Duplicator"
+msgstr "订单复制器"
+
+msgid "Product Barcode Generator"
+msgstr "产品条形码生成器"
+
+msgid "Product Badge"
+msgstr "产品徽章"
+
+msgid "Delivery & Pickup Scheduling"
+msgstr "配送与提货调度"
+
+msgid "WhatsApp Support"
+msgstr "WhatsApp 支持"
+
+msgid " Product Cost Price"
+msgstr "产品成本价格"
+
+msgid "Bulk Product Editor"
+msgstr "批量产品编辑器"
+
+msgid "Invoice & Delivery Note"
+msgstr "发票与交货单"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "Live Preview"
+msgstr "实时预览"
+
+msgid ""
+"Updates instantly as you change any setting below — no need to save first."
+msgstr "当您更改下面的任何设置时即时更新 — 无需先保存。"
+
+msgid ""
+"Updates instantly as you change any setting below - no need to save first."
+msgstr "当您更改下面的任何设置时即时更新 - 无需先保存。"
+
+msgid "Product Page (Closed State)"
+msgstr "产品页面（关闭状态）"
+
+msgid "Floating Button"
+msgstr "浮动按钮"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Chat Window (Open State)"
+msgstr "聊天窗口（打开状态）"
+
+msgid "Chat Interface"
+msgstr "聊天界面"
+
+msgid "Preview Settings"
+msgstr "预览设置"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Button Text"
+msgstr "按钮文本"
+
+msgid "Tooltip Text"
+msgstr "工具提示文本"
+
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr "在生成 PDF 之前预览您的发票或交货单。"
+
+msgid "Open Full Preview"
+msgstr "打开完整预览"
+
+msgid "Document Preview"
+msgstr "文档预览"
+
+msgid "Print"
+msgstr "打印"
+
+msgid "Download PDF"
+msgstr "下载PDF"
+
+msgid "Close Preview"
+msgstr "关闭预览"
+
+msgid "Need Help?"
+msgstr "需要帮助吗？"
+
+msgid "Documentation coming soon."
+msgstr "文档即将发布。"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and "
+"active."
+msgstr "ElevateStore for WooCommerce 需要安装并激活 WooCommerce。"
+
+msgid "Plugin activation error"
+msgstr "插件激活错误"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and "
+"active. Please install/activate WooCommerce."
+msgstr "ElevateStore for WooCommerce 需要安装并激活 WooCommerce。请安装/激活 WooCommerce。"
+
+msgid "Your estimated delivery date"
+msgstr "您的预计交货日期"
+
+msgid "Reset this tab to its default settings?"
+msgstr "要将此选项卡重置为默认设置吗？"
+
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr "撤销整个批次？其中的每项更改都将恢复。"
+
+msgid "This SKU is already used by another product."
+msgstr "此 SKU 已被其他产品使用。"
+
+msgid "Sale price cannot be higher than regular price."
+msgstr "销售价格不能高于常规价格。"
+
+msgid "Fix the highlighted rows before saving."
+msgstr "请先修正高亮显示的行，然后再保存。"
+
+msgid "You have unsaved changes. Discard them and continue?"
+msgstr "您有未保存的更改。放弃更改并继续吗？"
+
+msgid "Loading..."
+msgstr "加载中..."
+
+msgid "Showing %1$s-%2$s of %3$s products"
+msgstr "显示第 %1$s-%2$s 个，共 %3$s 个产品"
+
+msgid "Page %1$s of %2$s"
+msgstr "第 %1$s 页，共 %2$s 页"
+
+msgid "Could not load products. Please reload the page."
+msgstr "无法加载产品。请重新加载页面。"
+
+msgid "Could not check the products."
+msgstr "无法检查产品。"
+
+msgid "Could not load history. Please reload the page."
+msgstr "无法加载历史记录。请重新加载页面。"
+
+msgid "Nothing to save."
+msgstr "没有需要保存的内容。"
+
+msgid "%1$s rows saved."
+msgstr "已保存 %1$s 行。"
+
+msgid "%1$s rows saved, %2$s need attention."
+msgstr "已保存 %1$s 行，%2$s 行需要处理。"
+
+msgid ""
+"Saving stopped because of an error. Reload the page to see what was saved."
+msgstr "由于出错，保存已停止。请重新加载页面以查看已保存的内容。"
+
+msgid ""
+"Bulk edit stopped because of an error. Reload the page to see what was "
+"saved."
+msgstr "由于出错，批量编辑已停止。请重新加载页面以查看已保存的内容。"
+
+msgid "Undo stopped because of an error."
+msgstr "由于出错，撤销已停止。"
+
+msgid "Select at least one row first."
+msgstr "请先至少选择一行。"
+
+msgid "Skipped"
+msgstr "已跳过"
+
+msgid "No change"
+msgstr "无变化"
+
+msgid "%1$s products will be checked. Showing the first %2$s."
+msgstr "将检查 %1$s 个产品。显示前 %2$s 个。"
+
+msgid "Confirm bulk edit"
+msgstr "确认批量编辑"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Yes, apply"
+msgstr "是，应用"
+
+msgid ""
+"Are you sure you want to update %1$s product(s)? You can undo this later "
+"from History."
+msgstr "确定要更新 %1$s 个产品吗？您之后可以在“历史记录”中撤销此操作。"
+
+msgid "Done %1$s of %2$s..."
+msgstr "已完成 %1$s / %2$s..."
+
+msgid "Bulk edit finished: %1$s changed, %2$s unchanged, %3$s skipped."
+msgstr "批量编辑完成：%1$s 个已更改，%2$s 个未更改，%3$s 个已跳过。"
+
+msgid "Select at least one category."
+msgstr "请至少选择一个分类。"
+
+msgid "The media library is not available on this page."
+msgstr "此页面上无法使用媒体库。"
+
+msgid "Choose product image"
+msgstr "选择产品图片"
+
+msgid "Use this image"
+msgstr "使用此图像"
+
+msgid "Showing %1$s-%2$s of %3$s records"
+msgstr "显示第 %1$s-%2$s 条，共 %3$s 条记录"
+
+msgid "Undo finished: %1$s changes restored, %2$s skipped."
+msgstr "撤销完成：已恢复 %1$s 项更改，已跳过 %2$s 项。"
+
+msgid "You can undo this from the History tab."
+msgstr "您可以在“历史记录”选项卡中撤销此操作。"
+
+msgid "Categories"
+msgstr "分类"
+
+msgid "Cost is above the sale price"
+msgstr "成本高于销售价格"
+
+msgid "Cost is above the regular price"
+msgstr "成本高于常规价格"
+
+msgid "Design preview: this action is connected in a later step."
+msgstr "设计预览：此操作将在后续步骤中接入。"
+
+msgid "Delete all variation product codes too?"
+msgstr "也要删除所有变体产品代码吗？"
+
+msgid "The WordPress media library could not be loaded."
+msgstr "无法加载 WordPress 媒体库。"
+
+msgid "Select Badge Image"
+msgstr "选择徽章图像"
+
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr "不支持的文件类型。请选择 SVG、PNG、WebP 或 JPEG 图像。"
+
+msgid "Active"
+msgstr "激活"
+
+msgid "Scheduled"
+msgstr "已调度"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Could not update the barcode preview."
+msgstr "无法更新条形码预览。"
+
+msgid "[%1$s] Out of stock: %2$s"
+msgstr "[%1$s] 缺货：%2$s"
+
+msgid "This product is now out of stock."
+msgstr "此产品现已缺货。"
+
+msgid "[%1$s] Low stock: %2$s"
+msgstr "[%1$s] 库存不足：%2$s"
+
+msgid "This product is running low on stock."
+msgstr "此产品库存不足。"
+
+msgid "Product: %s"
+msgstr "产品：%s"
+
+msgid "SKU: %s"
+msgstr "SKU：%s"
+
+msgid "Stock left: %s"
+msgstr "剩余库存：%s"
+
+msgid "Edit product: %s"
+msgstr "编辑产品：%s"
+
+msgid "Stock alerts"
+msgstr "库存警报"
+
+msgid "Out of stock"
+msgstr "缺货"
+
+msgid "Low stock"
+msgstr "库存不足"
+
+msgid "Nothing here."
+msgstr "这里没有内容。"
+
+msgid "+ %d more"
+msgstr "另外 %d 项"
+
+msgid "Open Bulk Product Editor"
+msgstr "打开批量产品编辑器"
+
+msgid "Order placed"
+msgstr "已下单"
+
+msgid "Order cancelled"
+msgstr "订单已取消"
+
+msgid "Refunded"
+msgstr "已退款"
+
+msgid "Manual edit"
+msgstr "手动编辑"
+
+msgid "Bulk edit"
+msgstr "批量编辑"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Other"
+msgstr "其他"
+
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin "
+"once, then try again."
+msgstr "历史记录表尚不存在。请先停用再启用插件一次，然后重试。"
+
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr "未找到历史记录。您在“管理产品”中保存的更改将显示在这里。"
+
+msgid "#%d (deleted)"
+msgstr "#%d（已删除）"
+
+msgid "System"
+msgstr "系统"
+
+msgid "Undone"
+msgstr "已撤销"
+
+msgid "Undo skipped"
+msgstr "撤销已跳过"
+
+msgid "Undo batch (%d)"
+msgstr "撤销批次（%d）"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "Standard"
+msgstr "标准"
+
+msgid "No shipping class"
+msgstr "无运费类别"
+
+msgid "No brand"
+msgstr "无品牌"
+
+msgid "Published"
+msgstr "已发布"
+
+msgid "Draft"
+msgstr "草稿"
+
+msgid "Pending"
+msgstr "待审核"
+
+msgid "Private"
+msgstr "私密"
+
+msgid "In stock"
+msgstr "有货"
+
+msgid "On backorder"
+msgstr "可延期交货"
+
+msgid "Do not allow"
+msgstr "不允许"
+
+msgid "Allow, notify"
+msgstr "允许，并通知客户"
+
+msgid "Allow"
+msgstr "允许"
+
+msgid "No products match your search or filters."
+msgstr "没有符合您的搜索或筛选条件的产品。"
+
+msgid "Select row"
+msgstr "选择行"
+
+msgid "Show variations"
+msgstr "显示变体"
+
+msgid "Edit this on each variation"
+msgstr "请在每个变体上单独编辑"
+
+msgid "Choose image"
+msgstr "选择图片"
+
+msgid "Remove image"
+msgstr "移除图片"
+
+msgid "(no title)"
+msgstr "（无标题）"
+
+msgid "tag 1, tag 2"
+msgstr "标签 1, 标签 2"
+
+msgid "Too many rows in one request."
+msgstr "单次请求中的行数过多。"
+
+msgid "Invalid batch."
+msgstr "无效的批次。"
+
+msgid "Nothing left to undo in this batch."
+msgstr "此批次中没有可撤销的内容。"
+
+msgid "An undo cannot be undone."
+msgstr "撤销操作无法再被撤销。"
+
+msgid "Product not found."
+msgstr "未找到产品。"
+
+msgid "You are not allowed to edit this product."
+msgstr "您无权编辑此产品。"
+
+msgid "\"%s\" cannot be edited here."
+msgstr "无法在此处编辑“%s”。"
+
+msgid "This field cannot be edited on this product."
+msgstr "此字段无法在此产品上编辑。"
+
+msgid "Invalid value."
+msgstr "无效的值。"
+
+msgid "Name cannot be empty."
+msgstr "名称不能为空。"
+
+msgid "Invalid status."
+msgstr "无效的状态。"
+
+msgid "Price must be a number, zero or more."
+msgstr "价格必须是不小于零的数字。"
+
+msgid "Weight must be a number, zero or more."
+msgstr "重量必须是不小于零的数字。"
+
+msgid "Invalid dimensions."
+msgstr "无效的尺寸。"
+
+msgid "Dimensions must be numbers, zero or more."
+msgstr "尺寸必须是不小于零的数字。"
+
+msgid "Invalid tax class."
+msgstr "无效的税率类别。"
+
+msgid "Stock quantity must be a whole number."
+msgstr "库存数量必须是整数。"
+
+msgid "Invalid stock status."
+msgstr "无效的库存状态。"
+
+msgid "Invalid backorders value."
+msgstr "无效的延期交货设置。"
+
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr "低库存阈值必须是不小于零的整数。"
+
+msgid "Invalid shipping class."
+msgstr "无效的运费类别。"
+
+msgid "Invalid category."
+msgstr "无效的分类。"
+
+msgid "Invalid brand."
+msgstr "无效的品牌。"
+
+msgid "Invalid image."
+msgstr "无效的图片。"
+
+msgid "Invalid field."
+msgstr "无效的字段。"
+
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "产品代码只能包含字母、数字和连字符。"
+
+msgid "Product Code must be at least 4 characters long."
+msgstr "产品代码必须至少 4 个字符长。"
+
+msgid "Product Code cannot exceed 20 characters."
+msgstr "产品代码不能超过 20 个字符。"
+
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr "发现重复的产品代码。请使用唯一的代码。"
+
+msgid "Bulk editing is turned off in Settings."
+msgstr "批量编辑已在设置中关闭。"
+
+msgid "Choose an action."
+msgstr "请选择一个操作。"
+
+msgid "Choose a field this action can be used on."
+msgstr "请选择可使用此操作的字段。"
+
+msgid "Enter a valid number."
+msgstr "请输入有效的数字。"
+
+msgid "Choose a value from the list."
+msgstr "请从列表中选择一个值。"
+
+msgid "Enter the text to find."
+msgstr "请输入要查找的文本。"
+
+msgid "Enter a prefix or a suffix."
+msgstr "请输入前缀或后缀。"
+
+msgid "Choose two different fields to copy between."
+msgstr "请选择两个不同的字段进行复制。"
+
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to "
+"generate codes."
+msgstr "产品代码在此处只能清除。请使用产品代码模块来生成代码。"
+
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the "
+"filter."
+msgstr "产品过多。一次批量编辑最多可更改 %d 个产品：请缩小筛选范围。"
+
+msgid "The current value is empty."
+msgstr "当前值为空。"
+
+msgid "Stock would go below 0."
+msgstr "库存将低于 0。"
+
+msgid "The result would be below 0."
+msgstr "结果将低于 0。"
+
+msgid "The source field is empty."
+msgstr "源字段为空。"
+
+msgid "Use the Product Code module to generate codes."
+msgstr "请使用产品代码模块来生成代码。"
+
+msgid "Unknown action."
+msgstr "未知的操作。"
+
+msgid "No products to edit."
+msgstr "没有可编辑的产品。"
+
+msgid "Bulk Product Editor Usage"
+msgstr "批量产品编辑器使用情况"
+
+msgid "%s min"
+msgstr "%s 分钟"
+
+msgid "%s hrs"
+msgstr "%s 小时"
+
+msgid "Products changed"
+msgstr "已更改的产品"
+
+msgid "Bulk edits"
+msgstr "批量编辑次数"
+
+msgid "Time saved (estimated)"
+msgstr "节省的时间（估算）"
+
+msgid "Last %d day"
+msgstr "最近 %d 天"
+
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr "已记录 %1$s 次订单库存变动 · 已撤销 %2$s 次批量编辑"
+
+msgid "Basic"
+msgstr "基本"
+
+msgid "Identifiers"
+msgstr "标识"
+
+msgid "Pricing"
+msgstr "价格"
+
+msgid "Stock"
+msgstr "库存"
+
+msgid "Shipping"
+msgstr "运输"
+
+msgid "Content"
+msgstr "内容"
+
+msgid "Bulk Product Editor settings were reset to default."
+msgstr "批量产品编辑器设置已重置为默认值。"
+
+msgid "Stock quantity"
+msgstr "库存数量"
+
+msgid "Regular price"
+msgstr "常规价格"
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Edit products, prices and stock in one table."
+msgstr "在一个表格中编辑产品、价格和库存。"
+
+msgid "Manage Products"
+msgstr "管理产品"
+
+msgid "History"
+msgstr "历史记录"
+
+msgid "Total products"
+msgstr "产品总数"
+
+msgid "Product Code"
+msgstr "产品代码"
+
+msgid "Product"
+msgstr "产品"
+
+msgid "Apply"
+msgstr "申请"
+
+msgid "Price"
+msgstr "价格"
+
+msgid "Save Changes"
+msgstr "保存更改"
+
+msgid "Pickup Date"
+msgstr "提货日期"
+
+msgid "Delivery Date"
+msgstr "交货日期"
+
+msgid "Pickup Time"
+msgstr "提货时间"
+
+msgid "Delivery Time"
+msgstr "交货时间"
+
+msgid "Delivery Date:"
+msgstr "交货日期："
+
+msgid "Delivery Time:"
+msgstr "交货时间："
+
+msgid "Pickup Date:"
+msgstr "提货日期："
+
+msgid "Pickup Time:"
+msgstr "提货时间："
+
+msgid "Change delivery date"
+msgstr "更改交货日期"
+
+msgid "Previous month"
+msgstr "上一个月"
+
+msgid "Next month"
+msgstr "下个月"
+
+msgid "Apply date"
+msgstr "申请日期"
+
+msgid "Change pickup date"
+msgstr "更改提货日期"
+
+msgid "Pickup"
+msgstr "提货"
+
+msgid "Delivery"
+msgstr "配送"
+
+msgid "Date:"
+msgstr "日期："
+
+msgid "Time:"
+msgstr "时间："
+
+msgid "Delivery Information"
+msgstr "配送信息"
+
+msgid "Earlier Delivery Fee: %s"
+msgstr "提前配送费：%s"
+
+msgid "Changing the delivery date is not allowed."
+msgstr "不允许更改配送日期。"
+
+msgid "That pickup date is not available. Please choose another date."
+msgstr "该提货日期不可用。请另选其他日期。"
+
+msgid "Pickup is not available."
+msgstr "提货不可用。"
+
+msgid "That date is not available. Please choose another date."
+msgstr "该日期不可用。请另选其他日期。"
+
+msgid "You must be logged in to change this order."
+msgstr "您必须登录才能更改此订单。"
+
+msgid "This order could not be found."
+msgstr "找不到此订单。"
+
+msgid "Delivery Date is not available."
+msgstr "配送日期不可用。"
+
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater "
+"than the total delivery time (Packaging + Shipping)."
+msgstr "之前的配送天数已调整为 %d 天，因为它不能大于总配送时间（包装 + 运送）。"
+
+msgid "Unable to update delivery option."
+msgstr "无法更新配送选项。"
+
+msgid "This delivery option is not available."
+msgstr "此配送选项不可用。"
+
+msgid "Unable to calculate the delivery date."
+msgstr "无法计算配送日期。"
+
+msgid "This delivery date is not available."
+msgstr "此配送日期不可用。"
+
+msgid "Quick Delivery"
+msgstr "快速配送"
+
+msgid "Manage delivery and pickup dates and times."
+msgstr "管理配送和提货日期及时间。"
+
+msgid "Delivery Date & Time"
+msgstr "配送日期和时间"
+
+msgid "Pickup Date & Time"
+msgstr "提货日期和时间"
+
+msgid "Display Settings"
+msgstr "显示设置"
+
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr "配置配送日期要求和预计配送设置。"
+
+msgid "Enable Delivery Date"
+msgstr "启用配送日期"
+
+msgid "Date Format"
+msgstr "日期格式"
+
+msgid ""
+"The frontend will use the date format configured in WordPress General "
+"Settings."
+msgstr "前端将使用WordPress常规设置中配置的日期格式。"
+
+msgid "Change Date Format"
+msgstr "更改日期格式"
+
+msgid "Packaging"
+msgstr "包装"
+
+msgid "Number of working days required to process and package the order."
+msgstr "处理和包装订单所需的工作日数量。"
+
+msgid "Days"
+msgstr "天数"
+
+msgid "Shipping Time"
+msgstr "运输时间"
+
+msgid "Number of working days required to deliver the order after processing."
+msgstr "处理后交付订单所需的工作日数量。"
+
+msgid "Unavailable Days"
+msgstr "不可用天数"
+
+msgid "Select the weekdays when delivery is not available."
+msgstr "选择交付不可用的工作日。"
+
+msgid "Sunday"
+msgstr "星期日"
+
+msgid "Monday"
+msgstr "星期一"
+
+msgid "Tuesday"
+msgstr "星期二"
+
+msgid "Wednesday"
+msgstr "星期三"
+
+msgid "Thursday"
+msgstr "星期四"
+
+msgid "Friday"
+msgstr "星期五"
+
+msgid "Saturday"
+msgstr "星期六"
+
+msgid "Note:"
+msgstr "注意："
+
+msgid "Change Delivery Date"
+msgstr "更改交付日期"
+
+msgid ""
+"Allow customers to change their calculated delivery date within a defined "
+"date range."
+msgstr "允许客户在定义的日期范围内更改其计算的交付日期。"
+
+msgid "Allow Customer to Change Date"
+msgstr "允许客户更改日期"
+
+msgid ""
+"Allow customers to change their delivery date within the available date "
+"range"
+msgstr "允许客户在可用日期范围内更改其交付日期"
+
+msgid "Previous Delivery Days"
+msgstr "先前交付天数"
+
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer"
+" can select."
+msgstr "客户可以选择的计算交付日期之前的最大天数。"
+
+msgid "Delivery Date Limit"
+msgstr "交付日期限制"
+
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer "
+"can select."
+msgstr "客户可以选择的计算交付日期之后的最大天数。"
+
+msgid ""
+"Set an extra fee for delivery dates before the calculated delivery date."
+msgstr "为计算交付日期之前的交付日期设置额外费用。"
+
+msgid "Enable Quick Delivery"
+msgstr "启用快速交付"
+
+msgid "Quick Delivery Options"
+msgstr "快速交付选项"
+
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery "
+"dates are based on the Previous Delivery Days setting. For example, if "
+"Previous Delivery Days is set to 5, the previous 5 available delivery days "
+"will be shown, excluding disabled weekdays."
+msgstr ""
+"选择一个更早的交付日期并输入其额外费用。快速交付日期基于先前交付天数设置。例如，如果先前交付天数设置为5，则将显示之前的5个可用交付天，排除禁用的工作日。"
+
+msgid "(Unavailable)"
+msgstr "(不可用)"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "You can add a maximum of %d delivery options."
+msgstr "您最多可以添加 %d 种配送选项。"
+
+msgid "Add Delivery Option"
+msgstr "添加配送选项"
+
+msgid "Configure default and custom delivery time ranges."
+msgstr "配置默认和自定义的配送时间范围。"
+
+msgid "Add Time"
+msgstr "添加时间"
+
+msgid "Add a specific delivery time for this delivery date."
+msgstr "为此配送日期添加一个具体的配送时间。"
+
+msgid "Start Time"
+msgstr "开始时间"
+
+msgid "End Time"
+msgstr "结束时间"
+
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr "配置取件日期要求和预计取件设置。"
+
+msgid "Enable Pickup Date & Time"
+msgstr "启用取件日期和时间"
+
+msgid "Pickup Location"
+msgstr "取件地点"
+
+msgid ""
+"Manage the pickup locations available to customers from WooCommerce "
+"settings."
+msgstr "通过 WooCommerce 设置管理客户可用的取件地点。"
+
+msgid "Manage Pickup Locations"
+msgstr "管理取件地点"
+
+msgid "Processing"
+msgstr "处理中"
+
+msgid ""
+"Number of working days required to prepare the order before it is ready for "
+"pickup."
+msgstr "准备订单所需的工作日数，在订单准备好取件之前。"
+
+msgid "Pickup Date Limit"
+msgstr "取件日期限制"
+
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can "
+"select."
+msgstr "客户可以选择的计算取件日期后额外的天数。"
+
+msgid "Configure default and custom pickup time ranges."
+msgstr "配置默认和自定义的取件时间范围。"
+
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr "为所选取件日期添加一个具体的取件时间。"
+
+msgid "Where to Show Delivery Information"
+msgstr "显示配送信息的位置"
+
+msgid "Choose where delivery date and time information should appear."
+msgstr "选择配送日期和时间信息应显示的位置。"
+
+msgid "Product Page"
+msgstr "产品页面"
+
+msgid "Cart Page"
+msgstr "购物车页面"
+
+msgid "Checkout Page"
+msgstr "结账页面"
+
+msgid "My Account Page"
+msgstr "我的帐户页面"
+
+msgid "Order Details"
+msgstr "订单详情"
+
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View"
+" Order page."
+msgstr "在我的帐户 → 订单 → 查看订单 页面上显示配送或取件日期和时间。"
+
+msgid "Admin Order"
+msgstr "管理员订单"
+
+msgid "Invoice / Packing Slip"
+msgstr "发票 / 包装单"
+
+msgid "Invoice"
+msgstr "发票"
+
+msgid "Invoice No."
+msgstr "发票编号"
+
+msgid "Delivery Note"
+msgstr "送货单"
+
+msgid "Delivery Note No."
+msgstr "送货单编号"
+
+msgid "Invalid order."
+msgstr "无效的订单。"
+
+msgid "Permission denied."
+msgstr "权限被拒绝。"
+
+msgid "Documents"
+msgstr "文档"
+
+msgid "Generate %s"
+msgstr "生成 %s"
+
+msgid "generated"
+msgstr "已生成"
+
+msgid "already existed (skipped)"
+msgstr "已经存在（跳过）"
+
+msgid "removed"
+msgstr "已删除"
+
+msgid "could not be processed"
+msgstr "无法处理"
+
+msgid "Order not found."
+msgstr "未找到订单。"
+
+msgid "This document is switched off in ElevateStore settings."
+msgstr "此文档在 ElevateStore 设置中已关闭。"
+
+msgid "This document has not been generated for this order."
+msgstr "此订单尚未生成此文档。"
+
+msgid "No documents found for the selected orders."
+msgstr "未找到所选订单的文档。"
+
+msgid "Document is being generated, please try again."
+msgstr "文档正在生成，请重试。"
+
+msgid "This document is disabled in ElevateStore settings."
+msgstr "此文档在 ElevateStore 设置中已禁用。"
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "Back to Orders"
+msgstr "返回订单"
+
+msgid "%d order(s) could not be processed."
+msgstr "无法处理 %d 个订单。"
+
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr "PDF 库不可用。请检查 Composer 自动加载器。"
+
+msgid "Print %s"
+msgstr "打印 %s"
+
+msgid "You are not allowed to view this document."
+msgstr "您无权查看此文档。"
+
+msgid "This document is not available for this order yet."
+msgstr "此订单尚未提供该文档。"
+
+msgid "The document could not be created."
+msgstr "文档无法创建。"
+
+msgid "Barcode"
+msgstr "条形码"
+
+msgid "Qty"
+msgstr "数量"
+
+msgid "Tax"
+msgstr "税"
+
+msgid "Discount"
+msgstr "折扣"
+
+msgid "Total"
+msgstr "总计"
+
+msgid "No order products available."
+msgstr "没有可用的订单产品。"
+
+msgid "Attempt to print declaration block with missing selector"
+msgstr "尝试打印缺少选择器的声明块"
+
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr "为 WooCommerce 订单创建和管理发票和送货单。"
+
+msgid "Delivery note"
+msgstr "送货单"
+
+msgid "General Settings"
+msgstr "常规设置"
+
+msgid "Enable Invoice"
+msgstr "启用发票"
+
+msgid "Invoice Title"
+msgstr "发票标题"
+
+msgid "Invoice Number Format"
+msgstr "发票编号格式"
+
+msgid "Next Invoice Number"
+msgstr "下一个发票编号"
+
+msgid "Invoice Detail"
+msgstr "发票详细信息"
+
+msgid "Show Invoice Number"
+msgstr "显示发票编号"
+
+msgid "Show Invoice Date"
+msgstr "显示发票日期"
+
+msgid "Show Order Number"
+msgstr "显示订单编号"
+
+msgid "Show Order Date"
+msgstr "显示订单日期"
+
+msgid "store Details"
+msgstr "商店详情"
+
+msgid "Show Store Details "
+msgstr "显示商店详情"
+
+msgid "Show Store Logo"
+msgstr "显示商店logo"
+
+msgid "Customer Details"
+msgstr "客户详情"
+
+msgid "Show Billing Address"
+msgstr "显示账单地址"
+
+msgid "Show Shipping Address"
+msgstr "显示配送地址"
+
+msgid "Show Customer Phone"
+msgstr "显示客户电话"
+
+msgid "Show Customer Email"
+msgstr "显示客户邮箱"
+
+msgid "Delivery Details"
+msgstr "配送详情"
+
+msgid "Show Delivery Date"
+msgstr "显示送货日期"
+
+msgid "Show Delivery Time"
+msgstr "显示交货时间"
+
+msgid "Show Payment Method"
+msgstr "显示支付方式"
+
+msgid "Show Shipping Method"
+msgstr "显示运输方式"
+
+msgid "Show Customer Note"
+msgstr "显示客户备注"
+
+msgid "Product Table"
+msgstr "产品表"
+
+msgid "Show SKU"
+msgstr "显示SKU"
+
+msgid "Show Product Code"
+msgstr "显示产品编码"
+
+msgid "Show Barcode"
+msgstr "显示条形码"
+
+msgid "Show Quantity"
+msgstr "显示数量"
+
+msgid "Show Product Price"
+msgstr "显示产品价格"
+
+msgid "Show Discount"
+msgstr "显示折扣"
+
+msgid "Show Tax"
+msgstr "显示税"
+
+msgid "Tax / GST Details"
+msgstr "税 / GST 详情"
+
+msgid "Show Tax Rate"
+msgstr "显示税率"
+
+msgid "Footer & Terms Details"
+msgstr "页脚和条款详情"
+
+msgid "Show Footer"
+msgstr "显示页脚"
+
+msgid "Show Terms & Conditions"
+msgstr "显示条款和条件"
+
+msgid "Show Return Policy"
+msgstr "显示退货政策"
+
+msgid "Enable Delivery Note"
+msgstr "启用送货单"
+
+msgid "Document Title"
+msgstr "文档标题"
+
+msgid "Next Delivery Note Number"
+msgstr "下一个送货单编号"
+
+msgid "Show Delivery Note Number"
+msgstr "显示送货单编号"
+
+msgid "Store Details"
+msgstr "店铺详情"
+
+msgid "Show Store Details"
+msgstr "显示店铺详情"
+
+msgid "Product Details"
+msgstr "产品详情"
+
+msgid "Show Prices"
+msgstr "显示价格"
+
+msgid "Footer Details"
+msgstr "页脚详情"
+
+msgid "Company / Store Information"
+msgstr "公司 / 店铺信息"
+
+msgid "Upload Logo"
+msgstr "上传logo"
+
+msgid "Recommended size: 200 x 80px"
+msgstr "推荐尺寸：200 x 80px"
+
+msgid "Choose Logo"
+msgstr "选择徽标"
+
+msgid "Store Name"
+msgstr "商店名称"
+
+msgid "Address"
+msgstr "地址"
+
+msgid "Primary Color"
+msgstr "主色"
+
+msgid "Paper Size"
+msgstr "纸张大小"
+
+msgid "A4"
+msgstr "A4"
+
+msgid "A5"
+msgstr "A5"
+
+msgid "Letter"
+msgstr "信纸"
+
+msgid "Phone"
+msgstr "电话"
+
+msgid "Email"
+msgstr "电子邮件"
+
+msgid "Website"
+msgstr "网站"
+
+msgid "Footer Settings"
+msgstr "页脚设置"
+
+msgid "Footer Text"
+msgstr "页脚文本"
+
+msgid "Terms & Conditions"
+msgstr "条款和条件"
+
+msgid "Return Policy"
+msgstr "退货政策"
+
+msgid "Pending payment"
+msgstr "待付款"
+
+msgid "On hold"
+msgstr "挂起"
+
+msgid "Completed"
+msgstr "已完成"
+
+msgid "Cancelled"
+msgstr "已取消"
+
+msgid "Failed"
+msgstr "失败"
+
+msgid "Email Attachments"
+msgstr "电子邮件附件"
+
+msgid "Invoice PDF"
+msgstr "发票 PDF"
+
+msgid "Adds the invoice as a PDF file."
+msgstr "将发票添加为 PDF 文件。"
+
+msgid "Delivery note PDF"
+msgstr "送货单 PDF"
+
+msgid "Adds the delivery note as a PDF file."
+msgstr "将送货单添加为 PDF 文件。"
+
+msgid "Customer emails only"
+msgstr "仅客户电子邮件"
+
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr "管理员和其他内部电子邮件将不接收 PDF。"
+
+msgid "Show download links in email"
+msgstr "在电子邮件中显示下载链接"
+
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "在电子邮件正文中添加发票和送货单链接。"
+
+msgid "Order statuses"
+msgstr "订单状态"
+
+msgid "Duplicate order"
+msgstr "重复订单"
+
+msgid "Duplicate Order"
+msgstr "重复订单"
+
+msgid "Duplicate"
+msgstr "重复"
+
+msgid "%d order duplicated successfully."
+msgstr "成功复制了 %d 个订单。"
+
+msgid "Order duplicated successfully."
+msgstr "订单复制成功。"
+
+msgid "View new order"
+msgstr "查看新订单"
+
+msgid "Duplicated from order #%s."
+msgstr "从订单 #%s 复制的。"
+
+msgid ""
+"Duplicate WooCommerce orders from the orders list or the single order "
+"screen."
+msgstr "从订单列表或单个订单页面复制 WooCommerce 订单。"
+
+msgid "Duplicate Order Notes"
+msgstr "复制订单备注"
+
+msgid "Duplicate Coupons"
+msgstr "复制优惠券"
+
+msgid "Duplicate Fees"
+msgstr "复制费用"
+
+msgid "Duplicate Shipping"
+msgstr "复制运费"
+
+msgid "Duplicated Order Status"
+msgstr "复制的订单状态"
+
+msgid "Pending Payment"
+msgstr "待付款"
+
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: 无法读取上传的文件。"
+
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr "ElevateStore: 此 SVG 文件包含脚本，无法上传。"
+
+msgid "Choose a badge to display for this product."
+msgstr "选择一个徽章以显示该产品。"
+
+msgid "Custom Badge Text"
+msgstr "自定义徽章文本"
+
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "仅在上方选择了 “自定义” 时显示。"
+
+msgid "None"
+msgstr "无"
+
+msgid "Sale"
+msgstr "促销"
+
+msgid "New"
+msgstr "新"
+
+msgid "Featured"
+msgstr "推荐"
+
+msgid "Bestseller"
+msgstr "畅销"
+
+msgid "Low Stock"
+msgstr "库存低"
+
+msgid "New Trending"
+msgstr "新趋势"
+
+msgid "Recently Added"
+msgstr "最近添加"
+
+msgid "Out of Stock"
+msgstr "缺货"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Badge Design"
+msgstr "徽章设计"
+
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control "
+"over appearance and placement."
+msgstr "为您的产品添加手动、自动和动态徽章，完全控制外观和位置。"
+
+msgid "Badge Appearance"
+msgstr "徽章外观"
+
+msgid "Scheduling"
+msgstr "调度"
+
+msgid "Badge Sources"
+msgstr "徽章来源"
+
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr "选择允许在您的产品上显示的徽章来源。"
+
+msgid "Enable Manual Badges"
+msgstr "启用手动徽章"
+
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr "开启此选项可以从产品编辑 → 库存 → 徽章中为单个产品选择徽章。"
+
+msgid "Enable Badge Content"
+msgstr "启用徽章内容"
+
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a "
+"custom badge design and customize its text, colors, and appearance from "
+"Badge Appearance."
+msgstr "开启此选项以在您的产品上显示徽章内容。您可以选择自定义徽章设计，并从徽章外观中自定义其文本、颜色和外观。"
+
+msgid "Enable Automatic Badges"
+msgstr "启用自动徽章"
+
+msgid ""
+"Turn this on to automatically show badges when products match the selected "
+"badge rules."
+msgstr "开启此选项以在产品符合所选徽章规则时自动显示徽章。"
+
+msgid "Automatic Badge Rules"
+msgstr "自动徽章规则"
+
+msgid "Automatically display a badge on products that match these conditions."
+msgstr "在符合这些条件的产品上自动显示徽章。"
+
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current "
+"one first."
+msgstr "一次只能有一个自动徽章规则处于激活状态。请先关闭当前规则。"
+
+msgid "Sale Badge"
+msgstr "促销徽章"
+
+msgid "New Arrival Badge"
+msgstr "新品徽章"
+
+msgid "Featured Badge"
+msgstr "推荐徽章"
+
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> "
+"Catalog visibility -> Featured)."
+msgstr "在标记为推荐的产品上自动显示（产品编辑屏幕 -> 目录可见性 -> 推荐）。"
+
+msgid "Best Seller Badge"
+msgstr "畅销徽章"
+
+msgid "Low Stock Badge"
+msgstr "低库存徽章"
+
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). "
+"Requires \"Manage stock?\" to be enabled on the product."
+msgstr ""
+"当产品的库存数量降到或低于您的 WooCommerce “低库存阈值”（设置 -> 产品 -> 库存）时自动显示。需要在产品上启用“管理库存？”。"
+
+msgid "Out of Stock Badge"
+msgstr "缺货徽章"
+
+msgid "Trending Badge"
+msgstr "流行徽章"
+
+msgid "Recently Added Badge"
+msgstr "最近添加徽章"
+
+msgid "Popular Badge"
+msgstr "热门徽章"
+
+msgid "Where to Show Badges"
+msgstr "徽章显示位置"
+
+msgid "Choose where badges are allowed to appear across your store."
+msgstr "选择徽章在您商店中允许出现的位置。"
+
+msgid "Shop Page"
+msgstr "商店页面"
+
+msgid "Category Page"
+msgstr "分类页面"
+
+msgid "Related Products"
+msgstr "相关产品"
+
+msgid "Badge Content Type"
+msgstr "徽章内容类型"
+
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr "使用彩色文本徽章，或者替换为图形图像徽章。"
+
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr "当自动徽章关闭时，这些设置是可用的。"
+
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under "
+"Badge Sources in General Settings to unlock and use these settings."
+msgstr "徽章内容当前已禁用。在常规设置中的徽章来源下打开\"启用徽章内容\"以解锁并使用这些设置。"
+
+msgid "Text Badge"
+msgstr "文本徽章"
+
+msgid "A colored label with your own text"
+msgstr "带有自定义文本的彩色标签"
+
+msgid "Image Badge"
+msgstr "图像徽章"
+
+msgid "Upload your own graphic instead"
+msgstr "上传要使用的自定义图像。"
+
+msgid "Badge Designs"
+msgstr "徽章设计"
+
+msgid "Badge Text"
+msgstr "徽章文本"
+
+msgid "Enter the text you want to display on the badge"
+msgstr "输入您想显示在徽章上的文本"
+
+msgid "Background Color"
+msgstr "背景颜色"
+
+msgid "Text Color"
+msgstr "文本颜色"
+
+msgid "Badge Shadow"
+msgstr "徽章阴影"
+
+msgid "Custom Image"
+msgstr "自定义图像"
+
+msgid "Upload the image you want to use for this badge."
+msgstr "上传要用于此徽章的图像。"
+
+msgid "Upload Badge"
+msgstr "上传徽章"
+
+msgid "Replace Badge"
+msgstr "替换徽章"
+
+msgid "Remove Badge"
+msgstr "移除徽章"
+
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "支持: SVG, PNG, WebP, JPEG"
+
+msgid "Recommended: 256×256 transparent image"
+msgstr "推荐: 256×256 透明图像"
+
+msgid "Look & Feel"
+msgstr "外观与感觉"
+
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr "选择徽章的外观以及它在您的产品上出现的位置。"
+
+msgid "Select where you want this badge to appear on your products."
+msgstr "选择您希望此徽章在产品上出现的位置。"
+
+msgid "All Products"
+msgstr "所有产品"
+
+msgid "On Sale"
+msgstr "热销"
+
+msgid "New Arrival"
+msgstr "新品到货"
+
+msgid "Best Seller"
+msgstr "最佳销售品"
+
+msgid "Trending"
+msgstr "热门"
+
+msgid "Popular"
+msgstr "流行"
+
+msgid "Badge Size"
+msgstr "徽章尺寸"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Badge Position"
+msgstr "徽章位置"
+
+msgid "Top Left"
+msgstr "左上"
+
+msgid "Top Right"
+msgstr "右上"
+
+msgid "Bottom Left"
+msgstr "左下"
+
+msgid "Bottom Right"
+msgstr "右下"
+
+msgid "Badge Animation"
+msgstr "徽章动画"
+
+msgid "Fade"
+msgstr "淡入"
+
+msgid "Bounce"
+msgstr "弹跳"
+
+msgid "Pulse"
+msgstr "脉冲"
+
+msgid "Badge Scheduling"
+msgstr "徽章调度"
+
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr "设置开始和结束日期以控制徽章的显示时间。"
+
+msgid "Enable Scheduling"
+msgstr "启用调度"
+
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr "您的徽章将在开始日期/时间显示，并在结束日期/时间自动隐藏。"
+
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr "计划时间遵循您的 WordPress 时区：%1$s (%2$s)。"
+
+msgid "Current Status"
+msgstr "当前状态"
+
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or "
+"has ended."
+msgstr "显示您的徽章调度是否当前处于活动中、待开始或已结束。"
+
+msgid "Start Date"
+msgstr "开始日期"
+
+msgid "End Date"
+msgstr "结束日期"
+
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. "
+"We created a compatible barcode value \"%2$s\" automatically. Your Product "
+"Code remains unchanged."
+msgstr "您的产品代码 \"%1$s\" 包含一个 %3$s 不支持的字符。我们自动创建了一个兼容的条形码值 \"%2$s\"。您的产品代码保持不变。"
+
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "值必须是可打印的 ASCII 字符（32-126）。"
+
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 "
+"for codes with other characters."
+msgstr "Code 39（在此插件中）仅支持 A-Z 和 0-9 字符。对于包含其他字符的代码，请使用 Code 128。"
+
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check "
+"digit)."
+msgstr "EAN-13 需要 12 或 13 位数字（第 13 位必须是有效的校验位）。"
+
+msgid ""
+"EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr "EAN-8 需要 7 或 8 位数字（第 8 位必须是有效的校验位）."
+
+msgid "Print Label"
+msgstr "打印标签"
+
+msgid "Print Barcode Labels"
+msgstr "打印条形码标签"
+
+msgid "You are not allowed to print barcode labels."
+msgstr "您没有权限打印条形码标签。"
+
+msgid "Barcode Labels"
+msgstr "条形码标签"
+
+msgid ""
+"One or more selected products are invalid or you do not have permission to "
+"access them."
+msgstr "一个或多个所选产品无效，或者您没有权限访问它们。"
+
+msgid "Please select at least one product to print barcode labels."
+msgstr "请至少选择一个产品以打印条形码标签。"
+
+msgid ""
+"One or more selected products are invalid. Please select the products again "
+"and try printing the barcode labels."
+msgstr "一个或多个所选产品无效。请重新选择产品并尝试打印条形码标签。"
+
+msgid ""
+"You are not allowed to print barcode labels for one or more selected "
+"products."
+msgstr "您没有权限为一个或多个所选产品打印条形码标签。"
+
+msgid ""
+"Security check failed. Please return to the Products page and try printing "
+"the barcode labels again."
+msgstr "安全检查失败。请返回产品页面并再次尝试打印条形码标签。"
+
+msgid ""
+"No products were selected for barcode printing. Please return to the "
+"Products page and select at least one product."
+msgstr "没有选择用于条形码打印的产品。请返回产品页面并至少选择一个产品。"
+
+msgid "Value cannot be empty."
+msgstr "值不能为空。"
+
+msgid ""
+"Value is too long to encode as a QR code (max 134 bytes with this "
+"generator)."
+msgstr "值太长，无法编码为二维码（使用此生成器的最大值为134字节）。"
+
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check "
+"digit)."
+msgstr "UPC-A 需要 11 或 12 个数字（第 12 位必须是有效的校验位）。"
+
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check"
+" digit)."
+msgstr "UPC-E 需要 8 位数字代码（系统位 + 6 位数据位 + 校验位）。"
+
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code "
+"assigned."
+msgstr "没有可打印的条形码。请确保所选产品分配了产品代码。"
+
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your "
+"choice."
+msgstr "从每个产品的产品代码生成条形码，选择您喜欢的格式。"
+
+msgid "Advanced Settings"
+msgstr "高级设置"
+
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product "
+"Code module, so make sure a product has a code assigned before expecting a "
+"barcode."
+msgstr "条形码是从高级产品代码模块存储的产品代码生成的，因此在期待条形码之前，请确保产品分配了代码。"
+
+msgid "Barcode Label"
+msgstr "条形码标签"
+
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit"
+" pages. The default label is Barcode."
+msgstr "设置在产品编辑和变体编辑页面上条形码上方显示的标签。默认标签为条形码。"
+
+msgid "Label Text"
+msgstr "标签文本"
+
+msgid "Barcode Type"
+msgstr "条形码类型"
+
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every "
+"barcode the plugin generates."
+msgstr "选择您的整个商店使用一种条形码类型。更改后将更新插件生成的每个条形码。"
+
+msgid "Where to Show Barcodes"
+msgstr "条形码显示位置"
+
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr "选择条形码允许出现在您商店中的位置。"
+
+msgid "Single Product Page"
+msgstr "单个产品页面"
+
+msgid "Admin Orders"
+msgstr "管理员订单"
+
+msgid "Barcode Labels (Bulk Print)"
+msgstr "条形码标签（批量打印）"
+
+msgid "Text & Labels"
+msgstr "文本和标签"
+
+msgid "Show Human Readable Text"
+msgstr "显示可读文本"
+
+msgid "Show Product Name"
+msgstr "显示产品名称"
+
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr "无效的前缀 %s。仅允许字母、数字和连字符。"
+
+msgid "Enter unique product code."
+msgstr "请输入唯一的产品代码。"
+
+msgid "%d product code generated successfully."
+msgstr "成功生成 %d 个产品代码。"
+
+msgid "%d product code deleted successfully."
+msgstr "成功删除 %d 个产品代码。"
+
+msgid "Generate Product Codes"
+msgstr "生成产品代码"
+
+msgid "Delete Product Codes"
+msgstr "删除产品代码"
+
+msgid "All Product Codes"
+msgstr "所有产品代码"
+
+msgid "Has Product Code"
+msgstr "有产品代码"
+
+msgid "No Product Code"
+msgstr "没有产品代码"
+
+msgid "Add and manage product codes with auto generation support."
+msgstr "添加和管理具有自动生成支持的产品代码。"
+
+msgid "Code Labels"
+msgstr "代码标签"
+
+msgid "Field Title"
+msgstr "字段标题"
+
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr "在产品编辑页面中显示为产品代码标签。"
+
+msgid "Products Column Title"
+msgstr "产品列标题"
+
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products "
+"list."
+msgstr "在 WooCommerce 产品列表中显示为产品代码列标题。"
+
+msgid "Auto-Generate Product Code for New Products"
+msgstr "为新产品自动生成产品代码"
+
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr "在没有手动输入产品代码时，自动生成唯一的产品代码。当可用时使用配置的前缀。"
+
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "批量自动生成产品代码"
+
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" "
+"bulk action on the Products page."
+msgstr "使用产品页面上的 \"生成产品代码\" 批量操作生成自动产品代码。"
+
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "启用自动生成简单产品代码"
+
+msgid "Simple Product Code Prefix"
+msgstr "简单产品代码前缀"
+
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes "
+"like SIM-{Product ID}."
+msgstr "仅用于自动生成的产品代码。示例：SIM- → 生成像 SIM-{Product ID} 的代码。"
+
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "启用自动生成变体产品代码"
+
+msgid "Variable Product Code Prefix"
+msgstr "可变产品代码前缀"
+
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes "
+"like VAR-{Product ID}."
+msgstr "仅用于自动生成的产品代码。示例：VAR- → 生成像 VAR-{Product ID} 的代码。"
+
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "启用自动生成分组产品代码"
+
+msgid "Grouped Product Code Prefix"
+msgstr "分组产品代码前缀"
+
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes "
+"like GRP-{Product ID}."
+msgstr "仅用于自动生成的产品代码。示例：GRP- → 生成代码如 GRP-{Product ID}。"
+
+msgid "Enable Auto Generate External Product Code"
+msgstr "启用自动生成外部产品代码"
+
+msgid "External Product Code Prefix"
+msgstr "外部产品代码前缀"
+
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes "
+"like EXT-{Product ID}."
+msgstr "仅用于自动生成的产品代码。示例：EXT- → 生成代码如 EXT-{Product ID}。"
+
+msgid "Where to Show Product Codes"
+msgstr "显示产品代码的位置"
+
+msgid "Choose where you want to display product codes."
+msgstr "选择您希望显示产品代码的位置。"
+
+msgid "Show Bulk Code Actions"
+msgstr "显示批量代码操作"
+
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr "显示或隐藏生成代码和删除代码的批量操作。"
+
+msgid "Hide Product Code When Empty"
+msgstr "当为空时隐藏产品代码"
+
+msgid "Product Admin Column"
+msgstr "产品管理列"
+
+msgid "Order Emails"
+msgstr "订单邮件"
+
+msgid "Close notification"
+msgstr "关闭通知"
+
+msgid "Close chat"
+msgstr "关闭聊天"
+
+msgid "Invalid module."
+msgstr "无效的模块。"
+
+msgid ""
+"Allow customers to contact or place product enquiries through WhatsApp."
+msgstr "允许客户通过 WhatsApp 联系或提出产品咨询。"
+
+msgid "Chat Window"
+msgstr "聊天窗口"
+
+msgid "Floating WhatsApp Button"
+msgstr "浮动 WhatsApp 按钮"
+
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp "
+"button."
+msgstr "配置浮动 WhatsApp 按钮的外观、消息和位置。"
+
+msgid "Enable Floating Button"
+msgstr "启用浮动按钮"
+
+msgid "WhatsApp Number"
+msgstr "WhatsApp 号码"
+
+msgid "Enter your WhatsApp number with country code."
+msgstr "输入您的 WhatsApp 号码及国家代码。"
+
+msgid "Default Message"
+msgstr "默认消息"
+
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr "当 WhatsApp 打开时，此消息将被预填充。"
+
+msgid "You can use vars"
+msgstr "您可以使用变量"
+
+msgid "Click a variable to insert it into the message."
+msgstr "点击一个变量将其插入到消息中。"
+
+msgid "Pre-filled text in the first message the user will send you."
+msgstr "用户将发送给您的第一条消息中的预填充文本。"
+
+msgid "Floating Button Text"
+msgstr "浮动按钮文本"
+
+msgid "Text displayed on the WhatsApp button."
+msgstr "在 WhatsApp 按钮上显示的文本。"
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp 图标"
+
+msgid "Default icon used for the WhatsApp button."
+msgstr "用于 WhatsApp 按钮的默认图标。"
+
+msgid "Default WhatsApp Icon"
+msgstr "默认 WhatsApp 图标"
+
+msgid "Used for the floating WhatsApp button."
+msgstr "用于浮动的 WhatsApp 按钮。"
+
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr "当客户将鼠标悬停在 WhatsApp 按钮上时显示的文本。"
+
+msgid "Button Position"
+msgstr "按钮位置"
+
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "选择浮动 WhatsApp 按钮在网站上出现的位置。"
+
+msgid "Left"
+msgstr "左侧"
+
+msgid "Right"
+msgstr "右侧"
+
+msgid "Chat Window Settings"
+msgstr "聊天窗口设置"
+
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr "配置在 WhatsApp 打开之前出现的聊天弹窗。"
+
+msgid "Enable Chat Window"
+msgstr "启用聊天窗口"
+
+msgid "Call to Action"
+msgstr "行动号召"
+
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "在用户打开 WhatsApp 之前显示的消息。"
+
+msgid "Hi! How can we help you today?"
+msgstr "嗨！我们今天能如何帮助您？"
+
+msgid "Define an attractive message that encourages users to contact you."
+msgstr "定义一个吸引人的消息，以鼓励用户联系您。"
+
+msgid "Available variables:"
+msgstr "可用变量："
+
+msgid "Chat Button Text"
+msgstr "聊天按钮文本"
+
+msgid "Text displayed on the Chat Window button."
+msgstr "在聊天窗口按钮上显示的文本。"
+
+msgid "User Approval"
+msgstr "用户批准"
+
+msgid "User approval is required before enabling the contact button."
+msgstr "启用联系按钮之前需要用户批准。"
+
+msgid "Opt-in Text"
+msgstr "同意文本"
+
+msgid "I agree to be contacted through WhatsApp."
+msgstr "我同意通过 WhatsApp 联系。"
+
+msgid ""
+"Add legal or consent information about how the user’s contact will be used."
+msgstr "添加有关用户联系方式将如何使用的法律或同意信息。"
+
+msgid "Auto Open"
+msgstr "自动开启"
+
+msgid "Automatically show the Chat Window after a delay."
+msgstr "延迟后自动显示聊天窗口。"
+
+msgid "Auto Open Delay"
+msgstr "自动开启延迟"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "Minimum Pages Visited"
+msgstr "最低访问页面数"
+
+msgid "pages"
+msgstr "页"
+
+msgid "Notification Bubble"
+msgstr "通知气泡"
+
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "在WhatsApp按钮旁显示通知气泡。"
+
+msgid "Notification Text"
+msgstr "通知文本"
+
+msgid "Text displayed inside the notification bubble."
+msgstr "显示在通知气泡内的文本。"
+
+msgid "Display Delay"
+msgstr "显示延迟"
+
+msgid "Time before the notification bubble appears."
+msgstr "通知气泡出现前的时间。"
+
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr "选择WhatsApp按钮出现的位置和设备。"
+
+msgid "Show On"
+msgstr "显示在"
+
+msgid "Product Pages"
+msgstr "产品页面"
+
+msgid "General Pages"
+msgstr "常规页面"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid "Show on Mobile"
+msgstr "在移动设备上显示"
+
+msgid "Show on Desktop"
+msgstr "在桌面上显示"
+
+msgctxt "Order status"
+msgid "Draft"
+msgstr "草稿"
+
+msgid "Image"
+msgstr "图片"
+
+msgid "Tags"
+msgstr "标签"
+
+msgid "Brand"
+msgstr "品牌"
+
+msgid "Tax class"
+msgstr "税率类别"
+
+msgid "Manage stock"
+msgstr "管理库存"
+
+msgid "Stock status"
+msgstr "库存状态"
+
+msgid "Backorders"
+msgstr "延期交货"
+
+msgid "Low stock threshold"
+msgstr "低库存阈值"
+
+msgid "Weight"
+msgstr "重量"
+
+msgid "Dimensions (L×W×H)"
+msgstr "尺寸（长×宽×高）"
+
+msgid "Shipping class"
+msgstr "运费类别"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Short description"
+msgstr "简短描述"

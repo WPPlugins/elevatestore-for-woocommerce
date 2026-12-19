@@ -1,0 +1,3077 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elevatestore-for-"
+"woocommerce\n"
+"POT-Creation-Date: 2026-12-17 16:29+0530\n"
+"PO-Revision-Date: 2026-12-17 17:34+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore for WooCommerce"
+
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "अपने WooCommerce स्टोर को अतिरिक्त सुविधाओं के साथ बढ़ाएँ।"
+
+msgid "westerndeal"
+msgstr "westerndeal"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "You are not allowed to do this."
+msgstr "आपको ऐसा करने की अनुमति नहीं है।"
+
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr "आपके स्टोर और एडमिन उत्पादकता के लिए शक्तिशाली संवर्द्धन।"
+
+msgid "Advanced Product Code"
+msgstr "एडवांस्ड प्रोडक्ट कोड"
+
+msgid "Order Duplicator"
+msgstr "आर्डर डुप्लिकेटर"
+
+msgid "Product Barcode Generator"
+msgstr "प्रोडक्ट बारकोड जनरेटर"
+
+msgid "Product Badge"
+msgstr "प्रोडक्ट बैज"
+
+msgid "Delivery & Pickup Scheduling"
+msgstr "डिलीवरी एवं पिकअप शेड्यूलिंग"
+
+msgid "WhatsApp Support"
+msgstr "WhatsApp समर्थन"
+
+msgid " Product Cost Price"
+msgstr "उत्पाद लागत मूल्य"
+
+msgid "Bulk Product Editor"
+msgstr "बुल्क उत्पाद संपादक"
+
+msgid "Invoice & Delivery Note"
+msgstr "चालान एवं डिलीवरी नोट"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "Enabled"
+msgstr "सक्षम"
+
+msgid "Disabled"
+msgstr "असक्षम"
+
+msgid "Live Preview"
+msgstr "सीधी पूर्वावलोकन"
+
+msgid "Updates instantly as you change any setting below — no need to save first."
+msgstr "नीचे किसी भी सेटिंग को बदलते ही तुरंत अपडेट होता है - पहले सहेजने की आवश्यकता नहीं।"
+
+msgid "Updates instantly as you change any setting below - no need to save first."
+msgstr "नीचे किसी भी सेटिंग को बदलते ही तुरंत अपडेट होता है - पहले सहेजने की आवश्यकता नहीं।"
+
+msgid "Product Page (Closed State)"
+msgstr "प्रोडक्ट पृष्ठ (बंद स्थिति)"
+
+msgid "Floating Button"
+msgstr "फ्लोटिंग बटन"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Chat Window (Open State)"
+msgstr "चैट विंडो (खुली स्थिति)"
+
+msgid "Chat Interface"
+msgstr "चैट इंटरफेस"
+
+msgid "Preview Settings"
+msgstr "पूर्वावलोकन सेटिंग्स"
+
+msgid "Position"
+msgstr "स्थिति"
+
+msgid "Button Text"
+msgstr "बटन पाठ"
+
+msgid "Tooltip Text"
+msgstr "टूलटिप पाठ"
+
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr "PDF तैयार करने से पहले आपके चालान या डिलीवरी नोट का पूर्वावलोकन करें।"
+
+msgid "Open Full Preview"
+msgstr "पूरा पूर्वावलोकन खोलें"
+
+msgid "Document Preview"
+msgstr "दस्तावेज़ पूर्वावलोकन"
+
+msgid "Print"
+msgstr "प्रिंट करें"
+
+msgid "Download PDF"
+msgstr "PDF डाउनलोड करें"
+
+msgid "Close Preview"
+msgstr "पूर्वावलोकन बंद करें"
+
+msgid "Need Help?"
+msgstr "क्या मदद चाहिए?"
+
+msgid "Documentation coming soon."
+msgstr "प्रलेखन जल्दी ही आ रहा है।"
+
+msgid "ElevateStore for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+"ElevateStore for WooCommerce के लिए WooCommerce को स्थापित और सक्रिय होना आवश्यक है।"
+
+msgid "Plugin activation error"
+msgstr "प्लगइन सक्रियण त्रुटि"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and active. "
+"Please install/activate WooCommerce."
+msgstr ""
+"ElevateStore for WooCommerce के लिए WooCommerce को स्थापित और सक्रिय होना आवश्यक है। "
+"कृपया WooCommerce स्थापित/सक्रिय करें।"
+
+msgid "Your estimated delivery date"
+msgstr "आपकी अनुमानित डिलीवरी की तारीख"
+
+msgid "Reset this tab to its default settings?"
+msgstr "क्या इस टैब को इसकी डिफ़ॉल्ट सेटिंग्स पर रीसेट करना है?"
+
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr "क्या इस पूरे बैच की पूर्ववत क्रिया करना है? हर बदलाव इसे फिर से स्थापित किया गया है।"
+
+msgid "This SKU is already used by another product."
+msgstr "यह SKU पहले से ही दूसरे उत्पाद द्वारा उपयोग किया गया है।"
+
+msgid "Sale price cannot be higher than regular price."
+msgstr "बिक्री मूल्य नियमित मूल्य से अधिक नहीं हो सकता।"
+
+msgid "Fix the highlighted rows before saving."
+msgstr "सहेजने से पहले हाइलाइट किए गए पंक्तियों को ठीक करें।"
+
+msgid "You have unsaved changes. Discard them and continue?"
+msgstr "आपके पास असहेजे हुए बदलाव हैं। क्या उन्हें खत्म करें और जारी रखें?"
+
+msgid "Loading..."
+msgstr "लोड हो रहा है..."
+
+msgid "Showing %1$s-%2$s of %3$s products"
+msgstr "%1$s-%2$s के %3$s उत्पाद दिखा रहे हैं"
+
+msgid "Page %1$s of %2$s"
+msgstr "पृष्ठ %1$s का %2$s"
+
+msgid "Could not load products. Please reload the page."
+msgstr "उत्पाद लोड नहीं किया जा सका। कृपया पृष्ठ को फिर से लोड करें।"
+
+msgid "Could not check the products."
+msgstr "उत्पादों की जांच नहीं की जा सकी।"
+
+msgid "Could not load history. Please reload the page."
+msgstr "इतिहास लोड नहीं किया जा सका। कृपया पृष्ठ को फिर से लोड करें।"
+
+msgid "Nothing to save."
+msgstr "सहेजने के लिए कुछ नहीं है।"
+
+msgid "%1$s rows saved."
+msgstr "%1$s पंक्तियाँ सहेजी गईं।"
+
+msgid "%1$s rows saved, %2$s need attention."
+msgstr "%1$s पंक्तियाँ सहेजी गईं, %2$s को ध्यान देने की आवश्यकता है।"
+
+msgid "Saving stopped because of an error. Reload the page to see what was saved."
+msgstr "एक त्रुटि के कारण सहेजना रुका। देखें कि क्या सहेजा गया था, पृष्ठ को फिर से लोड करें।"
+
+msgid "Bulk edit stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"एक त्रुटि के कारण बल्क संपादन रोक दिया गया। देखें कि क्या सहेजा गया था, पृष्ठ को फिर से लोड करें।"
+
+msgid "Undo stopped because of an error."
+msgstr "पूर्ववत क्रिया त्रुटि के कारण रुकी।"
+
+msgid "Select at least one row first."
+msgstr "पहले कम से कम एक पंक्ति चुनें।"
+
+msgid "Skipped"
+msgstr "छोड़ दिया गया"
+
+msgid "No change"
+msgstr "कोई बदलाव नहीं"
+
+msgid "%1$s products will be checked. Showing the first %2$s."
+msgstr "%1$s उत्पादों की जांच की जाएगी। पहले %2$s दिखा रहे हैं।"
+
+msgid "Confirm bulk edit"
+msgstr "बुल्क संपादन की पुष्टि करें"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Yes, apply"
+msgstr "हाँ, लागू करें"
+
+msgid ""
+"Are you sure you want to update %1$s product(s)? You can undo this later from "
+"History."
+msgstr ""
+"क्या आप सुनिश्चित हैं कि आप %1$s उत्पाद(ओं) को अपडेट करना चाहते हैं? आप बाद में इतिहास से इसे "
+"पूर्ववत कर सकते हैं।"
+
+msgid "Done %1$s of %2$s..."
+msgstr "किया %1$s का %2$s..."
+
+msgid "Bulk edit finished: %1$s changed, %2$s unchanged, %3$s skipped."
+msgstr "बुल्क संपादन समाप्त: %1$s बदल गया, %2$s अपरिवर्तित, %3$s छोड़ दिया गया।"
+
+msgid "Select at least one category."
+msgstr "कम से कम एक श्रेणी चुनें।"
+
+msgid "The media library is not available on this page."
+msgstr "इस पृष्ठ पर मीडिया लाइब्रेरी उपलब्ध नहीं है।"
+
+msgid "Choose product image"
+msgstr "उत्पाद छवि चुनें"
+
+msgid "Use this image"
+msgstr "इस चित्र का उपयोग करें"
+
+msgid "Showing %1$s-%2$s of %3$s records"
+msgstr "%1$s-%2$s के %3$s रिकॉर्ड दिखा रहे हैं"
+
+msgid "Undo finished: %1$s changes restored, %2$s skipped."
+msgstr "पूर्ववत समाप्त: %1$s परिवर्तन पुनर्स्थापित, %2$s छोड़ दिया गया।"
+
+msgid "You can undo this from the History tab."
+msgstr "आप इसे इतिहास टैब से पूर्ववत कर सकते हैं।"
+
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+msgid "Cost is above the sale price"
+msgstr "लागत बिक्री मूल्य से अधिक है"
+
+msgid "Cost is above the regular price"
+msgstr "लागत नियमित मूल्य से अधिक है"
+
+msgid "Design preview: this action is connected in a later step."
+msgstr "डिजाइन पूर्वावलोकन: यह क्रिया एक बाद के चरण में जुड़ी हुई है।"
+
+msgid "Delete all variation product codes too?"
+msgstr "क्या सभी विविधता उत्पाद कोड भी हटाएं?"
+
+msgid "The WordPress media library could not be loaded."
+msgstr "WordPress मीडिया लाइब्रेरी लोड नहीं हो सकी।"
+
+msgid "Select Badge Image"
+msgstr "बैज छवि चुनें"
+
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr "असमर्थित फ़ाइल प्रकार। कृपया एक SVG, PNG, WebP या JPEG छवि चुनें।"
+
+msgid "Active"
+msgstr "सक्रिय"
+
+msgid "Scheduled"
+msgstr "अनुसूचित"
+
+msgid "Expired"
+msgstr "मियाद समाप्त"
+
+msgid "Could not update the barcode preview."
+msgstr "बारकोड पूर्वावलोकन को अपडेट नहीं किया जा सका।"
+
+msgid "[%1$s] Out of stock: %2$s"
+msgstr "[%1$s] स्टॉक समाप्त: %2$s"
+
+msgid "This product is now out of stock."
+msgstr "यह उत्पाद अब स्टॉक में नहीं है।"
+
+msgid "[%1$s] Low stock: %2$s"
+msgstr "[%1$s] कम स्टॉक: %2$s"
+
+msgid "This product is running low on stock."
+msgstr "यह उत्पाद स्टॉक में कम है।"
+
+msgid "Product: %s"
+msgstr "उत्पाद: %s"
+
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+msgid "Stock left: %s"
+msgstr "स्टॉक शेष: %s"
+
+msgid "Edit product: %s"
+msgstr "उत्पाद संपादित करें: %s"
+
+msgid "Stock alerts"
+msgstr "स्टॉक अलर्ट"
+
+msgid "Out of stock"
+msgstr "स्टॉक समाप्त"
+
+msgid "Low stock"
+msgstr "कम स्टॉक"
+
+msgid "Nothing here."
+msgstr "यहां कुछ नहीं है।"
+
+msgid "+ %d more"
+msgstr "+ %d और"
+
+msgid "Open Bulk Product Editor"
+msgstr "बुल्क उत्पाद संपादक खोलें"
+
+msgid "Order placed"
+msgstr "आदेश दिया गया"
+
+msgid "Order cancelled"
+msgstr "आदेश रद्द किया गया"
+
+msgid "Refunded"
+msgstr "वापस किया गया"
+
+msgid "Manual edit"
+msgstr "मैनुअल संपादन"
+
+msgid "Bulk edit"
+msgstr "बुल्क संपादन"
+
+msgid "Undo"
+msgstr "पूर्ववत"
+
+msgid "Other"
+msgstr "अन्य"
+
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin once, "
+"then try again."
+msgstr ""
+"इतिहास तालिका अभी तक मौजूद नहीं है। कृपया एक बार प्लगइन को निष्क्रिय और सक्रिय करें, फिर से "
+"प्रयास करें।"
+
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr ""
+"कोई इतिहास नहीं मिला। 'Manage Products' में आपके द्वारा सुरक्षित किए गए परिवर्तन यहाँ दिखते "
+"हैं।"
+
+msgid "#%d (deleted)"
+msgstr "#%d (हटाया गया)"
+
+msgid "System"
+msgstr "सिस्टम"
+
+msgid "Undone"
+msgstr "पूर्ववत किया गया"
+
+msgid "Undo skipped"
+msgstr "पूर्ववत छोड़ दिया गया"
+
+msgid "Undo batch (%d)"
+msgstr "पूर्ववत बैच (%d)"
+
+msgid "Yes"
+msgstr "हाँ"
+
+msgid "No"
+msgstr "नहीं"
+
+msgid "Standard"
+msgstr "मानक"
+
+msgid "No shipping class"
+msgstr "कोई शिपिंग वर्ग नहीं"
+
+msgid "No brand"
+msgstr "कोई ब्रांड नहीं"
+
+msgid "Published"
+msgstr "प्रकाशित"
+
+msgid "Draft"
+msgstr "ड्राफ्ट"
+
+msgid "Pending"
+msgstr "लंबित"
+
+msgid "Private"
+msgstr "निजी"
+
+msgid "In stock"
+msgstr "स्टॉक में"
+
+msgid "On backorder"
+msgstr "बैकऑर्डर पर"
+
+msgid "Do not allow"
+msgstr "अनुमति न दें"
+
+msgid "Allow, notify"
+msgstr "अनुमति दें, सूचित करें"
+
+msgid "Allow"
+msgstr "अनुमति दें"
+
+msgid "No products match your search or filters."
+msgstr "आपकी खोज या फ़िल्टर से मेल खाने वाले कोई उत्पाद नहीं हैं।"
+
+msgid "Select row"
+msgstr "पंक्ति चुनें"
+
+msgid "Show variations"
+msgstr "भिन्नताएँ दिखाएं"
+
+msgid "Edit this on each variation"
+msgstr "प्रत्येक भिन्नता पर इसे संपादित करें"
+
+msgid "Choose image"
+msgstr "छवि चुनें"
+
+msgid "Remove image"
+msgstr "छवि हटाएँ"
+
+msgid "(no title)"
+msgstr "(कोई शीर्षक नहीं)"
+
+msgid "tag 1, tag 2"
+msgstr "टैग 1, टैग 2"
+
+msgid "Too many rows in one request."
+msgstr "एक अनुरोध में बहुत अधिक पंक्तियाँ।"
+
+msgid "Invalid batch."
+msgstr "अमान्य बैच।"
+
+msgid "Nothing left to undo in this batch."
+msgstr "इस बैच में पूर्ववत करने के लिए कुछ नहीं बचा।"
+
+msgid "An undo cannot be undone."
+msgstr "पूर्ववत को पूर्ववत नहीं किया जा सकता।"
+
+msgid "Product not found."
+msgstr "उत्पाद नहीं मिला।"
+
+msgid "You are not allowed to edit this product."
+msgstr "आपको इस उत्पाद को संपादित करने की अनुमति नहीं है।"
+
+msgid "\"%s\" cannot be edited here."
+msgstr "\"%s\" यहाँ संपादित नहीं किया जा सकता।"
+
+msgid "This field cannot be edited on this product."
+msgstr "यह फ़ील्ड इस उत्पाद पर संपादित नहीं किया जा सकता।"
+
+msgid "Invalid value."
+msgstr "अमान्य मान।"
+
+msgid "Name cannot be empty."
+msgstr "नाम खाली नहीं हो सकता।"
+
+msgid "Invalid status."
+msgstr "अमान्य स्थिति।"
+
+msgid "Price must be a number, zero or more."
+msgstr "मूल्य एक संख्या होनी चाहिए, शून्य या अधिक।"
+
+msgid "Weight must be a number, zero or more."
+msgstr "वजन एक संख्या होनी चाहिए, शून्य या अधिक।"
+
+msgid "Invalid dimensions."
+msgstr "अमान्य आयाम।"
+
+msgid "Dimensions must be numbers, zero or more."
+msgstr "आयाम संख्याएँ होनी चाहिए, शून्य या अधिक।"
+
+msgid "Invalid tax class."
+msgstr "अमान्य कर वर्ग।"
+
+msgid "Stock quantity must be a whole number."
+msgstr "स्टॉक मात्रा एक पूर्ण संख्या होनी चाहिए।"
+
+msgid "Invalid stock status."
+msgstr "अमान्य स्टॉक स्थिति।"
+
+msgid "Invalid backorders value."
+msgstr "अमान्य बैकऑर्डर मान।"
+
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr "कम स्टॉक थ्रेशन एक पूर्ण संख्या होनी चाहिए, शून्य या अधिक।"
+
+msgid "Invalid shipping class."
+msgstr "अमान्य शिपिंग क्लास।"
+
+msgid "Invalid category."
+msgstr "अमान्य श्रेणी।"
+
+msgid "Invalid brand."
+msgstr "अमान्य ब्रांड।"
+
+msgid "Invalid image."
+msgstr "अमान्य छवि।"
+
+msgid "Invalid field."
+msgstr "अमान्य फ़ील्ड।"
+
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "उत्पाद कोड केवल अक्षरों, संख्याओं और हाइफ़न को ही समाहित कर सकता है।"
+
+msgid "Product Code must be at least 4 characters long."
+msgstr "उत्पाद कोड की लंबाई कम से कम 4 वर्ण होनी चाहिए।"
+
+msgid "Product Code cannot exceed 20 characters."
+msgstr "उत्पाद कोड 20 वर्णों से अधिक नहीं हो सकता।"
+
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr "डुप्लिकेट उत्पाद कोड मिला। कृपया एक अद्वितीय कोड का उपयोग करें।"
+
+msgid "Bulk editing is turned off in Settings."
+msgstr "सेटिंग्स में बल्क संपादन बंद है।"
+
+msgid "Choose an action."
+msgstr "एक क्रिया चुनें।"
+
+msgid "Choose a field this action can be used on."
+msgstr "एक फ़ील्ड चुनें जिस पर यह क्रिया लागू की जा सकती है।"
+
+msgid "Enter a valid number."
+msgstr "एक मान दर्ज करें।"
+
+msgid "Choose a value from the list."
+msgstr "सूची से एक मान चुनें।"
+
+msgid "Enter the text to find."
+msgstr "खोजने के लिए पाठ दर्ज करें।"
+
+msgid "Enter a prefix or a suffix."
+msgstr "एक उपसर्ग या प्रत्यय दर्ज करें।"
+
+msgid "Choose two different fields to copy between."
+msgstr "कॉपी करने के लिए दो अलग-अलग फ़ील्ड चुनें।"
+
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to generate "
+"codes."
+msgstr ""
+"उत्पाद कोड केवल यहाँ साफ किया जा सकता है। कोड बनाने के लिए उत्पाद कोड मॉड्यूल का उपयोग करें।"
+
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the filter."
+msgstr ""
+"बहुत अधिक उत्पाद। एक बल्क संपादन अधिकतम %d उत्पादों को बदल सकता है: फ़िल्टर को संकीर्ण करें।"
+
+msgid "The current value is empty."
+msgstr "वर्तमान मान खाली है।"
+
+msgid "Stock would go below 0."
+msgstr "स्टॉक 0 से नीचे चला जाएगा।"
+
+msgid "The result would be below 0."
+msgstr "परिणाम 0 से नीचे होगा।"
+
+msgid "The source field is empty."
+msgstr "स्रोत फ़ील्ड खाली है।"
+
+msgid "Use the Product Code module to generate codes."
+msgstr "कोड बनाने के लिए उत्पाद कोड मॉड्यूल का उपयोग करें।"
+
+msgid "Unknown action."
+msgstr "अज्ञात क्रिया।"
+
+msgid "No products to edit."
+msgstr "संपादित करने के लिए कोई उत्पाद नहीं हैं।"
+
+msgid "Bulk Product Editor Usage"
+msgstr "बुल्क उत्पाद संपादक का उपयोग"
+
+msgid "%s min"
+msgstr "%s मिंट"
+
+msgid "%s hrs"
+msgstr "%s घंटे"
+
+msgid "Products changed"
+msgstr "उत्पादों में बदलाव"
+
+msgid "Bulk edits"
+msgstr "बुल्क संपादन"
+
+msgid "Time saved (estimated)"
+msgstr "सहेजी गई समय (अनुमानित)"
+
+msgid "Last %d day"
+msgstr "अंतिम %d दिन"
+
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr "%1$s स्टॉक परिवर्तन आदेशों से रिकॉर्ड किए गए · %2$s बल्क संपादन पूर्ववत किया गया।"
+
+msgid "Basic"
+msgstr "बुनियादी"
+
+msgid "Identifiers"
+msgstr "पहचानकर्ता"
+
+msgid "Pricing"
+msgstr "मूल्य निर्धारण"
+
+msgid "Stock"
+msgstr "स्टॉक"
+
+msgid "Shipping"
+msgstr "शिपिंग"
+
+msgid "Content"
+msgstr "सामग्री"
+
+msgid "Bulk Product Editor settings were reset to default."
+msgstr "बुल्क उत्पाद संपादक की सेटिंग्स डिफ़ॉल्ट पर रीसेट की गईं।"
+
+msgid "Stock quantity"
+msgstr "स्टॉक मात्रा"
+
+msgid "Regular price"
+msgstr "नियमित मूल्य"
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Edit products, prices and stock in one table."
+msgstr "एक तालिका में उत्पाद, मूल्य और स्टॉक संपादित करें।"
+
+msgid "Manage Products"
+msgstr "उत्पाद प्रबंधित करें"
+
+msgid "History"
+msgstr "इतिहास"
+
+msgid "Total products"
+msgstr "कुल उत्पाद"
+
+msgid "Search name, SKU or Product Code"
+msgstr "नाम, SKU या उत्पाद कोड खोजें"
+
+msgid "Category"
+msgstr "श्रेणी"
+
+msgid "All categories"
+msgstr "सभी श्रणियाँ"
+
+msgid "Product type"
+msgstr "उत्पाद का प्रकार"
+
+msgid "All types"
+msgstr "सभी प्रकार"
+
+msgid "Simple"
+msgstr "सादा"
+
+msgid "Variable"
+msgstr "परिवर्तनीय"
+
+msgid "Product status"
+msgstr "उत्पाद का स्थिति"
+
+msgid "All statuses"
+msgstr "सभी स्थितियाँ"
+
+msgid "Columns"
+msgstr "कॉलम"
+
+msgid "Bulk Edit"
+msgstr "बुल्क संपादित करें"
+
+msgid "unsaved"
+msgstr "असुरक्षित"
+
+msgid "Refresh"
+msgstr "रीफ्रेश करें"
+
+msgid "Save all changes"
+msgstr "सभी परिवर्तनों को सहेजें"
+
+msgid "Show or hide columns"
+msgstr "कॉलम दिखाएँ या छुपाएँ"
+
+msgid "Your choice is saved for your user only."
+msgstr "आपका चयन केवल आपके उपयोगकर्ता के लिए सहेजा गया है।"
+
+msgid "Reset to default"
+msgstr "डिफ़ॉल्ट पर रीसेट करें"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be undone "
+"from History."
+msgstr ""
+"एक क्रिया चुनें, पूर्वावलोकन देखें, फिर लागू करें। हर बुल्क संपादन को इतिहास से पूर्ववत किया जा सकता "
+"है।"
+
+msgid "Action"
+msgstr "क्रिया"
+
+msgid "Set to a value"
+msgstr "एक मान पर सेट करें"
+
+msgid "Increase or decrease"
+msgstr "बढ़ाएँ या घटाएँ"
+
+msgid "Percent change"
+msgstr "प्रतिशत परिवर्तन"
+
+msgid "Find and replace"
+msgstr "खोजें और बदलें"
+
+msgid "Add prefix or suffix"
+msgstr "पूर्वसूचना या उपसूचना जोड़ें"
+
+msgid "Copy one field to another"
+msgstr "एक फ़ील्ड को दूसरी में कॉपी करें"
+
+msgid "Product Code: clear"
+msgstr "उत्पाद कोड: साफ़ करें"
+
+msgid "Field"
+msgstr "फ़ील्ड"
+
+msgid "Copy from"
+msgstr "से कॉपी करें"
+
+msgid "Sale price"
+msgstr "बिक्री मूल्य"
+
+msgid "Copy to"
+msgstr "कॉपी करें"
+
+msgid "Product Code"
+msgstr "उत्पाद कोड"
+
+msgid "Clear"
+msgstr "साफ करें"
+
+msgid "Value"
+msgstr "मान"
+
+msgid "Amount (use − to decrease)"
+msgstr "राशि (घटाने के लिए − का उपयोग करें)"
+
+msgid "Percent (use − to decrease)"
+msgstr "प्रतिशत (घटाने के लिए − का उपयोग करें)"
+
+msgid "Find"
+msgstr "खोजें"
+
+msgid "Replace with"
+msgstr "इसके साथ बदलें"
+
+msgid "Prefix"
+msgstr "प्रस्तावना"
+
+msgid "Suffix"
+msgstr "उपसर्ग"
+
+msgid "Selected rows"
+msgstr "चुने हुए पंक्तियाँ"
+
+msgid "All results of the current filter"
+msgstr "वर्तमान फ़िल्टर के सभी परिणाम"
+
+msgid "Preview changes"
+msgstr "परिवर्तन का पूर्वावलोकन"
+
+msgid "Product"
+msgstr "उत्पाद"
+
+msgid "Before"
+msgstr "पहले"
+
+msgid "After"
+msgstr "बाद"
+
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the time of "
+"saving."
+msgstr "स्टॉक मात्रा के लिए, परिवर्तन को बचाने के समय वर्तमान स्टॉक से गणना की जाती है।"
+
+msgid "Large edits are saved in batches."
+msgstr "बड़े संपादन बैच में सहेजे जाते हैं।"
+
+msgid "Apply changes"
+msgstr "परिवर्तन लागू करें"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Select all"
+msgstr "सभी चुनें"
+
+msgid "Click to sort"
+msgstr "क्रमबद्ध करने के लिए क्लिक करें"
+
+msgid "View only (set in Settings)"
+msgstr "केवल दिखाएं (सेटिंग्स में सेट करें)"
+
+msgid "Loading products..."
+msgstr "उत्पाद लोड हो रहे हैं..."
+
+msgid "Search categories"
+msgstr "श्रेणियाँ खोजें"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Edit description"
+msgstr "विवरण संपादित करें"
+
+msgid "Search product, SKU or batch"
+msgstr "उत्पाद, SKU या बैच खोजें"
+
+msgid "From"
+msgstr "से"
+
+msgid "To"
+msgstr "तक"
+
+msgid "Movement"
+msgstr "आंदोलन"
+
+msgid "Any movement"
+msgstr "कोई भी आंदोलन"
+
+msgid "Increased"
+msgstr "बढ़ा हुआ"
+
+msgid "Decreased"
+msgstr "कम हुआ"
+
+msgid "Manual"
+msgstr "मैनुअल"
+
+msgid "All fields"
+msgstr "सभी फ़ील्ड"
+
+msgid "Reason"
+msgstr "कारण"
+
+msgid "Any reason"
+msgstr "कोई कारण"
+
+msgid "Field changed"
+msgstr "फ़ील्ड बदला गया"
+
+msgid "Old value"
+msgstr "पुराना मूल्य"
+
+msgid "New value"
+msgstr "नया मूल्य"
+
+msgid "Updated by"
+msgstr "द्वारा अपडेट किया गया"
+
+msgid "Date and time"
+msgstr "तारीख और समय"
+
+msgid "Batch"
+msgstr "बैच"
+
+msgid "Loading history..."
+msgstr "इतिहास लोड हो रहा है..."
+
+msgid "General"
+msgstr "सामान्य"
+
+msgid "Fields & Columns"
+msgstr "फ़ील्ड और कॉलम"
+
+msgid "Stock & Alerts"
+msgstr "स्टॉक और अलर्ट"
+
+msgid "Editing & Permissions"
+msgstr "संपादन और अनुमतियाँ"
+
+msgid "Products per page"
+msgstr "प्रति पृष्ठ उत्पाद"
+
+msgid "Default sorting"
+msgstr "डिफ़ॉल्ट सॉर्टिंग"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Date added"
+msgstr "तारीख जोड़ी गई"
+
+msgid "Price"
+msgstr "कीमत"
+
+msgid "Sort direction"
+msgstr "सॉर्ट दिशा"
+
+msgid "Ascending"
+msgstr "चढ़ाव"
+
+msgid "Descending"
+msgstr "उतरना"
+
+msgid "History date format"
+msgstr "इतिहास तारीख प्रारूप"
+
+msgid "Site default"
+msgstr "साइट डिफ़ॉल्ट"
+
+msgid "Bulk editing"
+msgstr "थोक संपादन"
+
+msgid "Confirm bulk changes"
+msgstr "थोक परिवर्तनों की पुष्टि करें"
+
+msgid "Warn about unsaved changes"
+msgstr "सहेजे गए परिवर्तनों के बारे में चेतावनी दें"
+
+msgid "Save Changes"
+msgstr "परिवर्तन सहेजें"
+
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to make a "
+"field view-only (for example, lock SKU). Each user can still change their own "
+"columns from the table."
+msgstr ""
+"शो तय करता है कि कोई कॉलम तालिका में दिखाई देता है या नहीं। फ़ील्ड को केवल-प्रयोजन बनाने के "
+"लिए संपादन बंद करें (उदाहरण के लिए, SKU को लॉक करें)। प्रत्येक उपयोगकर्ता फिर भी तालिका से अपने "
+"स्वयं के कॉलम बदल सकता है।"
+
+msgid "Show"
+msgstr "शो"
+
+msgid "Editable"
+msgstr "संशोधित किया जा सकने वाला"
+
+msgid "Uses the Product Cost Price module"
+msgstr "उत्पाद लागत मूल्य मॉड्यूल का उपयोग करता है"
+
+msgid "Only shown when the Product Cost Price module is on"
+msgstr "केवल तभी दिखाया जाता है जब उत्पाद लागत मूल्य मॉड्यूल चालू हो"
+
+msgid "Low stock alerts"
+msgstr "कम स्टॉक अलर्ट"
+
+msgid "Out of stock alert"
+msgstr "स्टॉक खत्म होने का अलर्ट"
+
+msgid "Dashboard widget"
+msgstr "डैशबोर्ड विजेट"
+
+msgid "Usage widget"
+msgstr "उपयोग विजेट"
+
+msgid "Default low stock threshold"
+msgstr "डिफ़ॉल्ट कम स्टॉक सीमा"
+
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in %2$sWooCommerce "
+"inventory settings%3$s; a product-level threshold overrides it."
+msgstr ""
+"WooCommerce सीमा का उपयोग करता है (वर्तमान में %1$d)। इसे %2$sWooCommerce इन्वेंट्री "
+"सेटिंग्स%3$s में बदलें; उत्पाद-स्तरीय सीमा इसे ओवरराइड करती है।"
+
+msgid "Alert email recipients"
+msgstr "अलर्ट ईमेल प्राप्तकर्ता"
+
+msgid "Separate several addresses with commas or new lines."
+msgstr "कई पते को कॉमा या नए लाइन से अलग करें।"
+
+msgid "Status colors"
+msgstr "स्थिति रंग"
+
+msgid "Roles allowed to edit"
+msgstr "संशोधन के लिए अनुमत भूमिकाएँ"
+
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only admins. "
+"Administrators and Shop managers: shop managers too. Everyone with WooCommerce "
+"access can still view the table."
+msgstr ""
+"कौन बदलाव सेव कर सकता है, बल्क एडिट चला सकता है और बदलाव पूर्ववत कर सकता है। प्रशासक: केवल "
+"प्रशासक। प्रशासक और दुकान प्रबंधक: दुकान प्रबंधक भी। WooCommerce एक्सेस वाले सभी लोग अभी भी "
+"तालिका देख सकते हैं।"
+
+msgid "Administrators"
+msgstr "प्रशासक"
+
+msgid "Administrators and Shop managers"
+msgstr "प्रशासक और दुकान प्रबंधक"
+
+msgid "Rows saved per batch"
+msgstr "प्रति बैच सहेजे गए पंक्तियाँ"
+
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site stays "
+"responsive."
+msgstr "धीमे होस्टिंग पर इसे कम करें। बड़े संपादन बैच में सहेजे जाते हैं ताकि साइट उत्तरदायी रहे।"
+
+msgid "Pickup Date"
+msgstr "पिकअप तिथि"
+
+msgid "Delivery Date"
+msgstr "डिलीवरी तिथि"
+
+msgid "Pickup Time"
+msgstr "पिकअप समय"
+
+msgid "Delivery Time"
+msgstr "डिलीवरी समय"
+
+msgid "Delivery Date:"
+msgstr "डिलीवरी तिथि:"
+
+msgid "Delivery Time:"
+msgstr "डिलीवरी समय:"
+
+msgid "Pickup Date:"
+msgstr "पिकअप तिथि:"
+
+msgid "Pickup Time:"
+msgstr "पिकअप समय:"
+
+msgid "Change delivery date"
+msgstr "डिलीवरी की तारीख बदलें"
+
+msgid "Previous month"
+msgstr "पिछला महीने"
+
+msgid "Next month"
+msgstr "अगला महीना"
+
+msgid "Apply date"
+msgstr "तारीख लागू करें"
+
+msgid "Change pickup date"
+msgstr "पिकअप तारीख बदलें"
+
+msgid "Pickup"
+msgstr "पिकअप"
+
+msgid "Delivery"
+msgstr "डिलीवरी"
+
+msgid "Date:"
+msgstr "तारीख:"
+
+msgid "Time:"
+msgstr "समय:"
+
+msgid "Delivery Information"
+msgstr "डिलीवरी जानकारी"
+
+msgid "Earlier Delivery Fee: %s"
+msgstr "पहली डिलीवरी शुल्क: %s"
+
+msgid "Changing the delivery date is not allowed."
+msgstr "डिलीवरी तारीख बदलनाAllowed नहीं है।"
+
+msgid "That pickup date is not available. Please choose another date."
+msgstr "वह पिकअप तारीख उपलब्ध नहीं है। कृपया कोई और तारीख चुनें।"
+
+msgid "Pickup is not available."
+msgstr "पिकअप उपलब्ध नहीं है।"
+
+msgid "That date is not available. Please choose another date."
+msgstr "वह तारीख उपलब्ध नहीं है। कृपया कोई और तारीख चुनें।"
+
+msgid "You must be logged in to change this order."
+msgstr "आपको इस ऑर्डर को बदलने के लिए लॉग इन होना चाहिए।"
+
+msgid "This order could not be found."
+msgstr "यह ऑर्डर नहीं मिला।"
+
+msgid "Delivery Date is not available."
+msgstr "डिलीवरी तारीख उपलब्ध नहीं है।"
+
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater than "
+"the total delivery time (Packaging + Shipping)."
+msgstr ""
+"पिछले डिलीवरी दिनों को %d दिनों में समायोजित किया गया क्योंकि यह कुल डिलीवरी समय (पैकेजिंग + "
+"शिपिंग) से अधिक नहीं हो सकता।"
+
+msgid "Unable to update delivery option."
+msgstr "डिलीवरी विकल्प अपडेट करने में असमर्थ।"
+
+msgid "This delivery option is not available."
+msgstr "यह डिलीवरी विकल्प उपलब्ध नहीं है।"
+
+msgid "Unable to calculate the delivery date."
+msgstr "डिलीवरी तारीख की गणना करने में असमर्थ।"
+
+msgid "This delivery date is not available."
+msgstr "यह डिलीवरी तारीख उपलब्ध नहीं है।"
+
+msgid "Quick Delivery"
+msgstr "त्वरित डिलीवरी"
+
+msgid "Manage delivery and pickup dates and times."
+msgstr "डिलीवरी और पिकअप तारीखें और समय प्रबंधित करें।"
+
+msgid "Delivery Date & Time"
+msgstr "डिलीवरी तारीख और समय"
+
+msgid "Pickup Date & Time"
+msgstr "पिकअप तारीख और समय"
+
+msgid "Display Settings"
+msgstr "प्रदर्शन सेटिंग्स"
+
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr "डिलीवरी तारीख आवश्यकताएं और अनुमानित डिलीवरी सेटिंग्स कॉन्फ़िगर करें।"
+
+msgid "Enable Delivery Date"
+msgstr "डिलीवरी तारीख सक्षम करें"
+
+msgid "Date Format"
+msgstr "तारीख प्रारूप"
+
+msgid ""
+"The frontend will use the date format configured in WordPress General Settings."
+msgstr ""
+"फ्रंटेंड में WordPress सामान्य सेटिंग्स में कॉन्फ़िगर किया गया तारीख प्रारूप उपयोग किया जाएगा।"
+
+msgid "Change Date Format"
+msgstr "तारीख प्रारूप बदलें"
+
+msgid "Packaging"
+msgstr "पैकेजिंग"
+
+msgid "Number of working days required to process and package the order."
+msgstr "आदेश को संसाधित और पैकेज करने के लिए आवश्यक कार्य दिवसों की संख्या।"
+
+msgid "Days"
+msgstr "दिन"
+
+msgid "Shipping Time"
+msgstr "शिपिंग समय"
+
+msgid "Number of working days required to deliver the order after processing."
+msgstr "आदेश को प्रोसेसिंग के बाद डिलीवर करने के लिए आवश्यक कार्य दिवसों की संख्या।"
+
+msgid "Unavailable Days"
+msgstr "अविभाज्य दिन"
+
+msgid "Select the weekdays when delivery is not available."
+msgstr "उन कार्यदिवसों का चयन करें जब डिलीवरी उपलब्ध नहीं है।"
+
+msgid "Sunday"
+msgstr "रविवार"
+
+msgid "Monday"
+msgstr "सोमवार"
+
+msgid "Tuesday"
+msgstr "मंगलवार"
+
+msgid "Wednesday"
+msgstr "बुधवार"
+
+msgid "Thursday"
+msgstr "गुरुवार"
+
+msgid "Friday"
+msgstr "शुक्रवार"
+
+msgid "Saturday"
+msgstr "शनिवार"
+
+msgid "Note:"
+msgstr "नोट:"
+
+msgid "Change Delivery Date"
+msgstr "डिलीवरी की तारीख बदलें"
+
+msgid ""
+"Allow customers to change their calculated delivery date within a defined date "
+"range."
+msgstr ""
+"ग्राहकों को परिभाषित तारीख सीमा के भीतर उनकी गणना की गई डिलीवरी तारीख बदलने की अनुमति दें।"
+
+msgid "Allow Customer to Change Date"
+msgstr "ग्राहक को तारीख बदलने की अनुमति दें"
+
+msgid "Allow customers to change their delivery date within the available date range"
+msgstr "ग्राहकों को उपलब्ध तारीख सीमा के भीतर उनकी डिलीवरी तारीख बदलने की अनुमति दें"
+
+msgid "Previous Delivery Days"
+msgstr "पूर्व डिलीवरी दिन"
+
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"गणना की गई डिलीवरी तारीख से पहले ग्राहक द्वारा चयनित किए जा सकने वाले अधिकतम दिनों की "
+"संख्या।"
+
+msgid "Delivery Date Limit"
+msgstr "डिलीवरी तारीख सीमा"
+
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"गणना की गई डिलीवरी तारीख के बाद ग्राहक द्वारा चयनित किए जा सकने वाले अधिकतम दिनों की "
+"संख्या।"
+
+msgid "Set an extra fee for delivery dates before the calculated delivery date."
+msgstr "गणना की गई डिलीवरी तारीख से पहले के डिलीवरी तारीखों के लिए एक अतिरिक्त शुल्क सेट करें।"
+
+msgid "Enable Quick Delivery"
+msgstr "तत्काल डिलीवरी सक्षम करें"
+
+msgid "Quick Delivery Options"
+msgstr "तत्काल डिलीवरी विकल्प"
+
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery dates are "
+"based on the Previous Delivery Days setting. For example, if Previous Delivery "
+"Days is set to 5, the previous 5 available delivery days will be shown, excluding "
+"disabled weekdays."
+msgstr ""
+"एक अधिकृत डिलीवरी तारीख चुनें और उसका अतिरिक्त शुल्क दर्ज करें। तात्कालिक डिलीवरी तारीखें पूर्व "
+"डिलीवरी दिनों की सेटिंग पर आधारित होती हैं। उदाहरण के लिए, यदि पूर्व डिलीवरी दिन 5 सेट किया "
+"गया है, तो पिछले 5 उपलब्ध डिलीवरी दिनों को दिखाया जाएगा, जिसमें अक्षम कार्यदिवस शामिल नहीं "
+"हैं।"
+
+msgid "(Unavailable)"
+msgstr "(उपलब्ध नहीं)"
+
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgid "You can add a maximum of %d delivery options."
+msgstr "आप अधिकतम %d डिलीवरी विकल्प जोड़ सकते हैं।"
+
+msgid "Add Delivery Option"
+msgstr "डिलीवरी विकल्प जोड़ें"
+
+msgid "Configure default and custom delivery time ranges."
+msgstr "डिफ़ॉल्ट और कस्टम डिलीवरी समय सीमा को कॉन्फ़िगर करें।"
+
+msgid "Add Time"
+msgstr "समय जोड़ें"
+
+msgid "Add a specific delivery time for this delivery date."
+msgstr "इस डिलीवरी तारीख के लिए एक विशिष्ट डिलीवरी समय जोड़ें।"
+
+msgid "Start Time"
+msgstr "शुरुआती समय"
+
+msgid "End Time"
+msgstr "अंतिम समय"
+
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr "पिकअप तारीख आवश्यकताओं और अनुमानित पिकअप सेटिंग्स को कॉन्फ़िगर करें।"
+
+msgid "Enable Pickup Date & Time"
+msgstr "पिकअप तारीख और समय सक्षम करें"
+
+msgid "Pickup Location"
+msgstr "पिकअप स्थान"
+
+msgid "Manage the pickup locations available to customers from WooCommerce settings."
+msgstr "WooCommerce सेटिंग्स से ग्राहकों के लिए उपलब्ध पिकअप स्थान प्रबंधित करें।"
+
+msgid "Manage Pickup Locations"
+msgstr "पिकअप स्थान प्रबंधित करें"
+
+msgid "Processing"
+msgstr "प्रसंस्करण"
+
+msgid ""
+"Number of working days required to prepare the order before it is ready for pickup."
+msgstr "आर्डर को पिकअप के लिए तैयार करने के लिए आवश्यक कार्य दिवसों की संख्या।"
+
+msgid "Pickup Date Limit"
+msgstr "पिकअप तारीख सीमा"
+
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can select."
+msgstr "गणना की गई पिकअप तारीख के बाद अतिरिक्त दिनों की संख्या जिसे ग्राहक चुन सकता है।"
+
+msgid "Configure default and custom pickup time ranges."
+msgstr "डिफ़ॉल्ट और कस्टम पिकअप समय सीमा को कॉन्फ़िगर करें।"
+
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr "चुनी हुई पिकअप तारीख के लिए एक विशिष्ट पिकअप समय जोड़ें।"
+
+msgid "Where to Show Delivery Information"
+msgstr "डिलीवरी जानकारी कहाँ दिखाएँ"
+
+msgid "Choose where delivery date and time information should appear."
+msgstr "चुनें कि डिलीवरी तारीख और समय की जानकारी कहाँ दिखाई देनी चाहिए।"
+
+msgid "Product Page"
+msgstr "उत्पाद पृष्ठ"
+
+msgid "Cart Page"
+msgstr "कार्ट पृष्ठ"
+
+msgid "Checkout Page"
+msgstr "चेकआउट पृष्ठ"
+
+msgid "My Account Page"
+msgstr "मेरा खाता पृष्ठ"
+
+msgid "Order Details"
+msgstr "आर्डर विवरण"
+
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View Order "
+"page."
+msgstr "मेरा खाता → ऑर्डर → ऑर्डर देखें पृष्ठ पर डिलीवरी या पिकअप तारीख और समय दिखाता है।"
+
+msgid "Admin Order"
+msgstr "व्यवस्थापक ऑर्डर"
+
+msgid "Invoice / Packing Slip"
+msgstr "चालान / पैकिंग स्लिप"
+
+msgid "Invoice"
+msgstr "चालान"
+
+msgid "Invoice No."
+msgstr "चालान नंबर."
+
+msgid "Delivery Note"
+msgstr "डिलिवरी नोट"
+
+msgid "Delivery Note No."
+msgstr "डिलिवरी नोट नंबर."
+
+msgid "Invalid order."
+msgstr "अमान्य आदेश।"
+
+msgid "Permission denied."
+msgstr "अनुमति अस्वीकृत।"
+
+msgid "Documents"
+msgstr "दस्तावेज़"
+
+msgid "Generate %s"
+msgstr "%s उत्पन्न करें"
+
+msgid "generated"
+msgstr "उत्पन्न किया गया"
+
+msgid "already existed (skipped)"
+msgstr "पहले ही मौजूद था (छोड़ दिया गया)"
+
+msgid "removed"
+msgstr "हटा दिया गया"
+
+msgid "could not be processed"
+msgstr "प्रसंस्कृत नहीं किया जा सका"
+
+msgid "Order not found."
+msgstr "आदेश नहीं मिला।"
+
+msgid "This document is switched off in ElevateStore settings."
+msgstr "यह दस्तावेज़ ElevateStore सेटिंग्स में बंद है।"
+
+msgid "This document has not been generated for this order."
+msgstr "यह दस्तावेज़ इस आदेश के लिए उत्पन्न नहीं किया गया है।"
+
+msgid "No documents found for the selected orders."
+msgstr "चयनित आदेशों के लिए कोई दस्तावेज़ नहीं मिला।"
+
+msgid "Document is being generated, please try again."
+msgstr "दस्तावेज़ उत्पन्न किया जा रहा है, कृपया पुनः प्रयास करें।"
+
+msgid "This document is disabled in ElevateStore settings."
+msgstr "यह दस्तावेज़ ElevateStore सेटिंग्स में अक्षम है।"
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "Back to Orders"
+msgstr "आदेशों पर वापस जाएं"
+
+msgid "%d order(s) could not be processed."
+msgstr "%d आदेश(ों) को संसाधित नहीं किया जा सका।"
+
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr "PDF पुस्तकालय उपलब्ध नहीं है। कृपया Composer ऑटोलोडर की जांच करें।"
+
+msgid "Print %s"
+msgstr "प्रिंट %s"
+
+msgid "You are not allowed to view this document."
+msgstr "आपको इस दस्तावेज़ को देखने की अनुमति नहीं है।"
+
+msgid "This document is not available for this order yet."
+msgstr "यह दस्तावेज़ अभी इस आदेश के लिए उपलब्ध नहीं है।"
+
+msgid "The document could not be created."
+msgstr "दस्तावेज़ नहीं बनाया जा सका।"
+
+msgid "Barcode"
+msgstr "बारकोड"
+
+msgid "Qty"
+msgstr "मात्रा"
+
+msgid "Tax"
+msgstr "कर"
+
+msgid "Discount"
+msgstr "छूट"
+
+msgid "Total"
+msgstr "कुल"
+
+msgid "No order products available."
+msgstr "कोई आदेश उत्पाद उपलब्ध नहीं हैं।"
+
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr "WooCommerce आदेशों के लिए चालान और डिलीवरी नोट्स बनाएं और प्रबंधित करें।"
+
+msgid "Delivery note"
+msgstr "डिलीवरी नोट"
+
+msgid "General Settings"
+msgstr "सामान्य सेटिंग्स"
+
+msgid "Enable Invoice"
+msgstr "चालान सक्षम करें"
+
+msgid "Invoice Title"
+msgstr "चालान शीर्षक"
+
+msgid "Invoice Number Format"
+msgstr "चालान नंबर प्रारूप"
+
+msgid "Next Invoice Number"
+msgstr "अगला चालान नंबर"
+
+msgid "Invoice Detail"
+msgstr "चालान विवरण"
+
+msgid "Show Invoice Number"
+msgstr "चालान नंबर दिखाएं"
+
+msgid "Show Invoice Date"
+msgstr "चालान तारीख दिखाएं"
+
+msgid "Show Order Number"
+msgstr "आदेश संख्या दिखाएं"
+
+msgid "Show Order Date"
+msgstr "आदेश की तारीख दिखाएं"
+
+msgid "store Details"
+msgstr "स्टोर जानकारी"
+
+msgid "Show Store Details "
+msgstr "स्टोर विवरण दिखाएं"
+
+msgid "Show Store Logo"
+msgstr "स्टोर लोगो दिखाएं"
+
+msgid "Customer Details"
+msgstr "ग्राहक विवरण"
+
+msgid "Show Billing Address"
+msgstr "बिलिंग पता दिखाएं"
+
+msgid "Show Shipping Address"
+msgstr "शिपिंग पता दिखाएं"
+
+msgid "Show Customer Phone"
+msgstr "ग्राहक फोन दिखाएं"
+
+msgid "Show Customer Email"
+msgstr "ग्राहक ईमेल दिखाएं"
+
+msgid "Delivery Details"
+msgstr "डिलीवरी विवरण"
+
+msgid "Show Delivery Date"
+msgstr "डिलीवरी तारीख दिखाएं"
+
+msgid "Show Delivery Time"
+msgstr "डिलिवरी समय दिखाएँ"
+
+msgid "Show Payment Method"
+msgstr "भुगतान विधि दिखाएँ"
+
+msgid "Show Shipping Method"
+msgstr "शिपिंग विधि दिखाएँ"
+
+msgid "Show Customer Note"
+msgstr "ग्राहक नोट दिखाएँ"
+
+msgid "Product Table"
+msgstr "उत्पाद तालिका"
+
+msgid "Show SKU"
+msgstr "SKU दिखाएँ"
+
+msgid "Show Product Code"
+msgstr "उत्पाद कोड दिखाएँ"
+
+msgid "Show Barcode"
+msgstr "बारकोड दिखाएँ"
+
+msgid "Show Quantity"
+msgstr "मात्रा दिखाएँ"
+
+msgid "Show Product Price"
+msgstr "उत्पाद मूल्य दिखाएँ"
+
+msgid "Show Discount"
+msgstr "छूट दिखाएँ"
+
+msgid "Show Tax"
+msgstr "कर दिखाएँ"
+
+msgid "Tax / GST Details"
+msgstr "कर / जीएसटी विवरण"
+
+msgid "Show Tax Rate"
+msgstr "कर दर दिखाएँ"
+
+msgid "Footer & Terms Details"
+msgstr "फुटर & शर्तों का विवरण"
+
+msgid "Show Footer"
+msgstr "फुटर दिखाएँ"
+
+msgid "Show Terms & Conditions"
+msgstr "शर्तें और नियम दिखाएँ"
+
+msgid "Show Return Policy"
+msgstr "रिटर्न नीति दिखाएँ"
+
+msgid "Enable Delivery Note"
+msgstr "डिलिवरी नोट सक्षम करें"
+
+msgid "Document Title"
+msgstr "दस्तावेज़ शीर्षक"
+
+msgid "Next Delivery Note Number"
+msgstr "अगला डिलिवरी नोट नंबर"
+
+msgid "Show Delivery Note Number"
+msgstr "डिलिवरी नोट नंबर दिखाएँ"
+
+msgid "Store Details"
+msgstr "स्टोर विवरण"
+
+msgid "Show Store Details"
+msgstr "स्टोर विवरण दिखाएँ"
+
+msgid "Product Details"
+msgstr "उत्पाद विवरण"
+
+msgid "Show Prices"
+msgstr "मूल्य दिखाएँ"
+
+msgid "Footer Details"
+msgstr "फुटर विवरण"
+
+msgid "Company / Store Information"
+msgstr "कंपनी / दुकान जानकारी"
+
+msgid "Upload Logo"
+msgstr "लोगो अपलोड करें"
+
+msgid "Recommended size: 200 x 80px"
+msgstr "अनुशंसित आकार: 200 x 80px"
+
+msgid "Choose Logo"
+msgstr "लोगो चुनें"
+
+msgid "Store Name"
+msgstr "दुकान का नाम"
+
+msgid "Address"
+msgstr "पता"
+
+msgid "Primary Color"
+msgstr "प्राथमिक रंग"
+
+msgid "Paper Size"
+msgstr "कागज का आकार"
+
+msgid "A4"
+msgstr "A4"
+
+msgid "A5"
+msgstr "A5"
+
+msgid "Letter"
+msgstr "लेटर"
+
+msgid "Phone"
+msgstr "फोन"
+
+msgid "Email"
+msgstr "ईमेल"
+
+msgid "Website"
+msgstr "वेबसाइट"
+
+msgid "Footer Settings"
+msgstr "फुटर सेटिंग्स"
+
+msgid "Footer Text"
+msgstr "फुटर टेक्स्ट"
+
+msgid "Terms & Conditions"
+msgstr "नियम और शर्तें"
+
+msgid "Return Policy"
+msgstr "वापसी नीति"
+
+msgid "Pending payment"
+msgstr "लंबित भुगतान"
+
+msgid "On hold"
+msgstr "होल्ड पर"
+
+msgid "Completed"
+msgstr "पूर्ण"
+
+msgid "Cancelled"
+msgstr "रद्द किया गया"
+
+msgid "Failed"
+msgstr "असफल"
+
+msgid "Email Attachments"
+msgstr "ईमेल अटैचमेंट"
+
+msgid "Invoice PDF"
+msgstr "इनवॉइस पीडीएफ"
+
+msgid "Adds the invoice as a PDF file."
+msgstr "इनवॉइस को एक पीडीएफ फ़ाइल के रूप में जोड़ता है।"
+
+msgid "Delivery note PDF"
+msgstr "डेलिवरी नोट पीडीएफ"
+
+msgid "Adds the delivery note as a PDF file."
+msgstr "डेलिवरी नोट को एक पीडीएफ फ़ाइल के रूप में जोड़ता है।"
+
+msgid "Customer emails only"
+msgstr "ग्राहक के ईमेल केवल"
+
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr "व्यवस्थापक और अन्य आंतरिक ईमेल को पीडीएफ नहीं मिलेगा।"
+
+msgid "Show download links in email"
+msgstr "ईमेल में डाउनलोड लिंक दिखाएँ"
+
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "ईमेल बॉडी के अंदर इनवॉइस और डेलिवरी नोट लिंक जोड़ता है।"
+
+msgid "Order statuses"
+msgstr "ऑर्डर की स्थिति"
+
+msgid "Draft <span class=\"count\">(%s)</span>"
+msgstr "ड्राफ्ट <span class=\"count\">(%s)</span>"
+
+msgid "Duplicate order"
+msgstr "नकली ऑर्डर"
+
+msgid "Duplicate Order"
+msgstr "नकली आदेश"
+
+msgid "Duplicate"
+msgstr "नकली"
+
+msgid "%d order duplicated successfully."
+msgstr "%d ऑर्डर सफलतापूर्वक प्रतिलिपि किया गया।"
+
+msgid "Order duplicated successfully."
+msgstr "ऑर्डर सफलतापूर्वक प्रतिलिपि किया गया।"
+
+msgid "View new order"
+msgstr "नए आदेश को देखें"
+
+msgid "Duplicated from order #%s."
+msgstr "ऑर्डर #%s से प्रतिलिपि किया गया।"
+
+msgid "Duplicate WooCommerce orders from the orders list or the single order screen."
+msgstr "ऑर्डर्स सूची या एकल ऑर्डर स्क्रीन से WooCommerce ऑर्डर की प्रतिलिपि करें।"
+
+msgid "Duplicate Order Notes"
+msgstr "नकली ऑर्डर नोट्स"
+
+msgid "Duplicate Coupons"
+msgstr "नकली कूपन"
+
+msgid "Duplicate Fees"
+msgstr "नकली शुल्क"
+
+msgid "Duplicate Shipping"
+msgstr "नकली शिपिंग"
+
+msgid "Duplicated Order Status"
+msgstr "नकली ऑर्डर स्थिति"
+
+msgid "Pending Payment"
+msgstr "बकाया भुगतान"
+
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: अपलोड की गई फ़ाइल पढ़ी नहीं जा सकी।"
+
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr "ElevateStore: यह SVG फ़ाइल स्क्रिप्टिंग包含 करती है और इसे अपलोड नहीं किया जा सकता।"
+
+msgid "Choose a badge to display for this product."
+msgstr "इस उत्पाद के लिए दिखाने के लिए एक बैज चुनें।"
+
+msgid "Custom Badge Text"
+msgstr "कस्टम बैज टेक्स्ट"
+
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "केवल तब दिखाया गया जब \"कस्टम\" ऊपर चयनित है।"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "Sale"
+msgstr "बिक्री"
+
+msgid "New"
+msgstr "नया"
+
+msgid "Featured"
+msgstr "विशेष रूप से"
+
+msgid "Bestseller"
+msgstr "सर्वश्रेष्ठ विक्रेता"
+
+msgid "Low Stock"
+msgstr "कम स्टॉक"
+
+msgid "New Trending"
+msgstr "नया ट्रेंडिंग"
+
+msgid "Recently Added"
+msgstr "हाल ही में जोड़ा गया"
+
+msgid "Out of Stock"
+msgstr "स्टॉक से बाहर"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Badge Design"
+msgstr "बैज डिज़ाइन"
+
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control over "
+"appearance and placement."
+msgstr ""
+"अपनी उत्पादों में मैनुअल, स्वचालित और गतिशील बैज जोड़ें, रूप और स्थान पर सम्पूर्ण नियंत्रण के साथ।"
+
+msgid "Badge Appearance"
+msgstr "बैज रूप"
+
+msgid "Scheduling"
+msgstr "नियोजन"
+
+msgid "Badge Sources"
+msgstr "बैज स्रोत"
+
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr "यह चुनें कि कौन से बैज स्रोत आपके उत्पादों पर प्रदर्शित होने के लिए अनुमत हैं।"
+
+msgid "Enable Manual Badges"
+msgstr "मैनुअल बैज सक्षम करें"
+
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr ""
+"इसे चालू करें ताकि उत्पाद संपादित करें → इन्वेंट्री → बैज से व्यक्तिगत उत्पादों के लिए बैज चुन सकें।"
+
+msgid "Enable Badge Content"
+msgstr "बैज सामग्री सक्षम करें"
+
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a custom "
+"badge design and customize its text, colors, and appearance from Badge Appearance."
+msgstr ""
+"इसे चालू करें ताकि आपके उत्पादों पर बैज सामग्री प्रदर्शित हो सके। आप बैज एपीयरेंस से कस्टम बैज "
+"डिज़ाइन चुन सकते हैं और इसके टेक्स्ट, रंग और रूप में सुधार कर सकते हैं।"
+
+msgid "Enable Automatic Badges"
+msgstr "स्वचालित बैज सक्षम करें"
+
+msgid ""
+"Turn this on to automatically show badges when products match the selected badge "
+"rules."
+msgstr "इसे चालू करें ताकि स्वचालित रूप से बैज दिखा सके जब उत्पाद चयनित बैज नियमों से मेल खाते हैं।"
+
+msgid "Automatic Badge Rules"
+msgstr "स्वचालित बैज नियम"
+
+msgid "Automatically display a badge on products that match these conditions."
+msgstr "इन शर्तों से मेल खाने वाले उत्पादों पर स्वचालित रूप से बैज प्रदर्शित करें।"
+
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current one "
+"first."
+msgstr "एक समय में केवल एक स्वचालित बैज नियम सक्रिय हो सकता है। पहले वर्तमान को बंद करें।"
+
+msgid "Sale Badge"
+msgstr "बिक्री बैज"
+
+msgid "New Arrival Badge"
+msgstr "नया आगमन बैज"
+
+msgid "Featured Badge"
+msgstr "विशेष बैज"
+
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> Catalog "
+"visibility -> Featured)."
+msgstr ""
+"विशेष के रूप में चिह्नित उत्पादों पर स्वचालित रूप से दिखाता है (उत्पाद संपादित करें स्क्रीन -> कैटलॉग "
+"दृश्यता -> विशेष)।"
+
+msgid "Best Seller Badge"
+msgstr "सर्वश्रेष्ठ विक्रेता बैज"
+
+msgid "Low Stock Badge"
+msgstr "कम भंडार बैज"
+
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). Requires "
+"\"Manage stock?\" to be enabled on the product."
+msgstr ""
+"जब किसी उत्पाद का स्टॉक मात्रा आपके WooCommerce \"कम स्टॉक सीमा\" (सेटिंग्स -> उत्पाद -> "
+"इन्वेंटरी) से गिरती है या उसके नीचे जाती है, तब स्वचालित रूप से दिखाता है। उत्पाद पर \"स्टॉक "
+"प्रबंधित करें?\" सक्रिय होना आवश्यक है।"
+
+msgid "Out of Stock Badge"
+msgstr "स्टॉक से बाहर बैज"
+
+msgid "Trending Badge"
+msgstr "प्रवृत्ति बैज"
+
+msgid "Recently Added Badge"
+msgstr "हाल ही में जोड़ा गया बैज"
+
+msgid "Popular Badge"
+msgstr "लोकप्रिय बैज"
+
+msgid "Where to Show Badges"
+msgstr "बैज दिखाने का स्थान"
+
+msgid "Choose where badges are allowed to appear across your store."
+msgstr "चुनें कि आपके स्टोर में बैज कहाँ दिखाई देने की अनुमति है।"
+
+msgid "Shop Page"
+msgstr "शॉप पृष्ठ"
+
+msgid "Category Page"
+msgstr "श्रेणी पृष्ठ"
+
+msgid "Related Products"
+msgstr "संबंधित उत्पाद"
+
+msgid "Badge Content Type"
+msgstr "बैज सामग्री प्रकार"
+
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr "एक रंगीन टेक्स्ट बैज का उपयोग करें, या इसके बजाय एक ग्राफिक इमेज बैज में स्विच करें।"
+
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr "ये सेटिंग्स तब उपलब्ध हैं जब स्वचालित बैज बंद हो।"
+
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under Badge "
+"Sources in General Settings to unlock and use these settings."
+msgstr ""
+"बैज सामग्री वर्तमान में अक्षम है। इन सेटिंग्स को desbloquear करने और उपयोग करने के लिए सामान्य "
+"सेटिंग्स में बैज स्रोतों के अंतर्गत \"बैज सामग्री सक्षम करें\" चालू करें।"
+
+msgid "Text Badge"
+msgstr "टेक्स्ट बैज"
+
+msgid "A colored label with your own text"
+msgstr "आपके अपने टेक्स्ट के साथ एक रंगीन लेबल"
+
+msgid "Image Badge"
+msgstr "इमेज बैज"
+
+msgid "Upload your own graphic instead"
+msgstr "इसके बजाय अपनी खुद की ग्राफिक अपलोड करें"
+
+msgid "Badge Designs"
+msgstr "बैज डिज़ाइन"
+
+msgid "Badge Text"
+msgstr "बैज टेक्स्ट"
+
+msgid "Enter the text you want to display on the badge"
+msgstr "बैज पर दिखाने के लिए आप जो टेक्स्ट चाहते हैं वह दर्ज करें"
+
+msgid "Background Color"
+msgstr "पृष्ठभूमि रंग"
+
+msgid "Text Color"
+msgstr "टेक्स्ट रंग"
+
+msgid "Badge Shadow"
+msgstr "बैज छाया"
+
+msgid "Custom Image"
+msgstr "कस्टम इमेज"
+
+msgid "Upload the image you want to use for this badge."
+msgstr "उस बैज के लिए छवि अपलोड करें जिसे आप उपयोग करना चाहते हैं।"
+
+msgid "Upload Badge"
+msgstr "बैज अपलोड करें"
+
+msgid "Replace Badge"
+msgstr "बैज बदलें"
+
+msgid "Remove Badge"
+msgstr "बैज हटाएं"
+
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "समर्थित: SVG, PNG, WebP, JPEG"
+
+msgid "Recommended: 256×256 transparent image"
+msgstr "सिफारिश की गई: 256×256 ट्रांसपेरेंट इमेज"
+
+msgid "Look & Feel"
+msgstr "दृष्टि और अनुभव"
+
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr "चुनें कि आपका बैज कैसा दिखेगा और यह आपके उत्पादों पर कहाँ दिखाई देगा।"
+
+msgid "Select where you want this badge to appear on your products."
+msgstr "चुनें कि आप इस बैज को अपने उत्पादों पर कहाँ दिखाना चाहते हैं।"
+
+msgid "All Products"
+msgstr "सभी उत्पाद"
+
+msgid "On Sale"
+msgstr "बिक्री पर"
+
+msgid "New Arrival"
+msgstr "नया आगमन"
+
+msgid "Best Seller"
+msgstr "सर्वश्रेष्ठ विक्रेता"
+
+msgid "Trending"
+msgstr "ट्रेंडिंग"
+
+msgid "Popular"
+msgstr "लोकप्रिय"
+
+msgid "Badge Size"
+msgstr "बैज आकार"
+
+msgid "Small"
+msgstr "छोटा"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Large"
+msgstr "बड़ा"
+
+msgid "Badge Position"
+msgstr "बैज स्थिति"
+
+msgid "Top Left"
+msgstr "ऊपर बाईं ओर"
+
+msgid "Top Right"
+msgstr "ऊपर दाईं ओर"
+
+msgid "Bottom Left"
+msgstr "नीचे बाईं ओर"
+
+msgid "Bottom Right"
+msgstr "नीचे दाईं ओर"
+
+msgid "Badge Animation"
+msgstr "बैज एनिमेशन"
+
+msgid "Fade"
+msgstr "फेड"
+
+msgid "Bounce"
+msgstr "बाउंस"
+
+msgid "Pulse"
+msgstr "पल्स"
+
+msgid "Badge Scheduling"
+msgstr "बैज शेड्यूलिंग"
+
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr ""
+"जब आपके बैज प्रदर्शित होते हैं, नियंत्रित करने के लिए एक प्रारंभ और समाप्ति तिथि निर्धारित करें।"
+
+msgid "Enable Scheduling"
+msgstr "शेड्यूलिंग सक्षम करें"
+
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr ""
+"आपका बैज प्रारंभ तिथि/समय पर दिखाई देगा और समाप्ति तिथि/समय पर स्वचालित रूप से छिप जाएगा।"
+
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr "शेड्यूल समय आपके WordPress समय क्षेत्र का पालन करता है: %1$s (%2$s)।"
+
+msgid "Current Status"
+msgstr "वर्तमान स्थिति"
+
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or has "
+"ended."
+msgstr ""
+"यह दिखाता है कि आपका बैज शेड्यूल वर्तमान में सक्रिय है, शुरू होने के लिए प्रतीक्षारत है, या समाप्त "
+"हो गया है।"
+
+msgid "Start Date"
+msgstr "प्रारंभ तिथि"
+
+msgid "End Date"
+msgstr "समाप्ति तिथि"
+
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. We "
+"created a compatible barcode value \"%2$s\" automatically. Your Product Code "
+"remains unchanged."
+msgstr ""
+"आपका उत्पाद कोड \"%1$s\" में ऐसा वर्ण है जो %3$s का समर्थन नहीं करता। हमने स्वचालित रूप से एक "
+"संगत बारकोड मान \"%2$s\" बनाया। आपका उत्पाद कोड अपरिवर्तित रहता है।"
+
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 for "
+"codes with other characters."
+msgstr ""
+"कोड 39 (इस प्लगइन में) केवल A-Z और 0-9 वर्णों का समर्थन करता है। अन्य वर्णों वाले कोड के लिए "
+"कोड 128 का उपयोग करें।"
+
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "मान प्रिंट करने योग्य ASCII वर्ण (32-126) होना चाहिए।"
+
+msgid "EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr "EAN-8 को 7 या 8 अंकात्मक अंकों की आवश्यकता होती है (8वां एक मान्य चेक अंक होना चाहिए)।"
+
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check digit)."
+msgstr ""
+"EAN-13 को 12 या 13 अंकात्मक अंकों की आवश्यकता होती है (13वां एक मान्य चेक अंक होना चाहिए)।"
+
+msgid "Print Label"
+msgstr "लेबल प्रिंट करें"
+
+msgid "Print Barcode Labels"
+msgstr "बारकोड लेबल प्रिंट करें"
+
+msgid "You are not allowed to print barcode labels."
+msgstr "आपको बारकोड लेबल प्रिंट करने की अनुमति नहीं है।"
+
+msgid "Barcode Labels"
+msgstr "बारकोड लेबल"
+
+msgid ""
+"One or more selected products are invalid or you do not have permission to access "
+"them."
+msgstr "एक या अधिक चयनित उत्पाद अमान्य हैं या आपके पास उनकी पहुंच की अनुमति नहीं है।"
+
+msgid "Please select at least one product to print barcode labels."
+msgstr "कृपया बारकोड लेबल प्रिंट करने के लिए कम से कम एक उत्पाद चुनें।"
+
+msgid ""
+"One or more selected products are invalid. Please select the products again and "
+"try printing the barcode labels."
+msgstr ""
+"एक या अधिक चयनित उत्पाद अमान्य हैं। कृपया उत्पादों का पुनः चयन करें और बारकोड लेबल प्रिंट करने "
+"का प्रयास करें।"
+
+msgid ""
+"You are not allowed to print barcode labels for one or more selected products."
+msgstr "आपको एक या अधिक चयनित उत्पादों के लिए बारकोड लेबल प्रिंट करने की अनुमति नहीं है।"
+
+msgid ""
+"Security check failed. Please return to the Products page and try printing the "
+"barcode labels again."
+msgstr ""
+"सुरक्षा जांच विफल हो गई। कृपया उत्पादों के पृष्ठ पर वापस जाएं और बारकोड लेबल प्रिंट करने का "
+"प्रयास करें।"
+
+msgid ""
+"No products were selected for barcode printing. Please return to the Products page "
+"and select at least one product."
+msgstr ""
+"बारकोड प्रिंट करने के लिए कोई उत्पाद चयनित नहीं किया गया था। कृपया उत्पादों के पृष्ठ पर वापस "
+"जाएं और कम से कम एक उत्पाद का चयन करें।"
+
+msgid "Value cannot be empty."
+msgstr "मान खाली नहीं हो सकता।"
+
+msgid "Value is too long to encode as a QR code (max 134 bytes with this generator)."
+msgstr ""
+"मान QR कोड के रूप में एन्कोड करने के लिए बहुत लंबा है (इस जनरेटर के साथ अधिकतम 134 बाइट)।"
+
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check digit)."
+msgstr ""
+"UPC-A को 11 या 12 अंकात्मक अंकों की आवश्यकता होती है (12वां एक मान्य चेक अंक होना चाहिए)।"
+
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check "
+"digit)."
+msgstr "UPC-E को 8-अंकात्मक नंबर कोड की आवश्यकता होती है (सिस्टम अंक + 6 डेटा अंक + चेक अंक)।"
+
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code assigned."
+msgstr ""
+"प्रिंट करने के लिए कोई बारकोड नहीं हैं। सुनिश्चित करें कि चयनित उत्पादों को उत्पाद कोड सौंपा गया "
+"है।"
+
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your choice."
+msgstr "प्रत्येक उत्पाद के उत्पाद कोड से, आपकी पसंद के प्रारूप में एक बारकोड उत्पन्न करें।"
+
+msgid "Advanced Settings"
+msgstr "उन्नत सेटिंग्स"
+
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product Code "
+"module, so make sure a product has a code assigned before expecting a barcode."
+msgstr ""
+"बारकोड उन्नत उत्पाद कोड मॉड्यूल द्वारा संग्रहीत उत्पाद कोड से उत्पन्न होते हैं, इसलिए सुनिश्चित करें "
+"कि एक उत्पाद के लिए बारकोड की अपेक्षा करने से पहले कोड सौंपा गया है।"
+
+msgid "Barcode Label"
+msgstr "बारकोड लेबल"
+
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit "
+"pages. The default label is Barcode."
+msgstr ""
+"उपरोक्त बारकोड पर प्रदर्शित लेबल सेट करें जो उत्पाद संपादन और भिन्नता संपादन पृष्ठों पर है। "
+"डिफ़ॉल्ट लेबल बारकोड है।"
+
+msgid "Label Text"
+msgstr "लेबल पाठ"
+
+msgid "Barcode Type"
+msgstr "बारकोड प्रकार"
+
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every barcode "
+"the plugin generates."
+msgstr ""
+"अपने पूरे स्टोर के लिए एक बारकोड प्रकार चुनें। इसे बदलने से प्लगइन द्वारा उत्पन्न प्रत्येक बारकोड को "
+"अपडेट किया जाता है।"
+
+msgid "Where to Show Barcodes"
+msgstr "बारकोड कहां दिखाना है"
+
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr "चुनें कि आपके स्टोर में बारकोड कहां प्रदर्शित होने की अनुमति है।"
+
+msgid "Single Product Page"
+msgstr "एकल उत्पाद पृष्ठ"
+
+msgid "Admin Orders"
+msgstr "व्यवस्थापक आदेश"
+
+msgid "Barcode Labels (Bulk Print)"
+msgstr "बारकोड लेबल (बल्क प्रिंट)"
+
+msgid "Text & Labels"
+msgstr "पाठ और लेबल"
+
+msgid "Show Human Readable Text"
+msgstr "मानव-पठनीय पाठ दिखाएं"
+
+msgid "Show Product Name"
+msgstr "उत्पाद का नाम दिखाएं"
+
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr "%s के लिए अमान्य उपसर्ग। केवल अक्षरों, संख्याओं और हाइफ़न की अनुमति है।"
+
+msgid "Enter unique product code."
+msgstr "अद्वितीय उत्पाद कोड दर्ज करें।"
+
+msgid "%d product code generated successfully."
+msgstr "%d उत्पाद कोड सफलतापूर्वक उत्पन्न किया गया।"
+
+msgid "%d product code deleted successfully."
+msgstr "%d उत्पाद कोड सफलतापूर्वक हटाया गया।"
+
+msgid "No code"
+msgstr "कोई कोड नहीं"
+
+msgid "Set the first number to fill all variations"
+msgstr "पहली संख्या सेट करें ताकि सभी विविधताएँ भरी जा सकें"
+
+msgid "Loading variations…"
+msgstr "विविधताओं को लोड कर रहा है…"
+
+msgid "Could not load variations"
+msgstr "विविधताओं को लोड नहीं किया जा सका"
+
+msgid "No variations"
+msgstr "कोई विविधता नहीं"
+
+msgid "%d variations"
+msgstr "%d विविधताएँ"
+
+msgid "%d will change"
+msgstr "%d बदलेगा"
+
+msgid "Fill all variations from:"
+msgstr "सभी विविधताएँ यहाँ से भरें:"
+
+msgid "Hide"
+msgstr "छिपाएँ"
+
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "अमान्य उपसर्ग (केवल अक्षर, संख्या और हाइफन)"
+
+msgid "Enter a number"
+msgstr "एक संख्या दर्ज करें"
+
+msgid "Same code used twice in this list"
+msgstr "इस सूची में एक ही कोड दो बार उपयोग किया गया"
+
+msgid "Select products to edit their codes."
+msgstr "उन उत्पादों का चयन करें जिनकी कोड संपादित करनी है।"
+
+msgid "Product Code – Bulk Edit"
+msgstr "उत्पाद कोड – थोक संपादन"
+
+msgid "Product (current code)"
+msgstr "उत्पाद (वर्तमान कोड)"
+
+msgid "New Prefix"
+msgstr "नया उपसर्ग"
+
+msgid "New Code Number"
+msgstr "नया कोड संख्या"
+
+msgid "Preview"
+msgstr "पूर्वावलोकन"
+
+msgid "Leave a row unchanged if you do not want to modify that product's code."
+msgstr "यदि आप उस उत्पाद का कोड संशोधित नहीं करना चाहते हैं तो एक पंक्ति को अपरिवर्तित छोड़ दें।"
+
+msgid ""
+"Please enter a code number for every product you change. Those products were "
+"skipped."
+msgstr ""
+"कृपया हर उत्पाद के लिए कोड संख्या दर्ज करें जिसे आप बदलते हैं। उन उत्पादों को छोड़ दिया गया था।"
+
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr "अमान्य उपसर्ग। केवल अक्षर, संख्या और हाइफन की अनुमति है।"
+
+msgid "Some product codes could not be saved."
+msgstr "कुछ उत्पाद कोड सहेजे नहीं जा सके।"
+
+msgid "Product Code updated for %d product."
+msgstr "%d उत्पाद के लिए उत्पाद कोड अपडेट किया गया।"
+
+msgid "Product Code updated for %d variation."
+msgstr "%d भिन्नता के लिए उत्पाद कोड अपडेट किया गया।"
+
+msgid "Skipped because the code already exists: %s"
+msgstr "छोड़ दिया गया क्योंकि कोड पहले से मौजूद है: %s"
+
+msgid "%d variable product was skipped."
+msgstr "%d परिवर्तनीय उत्पाद को छोड़ दिया गया।"
+
+msgid "Generate Product Codes"
+msgstr "उत्पाद कोड उत्पन्न करें"
+
+msgid "Delete Product Codes"
+msgstr "उत्पाद कोड हटाएं"
+
+msgid "All Product Codes"
+msgstr "सभी उत्पाद कोड"
+
+msgid "Has Product Code"
+msgstr "उत्पाद कोड है"
+
+msgid "No Product Code"
+msgstr "कोई उत्पाद कोड नहीं"
+
+msgid "Add and manage product codes with auto generation support."
+msgstr "स्वचालित उत्पत्ति समर्थन के साथ उत्पाद कोड जोड़ें और प्रबंधित करें।"
+
+msgid "Code Labels"
+msgstr "कोड लेबल"
+
+msgid "Field Title"
+msgstr "क्षेत्र शीर्षक"
+
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr "उत्पाद संपादन पृष्ठ पर उत्पाद कोड लेबल के रूप में प्रदर्शित किया गया।"
+
+msgid "Products Column Title"
+msgstr "उत्पाद कॉलम शीर्षक"
+
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products list."
+msgstr "WooCommerce उत्पाद सूची में उत्पाद कोड कॉलम शीर्षक के रूप में प्रदर्शित किया गया।"
+
+msgid "Auto-Generate Product Code for New Products"
+msgstr "नए उत्पादों के लिए उत्पाद कोड स्वचालित रूप से उत्पन्न करें"
+
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr ""
+"जब एक नया उत्पाद बिना मैन्युअल रूप से दर्ज किए गए उत्पाद कोड के बनाया जाता है, तब स्वचालित रूप "
+"से एक अद्वितीय उत्पाद कोड उत्पन्न किया जाता है। उपलब्ध होने पर कॉन्फ़िगर किया गया उपसर्ग का "
+"उपयोग किया जाता है।"
+
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "थोक में उत्पाद कोड स्वचालित रूप से उत्पन्न करें"
+
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" bulk "
+"action on the Products page."
+msgstr ""
+"\"उत्पाद कोड उत्पन्न करें\" थोक क्रिया का उपयोग करके स्वचालित उत्पाद कोड उत्पन्न किए जाते हैं।"
+
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "सरल उत्पाद कोड स्वचालित रूप से उत्पन्न करने की अनुमति दें"
+
+msgid "Simple Product Code Prefix"
+msgstr "सरल उत्पाद कोड उपसर्ग"
+
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes like "
+"SIM-{Product ID}."
+msgstr ""
+"स्वचालित रूप से उत्पन्न उत्पाद कोड के लिए केवल उपयोग किया जाता है। उदाहरण: SIM- → ऐसे कोड "
+"उत्पन्न करता है जैसे SIM-{Product ID}।"
+
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "भिन्नता उत्पाद कोड स्वचालित रूप से उत्पन्न करने की अनुमति दें"
+
+msgid "Variable Product Code Prefix"
+msgstr "परिवर्तनशील उत्पाद कोड उपसर्ग"
+
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes like "
+"VAR-{Product ID}."
+msgstr ""
+"स्वचालित रूप से उत्पन्न उत्पाद कोड के लिए केवल उपयोग किया जाता है। उदाहरण: VAR- → ऐसे कोड "
+"उत्पन्न करता है जैसे VAR-{Product ID}।"
+
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "समूहबद्ध उत्पाद कोड स्वचालित रूप से उत्पन्न करने की अनुमति दें"
+
+msgid "Grouped Product Code Prefix"
+msgstr "Grouped उत्पाद कोड उपसर्ग"
+
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes like "
+"GRP-{Product ID}."
+msgstr ""
+"स्वचालित रूप से उत्पन्न उत्पाद कोड के लिए केवल उपयोग किया जाता है। उदाहरण: GRP- → ऐसे कोड "
+"उत्पन्न करता है जैसे GRP-{Product ID}।"
+
+msgid "Enable Auto Generate External Product Code"
+msgstr "बाहरी उत्पाद कोड स्वचालित रूप से उत्पन्न करने की अनुमति दें"
+
+msgid "External Product Code Prefix"
+msgstr "बाहरी उत्पाद कोड उपसर्ग"
+
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes like "
+"EXT-{Product ID}."
+msgstr ""
+"स्वचालित रूप से उत्पन्न उत्पाद कोड के लिए केवल उपयोग किया जाता है। उदाहरण: EXT- → ऐसे कोड "
+"उत्पन्न करता है जैसे EXT-{Product ID}।"
+
+msgid "Enable Bulk Edit for Product Code"
+msgstr "उत्पाद कोड के लिए थोक संपादन सक्षम करें"
+
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the Products "
+"page, so you can change the prefix or number of the selected products."
+msgstr ""
+"उत्पाद पृष्ठ पर उत्पादों के लिए वूलकॉमर्स थोक संपादन पैनल में उत्पाद कोड अनुभाग जोड़ता है, ताकि आप "
+"चयनित उत्पादों का उपसर्ग या संख्या बदल सकें।"
+
+msgid "Bulk Edit Code Letter Case"
+msgstr "थोक संपादन कोड अक्षर मामले"
+
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns "
+"item-243 into ITEM-243."
+msgstr ""
+"थोक संपादन से सहेजे गए कोड के अक्षरों को नियंत्रित करता है। उदाहरण: अपरकेस item-243 को "
+"ITEM-243 में बदल देता है।"
+
+msgid "Keep as typed"
+msgstr "जैसा टाइप किया गया"
+
+msgid "UPPERCASE"
+msgstr "UPPERCASE"
+
+msgid "lowercase"
+msgstr "lowercase"
+
+msgid "Where to Show Product Codes"
+msgstr "उत्पाद कोड कहाँ दिखाना है"
+
+msgid "Choose where you want to display product codes."
+msgstr "चुनें कि आप उत्पाद कोड कहाँ प्रदर्शित करना चाहते हैं।"
+
+msgid "Show Bulk Code Actions"
+msgstr "थोक कोड क्रियाएँ दिखाएँ"
+
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr "कोड उत्पन्न करें और कोड हटाएँ थोक क्रियाएँ दिखाएँ या छिपाएँ।"
+
+msgid "Hide Product Code When Empty"
+msgstr "जब खाली हो तो उत्पाद कोड छिपाएँ"
+
+msgid "Product Admin Column"
+msgstr "उत्पाद प्रशासक कॉलम"
+
+msgid "Order Emails"
+msgstr "आदेश ईमेल"
+
+msgid "Recalculate old orders"
+msgstr "पुराने आदेशों की पुन: गणना करें"
+
+msgid "Done: %d orders updated."
+msgstr "हो गया: %d आदेश अपडेट किए गए।"
+
+msgid "Processing... %d orders done."
+msgstr "प्रसंस्करण... %d आदेश हो गए।"
+
+msgid "Cost"
+msgstr "लागत"
+
+msgid "Gross Profit"
+msgstr "सकल लाभ"
+
+msgid "Profit Margin"
+msgstr "लाभ मार्जिन"
+
+msgid "(incl. tax)"
+msgstr "(कर सहित)"
+
+msgid "(excl. tax)"
+msgstr "(कर के बिना)"
+
+msgid "Gross Loss"
+msgstr "सकल हानि"
+
+msgid "Total Cost of Goods"
+msgstr "कुल लागत मूल्य"
+
+msgid "Cost Total"
+msgstr "लागत कुल"
+
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "इस उत्पाद की लागत मूल्य दर्ज करें, कर को छोड़कर।"
+
+msgid "Profitability Overview"
+msgstr "लाभप्रदता अवलोकन"
+
+msgid "Live"
+msgstr "सीधा"
+
+msgid "Profit"
+msgstr "लाभ"
+
+msgid "Markup"
+msgstr "मार्कअप"
+
+msgid "— No change —"
+msgstr "— कोई परिवर्तन नहीं —"
+
+msgid "Change to:"
+msgstr "परिवर्तन करें:"
+
+msgid "Increase by (fixed amount):"
+msgstr "(निश्चित राशि से) बढ़ाएं:"
+
+msgid "Increase by (%):"
+msgstr "(%) द्वारा बढ़ाएं:"
+
+msgid "Decrease by (fixed amount):"
+msgstr "(निश्चित राशि से) घटाएं:"
+
+msgid "Decrease by (%):"
+msgstr "(%) द्वारा घटाएं:"
+
+msgid "Enter value"
+msgstr "मान दर्ज करें"
+
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr ""
+"लाभ HTML टेम्पलेट को सहेजा नहीं गया। कृपया कम से कम 1 प्लेसहोल्डर का उपयोग करें: %profit%, "
+"%profit_margin% या %markup%."
+
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit, turn "
+"on both \"Variation Cost\" and \"Replace Variation Cost\" in the ElevateStore "
+"Product Cost Price settings."
+msgstr ""
+"भिन्न उत्पादों के लिए लागत मूल्य नहीं बदला गया। इसे बल्क संपादन में बदलने के लिए, \"भिन्नता "
+"लागत\" और \"भिन्नता लागत को प्रतिस्थापित करें\" दोनों को सक्रिय करें।"
+
+msgid "(all variations)"
+msgstr "(सभी भिन्नताएँ)"
+
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it as it "
+"is to keep each variation cost."
+msgstr ""
+"इस मान को बदलने और सहेजने से सभी भिन्नताओं की लागत बदल जाएगी। प्रत्येक भिन्नता की लागत बनाए "
+"रखने के लिए इसे वैसे ही छोड़ दें।"
+
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the new "
+"units."
+msgstr ""
+"स्टॉक जोड़ा गया। नई इकाइयों के लिए कोई लागत दर्ज नहीं की गई है, इसलिए लागत नहीं बदली गई।"
+
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost yet."
+msgstr ""
+"स्टॉक जोड़ा गया। इस उत्पाद की कोई लागत नहीं है, इसलिए लागत को पुनः गणना नहीं किया गया।"
+
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation Expression "
+"in the settings is not valid."
+msgstr ""
+"स्टॉक जोड़ा गया। सेटिंग्स में लागत गणना सूत्र मान्य नहीं है, इसलिए लागत को पुनः गणना नहीं किया "
+"गया।"
+
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "स्टॉक जोड़ें: मात्रा 0 से अधिक होनी चाहिए।"
+
+msgid "Add Stock: the cost can not be negative."
+msgstr "स्टॉक जोड़ें: लागत नकारात्मक नहीं हो सकती।"
+
+msgid "Add stock"
+msgstr "स्टॉक जोड़ें"
+
+msgid "Units received. The stock goes up by this number when you update the product."
+msgstr "प्राप्त इकाइयाँ। जब आप उत्पाद को अपडेट करते हैं तो स्टॉक इस संख्या से बढ़ता है।"
+
+msgid "Cost of added stock"
+msgstr "जोड़े गए स्टॉक की लागत"
+
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with the "
+"formula from the settings."
+msgstr ""
+"नई इकाई की लागत (कर को छोड़कर)। उत्पाद लागत को सेटिंग्स के सूत्र के साथ पुनः गणना की जाती है।"
+
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr "स्टॉक जोड़ने के लिए: पहले \"स्टॉक का प्रबंधन करें?\" इस उत्पाद के लिए चालू करें।"
+
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr "स्टॉक जोड़ने के लिए \"स्टॉक का प्रबंधन करें?\" इन्वेंट्री टैब में चालू करें।"
+
+msgid "Weighted average"
+msgstr "वज़नयुक्त औसत"
+
+msgid "Latest cost"
+msgstr "नवीनतम लागत"
+
+msgid "Simple average"
+msgstr "सादा औसत"
+
+msgid "Keep current cost"
+msgstr "वर्तमान लागत बनाए रखें"
+
+msgid "Custom formula"
+msgstr "कस्टम सूत्र"
+
+msgid "Formula:"
+msgstr "सूत्र:"
+
+msgid "stock before adding"
+msgstr "जोड़ने से पहले का स्टॉक"
+
+msgid "current Cost Price"
+msgstr "वर्तमान लागत मूल्य"
+
+msgid "stock you add"
+msgstr "आप जोड़ने वाले स्टॉक"
+
+msgid "cost of one new unit"
+msgstr "एक नई इकाई की लागत"
+
+msgid "total stock after adding"
+msgstr "जोड़ने के बाद कुल स्टॉक"
+
+msgid "Cost method:"
+msgstr "लागत विधि:"
+
+msgid "This link has expired. Please reload the product page and try again."
+msgstr "यह लिंक समाप्त हो गया है। कृपया उत्पाद पृष्ठ को फिर से लोड करें और पुनः प्रयास करें।"
+
+msgid "You are not allowed to download this history."
+msgstr "आपको इस इतिहास को डाउनलोड करने की अनुमति नहीं है।"
+
+msgid "Date"
+msgstr "तारीख"
+
+msgid "Stock added"
+msgstr "स्टॉक जोड़ा गया"
+
+msgid "Stock before"
+msgstr "स्टॉक पहले"
+
+msgid "Stock after"
+msgstr "स्टॉक बाद"
+
+msgid "Cost price before"
+msgstr "लागत मूल्य पहले"
+
+msgid "Cost price after"
+msgstr "लागत मूल्य बाद"
+
+msgid "Added by"
+msgstr "जोड़ने वाला"
+
+msgid "Download history (CSV)"
+msgstr "इतिहास डाउनलोड करें (CSV)"
+
+msgid "Delete this history line"
+msgstr "इस इतिहास पंक्ति को हटाएँ"
+
+msgid "Restock history"
+msgstr "स्टॉक इतिहास"
+
+msgid "Added"
+msgstr "जोड़ा गया"
+
+msgid "Unit cost"
+msgstr "इकाई लागत"
+
+msgid "Cost price"
+msgstr "लागत मूल्य"
+
+msgid "Product Cost Price"
+msgstr "उत्पाद लागत मूल्य"
+
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "उत्पाद लागत, आदेश लागत और लाभ विश्लेषण प्रबंधित करें।"
+
+msgid "Order Settings"
+msgstr "आदेश सेटिंग्स"
+
+msgid "Analytics"
+msgstr "विश्लेषण"
+
+msgid "Manage cost prices associated with your products."
+msgstr "अपने उत्पादों से संबंधित लागत मूल्यों को प्रबंधित करें।"
+
+msgid "Cost Field"
+msgstr "लागत फ़ील्ड"
+
+msgid "Cost Field Title"
+msgstr "लागत फ़ील्ड शीर्षक"
+
+msgid "Profit Calculation Settings"
+msgstr "लाभ गणना सेटिंग्स"
+
+msgid "Profit HTML Template"
+msgstr "लाभ HTML टेम्पलेट"
+
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert it."
+msgstr ""
+"लाभ जानकारी कैसे प्रदर्शित की जाती है, इसे कस्टमाइज़ करें। इसे सम्मिलित करने के लिए कोष्ठक पर "
+"क्लिक करें।"
+
+msgid "Available placeholders"
+msgstr "उपलब्ध प्लेसहोल्डर्स"
+
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "इसे कर्सर स्थिति पर सम्मिलित करने के लिए कोष्ठक पर क्लिक करें।"
+
+msgid "Get Price Method"
+msgstr "मूल्य विधि प्राप्त करें"
+
+msgid "Excluding tax"
+msgstr "कर को छोड़कर"
+
+msgid "Including tax"
+msgstr "कर सहित"
+
+msgid "Cost Decimals"
+msgstr "लागत दशमलव"
+
+msgid "Product List Columns"
+msgstr "उत्पाद सूची स्तंभ"
+
+msgid "Show Cost"
+msgstr "लागत दिखाएँ"
+
+msgid "Show Gross Profit"
+msgstr "सकल लाभ दिखाएँ"
+
+msgid "Show Profit Margin"
+msgstr "लाभ मार्जिन दिखाएँ"
+
+msgid "Variation Cost"
+msgstr "भिन्नता लागत"
+
+msgid "Enable Variation Cost"
+msgstr "भिन्नता लागत सक्षम करें"
+
+msgid "Quick & Bulk Edit"
+msgstr "त्वरित और बल्क संपादन"
+
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr "WooCommerce उत्पाद सूची से सीधे उत्पाद लागत मूल्य प्रबंधित करें।"
+
+msgid "Enable Cost Price in Quick Edit"
+msgstr "त्वरित संपादन में लागत मूल्य सक्षम करें"
+
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "बल्क संपादन में लागत मूल्य सक्षम करें"
+
+msgid "Replace all variations from the main variable product"
+msgstr "मुख्य परिवर्तनशील उत्पाद से सभी भिन्नताओं को प्रतिस्थापित करें"
+
+msgid "Stock Management"
+msgstr "स्टॉक प्रबंधन"
+
+msgid "Add Stock"
+msgstr "स्टॉक जोड़ें"
+
+msgid "Enable stock addition functionality on the product edit page."
+msgstr "उत्पाद संपादन पृष्ठ पर स्टॉक जोड़ने की कार्यक्षमता सक्षम करें।"
+
+msgid "Format Decimals"
+msgstr "फ़ॉर्मेट दशमलव"
+
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "लागत गणना के लिए लागत दशमलव विकल्प का उपयोग करें।"
+
+msgid "Cost Calculation Expression"
+msgstr "लागत गणना व्यंजक"
+
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to insert "
+"it."
+msgstr ""
+"जब स्टॉक जोड़ा जाता है तो नए लागत को कैसे निकाला जाता है। इसे सम्मिलित करने के लिए कोष्ठक पर "
+"क्लिक करें।"
+
+msgid "Available placeholders:"
+msgstr "उपलब्ध प्लेसहोल्डर्स:"
+
+msgid "Empty Cost Field"
+msgstr "खाली लागत फ़ील्ड"
+
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr "गणना के दौरान एक खाली उत्पाद लागत के साथ व्यवहार कैसे किया जाए, चुनें।"
+
+msgid "Prevent calculation"
+msgstr "गणना रोकें"
+
+msgid "Treat empty cost as zero"
+msgstr "खाली लागत को शून्य के रूप में व्यवहार करें"
+
+msgid "History Date Format"
+msgstr "इतिहास तिथि फ़ॉर्मेट"
+
+msgid "History Date Order"
+msgstr "इतिहास तिथि क्रम"
+
+msgid "Descending (Newest First)"
+msgstr "अवरोही (नवीनतम पहले)"
+
+msgid "Ascending (Oldest First)"
+msgstr "उत्थान (पुराना पहले)"
+
+msgid "Manage cost and profit information displayed in orders."
+msgstr "आदेशों में प्रदर्शित लागत और लाभ जानकारी का प्रबंधन करें।"
+
+msgid "Show Cost per Order Item"
+msgstr "आदेश वस्तु के प्रति लागत दिखाएँ"
+
+msgid "Show Total Cost of Goods"
+msgstr "कुल लागत मूल्य दिखाएँ"
+
+msgid "Order List Columns"
+msgstr "आदेश सूची स्तंभ"
+
+msgid "Show Cost Total"
+msgstr "लागत कुल दिखाएँ"
+
+msgid "Analytics Settings"
+msgstr "विश्लेषण सेटिंग्स"
+
+msgid "Configure reports and profitability analytics for your store."
+msgstr "अपने स्टोर के लिए रिपोर्ट और लाभप्रदता विश्लेषण कॉन्फ़िगर करें।"
+
+msgid "Profitability Reports"
+msgstr "लाभप्रदता रिपोर्ट"
+
+msgid "Product-wise Report"
+msgstr "उत्पादानुसार रिपोर्ट"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr "WooCommerce विश्लेषण, उत्पादों में लागत, लाभ और मार्जिन कॉलम जोड़ता है।"
+
+msgid "Category-wise Report"
+msgstr "श्रेणी वार रिपोर्ट"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr "WooCommerce विश्लेषण, श्रेणियों में लागत, लाभ और मार्जिन कॉलम जोड़ता है।"
+
+msgid "Date-wise Report"
+msgstr "तारीख वार रिपोर्ट"
+
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr ""
+"हर दिन, सप्ताह या महीने की पंक्ति में WooCommerce विश्लेषण, राजस्व में लागत, लाभ और मार्जिन "
+"जोड़ता है।"
+
+msgid "Analytics Dashboard"
+msgstr "विश्लेषण डैशबोर्ड"
+
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "लागत और लाभ कार्ड और ग्राफ दिखाएँ"
+
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, Orders, "
+"Products and Categories reports."
+msgstr ""
+"राजस्व, आदेश, उत्पादों और श्रेणियों की रिपोर्ट के शीर्ष पर लागत और लाभ कार्ड और उनके ग्राफ "
+"दिखाता है।"
+
+msgid "Show Profitability Table"
+msgstr "लाभप्रदता तालिका दिखाएँ"
+
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, Orders."
+msgstr "WooCommerce विश्लेषण, आदेशों में आदेश सूची में लागत और लाभ कॉलम जोड़ता है।"
+
+msgid "Close notification"
+msgstr "सूचना बंद करें"
+
+msgid "Close chat"
+msgstr "चैट बंद करें"
+
+msgid "Invalid module."
+msgstr "अमान्य मॉड्यूल।"
+
+msgid "Allow customers to contact or place product enquiries through WhatsApp."
+msgstr "ग्राहकों को WhatsApp के माध्यम से संपर्क करने या उत्पाद के बारे में पूछताछ करने की अनुमति दें।"
+
+msgid "Chat Window"
+msgstr "चैट विंडो"
+
+msgid "Floating WhatsApp Button"
+msgstr "फ्लोटिंग व्हाट्सएप बटन"
+
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp button."
+msgstr "अपने फ्लोटिंग व्हाट्सएप बटन की उपस्थिति, संदेश और स्थिति configure करें।"
+
+msgid "Enable Floating Button"
+msgstr "फ्लोटिंग बटन सक्षम करें"
+
+msgid "WhatsApp Number"
+msgstr "व्हाट्सएप नंबर"
+
+msgid "Enter your WhatsApp number with country code."
+msgstr "अपने देश कोड के साथ व्हाट्सएप नंबर डालें।"
+
+msgid "Default Message"
+msgstr "डिफ़ॉल्ट संदेश"
+
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr "यह संदेश तब पूर्व-भर जाएगा जब व्हाट्सएप खुलेगा।"
+
+msgid "You can use vars"
+msgstr "आप vars का उपयोग कर सकते हैं"
+
+msgid "Click a variable to insert it into the message."
+msgstr "संदेश में डालने के लिए एक वेरिएबल पर क्लिक करें।"
+
+msgid "Pre-filled text in the first message the user will send you."
+msgstr "पहले संदेश में पूर्व-भरा हुआ पाठ जो उपयोगकर्ता आपको भेजेगा।"
+
+msgid "Floating Button Text"
+msgstr "फ्लोटिंग बटन पाठ"
+
+msgid "Text displayed on the WhatsApp button."
+msgstr "व्हाट्सएप बटन पर प्रदर्शित पाठ।"
+
+msgid "WhatsApp Icon"
+msgstr "व्हाट्सएप आइकॉन"
+
+msgid "Default icon used for the WhatsApp button."
+msgstr "व्हाट्सएप बटन के लिए उपयोग किया जाने वाला डिफ़ॉल्ट आइकॉन।"
+
+msgid "Default WhatsApp Icon"
+msgstr "डिफ़ॉल्ट व्हाट्सएप आइकॉन"
+
+msgid "Used for the floating WhatsApp button."
+msgstr "फ्लोटिंग व्हाट्सएप बटन के लिए उपयोग किया जाता है।"
+
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr "जब ग्राहक व्हाट्सएप बटन पर माउस ले जाता है तब दिखाया गया पाठ।"
+
+msgid "Button Position"
+msgstr "बटन स्थिति"
+
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "चुनें कि फ्लोटिंग व्हाट्सएप बटन साइट पर कहाँ दिखाई देता है।"
+
+msgid "Left"
+msgstr "बाएं"
+
+msgid "Right"
+msgstr "दाएं"
+
+msgid "Chat Window Settings"
+msgstr "चैट विंडो सेटिंग्स"
+
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr "व्हाट्सएप खुलने से पहले जो चैट पॉपअप दिखाई देता है उसे configure करें।"
+
+msgid "Enable Chat Window"
+msgstr "चैट विंडो सक्षम करें"
+
+msgid "Call to Action"
+msgstr "क्रियाशीलता"
+
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "उपयोगकर्ता के व्हाट्सएप खोलने से पहले प्रदर्शित संदेश।"
+
+msgid "Hi! How can we help you today?"
+msgstr "हाय! आज हम आपकी कैसे मदद कर सकते हैं?"
+
+msgid "Define an attractive message that encourages users to contact you."
+msgstr ""
+"एक आकर्षक संदेश परिभाषित करें जो उपयोगकर्ताओं को आपसे संपर्क करने के लिए प्रोत्साहित करता है।"
+
+msgid "Available variables:"
+msgstr "उपलब्ध वेरिएबल:"
+
+msgid "Chat Button Text"
+msgstr "चैट बटन पाठ"
+
+msgid "Text displayed on the Chat Window button."
+msgstr "चैट विंडो बटन पर प्रदर्शित पाठ।"
+
+msgid "User Approval"
+msgstr "उपयोगकर्ता स्वीकृति"
+
+msgid "User approval is required before enabling the contact button."
+msgstr "संपर्क बटन को सक्षम करने से पहले उपयोगकर्ता की स्वीकृति आवश्यक है।"
+
+msgid "Opt-in Text"
+msgstr "ऑप्ट-इन पाठ"
+
+msgid "I agree to be contacted through WhatsApp."
+msgstr "मैं व्हाट्सएप के माध्यम से संपर्क किए जाने के लिए सहमत हूं।"
+
+msgid "Add legal or consent information about how the user’s contact will be used."
+msgstr ""
+"उपयोगकर्ता के संपर्क का उपयोग कैसे किया जाएगा, इसके बारे में कानूनी या सहमति जानकारी जोड़ें।"
+
+msgid "Auto Open"
+msgstr "स्वचालित खोलें"
+
+msgid "Automatically show the Chat Window after a delay."
+msgstr "एक देरी के बाद चैट विंडो स्वचालित रूप से दिखाएं।"
+
+msgid "Auto Open Delay"
+msgstr "स्वचालित खोलने की देरी"
+
+msgid "seconds"
+msgstr "सेकंड"
+
+msgid "Minimum Pages Visited"
+msgstr "न्यूनतम पृष्ठ विजिट किए गए"
+
+msgid "pages"
+msgstr "पृष्ठ"
+
+msgid "Notification Bubble"
+msgstr "सूचना बुलबुला"
+
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "व्हाट्सएप बटन के पास एक सूचना बुलबुला दिखाएं।"
+
+msgid "Notification Text"
+msgstr "सूचना पाठ"
+
+msgid "Text displayed inside the notification bubble."
+msgstr "सूचना बुलबुले के अंदर प्रदर्शित पाठ।"
+
+msgid "Display Delay"
+msgstr "प्रदर्शन देरी"
+
+msgid "Time before the notification bubble appears."
+msgstr "सूचना बुलबुला प्रकट होने से पहले का समय।"
+
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr "चुनें कि व्हाट्सएप बटन कहां और किन डिवाइस पर प्रकट होना चाहिए।"
+
+msgid "Show On"
+msgstr "दिखाएं"
+
+msgid "Product Pages"
+msgstr "उत्पाद पृष्ठ"
+
+msgid "General Pages"
+msgstr "सामान्य पृष्ठ"
+
+msgid "Devices"
+msgstr "डिवाइस"
+
+msgid "Show on Mobile"
+msgstr "मोबाइल पर दिखाएं"
+
+msgid "Show on Desktop"
+msgstr "डेस्कटॉप पर दिखाएं"
+
+msgctxt "Order status"
+msgid "Draft"
+msgstr "ड्राफ्ट"

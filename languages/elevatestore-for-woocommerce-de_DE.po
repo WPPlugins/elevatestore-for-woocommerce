@@ -1,0 +1,3189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 12:41:59+0000\n"
+"PO-Revision-Date: 2026-12-17 19:18+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to generate "
+"codes."
+msgstr ""
+"Der Produktcode kann hier nur gelöscht werden. Verwenden Sie das Modul für "
+"Produktcodes, um Codes zu generieren."
+
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the filter."
+msgstr ""
+"Zu viele Produkte. Eine Massenbearbeitung kann höchstens %d Produkte ändern: "
+"Verengen Sie den Filter."
+
+msgid "The current value is empty."
+msgstr "Der aktuelle Wert ist leer."
+
+msgid "Stock would go below 0."
+msgstr "Der Bestand würde unter 0 fallen."
+
+msgid "The result would be below 0."
+msgstr "Das Ergebnis wäre unter 0."
+
+msgid "The source field is empty."
+msgstr "Das Quellfeld ist leer."
+
+msgid "Use the Product Code module to generate codes."
+msgstr "Verwenden Sie das Modul für Produktcodes, um Codes zu generieren."
+
+msgid "Unknown action."
+msgstr "Unbekannte Aktion."
+
+msgid "No products to edit."
+msgstr "Keine Produkte zum Bearbeiten."
+
+msgid "Bulk Product Editor Usage"
+msgstr "Nutzung des Bulk-Produkteditors"
+
+msgid "%s min"
+msgstr "%s Min"
+
+msgid "%s hrs"
+msgstr "%s Std"
+
+msgid "Products changed"
+msgstr "Produkte geändert"
+
+msgid "Bulk edits"
+msgstr "Massenbearbeitungen"
+
+msgid "Time saved (estimated)"
+msgstr "Einsparung an Zeit (geschätzt)"
+
+msgid "Last %d day"
+msgstr "Letzter %d Tag"
+
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr ""
+"%1$s Bestandsänderungen aus erfassten Bestellungen · %2$s Massenbearbeitungen "
+"rückgängig gemacht"
+
+msgid "Basic"
+msgstr "Basis"
+
+msgid "Identifiers"
+msgstr "Identifikatoren"
+
+msgid "Pricing"
+msgstr "Preise"
+
+msgid "Stock"
+msgstr "Bestand"
+
+msgid "Shipping"
+msgstr "Versand"
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid "Bulk Product Editor settings were reset to default."
+msgstr ""
+"Die Einstellungen des Bulk-Produkteditors wurden auf die Standardwerte "
+"zurückgesetzt."
+
+msgid "Stock quantity"
+msgstr "Bestandsmenge"
+
+msgid "Regular price"
+msgstr "Regulärer Preis"
+
+msgid "Edit products, prices and stock in one table."
+msgstr "Produkte, Preise und Bestand in einer Tabelle bearbeiten."
+
+msgid "Manage Products"
+msgstr "Produkte verwalten"
+
+msgid "History"
+msgstr "Verlauf"
+
+msgid "Total products"
+msgstr "Gesamtprodukte"
+
+msgid "Search name, SKU or Product Code"
+msgstr "Suche nach Namen, SKU oder Produktcode"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "All categories"
+msgstr "Alle Kategorien"
+
+msgid "Product type"
+msgstr "Produkttyp"
+
+msgid "All types"
+msgstr "Alle Typen"
+
+msgid "Simple"
+msgstr "Einfach"
+
+msgid "Variable"
+msgstr "Variabel"
+
+msgid "Product status"
+msgstr "Produktstatus"
+
+msgid "All statuses"
+msgstr "Alle Status"
+
+msgid "Columns"
+msgstr "Spalten"
+
+msgid "Bulk Edit"
+msgstr "Bulk-Bearbeitung"
+
+msgid "unsaved"
+msgstr "nicht gespeichert"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Save all changes"
+msgstr "Alle Änderungen speichern"
+
+msgid "Show or hide columns"
+msgstr "Spalten anzeigen oder ausblenden"
+
+msgid "Your choice is saved for your user only."
+msgstr "Ihre Auswahl wird nur für Ihren Benutzer gespeichert."
+
+msgid "Reset to default"
+msgstr "Auf Standard zurücksetzen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be undone "
+"from History."
+msgstr ""
+"Wählen Sie eine Aktion, prüfen Sie die Vorschau und wenden Sie sie dann an. Jede "
+"Bulk-Bearbeitung kann aus dem Verlauf rückgängig gemacht werden."
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Set to a value"
+msgstr "Auf einen Wert setzen"
+
+msgid "Increase or decrease"
+msgstr "Erhöhen oder verringern"
+
+msgid "Percent change"
+msgstr "Prozentuale Änderung"
+
+msgid "Find and replace"
+msgstr "Suchen und Ersetzen"
+
+msgid "Add prefix or suffix"
+msgstr "Präfix oder Suffix hinzufügen"
+
+msgid "Copy one field to another"
+msgstr "Ein Feld in ein anderes kopieren"
+
+msgid "Product Code: clear"
+msgstr "Produktcode: löschen"
+
+msgid "Field"
+msgstr "Feld"
+
+msgid "Copy from"
+msgstr "Von kopieren"
+
+msgid "Sale price"
+msgstr "Verkaufspreis"
+
+msgid "Copy to"
+msgstr "Kopieren nach"
+
+msgid "Clear"
+msgstr "Löschen"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Amount (use − to decrease)"
+msgstr "Menge (verwenden Sie − um zu verringern)"
+
+msgid "Percent (use − to decrease)"
+msgstr "Prozent (verwenden Sie − um zu verringern)"
+
+msgid "Find"
+msgstr "Suchen"
+
+msgid "Replace with"
+msgstr "Ersetzen durch"
+
+msgid "Prefix"
+msgstr "Präfix"
+
+msgid "Suffix"
+msgstr "Suffix"
+
+msgid "Selected rows"
+msgstr "Ausgewählte Zeilen"
+
+msgid "All results of the current filter"
+msgstr "Alle Ergebnisse des aktuellen Filters"
+
+msgid "Preview changes"
+msgstr "Änderungen anzeigen"
+
+msgid "Before"
+msgstr "Vor"
+
+msgid "After"
+msgstr "Nach"
+
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the time of "
+"saving."
+msgstr ""
+"Für die Lagermenge wird die Änderung zum Zeitpunkt des Speicherns anhand des "
+"aktuellen Bestands berechnet."
+
+msgid "Large edits are saved in batches."
+msgstr "Große Änderungen werden in Chargen gespeichert."
+
+msgid "Apply changes"
+msgstr "Änderungen anwenden"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Select all"
+msgstr "Alle auswählen"
+
+msgid "Click to sort"
+msgstr "Klicken Sie zum Sortieren"
+
+msgid "View only (set in Settings)"
+msgstr "Nur anzeigen (in den Einstellungen festgelegt)"
+
+msgid "Loading products..."
+msgstr "Produkte werden geladen..."
+
+msgid "Search categories"
+msgstr "Kategorien suchen"
+
+msgid "Edit description"
+msgstr "Beschreibung bearbeiten"
+
+msgid "Search product, SKU or batch"
+msgstr "Produkt, SKU oder Charge suchen"
+
+msgid "From"
+msgstr "Von"
+
+msgid "To"
+msgstr "Bis"
+
+msgid "Movement"
+msgstr "Bewegung"
+
+msgid "Any movement"
+msgstr "Jede Bewegung"
+
+msgid "Increased"
+msgstr "Erhöht"
+
+msgid "Decreased"
+msgstr "Verringert"
+
+msgid "Manual"
+msgstr "Manuell"
+
+msgid "All fields"
+msgstr "Alle Felder"
+
+msgid "Reason"
+msgstr "Grund"
+
+msgid "Any reason"
+msgstr "Jeder Grund"
+
+msgid "Field changed"
+msgstr "Feld geändert"
+
+msgid "Old value"
+msgstr "Alter Wert"
+
+msgid "New value"
+msgstr "Neuer Wert"
+
+msgid "Updated by"
+msgstr "Aktualisiert von"
+
+msgid "Date and time"
+msgstr "Datum und Uhrzeit"
+
+msgid "Batch"
+msgstr "Batch"
+
+msgid "Loading history..."
+msgstr "Historie wird geladen..."
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Fields & Columns"
+msgstr "Felder & Spalten"
+
+msgid "Stock & Alerts"
+msgstr "Bestand & Warnungen"
+
+msgid "Editing & Permissions"
+msgstr "Bearbeitung & Berechtigungen"
+
+msgid "Products per page"
+msgstr "Produkte pro Seite"
+
+msgid "Default sorting"
+msgstr "Standard-Sortierung"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Date added"
+msgstr "Hinzugefügt am"
+
+msgid "Sort direction"
+msgstr "Sortierreihenfolge"
+
+msgid "Ascending"
+msgstr "Aufsteigend"
+
+msgid "Descending"
+msgstr "Absteigend"
+
+msgid "History date format"
+msgstr "Datumformat der Historie"
+
+msgid "Site default"
+msgstr "Seitenstandard"
+
+msgid "Bulk editing"
+msgstr "Bulk-Bearbeitung"
+
+msgid "Confirm bulk changes"
+msgstr "Bulk-Änderungen bestätigen"
+
+msgid "Warn about unsaved changes"
+msgstr "Warnen Sie vor nicht gespeicherten Änderungen"
+
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to make a "
+"field view-only (for example, lock SKU). Each user can still change their own "
+"columns from the table."
+msgstr ""
+"Zeigen entscheidet, ob eine Spalte in der Tabelle erscheint. Deaktivieren Sie "
+"Bearbeitbar, um ein Feld schreibgeschützt zu machen (zum Beispiel SKU sperren). "
+"Jeder Benutzer kann dennoch seine eigenen Spalten in der Tabelle ändern."
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Editable"
+msgstr "Bearbeitbar"
+
+msgid "Uses the Product Cost Price module"
+msgstr "Verwendet das Produktkostenpreis-Modul"
+
+msgid "Only shown when the Product Cost Price module is on"
+msgstr "Nur angezeigt, wenn das Produktkostenpreis-Modul aktiviert ist"
+
+msgid "Low stock alerts"
+msgstr "Niedrige Lagerbestandswarnungen"
+
+msgid "Out of stock alert"
+msgstr "Warnung bei ausverkauft"
+
+msgid "Dashboard widget"
+msgstr "Dashboard-Widget"
+
+msgid "Usage widget"
+msgstr "Nutzungs-Widget"
+
+msgid "Default low stock threshold"
+msgstr "Standard-Schwellwert für niedrigen Lagerbestand"
+
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in %2$sWooCommerce "
+"inventory settings%3$s; a product-level threshold overrides it."
+msgstr ""
+"Verwendet den WooCommerce-Schwellwert (derzeit %1$d). Ändern Sie ihn in "
+"%2$sWooCommerce-Bestandsverwaltung%3$s; ein schrittweiser Schwellwert auf "
+"Produktebene hat Vorrang."
+
+msgid "Alert email recipients"
+msgstr "Empfänger der Warn-E-Mails"
+
+msgid "Separate several addresses with commas or new lines."
+msgstr "Trennen Sie mehrere Adressen mit Kommas oder neuen Zeilen."
+
+msgid "Status colors"
+msgstr "Statusfarben"
+
+msgid "Roles allowed to edit"
+msgstr "Rollen, die erlaubt sind zu bearbeiten"
+
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only admins. "
+"Administrators and Shop managers: shop managers too. Everyone with WooCommerce "
+"access can still view the table."
+msgstr ""
+"Wer Änderungen speichern kann, Bulk-Edit ausführen und Änderungen rückgängig "
+"machen kann. Administratoren: nur Admins. Administratoren und Shopmanager: auch "
+"Shopmanager. Jeder mit WooCommerce-Zugriff kann die Tabelle weiterhin einsehen."
+
+msgid "Administrators"
+msgstr "Administratoren"
+
+msgid "Administrators and Shop managers"
+msgstr "Administratoren und Shopmanager"
+
+msgid "Rows saved per batch"
+msgstr "Zeilen pro Batch gespeichert"
+
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site stays "
+"responsive."
+msgstr ""
+"Senken Sie dies bei langsamen Hosting. Große Änderungen werden in Batches "
+"gespeichert, damit die Seite reaktionsschnell bleibt."
+
+msgid "No code"
+msgstr "Kein Code"
+
+msgid "Set the first number to fill all variations"
+msgstr "Setzen Sie die erste Zahl, um alle Variationen zu füllen"
+
+msgid "Loading variations…"
+msgstr "Variationen werden geladen…"
+
+msgid "Could not load variations"
+msgstr "Konnte Variationen nicht laden"
+
+msgid "No variations"
+msgstr "Keine Variationen"
+
+msgid "%d variations"
+msgstr "%d Variationen"
+
+msgid "%d will change"
+msgstr "%d wird sich ändern"
+
+msgid "Fill all variations from:"
+msgstr "Alle Variationen ausfüllen von:"
+
+msgid "Hide"
+msgstr "Ausblenden"
+
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "Ungültiges Präfix (nur Buchstaben, Zahlen und Bindestriche)"
+
+msgid "Enter a number"
+msgstr "Geben Sie eine Nummer ein"
+
+msgid "Same code used twice in this list"
+msgstr "Der gleiche Code wurde zweimal in dieser Liste verwendet"
+
+msgid "Select products to edit their codes."
+msgstr "Wählen Sie Produkte aus, um deren Codes zu bearbeiten."
+
+msgid "Product Code – Bulk Edit"
+msgstr "Produktcode – Massenbearbeitung"
+
+msgid "Product (current code)"
+msgstr "Produkt (aktueller Code)"
+
+msgid "New Prefix"
+msgstr "Neues Präfix"
+
+msgid "New Code Number"
+msgstr "Neue Code-Nummer"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Leave a row unchanged if you do not want to modify that product's code."
+msgstr ""
+"Lassen Sie eine Zeile unverändert, wenn Sie den Code dieses Produkts nicht ändern "
+"möchten."
+
+msgid ""
+"Please enter a code number for every product you change. Those products were "
+"skipped."
+msgstr ""
+"Bitte geben Sie eine Code-Nummer für jedes Produkt ein, das Sie ändern. Diese "
+"Produkte wurden übersprungen."
+
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr "Ungültiges Präfix. Nur Buchstaben, Zahlen und Bindestriche sind erlaubt."
+
+msgid "Some product codes could not be saved."
+msgstr "Einige Produktcodes konnten nicht gespeichert werden."
+
+msgid "Product Code updated for %d product."
+msgstr "Produktcode für %d Produkt aktualisiert."
+
+msgid "Product Code updated for %d variation."
+msgstr "Produktcode für %d Variante aktualisiert."
+
+msgid "Skipped because the code already exists: %s"
+msgstr "Übersprungen, da der Code bereits existiert: %s"
+
+msgid "%d variable product was skipped."
+msgstr "%d variables Produkt wurde übersprungen."
+
+msgid "Enable Bulk Edit for Product Code"
+msgstr "Massenbearbeitung für Produktcode aktivieren"
+
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the Products "
+"page, so you can change the prefix or number of the selected products."
+msgstr ""
+"Fügt dem WooCommerce-Massenbearbeitungsbereich auf der Produktseite einen "
+"Abschnitt für den Produktcode hinzu, sodass Sie das Präfix oder die Nummer der "
+"ausgewählten Produkte ändern können."
+
+msgid "Bulk Edit Code Letter Case"
+msgstr "Massenbearbeitung Code-Schreibweise"
+
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns "
+"item-243 into ITEM-243."
+msgstr ""
+"Steuert die Buchstaben der aus der Massenbearbeitung gespeicherten Codes. "
+"Beispiel: Großbuchstaben verwandeln item-243 in ITEM-243."
+
+msgid "Keep as typed"
+msgstr "Wie eingegeben beibehalten"
+
+msgid "UPPERCASE"
+msgstr "GROSSBUCHSTABEN"
+
+msgid "lowercase"
+msgstr "kleinbuchstaben"
+
+msgid "Recalculate old orders"
+msgstr "Alte Bestellungen neu berechnen"
+
+msgid "Done: %d orders updated."
+msgstr "Fertig: %d Bestellungen aktualisiert."
+
+msgid "Processing... %d orders done."
+msgstr "Verarbeitung... %d Bestellungen fertig."
+
+msgid "Cost"
+msgstr "Kosten"
+
+msgid "Gross Profit"
+msgstr "Bruttogewinn"
+
+msgid "Profit Margin"
+msgstr "Gewinnspanne"
+
+msgid "(incl. tax)"
+msgstr "( inkl. MwSt. )"
+
+msgid "(excl. tax)"
+msgstr "( exkl. MwSt. )"
+
+msgid "Gross Loss"
+msgstr "Bruttoverlust"
+
+msgid "Total Cost of Goods"
+msgstr "Gesamtkosten der Waren"
+
+msgid "Cost Total"
+msgstr "Gesamtkosten"
+
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "Geben Sie den Einkaufspreis dieses Produkts ohne Steuern ein."
+
+msgid "Profitability Overview"
+msgstr "Rentabilitätsübersicht"
+
+msgid "Live"
+msgstr "Live"
+
+msgid "Profit"
+msgstr "Gewinn"
+
+msgid "Markup"
+msgstr "Aufschlag"
+
+msgid "— No change —"
+msgstr "— Keine Änderung —"
+
+msgid "Change to:"
+msgstr "Ändern zu:"
+
+msgid "Increase by (fixed amount):"
+msgstr "Erhöhung um (fester Betrag):"
+
+msgid "Increase by (%):"
+msgstr "Erhöhung um (%):"
+
+msgid "Decrease by (fixed amount):"
+msgstr "Verringerung um (fester Betrag):"
+
+msgid "Decrease by (%):"
+msgstr "Verringerung um (%):"
+
+msgid "Enter value"
+msgstr "Wert eingeben"
+
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr ""
+"Profit-HTML-Vorlage wurde nicht gespeichert. Verwenden Sie mindestens 1 "
+"Platzhalter: %profit%, %profit_margin% oder %markup%."
+
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit, turn "
+"on both \"Variation Cost\" and \"Replace Variation Cost\" in the ElevateStore "
+"Product Cost Price settings."
+msgstr ""
+"Der Preis wurde bei variablen Produkten nicht geändert. Um ihn in der "
+"Massenbearbeitung zu ändern, aktivieren Sie sowohl \"Variationskosten\" als auch "
+"\"Variationskosten ersetzen\" in den ElevateStore Preis Einstellungen."
+
+msgid "(all variations)"
+msgstr "(alle Variationen)"
+
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it as it "
+"is to keep each variation cost."
+msgstr ""
+"Wenn Sie diesen Wert ändern und speichern, wird der Preis ALLER Variationen "
+"ersetzt. Lassen Sie ihn unverändert, um die Kosten jeder Variation beizubehalten."
+
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the new "
+"units."
+msgstr ""
+"Bestand hinzugefügt. Die Kosten wurden nicht geändert, da für die neuen Einheiten "
+"keine Kosten eingegeben wurden."
+
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost yet."
+msgstr ""
+"Bestand hinzugefügt. Die Kosten wurden nicht neu berechnet, da dieses Produkt noch "
+"keine Kosten hat."
+
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation Expression "
+"in the settings is not valid."
+msgstr ""
+"Bestand hinzugefügt. Die Kosten wurden nicht neu berechnet, da der "
+"Kostenberechnungs-Ausdruck in den Einstellungen ungültig ist."
+
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "Bestand hinzufügen: Die Menge muss mehr als 0 sein."
+
+msgid "Add Stock: the cost can not be negative."
+msgstr "Bestand hinzufügen: Die Kosten können nicht negativ sein."
+
+msgid "Add stock"
+msgstr "Bestand hinzufügen"
+
+msgid "Units received. The stock goes up by this number when you update the product."
+msgstr ""
+"Einheiten erhalten. Der Bestand erhöht sich um diese Zahl, wenn Sie das Produkt "
+"aktualisieren."
+
+msgid "Cost of added stock"
+msgstr "Kosten des hinzugefügten Bestands"
+
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with the "
+"formula from the settings."
+msgstr ""
+"Kosten einer neuen Einheit (ohne Steuern). Die Produktkosten werden mit der Formel "
+"aus den Einstellungen neu berechnet."
+
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr ""
+"Bestand hinzufügen: Aktivieren Sie zuerst \"Bestand verwalten?\" für dieses "
+"Produkt."
+
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr ""
+"Aktivieren Sie \"Bestand verwalten?\" im Tab Inventar, um Bestand hinzufügen zu "
+"können."
+
+msgid "Weighted average"
+msgstr "Gewichteter Durchschnitt"
+
+msgid "Latest cost"
+msgstr "Aktueller Preis"
+
+msgid "Simple average"
+msgstr "Einfacher Durchschnitt"
+
+msgid "Keep current cost"
+msgstr "Aktuellen Preis beibehalten"
+
+msgid "Custom formula"
+msgstr "Benutzerdefinierte Formel"
+
+msgid "Formula:"
+msgstr "Formel:"
+
+msgid "stock before adding"
+msgstr "Bestand vor Hinzufügen"
+
+msgid "current Cost Price"
+msgstr "aktueller Kostenpreis"
+
+msgid "stock you add"
+msgstr "hinzugefügter Bestand"
+
+msgid "cost of one new unit"
+msgstr "Kosten einer neuen Einheit"
+
+msgid "total stock after adding"
+msgstr "Gesamter Bestand nach Hinzufügen"
+
+msgid "Cost method:"
+msgstr "Kostenmethode:"
+
+msgid "This link has expired. Please reload the product page and try again."
+msgstr ""
+"Dieser Link ist abgelaufen. Bitte laden Sie die Produktseite erneut und versuchen "
+"Sie es erneut."
+
+msgid "You are not allowed to download this history."
+msgstr "Sie sind nicht berechtigt, diese Historie herunterzuladen."
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Stock added"
+msgstr "Hinzugefügter Bestand"
+
+msgid "Stock before"
+msgstr "Bestand davor"
+
+msgid "Stock after"
+msgstr "Bestand danach"
+
+msgid "Cost price before"
+msgstr "Kostenpreis davor"
+
+msgid "Cost price after"
+msgstr "Kostenpreis danach"
+
+msgid "Added by"
+msgstr "Hinzugefügt von"
+
+msgid "Download history (CSV)"
+msgstr "Historie herunterladen (CSV)"
+
+msgid "Delete this history line"
+msgstr "Diese Historiezeile löschen"
+
+msgid "Restock history"
+msgstr "Nachbestandsverlauf"
+
+msgid "Added"
+msgstr "Hinzugefügt"
+
+msgid "Unit cost"
+msgstr "Einheitspreis"
+
+msgid "Cost price"
+msgstr "Kostenpreis"
+
+msgid "Product Cost Price"
+msgstr "Produktkostenpreis"
+
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "Verwalten Sie Produktkosten, Bestellkosten und Gewinnanalysen."
+
+msgid "Order Settings"
+msgstr "Bestellungseinstellungen"
+
+msgid "Analytics"
+msgstr "Analytik"
+
+msgid "Manage cost prices associated with your products."
+msgstr "Verwalten Sie die Kostenpreise, die mit Ihren Produkten verbunden sind."
+
+msgid "Cost Field"
+msgstr "Kostenfeld"
+
+msgid "Cost Field Title"
+msgstr "Titel des Kostenfeldes"
+
+msgid "Profit Calculation Settings"
+msgstr "Einstellungen zur Gewinnberechnung"
+
+msgid "Profit HTML Template"
+msgstr "Gewinn-HTML-Vorlage"
+
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert it."
+msgstr ""
+"Passen Sie an, wie Gewinninformationen angezeigt werden. Klicken Sie auf einen "
+"Platzhalter, um ihn einzufügen."
+
+msgid "Available placeholders"
+msgstr "Verfügbare Platzhalter"
+
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "Klicken Sie auf einen Platzhalter, um ihn an der Cursorposition einzufügen."
+
+msgid "Get Price Method"
+msgstr "Preismethode abrufen"
+
+msgid "Excluding tax"
+msgstr "Ohne Steuern"
+
+msgid "Including tax"
+msgstr "Inklusive Steuern"
+
+msgid "Cost Decimals"
+msgstr "Kosten-Decimalstellen"
+
+msgid "Product List Columns"
+msgstr "Produktlisten-Spalten"
+
+msgid "Show Cost"
+msgstr "Kosten anzeigen"
+
+msgid "Show Gross Profit"
+msgstr "Bruttogewinn anzeigen"
+
+msgid "Show Profit Margin"
+msgstr "Gewinnmarge anzeigen"
+
+msgid "Variation Cost"
+msgstr "Variationskosten"
+
+msgid "Enable Variation Cost"
+msgstr "Variationskosten aktivieren"
+
+msgid "Quick & Bulk Edit"
+msgstr "Schnell- & Massenbearbeitung"
+
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr ""
+"Verwalten Sie die Produktkostenpreise direkt aus der WooCommerce-Produktliste."
+
+msgid "Enable Cost Price in Quick Edit"
+msgstr "Kostenpreis in der Schnellbearbeitung aktivieren"
+
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "Kostenpreis in der Massenbearbeitung aktivieren"
+
+msgid "Replace all variations from the main variable product"
+msgstr "Alle Variationen des Hauptvariantenprodukts ersetzen"
+
+msgid "Stock Management"
+msgstr "Bestandsverwaltung"
+
+msgid "Add Stock"
+msgstr "Bestand hinzufügen"
+
+msgid "Enable stock addition functionality on the product edit page."
+msgstr ""
+"Aktivieren Sie die Funktionalität zum Hinzufügen von Beständen auf der "
+"Produktbearbeitungsseite."
+
+msgid "Format Decimals"
+msgstr "Decimalstellen formatieren"
+
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "Berechnen Sie die Kosten mithilfe der Option Kosten-Decimalstellen."
+
+msgid "Cost Calculation Expression"
+msgstr "Kostenberechnungsausdruck"
+
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to insert "
+"it."
+msgstr ""
+"Wie die neuen Kosten ermittelt werden, wenn Bestände hinzugefügt werden. Klicken "
+"Sie auf einen Platzhalter, um ihn einzufügen."
+
+msgid "Available placeholders:"
+msgstr "Verfügbare Platzhalter:"
+
+msgid "Empty Cost Field"
+msgstr "Leeres Kostenfeld"
+
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr ""
+"Wählen Sie, wie mit einem leeren Produktpreis während der Berechnung umgegangen "
+"werden soll."
+
+msgid "Prevent calculation"
+msgstr "Berechnung verhindern"
+
+msgid "Treat empty cost as zero"
+msgstr "Leere Kosten als Null behandeln"
+
+msgid "History Date Format"
+msgstr "Datumformat der Historie"
+
+msgid "History Date Order"
+msgstr "Datumsreihenfolge der Historie"
+
+msgid "Descending (Newest First)"
+msgstr "Absteigend (Neueste zuerst)"
+
+msgid "Ascending (Oldest First)"
+msgstr "Aufsteigend (Älteste zuerst)"
+
+msgid "Manage cost and profit information displayed in orders."
+msgstr ""
+"Verwalten Sie die Kosten- und Gewinninformationen, die in Bestellungen angezeigt "
+"werden."
+
+msgid "Show Cost per Order Item"
+msgstr "Kosten pro Bestellposition anzeigen"
+
+msgid "Show Total Cost of Goods"
+msgstr "Gesamtkosten der Waren anzeigen"
+
+msgid "Order List Columns"
+msgstr "Bestelllisten-Spalten"
+
+msgid "Show Cost Total"
+msgstr "Gesamtkosten anzeigen"
+
+msgid "Analytics Settings"
+msgstr "Analytik-Einstellungen"
+
+msgid "Configure reports and profitability analytics for your store."
+msgstr "Konfigurieren Sie Berichte und Rentabilitätsanalysen für Ihren Shop."
+
+msgid "Profitability Reports"
+msgstr "Rentabilitätsberichte"
+
+msgid "Product-wise Report"
+msgstr "Produktbezogener Bericht"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr ""
+"Fügt Kosten-, Gewinn- und Margenspalten zu WooCommerce Analytics, Produkte hinzu."
+
+msgid "Category-wise Report"
+msgstr "Kategorienbericht"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr ""
+"Fügt Kosten-, Gewinn- und Margenspalten zu WooCommerce Analytics, Kategorien hinzu."
+
+msgid "Date-wise Report"
+msgstr "Datumsbericht"
+
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr ""
+"Fügt Kosten, Gewinn und Margen zu jeder Tages-, Wochen- oder Monatszeile in "
+"WooCommerce Analytics, Umsatz hinzu."
+
+msgid "Analytics Dashboard"
+msgstr "Analytik-Dashboard"
+
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "Kosten- & Gewinnkarten und Diagramm anzeigen"
+
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, Orders, "
+"Products and Categories reports."
+msgstr ""
+"Zeigt Kosten- und Gewinnkarten sowie deren Diagramm oben in den Berichten zu "
+"Umsatz, Bestellungen, Produkten und Kategorien an."
+
+msgid "Show Profitability Table"
+msgstr "Rentabilitätstabelle anzeigen"
+
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, Orders."
+msgstr ""
+"Fügt Kosten- und Gewinnspalten zur Bestellliste in WooCommerce Analytics, "
+"Bestellungen hinzu."
+
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "Verbessern Sie Ihren WooCommerce-Shop mit zusätzlichen Funktionen."
+
+msgid "westerndeal"
+msgstr "westerndeal"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "You are not allowed to do this."
+msgstr "Sie dürfen dies nicht tun."
+
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore für WooCommerce"
+
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr ""
+"Mächtige Erweiterungen für Ihren Shop und die Produktivität des Administrators."
+
+msgid "Advanced Product Code"
+msgstr "Erweiterter Produktcode"
+
+msgid "Order Duplicator"
+msgstr "Bestell-Duplizierer"
+
+msgid "Product Barcode Generator"
+msgstr "Produkt-Barcode-Generator"
+
+msgid "Product Badge"
+msgstr "Produktabzeichen"
+
+msgid "Delivery & Pickup Scheduling"
+msgstr "Liefer- und Abholplanung"
+
+msgid "WhatsApp Support"
+msgstr "WhatsApp-Support"
+
+msgid " Product Cost Price"
+msgstr ""
+
+msgid "Bulk Product Editor"
+msgstr ""
+
+msgid "Invoice & Delivery Note"
+msgstr "Rechnung & Liefernachweis"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "Live Preview"
+msgstr "Live-Vorschau"
+
+msgid "Updates instantly as you change any setting below — no need to save first."
+msgstr ""
+"Aktualisierungen werden sofort angezeigt, wenn Sie eine der untenstehenden "
+"Einstellungen ändern – es ist kein vorheriges Speichern erforderlich."
+
+msgid "Updates instantly as you change any setting below - no need to save first."
+msgstr ""
+"Aktualisierungen werden sofort angezeigt, wenn Sie eine der untenstehenden "
+"Einstellungen ändern - es ist kein vorheriges Speichern erforderlich."
+
+msgid "Product Page (Closed State)"
+msgstr "Produktseite (geschlossener Zustand)"
+
+msgid "Floating Button"
+msgstr "Schwebender Button"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Chat Window (Open State)"
+msgstr "Chatfenster (offener Zustand)"
+
+msgid "Chat Interface"
+msgstr "Chatoberfläche"
+
+msgid "Preview Settings"
+msgstr "Vorschau-Einstellungen"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Button Text"
+msgstr "Button-Text"
+
+msgid "Tooltip Text"
+msgstr "Tooltip-Text"
+
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr ""
+"Vorschau Ihrer Rechnung oder Ihres Lieferbelegs, bevor Sie das PDF generieren."
+
+msgid "Open Full Preview"
+msgstr "Vollständige Vorschau öffnen"
+
+msgid "Document Preview"
+msgstr "Dokumentenvorschau"
+
+msgid "Print"
+msgstr "Drucken"
+
+msgid "Download PDF"
+msgstr "PDF herunterladen"
+
+msgid "Close Preview"
+msgstr "Vorschau schließen"
+
+msgid "Need Help?"
+msgstr "Brauchen Sie Hilfe?"
+
+msgid "Documentation coming soon."
+msgstr "Dokumentation kommt bald."
+
+msgid "ElevateStore for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+"ElevateStore für WooCommerce erfordert, dass WooCommerce installiert und aktiv ist."
+
+msgid "Plugin activation error"
+msgstr "Fehler bei der Plugin-Aktivierung"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and active. "
+"Please install/activate WooCommerce."
+msgstr ""
+"ElevateStore für WooCommerce erfordert, dass WooCommerce installiert und aktiv "
+"ist. Bitte installieren/aktivieren Sie WooCommerce."
+
+msgid "Your estimated delivery date"
+msgstr "Ihr voraussichtliches Lieferdatum"
+
+msgid "Reset this tab to its default settings?"
+msgstr ""
+
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr ""
+
+msgid "This SKU is already used by another product."
+msgstr ""
+
+msgid "Sale price cannot be higher than regular price."
+msgstr ""
+
+msgid "Fix the highlighted rows before saving."
+msgstr ""
+
+msgid "You have unsaved changes. Discard them and continue?"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "Showing %1$s-%2$s of %3$s products"
+msgstr ""
+
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+msgid "Could not load products. Please reload the page."
+msgstr ""
+
+msgid "Could not check the products."
+msgstr ""
+
+msgid "Could not load history. Please reload the page."
+msgstr ""
+
+msgid "Nothing to save."
+msgstr ""
+
+msgid "%1$s rows saved."
+msgstr ""
+
+msgid "%1$s rows saved, %2$s need attention."
+msgstr ""
+
+msgid "Saving stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+
+msgid "Bulk edit stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+
+msgid "Undo stopped because of an error."
+msgstr ""
+
+msgid "Select at least one row first."
+msgstr ""
+
+msgid "Skipped"
+msgstr ""
+
+msgid "No change"
+msgstr ""
+
+msgid "%1$s products will be checked. Showing the first %2$s."
+msgstr ""
+
+msgid "Confirm bulk edit"
+msgstr ""
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Yes, apply"
+msgstr ""
+
+msgid ""
+"Are you sure you want to update %1$s product(s)? You can undo this later from "
+"History."
+msgstr ""
+
+msgid "Done %1$s of %2$s..."
+msgstr ""
+
+msgid "Bulk edit finished: %1$s changed, %2$s unchanged, %3$s skipped."
+msgstr ""
+
+msgid "Select at least one category."
+msgstr ""
+
+msgid "The media library is not available on this page."
+msgstr ""
+
+msgid "Choose product image"
+msgstr ""
+
+msgid "Use this image"
+msgstr "Dieses Bild verwenden"
+
+msgid "Showing %1$s-%2$s of %3$s records"
+msgstr ""
+
+msgid "Undo finished: %1$s changes restored, %2$s skipped."
+msgstr ""
+
+msgid "You can undo this from the History tab."
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Cost is above the sale price"
+msgstr ""
+
+msgid "Cost is above the regular price"
+msgstr ""
+
+msgid "Design preview: this action is connected in a later step."
+msgstr ""
+
+msgid "Delete all variation product codes too?"
+msgstr "Auch alle Variantenproduktcodes löschen?"
+
+msgid "The WordPress media library could not be loaded."
+msgstr "Die WordPress-Medienbibliothek konnte nicht geladen werden."
+
+msgid "Select Badge Image"
+msgstr "Abzeichenbild auswählen"
+
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr ""
+"Nicht unterstützter Dateityp. Bitte wählen Sie ein SVG-, PNG-, WebP- oder JPEG-"
+"Bild."
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Scheduled"
+msgstr "Geplant"
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "Could not update the barcode preview."
+msgstr "Die Barcode-Vorschau konnte nicht aktualisiert werden."
+
+msgid "[%1$s] Out of stock: %2$s"
+msgstr ""
+
+msgid "This product is now out of stock."
+msgstr ""
+
+msgid "[%1$s] Low stock: %2$s"
+msgstr ""
+
+msgid "This product is running low on stock."
+msgstr ""
+
+msgid "Product: %s"
+msgstr ""
+
+msgid "SKU: %s"
+msgstr ""
+
+msgid "Stock left: %s"
+msgstr ""
+
+msgid "Edit product: %s"
+msgstr ""
+
+msgid "Stock alerts"
+msgstr ""
+
+msgid "Out of stock"
+msgstr ""
+
+msgid "Low stock"
+msgstr ""
+
+msgid "Nothing here."
+msgstr ""
+
+msgid "+ %d more"
+msgstr ""
+
+msgid "Open Bulk Product Editor"
+msgstr ""
+
+msgid "Order placed"
+msgstr ""
+
+msgid "Order cancelled"
+msgstr ""
+
+msgid "Refunded"
+msgstr "Erstattet"
+
+msgid "Manual edit"
+msgstr ""
+
+msgid "Bulk edit"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin once, "
+"then try again."
+msgstr ""
+
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr ""
+
+msgid "#%d (deleted)"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Undone"
+msgstr ""
+
+msgid "Undo skipped"
+msgstr ""
+
+msgid "Undo batch (%d)"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Standard"
+msgstr ""
+
+msgid "No shipping class"
+msgstr ""
+
+msgid "No brand"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Draft"
+msgstr "Entwurf"
+
+msgid "Pending"
+msgstr ""
+
+msgid "Private"
+msgstr ""
+
+msgid "In stock"
+msgstr ""
+
+msgid "On backorder"
+msgstr ""
+
+msgid "Do not allow"
+msgstr ""
+
+msgid "Allow, notify"
+msgstr ""
+
+msgid "Allow"
+msgstr ""
+
+msgid "No products match your search or filters."
+msgstr ""
+
+msgid "Select row"
+msgstr ""
+
+msgid "Show variations"
+msgstr ""
+
+msgid "Edit this on each variation"
+msgstr ""
+
+msgid "Choose image"
+msgstr ""
+
+msgid "Remove image"
+msgstr ""
+
+msgid "(no title)"
+msgstr ""
+
+msgid "tag 1, tag 2"
+msgstr ""
+
+msgid "Too many rows in one request."
+msgstr ""
+
+msgid "Invalid batch."
+msgstr ""
+
+msgid "Nothing left to undo in this batch."
+msgstr ""
+
+msgid "An undo cannot be undone."
+msgstr ""
+
+msgid "Product not found."
+msgstr ""
+
+msgid "You are not allowed to edit this product."
+msgstr ""
+
+msgid "\"%s\" cannot be edited here."
+msgstr ""
+
+msgid "This field cannot be edited on this product."
+msgstr ""
+
+msgid "Invalid value."
+msgstr ""
+
+msgid "Name cannot be empty."
+msgstr ""
+
+msgid "Invalid status."
+msgstr ""
+
+msgid "Price must be a number, zero or more."
+msgstr ""
+
+msgid "Weight must be a number, zero or more."
+msgstr ""
+
+msgid "Invalid dimensions."
+msgstr ""
+
+msgid "Dimensions must be numbers, zero or more."
+msgstr ""
+
+msgid "Invalid tax class."
+msgstr ""
+
+msgid "Stock quantity must be a whole number."
+msgstr ""
+
+msgid "Invalid stock status."
+msgstr ""
+
+msgid "Invalid backorders value."
+msgstr ""
+
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr ""
+
+msgid "Invalid shipping class."
+msgstr ""
+
+msgid "Invalid category."
+msgstr ""
+
+msgid "Invalid brand."
+msgstr ""
+
+msgid "Invalid image."
+msgstr ""
+
+msgid "Invalid field."
+msgstr ""
+
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "Produktcode darf nur Buchstaben, Zahlen und Bindestriche enthalten."
+
+msgid "Product Code must be at least 4 characters long."
+msgstr "Produktcode muss mindestens 4 Zeichen lang sein."
+
+msgid "Product Code cannot exceed 20 characters."
+msgstr "Produktcode darf 20 Zeichen nicht überschreiten."
+
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr "Doppelter Produktcode gefunden. Bitte verwenden Sie einen eindeutigen Code."
+
+msgid "Bulk editing is turned off in Settings."
+msgstr ""
+
+msgid "Choose an action."
+msgstr ""
+
+msgid "Choose a field this action can be used on."
+msgstr ""
+
+msgid "Enter a valid number."
+msgstr ""
+
+msgid "Choose a value from the list."
+msgstr ""
+
+msgid "Enter the text to find."
+msgstr ""
+
+msgid "Enter a prefix or a suffix."
+msgstr ""
+
+msgid "Choose two different fields to copy between."
+msgstr ""
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Product Code"
+msgstr "Produktcode"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Apply"
+msgstr "Anwenden"
+
+msgid "Price"
+msgstr "Preis"
+
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+msgid "Pickup Date"
+msgstr "Abholdatum"
+
+msgid "Delivery Date"
+msgstr "Lieferdatum"
+
+msgid "Pickup Time"
+msgstr "Abholzeit"
+
+msgid "Delivery Time"
+msgstr "Lieferzeit"
+
+msgid "Delivery Date:"
+msgstr "Lieferdatum:"
+
+msgid "Delivery Time:"
+msgstr "Lieferzeit:"
+
+msgid "Pickup Date:"
+msgstr "Abholdatum:"
+
+msgid "Pickup Time:"
+msgstr "Abholzeit:"
+
+msgid "Change delivery date"
+msgstr "Lieferdatum ändern"
+
+msgid "Previous month"
+msgstr "Vorheriger Monat"
+
+msgid "Next month"
+msgstr "Nächster Monat"
+
+msgid "Apply date"
+msgstr "Datum anwenden"
+
+msgid "Change pickup date"
+msgstr "Abholdatum ändern"
+
+msgid "Pickup"
+msgstr "Abholung"
+
+msgid "Delivery"
+msgstr "Lieferung"
+
+msgid "Date:"
+msgstr "Datum:"
+
+msgid "Time:"
+msgstr "Uhrzeit:"
+
+msgid "Delivery Information"
+msgstr "Lieferinformationen"
+
+msgid "Earlier Delivery Fee: %s"
+msgstr "Gebühr für frühere Lieferung: %s"
+
+msgid "Changing the delivery date is not allowed."
+msgstr "Das Ändern des Lieferdatums ist nicht erlaubt."
+
+msgid "That pickup date is not available. Please choose another date."
+msgstr "Dieses Abholdatum ist nicht verfügbar. Bitte wählen Sie ein anderes Datum."
+
+msgid "Pickup is not available."
+msgstr "Abholung ist nicht verfügbar."
+
+msgid "That date is not available. Please choose another date."
+msgstr "Dieses Datum ist nicht verfügbar. Bitte wählen Sie ein anderes Datum."
+
+msgid "You must be logged in to change this order."
+msgstr "Sie müssen angemeldet sein, um diese Bestellung zu ändern."
+
+msgid "This order could not be found."
+msgstr "Diese Bestellung konnte nicht gefunden werden."
+
+msgid "Delivery Date is not available."
+msgstr "Lieferdatum ist nicht verfügbar."
+
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater than "
+"the total delivery time (Packaging + Shipping)."
+msgstr ""
+"Die vorherige Anzahl an Liefer Tagen wurde auf %d Tage angepasst, da sie nicht "
+"größer als die gesamte Lieferzeit (Verpackung + Versand) sein kann."
+
+msgid "Unable to update delivery option."
+msgstr "Lieferoption kann nicht aktualisiert werden."
+
+msgid "This delivery option is not available."
+msgstr "Diese Lieferoption ist nicht verfügbar."
+
+msgid "Unable to calculate the delivery date."
+msgstr "Lieferdatum kann nicht berechnet werden."
+
+msgid "This delivery date is not available."
+msgstr "Dieses Lieferdatum ist nicht verfügbar."
+
+msgid "Quick Delivery"
+msgstr "Schnelllieferung"
+
+msgid "Manage delivery and pickup dates and times."
+msgstr "Liefer- und Abholdaten sowie -zeiten verwalten."
+
+msgid "Delivery Date & Time"
+msgstr "Lieferdatum & Uhrzeit"
+
+msgid "Pickup Date & Time"
+msgstr "Abholdatum & Uhrzeit"
+
+msgid "Display Settings"
+msgstr "Anzeigeeinstellungen"
+
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr ""
+"Lieferdatum-Anforderungen und geschätzte Lieferungseinstellungen konfigurieren."
+
+msgid "Enable Delivery Date"
+msgstr "Lieferdatum aktivieren"
+
+msgid "Date Format"
+msgstr "Datumsformat"
+
+msgid ""
+"The frontend will use the date format configured in WordPress General Settings."
+msgstr ""
+"Das Frontend verwendet das in den allgemeinen Einstellungen von WordPress "
+"konfigurierte Datumsformat."
+
+msgid "Change Date Format"
+msgstr "Datumsformat ändern"
+
+msgid "Packaging"
+msgstr "Verpackung"
+
+msgid "Number of working days required to process and package the order."
+msgstr ""
+"Anzahl der Arbeitstage, die erforderlich sind, um die Bestellung zu bearbeiten und "
+"zu verpacken."
+
+msgid "Days"
+msgstr "Tage"
+
+msgid "Shipping Time"
+msgstr "Versandzeit"
+
+msgid "Number of working days required to deliver the order after processing."
+msgstr ""
+"Anzahl der Arbeitstage, die erforderlich sind, um die Bestellung nach der "
+"Bearbeitung zu liefern."
+
+msgid "Unavailable Days"
+msgstr "Nicht verfügbare Tage"
+
+msgid "Select the weekdays when delivery is not available."
+msgstr "Wählen Sie die Wochentage aus, an denen die Lieferung nicht verfügbar ist."
+
+msgid "Sunday"
+msgstr "Sonntag"
+
+msgid "Monday"
+msgstr "Montag"
+
+msgid "Tuesday"
+msgstr "Dienstag"
+
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+msgid "Thursday"
+msgstr "Donnerstag"
+
+msgid "Friday"
+msgstr "Freitag"
+
+msgid "Saturday"
+msgstr "Samstag"
+
+msgid "Note:"
+msgstr "Hinweis:"
+
+msgid "Change Delivery Date"
+msgstr "Lieferdatum ändern"
+
+msgid ""
+"Allow customers to change their calculated delivery date within a defined date "
+"range."
+msgstr ""
+"Ermöglichen Sie es den Kunden, ihr berechnetes Lieferdatum innerhalb eines "
+"definierten Datumsbereichs zu ändern."
+
+msgid "Allow Customer to Change Date"
+msgstr "Kunde darf Datum ändern"
+
+msgid "Allow customers to change their delivery date within the available date range"
+msgstr ""
+"Ermöglichen Sie es den Kunden, ihr Lieferdatum innerhalb des verfügbaren "
+"Datumsbereichs zu ändern."
+
+msgid "Previous Delivery Days"
+msgstr "Vorherige Liefer Tage"
+
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"Maximale Anzahl von Tagen vor dem berechneten Lieferdatum, die der Kunde auswählen "
+"kann."
+
+msgid "Delivery Date Limit"
+msgstr "Lieferdatumsgrenze"
+
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"Maximale Anzahl von Tagen nach dem berechneten Lieferdatum, die der Kunde "
+"auswählen kann."
+
+msgid "Set an extra fee for delivery dates before the calculated delivery date."
+msgstr ""
+"Setzen Sie eine zusätzliche Gebühr für Lieferdaten vor dem berechneten Lieferdatum."
+
+msgid "Enable Quick Delivery"
+msgstr "Schnelllieferung aktivieren"
+
+msgid "Quick Delivery Options"
+msgstr "Optionen für Schnelllieferung"
+
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery dates are "
+"based on the Previous Delivery Days setting. For example, if Previous Delivery "
+"Days is set to 5, the previous 5 available delivery days will be shown, excluding "
+"disabled weekdays."
+msgstr ""
+"Wählen Sie ein früheres Lieferdatum aus und geben Sie die zusätzliche Gebühr ein. "
+"Schnelllieferungsdaten basieren auf der Einstellung der vorherigen Liefer Tage. "
+"Wenn die vorherigen Liefer Tage beispielsweise auf 5 gesetzt sind, werden die "
+"vorherigen 5 verfügbaren Liefer Tage angezeigt, wobei deaktivierte Wochentage "
+"ausgeschlossen sind."
+
+msgid "(Unavailable)"
+msgstr "(Nicht verfügbar)"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "You can add a maximum of %d delivery options."
+msgstr "Sie können maximal %d Lieferoptionen hinzufügen."
+
+msgid "Add Delivery Option"
+msgstr "Lieferoption hinzufügen"
+
+msgid "Configure default and custom delivery time ranges."
+msgstr "Standard- und benutzerdefinierte Lieferzeiträume konfigurieren."
+
+msgid "Add Time"
+msgstr "Zeit hinzufügen"
+
+msgid "Add a specific delivery time for this delivery date."
+msgstr "Fügen Sie eine spezifische Lieferzeit für dieses Lieferdatum hinzu."
+
+msgid "Start Time"
+msgstr "Startzeit"
+
+msgid "End Time"
+msgstr "Endzeit"
+
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr "Anforderungen für das Abholdatum und geschätzte Abholzeiten konfigurieren."
+
+msgid "Enable Pickup Date & Time"
+msgstr "Abholdatum & -zeit aktivieren"
+
+msgid "Pickup Location"
+msgstr "Abholort"
+
+msgid "Manage the pickup locations available to customers from WooCommerce settings."
+msgstr "Verwalten Sie die Abholorte für Kunden in den WooCommerce-Einstellungen."
+
+msgid "Manage Pickup Locations"
+msgstr "Abholorte verwalten"
+
+msgid "Processing"
+msgstr "In Bearbeitung"
+
+msgid ""
+"Number of working days required to prepare the order before it is ready for pickup."
+msgstr ""
+"Anzahl der Werktage, die erforderlich sind, um die Bestellung vorzubereiten, bevor "
+"sie zur Abholung bereit ist."
+
+msgid "Pickup Date Limit"
+msgstr "Abholdatum Begrenzung"
+
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can select."
+msgstr ""
+"Anzahl der zusätzlichen Tage nach dem berechneten Abholdatum, die der Kunde "
+"auswählen kann."
+
+msgid "Configure default and custom pickup time ranges."
+msgstr "Standard- und benutzerdefinierte Abholzeiträume konfigurieren."
+
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr "Fügen Sie eine spezifische Abholzeit für das ausgewählte Abholdatum hinzu."
+
+msgid "Where to Show Delivery Information"
+msgstr "Wo die Lieferinformationen angezeigt werden sollen"
+
+msgid "Choose where delivery date and time information should appear."
+msgstr ""
+"Wählen Sie aus, wo Informationen zum Lieferdatum und zur Uhrzeit angezeigt werden "
+"sollen."
+
+msgid "Product Page"
+msgstr "Produktseite"
+
+msgid "Cart Page"
+msgstr "Warenkorbseite"
+
+msgid "Checkout Page"
+msgstr "Checkout-Seite"
+
+msgid "My Account Page"
+msgstr "Mein Konto Seite"
+
+msgid "Order Details"
+msgstr "Bestelldetails"
+
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View Order "
+"page."
+msgstr ""
+"Zeigt das Liefer- oder Abholdatum und die Uhrzeit auf der Seite Mein Konto → "
+"Bestellungen → Bestellung anzeigen an."
+
+msgid "Admin Order"
+msgstr "Admin-Bestellung"
+
+msgid "Invoice / Packing Slip"
+msgstr "Rechnung / Packschein"
+
+msgid "Invoice"
+msgstr "Rechnung"
+
+msgid "Invoice No."
+msgstr "Rechnungsnr."
+
+msgid "Delivery Note"
+msgstr "Lieferschein"
+
+msgid "Delivery Note No."
+msgstr "Lieferscheinnr."
+
+msgid "Invalid order."
+msgstr "Ungültige Bestellung."
+
+msgid "Permission denied."
+msgstr "Zugriff verweigert."
+
+msgid "Documents"
+msgstr "Dokumente"
+
+msgid "Generate %s"
+msgstr "%s generieren"
+
+msgid "generated"
+msgstr "generiert"
+
+msgid "already existed (skipped)"
+msgstr "existierte bereits (übersprungen)"
+
+msgid "removed"
+msgstr "entfernt"
+
+msgid "could not be processed"
+msgstr "konnte nicht verarbeitet werden"
+
+msgid "Order not found."
+msgstr "Bestellung nicht gefunden."
+
+msgid "This document is switched off in ElevateStore settings."
+msgstr "Dieses Dokument ist in den ElevateStore-Einstellungen deaktiviert."
+
+msgid "This document has not been generated for this order."
+msgstr "Dieses Dokument wurde für diese Bestellung noch nicht generiert."
+
+msgid "No documents found for the selected orders."
+msgstr "Keine Dokumente für die ausgewählten Bestellungen gefunden."
+
+msgid "Document is being generated, please try again."
+msgstr "Dokument wird generiert, bitte versuchen Sie es erneut."
+
+msgid "This document is disabled in ElevateStore settings."
+msgstr "Dieses Dokument ist in den ElevateStore-Einstellungen deaktiviert."
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "Back to Orders"
+msgstr "Zurück zu Bestellungen"
+
+msgid "%d order(s) could not be processed."
+msgstr "%d Bestellung(en) konnten nicht verarbeitet werden."
+
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr ""
+"PDF-Bibliothek ist nicht verfügbar. Bitte überprüfen Sie den Composer-Autoloader."
+
+msgid "Print %s"
+msgstr "%s drucken"
+
+msgid "You are not allowed to view this document."
+msgstr "Sie sind nicht berechtigt, dieses Dokument anzuzeigen."
+
+msgid "This document is not available for this order yet."
+msgstr "Dieses Dokument ist für diese Bestellung noch nicht verfügbar."
+
+msgid "The document could not be created."
+msgstr "Das Dokument konnte nicht erstellt werden."
+
+msgid "Barcode"
+msgstr "Barcode"
+
+msgid "Qty"
+msgstr "Menge"
+
+msgid "Tax"
+msgstr "Steuer"
+
+msgid "Discount"
+msgstr "Rabatt"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid "No order products available."
+msgstr "Keine Bestellprodukte verfügbar."
+
+msgid "Attempt to print declaration block with missing selector"
+msgstr "Versuch, das Deklarationsfeld mit fehlendem Selektor zu drucken"
+
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr ""
+"Rechnungen und Lieferscheine für WooCommerce-Bestellungen erstellen und verwalten."
+
+msgid "Delivery note"
+msgstr "Lieferschein"
+
+msgid "General Settings"
+msgstr "Allgemeine Einstellungen"
+
+msgid "Enable Invoice"
+msgstr "Rechnung aktivieren"
+
+msgid "Invoice Title"
+msgstr "Rechnungstitel"
+
+msgid "Invoice Number Format"
+msgstr "Rechnungsnummernformat"
+
+msgid "Next Invoice Number"
+msgstr "Nächste Rechnungsnummer"
+
+msgid "Invoice Detail"
+msgstr "Rechnungsdetails"
+
+msgid "Show Invoice Number"
+msgstr "Rechnungsnummer anzeigen"
+
+msgid "Show Invoice Date"
+msgstr "Rechnungsdatum anzeigen"
+
+msgid "Show Order Number"
+msgstr "Bestellnummer anzeigen"
+
+msgid "Show Order Date"
+msgstr "Bestelldatum anzeigen"
+
+msgid "store Details"
+msgstr "Geschäftsdaten"
+
+msgid "Show Store Details "
+msgstr "Geschäftsdaten anzeigen"
+
+msgid "Show Store Logo"
+msgstr "Geschäftslogo anzeigen"
+
+msgid "Customer Details"
+msgstr "Kundendetails"
+
+msgid "Show Billing Address"
+msgstr "Rechnungsadresse anzeigen"
+
+msgid "Show Shipping Address"
+msgstr "Lieferadresse anzeigen"
+
+msgid "Show Customer Phone"
+msgstr "Kunden-Telefon anzeigen"
+
+msgid "Show Customer Email"
+msgstr "Kunden-E-Mail anzeigen"
+
+msgid "Delivery Details"
+msgstr "Lieferdetails"
+
+msgid "Show Delivery Date"
+msgstr "Lieferdatum anzeigen"
+
+msgid "Show Delivery Time"
+msgstr "Lieferzeit anzeigen"
+
+msgid "Show Payment Method"
+msgstr "Zahlungsmethode anzeigen"
+
+msgid "Show Shipping Method"
+msgstr "Versandmethode anzeigen"
+
+msgid "Show Customer Note"
+msgstr "Kundennotiz anzeigen"
+
+msgid "Product Table"
+msgstr "Produkt Tabelle"
+
+msgid "Show SKU"
+msgstr "SKU anzeigen"
+
+msgid "Show Product Code"
+msgstr "Produktcode anzeigen"
+
+msgid "Show Barcode"
+msgstr "Barcode anzeigen"
+
+msgid "Show Quantity"
+msgstr "Menge anzeigen"
+
+msgid "Show Product Price"
+msgstr "Produktpreis anzeigen"
+
+msgid "Show Discount"
+msgstr "Rabatt anzeigen"
+
+msgid "Show Tax"
+msgstr "Steuer anzeigen"
+
+msgid "Tax / GST Details"
+msgstr "Steuer / GST Details"
+
+msgid "Show Tax Rate"
+msgstr "Steuersatz anzeigen"
+
+msgid "Footer & Terms Details"
+msgstr "Fußzeile & Geschäftsbedingungen Details"
+
+msgid "Show Footer"
+msgstr "Fußzeile anzeigen"
+
+msgid "Show Terms & Conditions"
+msgstr "Allgemeine Geschäftsbedingungen anzeigen"
+
+msgid "Show Return Policy"
+msgstr "Rückgaberecht anzeigen"
+
+msgid "Enable Delivery Note"
+msgstr "Lieferschein aktivieren"
+
+msgid "Document Title"
+msgstr "Dokumenttitel"
+
+msgid "Next Delivery Note Number"
+msgstr "Nächste Lieferschein Nummer"
+
+msgid "Show Delivery Note Number"
+msgstr "Lieferschein Nummer anzeigen"
+
+msgid "Store Details"
+msgstr "Geschäftsdaten"
+
+msgid "Show Store Details"
+msgstr "Geschäftsdaten anzeigen"
+
+msgid "Product Details"
+msgstr "Produktdetails"
+
+msgid "Show Prices"
+msgstr "Preise anzeigen"
+
+msgid "Footer Details"
+msgstr "Fußzeile Details"
+
+msgid "Company / Store Information"
+msgstr "Unternehmens- / Geschäftsinfo"
+
+msgid "Upload Logo"
+msgstr "Logo hochladen"
+
+msgid "Recommended size: 200 x 80px"
+msgstr "Empfohlene Größe: 200 x 80px"
+
+msgid "Choose Logo"
+msgstr "Logo auswählen"
+
+msgid "Store Name"
+msgstr "Geschäftsname"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Primary Color"
+msgstr "Hauptfarbe"
+
+msgid "Paper Size"
+msgstr "Papiergröße"
+
+msgid "A4"
+msgstr "A4"
+
+msgid "A5"
+msgstr "A5"
+
+msgid "Letter"
+msgstr "Brief"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Footer Settings"
+msgstr "Footer-Einstellungen"
+
+msgid "Footer Text"
+msgstr "Footer-Text"
+
+msgid "Terms & Conditions"
+msgstr "Allgemeine Geschäftsbedingungen"
+
+msgid "Return Policy"
+msgstr "Rückgaberecht"
+
+msgid "Pending payment"
+msgstr "Zahlung ausstehend"
+
+msgid "On hold"
+msgstr "In Bearbeitung"
+
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+msgid "Cancelled"
+msgstr "Storniert"
+
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+msgid "Email Attachments"
+msgstr "E-Mail-Anhänge"
+
+msgid "Invoice PDF"
+msgstr "Rechnung PDF"
+
+msgid "Adds the invoice as a PDF file."
+msgstr "Fügt die Rechnung als PDF-Datei hinzu."
+
+msgid "Delivery note PDF"
+msgstr "Lieferschein PDF"
+
+msgid "Adds the delivery note as a PDF file."
+msgstr "Fügt den Lieferschein als PDF-Datei hinzu."
+
+msgid "Customer emails only"
+msgstr "Nur Kunden-E-Mails"
+
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr "Admin- und andere interne E-Mails erhalten die PDFs nicht."
+
+msgid "Show download links in email"
+msgstr "Download-Links in der E-Mail anzeigen"
+
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "Fügt Links zu Rechnung und Lieferschein im E-Mail-Text ein."
+
+msgid "Order statuses"
+msgstr "Bestellstatus"
+
+msgid "Duplicate order"
+msgstr "Bestellung duplizieren"
+
+msgid "Duplicate Order"
+msgstr "Bestellung duplizieren"
+
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+msgid "%d order duplicated successfully."
+msgstr "%d Bestellungen erfolgreich dupliziert."
+
+msgid "Order duplicated successfully."
+msgstr "Bestellung erfolgreich dupliziert."
+
+msgid "View new order"
+msgstr "Neue Bestellung anzeigen"
+
+msgid "Duplicated from order #%s."
+msgstr "Dupliziert von Bestellung #%s."
+
+msgid "Duplicate WooCommerce orders from the orders list or the single order screen."
+msgstr ""
+"Dupliziere WooCommerce-Bestellungen aus der Bestellübersicht oder dem "
+"Einzelbestellbildschirm."
+
+msgid "Duplicate Order Notes"
+msgstr "Dupliziere Bestellnotizen"
+
+msgid "Duplicate Coupons"
+msgstr "Dupliziere Gutscheine"
+
+msgid "Duplicate Fees"
+msgstr "Dupliziere Gebühren"
+
+msgid "Duplicate Shipping"
+msgstr "Dupliziere Versand"
+
+msgid "Duplicated Order Status"
+msgstr "Duplizierter Bestellstatus"
+
+msgid "Pending Payment"
+msgstr "Ausstehende Zahlung"
+
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: Die hochgeladene Datei konnte nicht gelesen werden."
+
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr ""
+"ElevateStore: Diese SVG-Datei enthält Skripting und kann nicht hochgeladen werden."
+
+msgid "Choose a badge to display for this product."
+msgstr "Wählen Sie ein Abzeichen, das für dieses Produkt angezeigt werden soll."
+
+msgid "Custom Badge Text"
+msgstr "Benutzerdefinierter Abzeichen-Text"
+
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "Wird nur angezeigt, wenn \"Benutzerdefiniert\" oben ausgewählt ist."
+
+msgid "None"
+msgstr "Keines"
+
+msgid "Sale"
+msgstr "Verkauf"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "Featured"
+msgstr "Empfohlen"
+
+msgid "Bestseller"
+msgstr "Bestseller"
+
+msgid "Low Stock"
+msgstr "Niedriger Lagerbestand"
+
+msgid "New Trending"
+msgstr "Neu Trend"
+
+msgid "Recently Added"
+msgstr "Kürzlich hinzugefügt"
+
+msgid "Out of Stock"
+msgstr "Nicht auf Lager"
+
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+msgid "Badge Design"
+msgstr "Abzeichen-Design"
+
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control over "
+"appearance and placement."
+msgstr ""
+"Fügen Sie manuelle, automatische und dynamische Abzeichen zu Ihren Produkten hinzu "
+"mit voller Kontrolle über das Aussehen und die Platzierung."
+
+msgid "Badge Appearance"
+msgstr "Abzeichen-Aussehen"
+
+msgid "Scheduling"
+msgstr "Planung"
+
+msgid "Badge Sources"
+msgstr "Abzeichen-Quellen"
+
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr ""
+"Wählen Sie aus, welche Abzeichen-Quellen auf Ihren Produkten angezeigt werden "
+"dürfen."
+
+msgid "Enable Manual Badges"
+msgstr "Manuelle Abzeichen aktivieren"
+
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr ""
+"Aktivieren Sie dies, um Abzeichen für einzelne Produkte unter Produkt bearbeiten → "
+"Inventar → Abzeichen auszuwählen."
+
+msgid "Enable Badge Content"
+msgstr "Abzeichen-Inhalt aktivieren"
+
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a custom "
+"badge design and customize its text, colors, and appearance from Badge Appearance."
+msgstr ""
+"Aktivieren Sie dies, um Abzeichen-Inhalt auf Ihren Produkten anzuzeigen. Sie "
+"können ein benutzerdefiniertes Abzeichen-Design auswählen und dessen Text, Farben "
+"und Aussehen unter Abzeichen-Aussehen anpassen."
+
+msgid "Enable Automatic Badges"
+msgstr "Automatische Abzeichen aktivieren"
+
+msgid ""
+"Turn this on to automatically show badges when products match the selected badge "
+"rules."
+msgstr ""
+"Aktivieren Sie dies, um Abzeichen automatisch anzuzeigen, wenn Produkte den "
+"ausgewählten Abzeichen-Regeln entsprechen."
+
+msgid "Automatic Badge Rules"
+msgstr "Automatische Abzeichen-Regeln"
+
+msgid "Automatically display a badge on products that match these conditions."
+msgstr ""
+"Zeigen Sie automatisch ein Abzeichen auf Produkten an, die diesen Bedingungen "
+"entsprechen."
+
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current one "
+"first."
+msgstr ""
+"Nur eine automatische Abzeichen-Regel kann gleichzeitig aktiv sein. Deaktivieren "
+"Sie zuerst die derzeit aktive."
+
+msgid "Sale Badge"
+msgstr "Verkaufsabzeichen"
+
+msgid "New Arrival Badge"
+msgstr "Neues Ankunfts-Badge"
+
+msgid "Featured Badge"
+msgstr "Ausgewähltes Badge"
+
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> Catalog "
+"visibility -> Featured)."
+msgstr ""
+"Wird automatisch bei Produkten angezeigt, die als Ausgewählt markiert sind "
+"(Produktbearbeitungsbildschirm -> Katalogsichtbarkeit -> Ausgewählt)."
+
+msgid "Best Seller Badge"
+msgstr "Bestseller-Badge"
+
+msgid "Low Stock Badge"
+msgstr "Wenig Lagerbestand Badge"
+
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). Requires "
+"\"Manage stock?\" to be enabled on the product."
+msgstr ""
+"Wird automatisch angezeigt, wenn die Lagerbestandsmenge eines Produkts auf oder "
+"unter Ihre WooCommerce \"Wenig Lagerbestand Schwelle\" fällt (Einstellungen -> "
+"Produkte -> Bestandsverwaltung). Benötigt, dass \"Bestand verwalten?\" für das "
+"Produkt aktiviert ist."
+
+msgid "Out of Stock Badge"
+msgstr "Ausverkauftes Badge"
+
+msgid "Trending Badge"
+msgstr "Trendendes Badge"
+
+msgid "Recently Added Badge"
+msgstr "Kürzlich hinzugefügtes Badge"
+
+msgid "Popular Badge"
+msgstr "Beliebtes Badge"
+
+msgid "Where to Show Badges"
+msgstr "Wo Badges angezeigt werden"
+
+msgid "Choose where badges are allowed to appear across your store."
+msgstr "Wählen Sie aus, wo Badges in Ihrem Shop angezeigt werden dürfen."
+
+msgid "Shop Page"
+msgstr "Shop-Seite"
+
+msgid "Category Page"
+msgstr "Kategorie-Seite"
+
+msgid "Related Products"
+msgstr "Verbundene Produkte"
+
+msgid "Badge Content Type"
+msgstr "Badge-Inhaltstyp"
+
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr ""
+"Verwenden Sie ein farbiges Textbadge oder tauschen Sie es gegen ein grafisches "
+"Bildbadge aus."
+
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr ""
+"Diese Einstellungen sind verfügbar, wenn das automatische Badge deaktiviert ist."
+
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under Badge "
+"Sources in General Settings to unlock and use these settings."
+msgstr ""
+"Badge-Inhalt ist derzeit deaktiviert. Aktivieren Sie \"Badge-Inhalt aktivieren\" "
+"unter Badge-Quellen in den allgemeinen Einstellungen, um diese Einstellungen "
+"freizuschalten und zu verwenden."
+
+msgid "Text Badge"
+msgstr "Text-Badge"
+
+msgid "A colored label with your own text"
+msgstr "Ein farbiges Etikett mit Ihrem eigenen Text"
+
+msgid "Image Badge"
+msgstr "Bild-Badge"
+
+msgid "Upload your own graphic instead"
+msgstr "Laden Sie stattdessen Ihr eigenes Grafikbild hoch"
+
+msgid "Badge Designs"
+msgstr "Badge-Designs"
+
+msgid "Badge Text"
+msgstr "Badge-Text"
+
+msgid "Enter the text you want to display on the badge"
+msgstr "Geben Sie den Text ein, den Sie auf dem Badge anzeigen möchten"
+
+msgid "Background Color"
+msgstr "Hintergrundfarbe"
+
+msgid "Text Color"
+msgstr "Textfarbe"
+
+msgid "Badge Shadow"
+msgstr "Badge-Schatten"
+
+msgid "Custom Image"
+msgstr "Benutzerdefiniertes Bild"
+
+msgid "Upload the image you want to use for this badge."
+msgstr "Lade das Bild hoch, das du für dieses Abzeichen verwenden möchtest."
+
+msgid "Upload Badge"
+msgstr "Abzeichen hochladen"
+
+msgid "Replace Badge"
+msgstr "Abzeichen ersetzen"
+
+msgid "Remove Badge"
+msgstr "Abzeichen entfernen"
+
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "Unterstützt: SVG, PNG, WebP, JPEG"
+
+msgid "Recommended: 256×256 transparent image"
+msgstr "Empfohlen: 256×256 transparentes Bild"
+
+msgid "Look & Feel"
+msgstr "Look & Feel"
+
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr "Wähle, wie dein Abzeichen aussieht und wo es auf deinen Produkten erscheint."
+
+msgid "Select where you want this badge to appear on your products."
+msgstr "Wähle, wo du dieses Abzeichen auf deinen Produkten anzeigen möchtest."
+
+msgid "All Products"
+msgstr "Alle Produkte"
+
+msgid "On Sale"
+msgstr "Im Angebot"
+
+msgid "New Arrival"
+msgstr "Neu eingetroffen"
+
+msgid "Best Seller"
+msgstr "Bestseller"
+
+msgid "Trending"
+msgstr "Trend"
+
+msgid "Popular"
+msgstr "Beliebt"
+
+msgid "Badge Size"
+msgstr "Abzeichen Größe"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "Large"
+msgstr "Groß"
+
+msgid "Badge Position"
+msgstr "Abzeichen Position"
+
+msgid "Top Left"
+msgstr "Oben links"
+
+msgid "Top Right"
+msgstr "Oben rechts"
+
+msgid "Bottom Left"
+msgstr "Unten links"
+
+msgid "Bottom Right"
+msgstr "Unten rechts"
+
+msgid "Badge Animation"
+msgstr "Abzeichen Animation"
+
+msgid "Fade"
+msgstr "Einblenden"
+
+msgid "Bounce"
+msgstr "Hüpfen"
+
+msgid "Pulse"
+msgstr "Pulse"
+
+msgid "Badge Scheduling"
+msgstr "Abzeichen Planung"
+
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr ""
+"Setze ein Start- und Enddatum, um zu steuern, wann deine Abzeichen angezeigt "
+"werden."
+
+msgid "Enable Scheduling"
+msgstr "Planung aktivieren"
+
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr ""
+"Ihr Badge wird automatisch zum Startdatum/-uhrzeit angezeigt und zum Enddatum/-"
+"uhrzeit ausgeblendet."
+
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr "Die Zeiten folgen Ihrer WordPress-Zeitzone: %1$s (%2$s)."
+
+msgid "Current Status"
+msgstr "Aktueller Status"
+
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or has "
+"ended."
+msgstr ""
+"Zeigt an, ob Ihr Badge-Zeitplan derzeit aktiv, wartend auf den Start oder beendet "
+"ist."
+
+msgid "Start Date"
+msgstr "Startdatum"
+
+msgid "End Date"
+msgstr "Enddatum"
+
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. We "
+"created a compatible barcode value \"%2$s\" automatically. Your Product Code "
+"remains unchanged."
+msgstr ""
+"Ihr Produktcode \"%1$s\" enthält ein Zeichen, das %3$s nicht unterstützt. Wir "
+"haben automatisch einen kompatiblen Barcode-Wert \"%2$s\" erstellt. Ihr "
+"Produktcode bleibt unverändert."
+
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "Wert muss druckbare ASCII-Zeichen (32-126) sein."
+
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 for "
+"codes with other characters."
+msgstr ""
+"Code 39 (in diesem Plugin) unterstützt nur Zeichen von A-Z und 0-9. Verwenden Sie "
+"Code 128 für Codes mit anderen Zeichen."
+
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check digit)."
+msgstr ""
+"EAN-13 erfordert 12 oder 13 Ziffern (die 13. muss eine gültige Prüfziffer sein)."
+
+msgid "EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr "EAN-8 erfordert 7 oder 8 Ziffern (die 8. muss eine gültige Prüfziffer sein)."
+
+msgid "Print Label"
+msgstr "Etikett drucken"
+
+msgid "Print Barcode Labels"
+msgstr "Barcode-Etiketten drucken"
+
+msgid "You are not allowed to print barcode labels."
+msgstr "Sie dürfen keine Barcode-Etiketten drucken."
+
+msgid "Barcode Labels"
+msgstr "Barcode-Etiketten"
+
+msgid ""
+"One or more selected products are invalid or you do not have permission to access "
+"them."
+msgstr ""
+"Ein oder mehrere ausgewählte Produkte sind ungültig oder Sie haben keine "
+"Berechtigung, auf sie zuzugreifen."
+
+msgid "Please select at least one product to print barcode labels."
+msgstr ""
+"Bitte wählen Sie mindestens ein Produkt aus, um Barcode-Etiketten zu drucken."
+
+msgid ""
+"One or more selected products are invalid. Please select the products again and "
+"try printing the barcode labels."
+msgstr ""
+"Ein oder mehrere ausgewählte Produkte sind ungültig. Bitte wählen Sie die Produkte "
+"erneut aus und versuchen Sie, die Barcode-Etiketten zu drucken."
+
+msgid ""
+"You are not allowed to print barcode labels for one or more selected products."
+msgstr ""
+"Sie dürfen keine Barcode-Etiketten für ein oder mehrere ausgewählte Produkte "
+"drucken."
+
+msgid ""
+"Security check failed. Please return to the Products page and try printing the "
+"barcode labels again."
+msgstr ""
+"Sicherheitsüberprüfung fehlgeschlagen. Bitte kehren Sie zur Produktseite zurück "
+"und versuchen Sie, die Barcode-Etiketten erneut zu drucken."
+
+msgid ""
+"No products were selected for barcode printing. Please return to the Products page "
+"and select at least one product."
+msgstr ""
+"Es wurden keine Produkte zum Drucken von Barcodes ausgewählt. Bitte kehren Sie zur "
+"Produktseite zurück und wählen Sie mindestens ein Produkt aus."
+
+msgid "Value cannot be empty."
+msgstr "Wert darf nicht leer sein."
+
+msgid "Value is too long to encode as a QR code (max 134 bytes with this generator)."
+msgstr ""
+"Wert ist zu lang, um als QR-Code kodiert zu werden (max. 134 Bytes mit diesem "
+"Generator)."
+
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check digit)."
+msgstr ""
+"UPC-A erfordert 11 oder 12 Ziffern (die 12. muss eine gültige Prüfziffer sein)."
+
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check "
+"digit)."
+msgstr ""
+"UPC-E erfordert einen 8-stelligen Zahlencode (Systemziffer + 6 Datenziffern + "
+"Prüfziffer)."
+
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code assigned."
+msgstr ""
+"Keine Barcodes zum Drucken. Stellen Sie sicher, dass die ausgewählten Produkte "
+"einen Produktcode zugewiesen haben."
+
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your choice."
+msgstr ""
+"Generieren Sie einen Barcode aus dem Produktcode jedes Produkts im Format Ihrer "
+"Wahl."
+
+msgid "Advanced Settings"
+msgstr "Erweiterte Einstellungen"
+
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product Code "
+"module, so make sure a product has a code assigned before expecting a barcode."
+msgstr ""
+"Barcodes werden aus dem Produktcode generiert, der vom Modul \"Erweiterter "
+"Produktcode\" gespeichert wird, stellen Sie also sicher, dass ein Produkt einen "
+"Code zugewiesen hat, bevor Sie einen Barcode erwarten."
+
+msgid "Barcode Label"
+msgstr "Barcode-Label"
+
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit "
+"pages. The default label is Barcode."
+msgstr ""
+"Legen Sie das Label fest, das über dem Barcode auf der Seite zur Bearbeitung des "
+"Produkts und der Variationen angezeigt wird. Das Standardlabel ist Barcode."
+
+msgid "Label Text"
+msgstr "Label-Text"
+
+msgid "Barcode Type"
+msgstr "Barcode-Typ"
+
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every barcode "
+"the plugin generates."
+msgstr ""
+"Wählen Sie einen Barcode-Typ für Ihren gesamten Shop aus. Eine Änderung "
+"aktualisiert jeden Barcode, den das Plugin generiert."
+
+msgid "Where to Show Barcodes"
+msgstr "Wo Barcodes angezeigt werden sollen"
+
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr "Wählen Sie, wo Barcodes in Ihrem Shop angezeigt werden dürfen."
+
+msgid "Single Product Page"
+msgstr "Einzelne Produktseite"
+
+msgid "Admin Orders"
+msgstr "Admin-Bestellungen"
+
+msgid "Barcode Labels (Bulk Print)"
+msgstr "Barcode-Labels (Massenprint)"
+
+msgid "Text & Labels"
+msgstr "Text & Labels"
+
+msgid "Show Human Readable Text"
+msgstr "Menschenlesbaren Text anzeigen"
+
+msgid "Show Product Name"
+msgstr "Produktname anzeigen"
+
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr ""
+"Ungültiges Präfix für %s. Nur Buchstaben, Zahlen und Bindestriche sind erlaubt."
+
+msgid "Enter unique product code."
+msgstr "Geben Sie einen eindeutigen Produktcode ein."
+
+msgid "%d product code generated successfully."
+msgstr "%d Produktcode erfolgreich generiert."
+
+msgid "%d product code deleted successfully."
+msgstr "%d Produktcode erfolgreich gelöscht."
+
+msgid "Generate Product Codes"
+msgstr "Produktcodes generieren"
+
+msgid "Delete Product Codes"
+msgstr "Produktcodes löschen"
+
+msgid "All Product Codes"
+msgstr "Alle Produktcodes"
+
+msgid "Has Product Code"
+msgstr "Hat Produktcode"
+
+msgid "No Product Code"
+msgstr "Kein Produktcode"
+
+msgid "Add and manage product codes with auto generation support."
+msgstr ""
+"Produktcodes hinzufügen und verwalten mit Unterstützung für die automatische "
+"Generierung."
+
+msgid "Code Labels"
+msgstr "Code-Labels"
+
+msgid "Field Title"
+msgstr "Feldtitel"
+
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr "Wird als Produktcode-Label auf der Produktbearbeitungsseite angezeigt."
+
+msgid "Products Column Title"
+msgstr "Produktspaltenüberschrift"
+
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products list."
+msgstr ""
+"Wird als Überschrift der Produktcode-Spalte in der WooCommerce-Produktliste "
+"angezeigt."
+
+msgid "Auto-Generate Product Code for New Products"
+msgstr "Automatisch generierter Produktcode für neue Produkte"
+
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr ""
+"Generiert automatisch einen einzigartigen Produktcode, wenn ein neues Produkt ohne "
+"manuell eingegebenen Produktcode erstellt wird. Das konfigurierte Präfix wird "
+"verwendet, wenn verfügbar."
+
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "Automatisch Produktcodes in großen Mengen generieren"
+
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" bulk "
+"action on the Products page."
+msgstr ""
+"\"Produktcodes generieren\" ist eine Bulk-Aktion auf der Produktseite, mit der "
+"automatisch Produktcodes erstellt werden."
+
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "Automatische Generierung des einfachen Produktcodes aktivieren"
+
+msgid "Simple Product Code Prefix"
+msgstr "Präfix für einfachen Produktcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes like "
+"SIM-{Product ID}."
+msgstr ""
+"Wird nur für automatisch generierte Produktcodes verwendet. Beispiel: SIM- → "
+"generiert Codes wie SIM-{Produkt-ID}."
+
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "Automatische Generierung des Variationsproduktcodes aktivieren"
+
+msgid "Variable Product Code Prefix"
+msgstr "Präfix für Variationsproduktcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes like "
+"VAR-{Product ID}."
+msgstr ""
+"Wird nur für automatisch generierte Produktcodes verwendet. Beispiel: VAR- → "
+"generiert Codes wie VAR-{Produkt-ID}."
+
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "Automatische Generierung des gruppierten Produktcodes aktivieren"
+
+msgid "Grouped Product Code Prefix"
+msgstr "Präfix für gruppierten Produktcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes like "
+"GRP-{Product ID}."
+msgstr ""
+"Wird nur für automatisch generierte Produktcodes verwendet. Beispiel: GRP- → "
+"generiert Codes wie GRP-{Produkt-ID}."
+
+msgid "Enable Auto Generate External Product Code"
+msgstr "Automatische Generierung des externen Produktcodes aktivieren"
+
+msgid "External Product Code Prefix"
+msgstr "Präfix für externen Produktcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes like "
+"EXT-{Product ID}."
+msgstr ""
+"Wird nur für automatisch generierte Produktcodes verwendet. Beispiel: EXT- → "
+"generiert Codes wie EXT-{Produkt-ID}."
+
+msgid "Where to Show Product Codes"
+msgstr "Wo Produktcodes angezeigt werden sollen"
+
+msgid "Choose where you want to display product codes."
+msgstr "Wählen Sie aus, wo Sie Produktcodes anzeigen möchten."
+
+msgid "Show Bulk Code Actions"
+msgstr "Bulk-Code-Aktionen anzeigen"
+
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr ""
+"Zeigen oder verbergen Sie die Bulk-Aktionen \"Code generieren\" und \"Code "
+"löschen\"."
+
+msgid "Hide Product Code When Empty"
+msgstr "Produktcode ausblenden, wenn er leer ist"
+
+msgid "Product Admin Column"
+msgstr "Produkt-Admin-Spalte"
+
+msgid "Order Emails"
+msgstr "Bestell-E-Mails"
+
+msgid "Close notification"
+msgstr "Benachrichtigung schließen"
+
+msgid "Close chat"
+msgstr "Chat schließen"
+
+msgid "Invalid module."
+msgstr "Ungültiges Modul."
+
+msgid "Allow customers to contact or place product enquiries through WhatsApp."
+msgstr ""
+"Erlauben Sie Kunden, über WhatsApp Kontakt aufzunehmen oder Produktanfragen zu "
+"stellen."
+
+msgid "Chat Window"
+msgstr "Chat-Fenster"
+
+msgid "Floating WhatsApp Button"
+msgstr "Schwebender WhatsApp-Button"
+
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp button."
+msgstr ""
+"Konfigurieren Sie das Erscheinungsbild, die Nachricht und die Position Ihres "
+"schwebenden WhatsApp-Buttons."
+
+msgid "Enable Floating Button"
+msgstr "Schwebenden Button aktivieren"
+
+msgid "WhatsApp Number"
+msgstr "WhatsApp-Nummer"
+
+msgid "Enter your WhatsApp number with country code."
+msgstr "Geben Sie Ihre WhatsApp-Nummer mit Landesvorwahl ein."
+
+msgid "Default Message"
+msgstr "Standardnachricht"
+
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr "Diese Nachricht wird vorab ausgefüllt, wenn WhatsApp geöffnet wird."
+
+msgid "You can use vars"
+msgstr "Sie können Variablen verwenden"
+
+msgid "Click a variable to insert it into the message."
+msgstr "Klicken Sie auf eine Variable, um sie in die Nachricht einzufügen."
+
+msgid "Pre-filled text in the first message the user will send you."
+msgstr ""
+"Vorausgefüllter Text in der ersten Nachricht, die der Benutzer Ihnen senden wird."
+
+msgid "Floating Button Text"
+msgstr "Text des schwebenden Buttons"
+
+msgid "Text displayed on the WhatsApp button."
+msgstr "Text, der auf dem WhatsApp-Button angezeigt wird."
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp-Icon"
+
+msgid "Default icon used for the WhatsApp button."
+msgstr "Standard-Icon, das für den WhatsApp-Button verwendet wird."
+
+msgid "Default WhatsApp Icon"
+msgstr "Standard-WhatsApp-Icon"
+
+msgid "Used for the floating WhatsApp button."
+msgstr "Für den schwebenden WhatsApp-Button verwendet."
+
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr "Text, der angezeigt wird, wenn der Kunde über den WhatsApp-Button fährt."
+
+msgid "Button Position"
+msgstr "Button-Position"
+
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "Wählen Sie, wo der schwebende WhatsApp-Button auf der Seite erscheinen soll."
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Chat Window Settings"
+msgstr "Chatfenster-Einstellungen"
+
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr ""
+"Konfigurieren Sie das Chat-Popup, das erscheint, bevor WhatsApp geöffnet wird."
+
+msgid "Enable Chat Window"
+msgstr "Chatfenster aktivieren"
+
+msgid "Call to Action"
+msgstr "Handlungsaufforderung"
+
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "Nachricht, die angezeigt wird, bevor der Benutzer WhatsApp öffnet."
+
+msgid "Hi! How can we help you today?"
+msgstr "Hallo! Wie können wir Ihnen heute helfen?"
+
+msgid "Define an attractive message that encourages users to contact you."
+msgstr ""
+"Definieren Sie eine ansprechende Nachricht, die die Benutzer ermutigt, Sie zu "
+"kontaktieren."
+
+msgid "Available variables:"
+msgstr "Verfügbare Variablen:"
+
+msgid "Chat Button Text"
+msgstr "Text des Chat-Buttons"
+
+msgid "Text displayed on the Chat Window button."
+msgstr "Text, der auf der Schaltfläche für das Chatfenster angezeigt wird."
+
+msgid "User Approval"
+msgstr "Benutzergenehmigung"
+
+msgid "User approval is required before enabling the contact button."
+msgstr ""
+"Die Genehmigung des Benutzers ist erforderlich, bevor die Kontakt-Schaltfläche "
+"aktiviert wird."
+
+msgid "Opt-in Text"
+msgstr "Opt-in-Text"
+
+msgid "I agree to be contacted through WhatsApp."
+msgstr "Ich stimme zu, über WhatsApp kontaktiert zu werden."
+
+msgid "Add legal or consent information about how the user’s contact will be used."
+msgstr ""
+"Fügen Sie rechtliche oder Einwilligungsinformationen hinzu, wie die Kontakte des "
+"Benutzers verwendet werden."
+
+msgid "Auto Open"
+msgstr "Automatisch öffnen"
+
+msgid "Automatically show the Chat Window after a delay."
+msgstr "Das Chatfenster nach einer Verzögerung automatisch anzeigen."
+
+msgid "Auto Open Delay"
+msgstr "Automatische Öffnungs-Verzögerung"
+
+msgid "seconds"
+msgstr "Sekunden"
+
+msgid "Minimum Pages Visited"
+msgstr "Minimale besuchte Seiten"
+
+msgid "pages"
+msgstr "Seiten"
+
+msgid "Notification Bubble"
+msgstr "Benachrichtigungsblase"
+
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "Eine Benachrichtigungsblase in der Nähe der WhatsApp-Schaltfläche anzeigen."
+
+msgid "Notification Text"
+msgstr "Benachrichtigungstext"
+
+msgid "Text displayed inside the notification bubble."
+msgstr "Text, der in der Benachrichtigungsblase angezeigt wird."
+
+msgid "Display Delay"
+msgstr "Anzeigeverzögerung"
+
+msgid "Time before the notification bubble appears."
+msgstr "Zeit, bevor die Benachrichtigungsblase angezeigt wird."
+
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr ""
+"Wählen Sie aus, wo und auf welchen Geräten die WhatsApp-Schaltfläche erscheinen "
+"soll."
+
+msgid "Show On"
+msgstr "Anzeigen auf"
+
+msgid "Product Pages"
+msgstr "Produktseiten"
+
+msgid "General Pages"
+msgstr "Allgemeine Seiten"
+
+msgid "Devices"
+msgstr "Geräte"
+
+msgid "Show on Mobile"
+msgstr "Auf Mobilgerät anzeigen"
+
+msgid "Show on Desktop"
+msgstr "Auf Desktop anzeigen"
+
+msgctxt "Order status"
+msgid "Draft"
+msgstr "Entwurf"

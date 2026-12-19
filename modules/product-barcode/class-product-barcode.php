@@ -157,7 +157,7 @@ class ESFW_Product_Barcode
         global $wpdb;
 
         if ($variation_id) {
-            $cache[$cache_key] = (string) $wpdb->get_var(
+            $cache[$cache_key] = (string) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
                 $wpdb->prepare(
                     "SELECT product_code
                     FROM {$wpdb->prefix}esfw_product_codes
@@ -171,7 +171,7 @@ class ESFW_Product_Barcode
             return $cache[$cache_key];
         }
 
-        $cache[$cache_key] = (string) $wpdb->get_var(
+        $cache[$cache_key] = (string) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
             $wpdb->prepare(
                 "SELECT product_code
                 FROM {$wpdb->prefix}esfw_product_codes

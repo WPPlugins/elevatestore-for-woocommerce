@@ -1,0 +1,1341 @@
+/*
+ * ElevateStore - Invoice & Delivery Note : PDF stylesheet (Dompdf only)
+ *
+ * Placeholders like {{primary}} are replaced in PHP
+ * (ESFW_Invoice_Delivery_Note::get_pdf_css()).
+ * invoice-delivery-note.css.
+ */
+
+@page {
+    size: {
+            {
+            paper
+        }
+    }
+
+        {
+            {
+            orientation
+        }
+    }
+
+    ;
+
+    margin: {
+            {
+            page_margin_y
+        }
+    }
+
+    pt {
+            {
+            page_margin_x
+        }
+    }
+
+    pt {
+            {
+            page_margin_bottom
+        }
+    }
+
+    pt {
+            {
+            page_margin_x
+        }
+    }
+
+    pt;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 9pt;
+    line-height: 1.35;
+    color: #374151;
+}
+
+/* One document = one page block (bulk PDF puts many in one file) */
+.esfw-pdf-page {
+    page-break-after: always;
+}
+
+.esfw-pdf-page-last {
+    page-break-after: auto;
+}
+
+/* ---------- Document root ---------- */
+.esfw-delivery-note-document {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #374151;
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 9pt;
+    line-height: 1.35;
+}
+
+/* ---------- Header: logo + store name (left), title (right) ---------- */
+.esfw-delivery-note-header {
+    display: table;
+    width: 100%;
+    margin: 0 0 4pt;
+}
+
+.esfw-delivery-note-brand {
+    display: table-cell;
+    width: 58%;
+    vertical-align: middle;
+    margin: 0;
+
+    color: {
+            {
+            primary_dark
+        }
+    }
+
+    ;
+    font-size: 14pt;
+    font-weight: bold;
+    line-height: 1.25;
+}
+
+.esfw-delivery-note-brand>div {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.esfw-delivery-note-brand-mark {
+    display: inline-block;
+    margin-right: 9pt;
+    vertical-align: middle;
+}
+
+/* Fix initial letter alignment in PDF */
+.esfw-delivery-note-brand-mark span {
+    display: block;
+    box-sizing: border-box;
+    width: 34pt;
+    height: 34pt;
+    padding: 0;
+    margin: 0;
+
+    background: {
+            {
+            primary
+        }
+    }
+
+    ;
+    color: #ffffff;
+    font-family: "DejaVu Sans",
+    sans-serif;
+    font-size: 17pt;
+    font-weight: bold;
+    line-height: 34pt;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.esfw-delivery-note-brand-mark img {
+    display: block;
+    width: auto;
+    max-width: 90pt;
+    max-height: 34pt;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.esfw-delivery-note-brand-mark img {
+    display: block;
+}
+
+.esfw-delivery-note-heading {
+    display: table-cell;
+    width: 42%;
+    vertical-align: top;
+    text-align: right;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 11pt;
+    font-weight: bold;
+    letter-spacing: 0.4pt;
+    text-transform: uppercase;
+}
+
+.esfw-delivery-note-heading .heading-two {
+    padding: 0;
+}
+
+.esfw-delivery-note-head {
+    display: block;
+    margin: 0;
+    padding: 0;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 6.5pt;
+    font-weight: bold;
+    letter-spacing: 1pt;
+}
+
+.esfw-delivery-note-heading p {
+    margin: 1pt 0 0;
+    color: #72788a;
+    font-size: 8pt;
+    font-weight: normal;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.esfw-delivery-note-heading strong {
+    color: #363047;
+}
+
+.esfw-delivery-note-divider {
+    height: 1.5pt;
+    margin: 10pt 0 10pt;
+
+    background: {
+            {
+            primary
+        }
+    }
+
+    ;
+}
+
+/* ---------- Two boxes side by side (Bill To / Shop Details) ----------
+ * table + border-spacing = equal height boxes with a gap.
+*/
+.esfw-delivery-note-addresses {
+    display: table;
+
+    width: {
+            {
+            wide_w
+        }
+    }
+
+    pt;
+
+    margin: 0 - {
+            {
+            gap
+        }
+    }
+
+    pt 10pt - {
+            {
+            gap
+        }
+    }
+
+    pt;
+
+    border-spacing: {
+            {
+            gap
+        }
+    }
+
+    pt 0;
+    table-layout: fixed;
+}
+
+.esfw-delivery-note-address {
+    display: table-cell;
+    width: 50%;
+    padding: 9pt 12pt;
+    vertical-align: top;
+
+    background: {
+            {
+            primary_light
+        }
+    }
+
+    ;
+
+    border: 0.75pt solid {
+            {
+            primary_border
+        }
+    }
+
+    ;
+    border-radius: 8pt;
+}
+
+.esfw-delivery-note-address>span,
+.esfw-delivery-note-address>strong {
+    display: block;
+    margin: 6pt 0 3pt;
+    color: #2d3346;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+.esfw-delivery-note-address>span.esfw-delivery-note-label,
+.esfw-delivery-note-label {
+    display: block;
+    margin: 0 0 3pt;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 7.5pt;
+    font-weight: bold;
+    letter-spacing: 0.9pt;
+}
+
+.esfw-delivery-note-address>span.esfw-delivery-note-label+p,
+.esfw-delivery-note-address>span.esfw-delivery-note-label+span {
+    margin-top: 0;
+}
+
+.esfw-delivery-note-address p {
+    margin: 1.5pt 0;
+    color: #626b7c;
+    font-size: 8pt;
+    font-weight: normal;
+}
+
+/* ---------- Order / delivery information strip ---------- */
+.esfw-delivery-note-meta {
+    margin: 10 0 12pt;
+    padding: 8pt 10pt 6pt 12pt;
+
+    background: {
+            {
+            primary_light
+        }
+    }
+
+    ;
+
+    border: 0.75pt solid {
+            {
+            primary_border
+        }
+    }
+
+    ;
+    border-radius: 8pt;
+}
+
+.esfw-delivery-note-meta>div {
+    display: inline-block;
+    width: 23%;
+    margin: 0 1% 2pt 0;
+    vertical-align: top;
+}
+
+.esfw-delivery-note-meta span {
+    display: block;
+    color: #858093;
+    font-size: 6.5pt;
+    font-weight: bold;
+    letter-spacing: 0.6pt;
+}
+
+.esfw-delivery-note-meta strong {
+    display: block;
+    color: #353047;
+    font-size: 8.5pt;
+}
+
+/* ---------- Invoice products table ---------- */
+.esfw-invoice-products {
+    margin: 0;
+}
+
+.esfw-invoice-products-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    background: #ffffff;
+}
+
+.esfw-invoice-products-table tr,
+.esfw-delivery-note-table tr {
+    page-break-inside: avoid;
+}
+
+.esfw-invoice-products-table th {
+    padding: 8pt 3pt;
+
+    background: {
+            {
+            primary_light
+        }
+    }
+
+    ;
+
+    border-bottom: 1.5pt solid {
+            {
+            primary
+        }
+    }
+
+    ;
+
+    color: {
+            {
+            primary_dark
+        }
+    }
+
+    ;
+    font-size: 6.5pt;
+    font-weight: bold;
+    letter-spacing: 0.2pt;
+    text-align: center;
+    text-transform: uppercase;
+    vertical-align: middle;
+}
+
+.esfw-invoice-products-table td {
+    padding: 5pt 3pt;
+    border-bottom: 0.75pt solid #e9e5f2;
+    color: #4b5563;
+    font-size: 7.5pt;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.esfw-invoice-products-table th.esfw-invoice-product-column,
+.esfw-invoice-products-table td.esfw-invoice-product-column {
+    width: 30%;
+    text-align: left;
+    padding-left: 5pt;
+}
+
+.esfw-invoice-products-table td {
+    white-space: nowrap;
+}
+
+.esfw-invoice-products-table td.esfw-invoice-product-column {
+    white-space: normal;
+}
+
+.esfw-invoice-products-table td.esfw-invoice-product-total {
+    color: #111827;
+    font-weight: bold;
+}
+
+.esfw-invoice-products-table td.esfw-invoice-no-products {
+    padding: 20pt;
+    color: #9ca3af;
+    text-align: center;
+}
+
+/* product image + name side by side */
+.esfw-invoice-product-info {
+    display: table;
+}
+
+.esfw-invoice-product-image-wrap {
+    display: table-cell;
+    width: 28pt;
+    vertical-align: middle;
+}
+
+.esfw-invoice-product-image-wrap img {
+    display: block;
+}
+
+.esfw-invoice-product-image-placeholder {
+    width: 24pt;
+    color: #9ca3af;
+    text-align: center;
+}
+
+.esfw-invoice-product-details {
+    display: table-cell;
+    padding-left: 6pt;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.esfw-invoice-product-details strong {
+    color: #1f2937;
+    font-size: 8pt;
+}
+
+.esfw-invoice-products-table td.esfw-invoice-barcode-cell {
+    padding-left: 6pt;
+    padding-right: 6pt;
+}
+
+.esfw-invoice-barcode-cell img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* ---------- Payment information (left) + totals (right) ---------- */
+.esfw-invoice-bottom-grid {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin-top: 12pt;
+    page-break-inside: avoid;
+    border-spacing: 0;
+}
+
+.esfw-invoice-payment-box {
+    display: table-cell;
+    width: 42%;
+    box-sizing: border-box;
+    padding: 9pt 11pt;
+    vertical-align: top;
+    background: {{primary_light}};
+    border: 0.75pt solid {{primary_border}};
+    border-radius: 8pt;
+}
+
+.esfw-invoice-section-title {
+    margin: 0 0 3pt;
+    color: {{primary}};
+    font-size: 8pt;
+    font-weight: bold;
+}
+
+.esfw-invoice-payment-box p {
+    margin: 3pt 0;
+    color: #4b5563;
+    font-size: 8pt;
+}
+
+.esfw-invoice-payment-box p strong {
+    color: #111827;
+}
+
+.esfw-invoice-totals {
+    display: table-cell;
+    width: 58%;
+    box-sizing: border-box;
+    padding-left: 10pt;
+    vertical-align: top;
+}
+
+.esfw-invoice-totals > div {
+    display: table;
+    width: 100%;
+    margin: 0;
+}
+
+.esfw-invoice-totals > div > span {
+    display: table-cell;
+    padding: 4pt 3pt;
+    border-bottom: 0.75pt dashed #e5e7eb;
+    color: #6b7280;
+    font-size: 8pt;
+    text-align: left;
+}
+
+.esfw-invoice-totals > div > strong {
+    display: table-cell;
+    padding: 4pt 3pt;
+    border-bottom: 0.75pt dashed #e5e7eb;
+    color: #111827;
+    font-size: 8pt;
+    text-align: right;
+}
+
+.esfw-invoice-totals > div.esfw-invoice-grand-total {
+    margin-top: 6pt;
+}
+
+.esfw-invoice-totals > div.esfw-invoice-grand-total > span,
+.esfw-invoice-totals > div.esfw-invoice-grand-total > strong {
+    padding: 6pt 8pt;
+    background: {{primary_light}};
+    border-bottom: 0;
+    color: {{primary_dark}};
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+.esfw-invoice-totals > div.esfw-invoice-grand-total > strong {
+    font-size: 12pt;
+}
+
+/* ---------- Terms & Return policy ---------- */
+.esfw-invoice-terms-row {
+    margin-top: 12pt;
+    margin-bottom: 6pt;
+    page-break-inside: avoid;
+}
+
+.esfw-invoice-terms-box {
+    display: block;
+    margin: 0 0 8pt;
+    padding: 9pt 12pt;
+
+    background: {
+            {
+            primary_light
+        }
+    }
+
+    ;
+
+    border-left: 2.5pt solid {
+            {
+            primary
+        }
+    }
+
+    ;
+    border-radius: 8pt;
+}
+
+.esfw-invoice-terms-box ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: #4b5563;
+    font-size: 7.5pt;
+    line-height: 1.55;
+}
+
+.esfw-invoice-terms-box li {
+    margin: 0;
+}
+
+/* both boxes: side by side, equal height */
+.esfw-invoice-terms-row.esfw-terms-two {
+    display: table;
+
+    width: {
+            {
+            wide_w
+        }
+    }
+
+    pt;
+
+    margin: 12pt - {
+            {
+            gap
+        }
+    }
+
+    pt 0 - {
+            {
+            gap
+        }
+    }
+
+    pt;
+
+    border-spacing: {
+            {
+            gap
+        }
+    }
+
+    pt 0;
+    table-layout: fixed;
+}
+
+.esfw-invoice-terms-row.esfw-terms-two .esfw-invoice-terms-box {
+    display: table-cell;
+    width: 50%;
+    margin: 0;
+    vertical-align: top;
+}
+
+/* ---------- Delivery note: items ---------- */
+.esfw-delivery-note-items {
+    margin: 0 0 12pt;
+}
+
+.esfw-delivery-note-items-heading {
+    display: table;
+    width: 100%;
+    margin: 0 0 8pt;
+}
+
+.esfw-delivery-note-items-heading>div {
+    display: table-cell;
+    vertical-align: bottom;
+}
+
+.esfw-delivery-note-items-heading>div>span {
+    display: block;
+    margin: 2pt 0 0;
+    color: #29253b;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+.esfw-delivery-note-items-heading>div>span.esfw-delivery-note-label {
+    margin: 0;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 7.5pt;
+}
+
+.esfw-delivery-note-items-count {
+    display: table-cell;
+    width: 25%;
+    vertical-align: bottom;
+    text-align: right;
+
+    color: {
+            {
+            primary_dark
+        }
+    }
+
+    ;
+    font-size: 7.5pt;
+    font-weight: bold;
+    letter-spacing: 0.4pt;
+}
+
+.esfw-delivery-note-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+.esfw-delivery-note-table th {
+    text-transform: uppercase;
+    padding: 8pt 7pt;
+
+    background: {
+            {
+            primary_light
+        }
+    }
+
+    ;
+
+    border-bottom: 1.5pt solid {
+            {
+            primary
+        }
+    }
+
+    ;
+
+    color: {
+            {
+            primary_dark
+        }
+    }
+
+    ;
+    font-size: 6.5pt;
+    font-weight: bold;
+    letter-spacing: 0.5pt;
+    text-align: left;
+}
+
+.esfw-delivery-note-table td {
+    padding: 9pt 7pt;
+    border-bottom: 0.75pt solid #eeeaf4;
+    color: #626b7b;
+    font-size: 8pt;
+    vertical-align: middle;
+}
+
+.esfw-delivery-note-product-name {
+    color: #303449;
+    font-size: 8.5pt;
+    font-weight: bold;
+}
+
+.esfw-delivery-note-table th.esfw-delivery-note-qty,
+.esfw-delivery-note-table td.esfw-delivery-note-qty {
+    text-align: center;
+    white-space: nowrap;
+}
+
+.esfw-delivery-note-table .esfw-delivery-note-qty span {
+    padding: 2pt 6pt;
+
+    background: {
+            {
+            primary_light
+        }
+    }
+
+    ;
+
+    color: {
+            {
+            primary_dark
+        }
+    }
+
+    ;
+    font-weight: bold;
+}
+
+/* ---------- Customer note ---------- */
+.esfw-delivery-note-customer-note {
+    margin: 0 0 16pt;
+    padding: 9pt 12pt;
+    background: #fffdf5;
+    border: 0.75pt solid #f5e7a1;
+    border-left: 2.5pt solid #eabf00;
+    border-radius: 6pt;
+}
+
+.esfw-delivery-note-customer-note span {
+    display: block;
+    margin: 0 0 3pt;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 6.5pt;
+    font-weight: bold;
+    letter-spacing: 1pt;
+    text-transform: uppercase;
+}
+
+.esfw-delivery-note-customer-note p {
+    margin: 0;
+    color: #4b5563;
+    font-size: 8pt;
+}
+
+/* ---------- Footer ---------- */
+/* The footer is moved out of the document by PHP and pinned to the
+   bottom of every page (Dompdf has no flexbox 'margin-top:auto'). */
+.esfw-pdf-footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+
+    /* negative bottom = footer sits inside the bottom page margin,
+       below the content area, so it can never overlap Terms / Return Policy */
+    bottom: - {
+            {
+            footer_offset
+        }
+    }
+
+    pt;
+    margin: 0;
+    padding: 0;
+}
+
+.esfw-delivery-note-footer {
+    display: table;
+    width: 100%;
+    margin-top: 0;
+
+    border-top: 0.75pt solid {
+            {
+            primary_border
+        }
+    }
+
+    ;
+    page-break-inside: avoid;
+}
+
+.esfw-delivery-note-footer>span {
+    display: table-cell;
+    padding-top: 7pt;
+    vertical-align: middle;
+}
+
+.esfw-delivery-note-footer>span.esfw-delivery-note-footer-mark {
+    width: 18pt;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 9pt;
+}
+
+.esfw-delivery-note-footer>span.esfw-footer-message {
+    text-align: left;
+    color: #4b5563;
+    font-size: 8pt;
+}
+
+.esfw-delivery-note-footer>span.esfw-footer-name {
+    width: 30%;
+    text-align: right;
+
+    color: {
+            {
+            primary
+        }
+    }
+
+    ;
+    font-size: 8pt;
+    font-weight: bold;
+}
+
+/* =====================================================================
+   A5 PORTRAIT - readable compact mode
+   Applied only to A5 portrait PDFs; A4 and Letter remain unchanged.
+   ===================================================================== */
+body.esfw-pdf-narrow .esfw-delivery-note-header {
+    margin: 0 0 6pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-brand {
+    font-size: 12pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-brand-mark {
+    margin-right: 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-brand-mark span {
+    width: 28pt;
+    height: 28pt;
+    font-size: 14pt;
+    line-height: 28pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-brand-mark img {
+    max-width: 74pt;
+    max-height: 28pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-heading {
+    font-size: 10pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-head {
+    font-size: 6pt;
+    letter-spacing: 0.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-heading p {
+    font-size: 7pt;
+    margin: 1.5pt 0 0;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-divider {
+    height: 1.2pt;
+    margin: 7pt 0;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-addresses {
+    margin-bottom: 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-address {
+    padding: 7pt 7pt;
+    border-radius: 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-address>span,
+body.esfw-pdf-narrow .esfw-delivery-note-address>strong {
+    margin: 3pt 0 2pt;
+    font-size: 8pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-label,
+body.esfw-pdf-narrow .esfw-delivery-note-address>span.esfw-delivery-note-label {
+    margin: 0 0 2pt;
+    font-size: 6.5pt;
+    letter-spacing: 0.4pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-address p {
+    margin: 1pt 0;
+    font-size: 7pt;
+    line-height: 1.3;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-meta {
+    margin: 0 0 7pt;
+    padding: 5pt 6pt 4pt;
+    border-radius: 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-meta>div {
+    margin: 0 1% 2pt 0;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-meta span {
+    font-size: 6pt;
+    letter-spacing: 0.25pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-meta strong {
+    font-size: 7.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table th {
+    padding: 5pt 1.5pt;
+    font-size: 6pt;
+    letter-spacing: 0;
+    white-space: normal;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table td {
+    padding: 4pt 1.5pt;
+    font-size: 7pt;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table th.esfw-invoice-product-column,
+body.esfw-pdf-narrow .esfw-invoice-products-table td.esfw-invoice-product-column {
+    width: 20%;
+    padding-left: 3pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-product-details {
+    padding-left: 3pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-product-details strong {
+    font-size: 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-product-image-wrap {
+    width: 18pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-product-image-wrap img {
+    width: 16pt;
+    height: auto;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-product-image-placeholder {
+    width: 16pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table th.esfw-invoice-barcode-column,
+body.esfw-pdf-narrow .esfw-invoice-products-table td.esfw-invoice-barcode-column {
+    width: 15%;
+    padding-left: 4pt;
+    padding-right: 4pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-barcode-cell img {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* A5: numbers never wrap (no more "450.0 / 0") */
+body.esfw-pdf-narrow .esfw-invoice-products-table td {
+    white-space: nowrap;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table td.esfw-invoice-product-column {
+    white-space: normal;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table td.esfw-invoice-no-products {
+    padding: 10pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-bottom-grid {
+    margin-top: 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-payment-box {
+    padding: 6pt 7pt;
+    border-radius: 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-section-title {
+    margin: 0 0 3pt;
+    font-size: 7.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-payment-box p {
+    margin: 2pt 0;
+    font-size: 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals>div>span,
+body.esfw-pdf-narrow .esfw-invoice-totals>div>strong {
+    padding: 3pt 2pt;
+    font-size: 7.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals>div.esfw-invoice-grand-total {
+    margin-top: 4pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals>div.esfw-invoice-grand-total>span,
+body.esfw-pdf-narrow .esfw-invoice-totals>div.esfw-invoice-grand-total>strong {
+    padding: 4pt 4pt;
+    font-size: 9pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals>div.esfw-invoice-grand-total>strong {
+    font-size: 10pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-row {
+    margin-top: 6pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-row.esfw-terms-two {
+    margin-top: 6pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box {
+    padding: 6pt 7pt;
+    margin: 0 0 4pt;
+    border-radius: 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box ul {
+    font-size: 6.5pt;
+    line-height: 1.35;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-items {
+    margin: 0 0 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-items-heading {
+    margin: 0 0 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-items-heading>div>span {
+    font-size: 10pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-table th {
+    padding: 4pt 3pt;
+    font-size: 6pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-table td {
+    padding: 4pt 3pt;
+    font-size: 7pt;
+    overflow-wrap: break-word;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-product-name {
+    font-size: 7.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-customer-note {
+    margin: 0 0 7pt;
+    padding: 6pt 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-customer-note p {
+    font-size: 7pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-footer>span {
+    padding-top: 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-footer>span.esfw-delivery-note-footer-mark {
+    width: 14pt;
+    font-size: 7.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-footer>span.esfw-footer-message,
+body.esfw-pdf-narrow .esfw-delivery-note-footer>span.esfw-footer-name {
+    font-size: 7pt;
+}
+
+/* ---------- Terms & Conditions layout fix ---------- */
+/* Keep normal Terms/Return text compact so a two-product invoice is less
+   likely to push the terms onto another page or into the fixed footer. */
+.esfw-invoice-terms-row {
+    margin-top: 6pt;
+    margin-bottom: 4pt;
+    page-break-inside: avoid;
+}
+
+.esfw-invoice-terms-box {
+    padding: 6pt 8pt;
+    margin: 0 0 4pt;
+    page-break-inside: avoid;
+}
+
+.esfw-invoice-terms-box .esfw-invoice-section-title {
+    margin-bottom: 3pt;
+}
+
+.esfw-invoice-terms-box ul {
+    font-size: 7pt;
+    line-height: 1.3;
+}
+
+.esfw-invoice-terms-row.esfw-terms-two {
+    margin-top: 6pt;
+}
+
+/* A5 portrait has less usable height, so use a tighter terms layout there. */
+body.esfw-pdf-narrow .esfw-invoice-terms-row,
+body.esfw-pdf-narrow .esfw-invoice-terms-row.esfw-terms-two {
+    margin-top: 4pt;
+    margin-bottom: 3pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box {
+    padding: 4pt 5pt;
+    margin-bottom: 2pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box ul {
+    font-size: 6pt;
+    line-height: 1.2;
+}
+
+
+/* Final A5 portrait PDF fit: keep two-product invoice terms on page one. */
+body.esfw-pdf-narrow .esfw-delivery-note-header {
+    margin-bottom: 3pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-divider {
+    margin: 4pt 0;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-addresses {
+    margin-bottom: 4pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-address {
+    padding: 5pt 6pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-address > span,
+body.esfw-pdf-narrow .esfw-delivery-note-address > strong {
+    margin: 2pt 0 1pt;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-address p {
+    margin: 0.5pt 0;
+    line-height: 1.15;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-meta {
+    margin-bottom: 4pt;
+    padding: 3pt 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table th {
+    padding-top: 3pt;
+    padding-bottom: 3pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-products-table td {
+    padding-top: 2.5pt;
+    padding-bottom: 2.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-bottom-grid {
+    margin-top: 4pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-payment-box {
+    padding: 4pt 5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-payment-box p {
+    margin: 1pt 0;
+    line-height: 1.15;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals > div > span,
+body.esfw-pdf-narrow .esfw-invoice-totals > div > strong {
+    padding-top: 2pt;
+    padding-bottom: 2pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals > div.esfw-invoice-grand-total {
+    margin-top: 2pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-totals > div.esfw-invoice-grand-total > span,
+body.esfw-pdf-narrow .esfw-invoice-totals > div.esfw-invoice-grand-total > strong {
+    padding-top: 2pt;
+    padding-bottom: 2pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-row,
+body.esfw-pdf-narrow .esfw-invoice-terms-row.esfw-terms-two {
+    margin-top: 3pt;
+    margin-bottom: 1pt;
+    page-break-inside: avoid;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box {
+    padding: 3pt 4pt;
+    margin: 0;
+    page-break-inside: avoid;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box .esfw-invoice-section-title {
+    margin-bottom: 1pt;
+    font-size: 6.5pt;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box ul {
+    font-size: 5.5pt;
+    line-height: 1.05;
+}
+
+body.esfw-pdf-narrow .esfw-invoice-terms-box li {
+    margin: 0;
+    padding: 0;
+}
+
+body.esfw-pdf-narrow .esfw-delivery-note-footer > span {
+    padding-top: 3pt;
+}

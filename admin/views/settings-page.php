@@ -3,6 +3,7 @@
 if (!defined('ABSPATH')) {
     exit;
 }
+$esfw_invoice_data = ESFW_Invoice_Data::get_invoice_data();
 
 if (isset($_POST['esfw_save'])) {
 
@@ -25,6 +26,9 @@ $esfw_card_tabs = [
     'product-badge-card'    => ['badge-general-settings', 'badge-appearance', 'badge-display-locations', 'badge-scheduling'],
     'delivery-date-time'    => ['delivery-date-time', 'pickup-date-time', 'delivery-display-locations'],
     'whatsapp-card'         => ['whatsapp-general-settings', 'whatsapp-chat-window', 'whatsapp-display-settings'],
+    'invoice-delivery-note' => ['invoice', 'delivery_note', 'delivery-note-display-setting'],
+    'cost-price-card'       => ['cost-general-settings', 'cost-order-settings', 'cost-analytics-settings'],
+    'bulk-product-editor-card' => ['bpe-manage', 'bpe-history', 'bpe-settings'],
 ];
 
 $esfw_valid_cards = array_keys($esfw_card_tabs);
@@ -88,7 +92,6 @@ $esfw_whatsapp_button_position = get_option(
     'esfw_whatsapp_button_position',
     'right'
 );
-
 /*
  * Product Badge preview values.
  */
@@ -233,6 +236,43 @@ $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
                         );
                         ?>
                     </div>
+                    <div
+                        class="esfw-menu-item<?php echo $esfw_active_card === 'cost-price-card' ? ' active' : ''; ?>"
+                        data-target="cost-price-card">
+
+                        <?php
+                        esc_html_e(
+                            'Product Cost Price',
+                            'elevatestore-for-woocommerce'
+                        );
+                        ?>
+
+                    </div>
+
+                    <div
+                        class="esfw-menu-item<?php echo $esfw_active_card === 'bulk-product-editor-card' ? ' active' : ''; ?>"
+                        data-target="bulk-product-editor-card">
+                        <?php
+                        esc_html_e(
+                            'Bulk Product Editor',
+                            'elevatestore-for-woocommerce'
+                        );
+                        ?>
+                    </div>
+
+                    <!-- invoice Delivery note -->
+                    <div
+                        class="esfw-menu-item<?php echo $esfw_active_card === 'invoice-delivery-note' ? ' active' : ''; ?>"
+                        data-target="invoice-delivery-note">
+                        <?php
+                        esc_html_e(
+                            'Invoice & Delivery Note',
+                            'elevatestore-for-woocommerce'
+                        );
+                        ?>
+                    </div>
+
+
 
                 </div>
 
@@ -285,6 +325,31 @@ $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
                     ?>
                 </div>
 
+                <div
+                    class="esfw-feature-card<?php echo $esfw_active_card === 'invoice-delivery-note' ? ' active' : ''; ?>"
+                    id="invoice-delivery-note">
+                    <?php
+                    require ESFW_PATH . 'modules/invoice-delivery-note/settings-page.php';
+                    ?>
+                </div>
+
+                <div
+                    class="esfw-feature-card<?php echo $esfw_active_card === 'cost-price-card' ? ' active' : ''; ?>"
+                    id="cost-price-card">
+                    <?php
+                    require ESFW_PATH . 'modules/product-cost-price/settings-page.php';
+                    ?>
+                </div>
+
+
+                <div
+                    class="esfw-feature-card<?php echo $esfw_active_card === 'bulk-product-editor-card' ? ' active' : ''; ?>"
+                    id="bulk-product-editor-card">
+                    <?php
+                    require ESFW_PATH . 'modules/bulk-product-editor/settings-page.php';
+                    ?>
+                </div>
+
             </div>
 
             <!-- Right Sidebar -->
@@ -324,6 +389,20 @@ $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
                         ),
                         'whatsapp-card'         => get_option(
                             'esfw_whatsapp',
+                            'no'
+                        ),
+                        'invoice-delivery-note' => get_option(
+                            'esfw_invoice_enabled',
+                            'no'
+                        ),
+
+                        'cost-price-card' => get_option(
+                            'esfw_product_cost_price',
+                            'no'
+                        ),
+
+                        'bulk-product-editor-card' => get_option(
+                            'esfw_bulk_product_editor',
                             'no'
                         ),
                     ];
@@ -784,6 +863,143 @@ $esfw_barcode_type = ESFW_Barcode_Generator::get_current_type();
                                 );
                                 ?>
                             </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Invoice Live Preview -->
+                <div
+                    class="esfw-display-card"
+                    id="esfw-invoice-delivery-preview-card"
+                    style="<?php echo $esfw_active_card === 'invoice-delivery-note' ? '' : 'display:none;'; ?>">
+
+                    <div class="heading-three">
+                        <?php esc_html_e('Live Preview', 'elevatestore-for-woocommerce'); ?>
+                    </div>
+
+                    <p>
+                        <?php esc_html_e(
+                            'Preview your invoice or delivery note before generating the PDF.',
+                            'elevatestore-for-woocommerce'
+                        ); ?>
+                    </p>
+
+                    <!-- Invoice Small Preview -->
+                    <div
+                        class="esfw-invoice-preview-stage"
+                        id="esfw-invoice-small-preview"
+                        style="<?php echo in_array($esfw_active_tab, array('invoice', 'delivery-note-display-setting'), true) ? '' : 'display:none;'; ?>">
+                        <div class="esfw-invoice-mini-viewport">
+                            <div class="esfw-invoice-mini-a4  esfw-paper-<?php echo esc_attr(get_option('esfw_invoice_paper_size', 'a4')); ?>">
+                                <?php
+                                $esfw_active_document = 'invoice';
+                                require ESFW_PATH . 'modules/invoice-delivery-note/class-invoice-live-preview.php';
+                                ?>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Delivery Note Small Preview -->
+                    <div
+                        class="esfw-delivery-note-preview-stage"
+                        id="esfw-delivery-note-small-preview"
+                        style="<?php echo $esfw_active_tab === 'delivery_note' ? '' : 'display:none;'; ?>">
+
+                        <div class="esfw-invoice-mini-viewport">
+                            <div class="esfw-invoice-mini-a4  esfw-paper-<?php echo esc_attr(get_option('esfw_invoice_paper_size', 'a4')); ?>">
+                                <?php
+                                $esfw_active_document = 'delivery_note';
+                                require ESFW_PATH . 'modules/invoice-delivery-note/class-delivery-note-live-preview.php';
+                                ?>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Open Full Preview -->
+                    <button
+                        type="button"
+                        class="button esfw-invoice-open-preview"
+                        id="esfw-invoice-open-preview">
+
+                        <?php esc_html_e('Open Full Preview', 'elevatestore-for-woocommerce'); ?>
+
+                    </button>
+
+                    <!-- Full Preview Modal -->
+                    <div
+                        id="esfw-invoice-full-preview"
+                        class="esfw-invoice-full-preview"
+                        aria-hidden="true">
+
+                        <div class="esfw-invoice-preview-overlay"></div>
+
+                        <div class="esfw-invoice-preview-modal">
+
+                            <div class="esfw-invoice-preview-modal-header">
+
+                                <div class="heading-three">
+                                    <?php esc_html_e('Document Preview', 'elevatestore-for-woocommerce'); ?>
+                                    <span class="esfw-paper-badge" id="esfw-paper-badge">
+                                        <?php echo esc_html(strtoupper(get_option('esfw_invoice_paper_size', 'a4'))); ?>
+                                    </span>
+                                </div>
+
+                                <div class="esfw-invoice-preview-actions">
+                                    <button type="button" id="esfw-preview-print" class="button">
+                                        <?php esc_html_e('Print', 'elevatestore-for-woocommerce'); ?>
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        id="esfw-preview-download-pdf"
+                                        class="button button-primary">
+                                        <?php esc_html_e('Download PDF', 'elevatestore-for-woocommerce'); ?>
+                                    </button>
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="esfw-invoice-preview-modal-close"
+                                    id="esfw-invoice-preview-modal-close"
+                                    aria-label="<?php esc_attr_e('Close Preview', 'elevatestore-for-woocommerce'); ?>">
+                                    &times;
+                                </button>
+
+                            </div>
+
+                            <div class="esfw-invoice-preview-modal-body">
+
+                                <!-- Full Invoice Preview -->
+                                <div
+                                    class="esfw-invoice-preview-a4  esfw-paper-<?php echo esc_attr(get_option('esfw_invoice_paper_size', 'a4')); ?>"
+                                    data-full-preview-type="invoice">
+
+                                    <?php
+                                    $esfw_active_document = 'invoice';
+                                    require ESFW_PATH . 'modules/invoice-delivery-note/class-invoice-live-preview.php';
+                                    ?>
+
+                                </div>
+
+                                <!-- Full Delivery Note Preview -->
+                                <div
+                                    class="esfw-invoice-preview-a4  esfw-paper-<?php echo esc_attr(get_option('esfw_invoice_paper_size', 'a4')); ?>"
+                                    data-full-preview-type="delivery_note"
+                                    style="display:none;">
+
+                                    <?php
+                                    $esfw_active_document = 'delivery_note';
+                                    require ESFW_PATH . 'modules/invoice-delivery-note/class-delivery-note-live-preview.php';
+                                    ?>
+
+                                </div>
+
+                            </div>
 
                         </div>
 

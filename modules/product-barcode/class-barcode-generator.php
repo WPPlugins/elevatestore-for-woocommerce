@@ -323,7 +323,7 @@ class ESFW_Barcode_Generator
                 'xmlns'       => true,
                 'width'       => true,
                 'height'      => true,
-                'viewBox'     => true,
+                'viewbox'     => true,
                 'version'     => true,
                 'fill'        => true,
                 'stroke'      => true,

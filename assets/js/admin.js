@@ -15,6 +15,8 @@ document.addEventListener("DOMContentLoaded", function () {
     "product-badge-card": "badge-general-settings",
     "delivery-date-time": "delivery-date-time-settings",
     "whatsapp-card": "whatsapp-general-settings",
+    "invoice-delivery-note": "invoice",
+
   };
 
   function cardForTab(tab) {
@@ -47,6 +49,38 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (activeCardInput) activeCardInput.value = card.id;
     if (activeTabInput) activeTabInput.value = tab ? tab.getAttribute("data-tab") : "";
+
+    // Update Invoice / Delivery Note small live preview.
+    if (card.id === "invoice-delivery-note" && tab) {
+      const selectedTab = tab.getAttribute("data-tab");
+
+      const invoicePreview = document.getElementById(
+        "esfw-invoice-small-preview"
+      );
+
+      const deliveryNotePreview = document.getElementById(
+        "esfw-delivery-note-small-preview"
+      );
+
+      if (selectedTab === "invoice") {
+        if (invoicePreview) {
+          invoicePreview.style.display = "";
+        }
+
+        if (deliveryNotePreview) {
+          deliveryNotePreview.style.display = "none";
+        }
+      } else if (selectedTab === "delivery_note") {
+        if (invoicePreview) {
+          invoicePreview.style.display = "none";
+        }
+
+        if (deliveryNotePreview) {
+          deliveryNotePreview.style.display = "";
+        }
+      }
+    }
+
   }
 
   function persistTabState(cardId, tabId) {
@@ -105,12 +139,14 @@ document.addEventListener("DOMContentLoaded", function () {
   const previewSidebar = document.querySelector(".esfw-badge-preview-sidebar");
   const PreviewBarcod = document.querySelector(".esfw-barcode-preview-card");
   const PreviewWhatsapp = document.querySelector(".esfw-whatsapp-preview-card");
+  const PreviewInvoice = document.getElementById("esfw-invoice-delivery-preview-card");
 
   const barcodeImagePreview = document.getElementById("esfw-barcode-preview-image");
 
   const productBadgeToggle = document.querySelector('input[name="product_badge"]');
   const Barcodetoggle = document.querySelector('input[name="product_barcode"]');
   const WhatsappToggle = document.querySelector('input[name="whatsapp"]');
+  const Invoicetoggle = document.querySelector('input[name="esfw_invoice_enabled"]');
 
   function getActiveTarget() {
     const activeItem = document.querySelector(".esfw-sidebar-menu .active");
@@ -130,6 +166,10 @@ document.addEventListener("DOMContentLoaded", function () {
       "product-badge-card": document.querySelector('input[name="product_badge"]'),
       "delivery-date-time": document.querySelector('input[name="esfw_delivery_pickup_scheduling"]'),
       "whatsapp-card": document.querySelector('input[name="whatsapp"]'),
+      "invoice-delivery-note": document.querySelector('input[name="esfw_invoice_enabled"]'),
+      "cost-price-card": document.querySelector('input[name="esfw_product_cost_price"]'),
+      "bulk-product-editor-card": document.querySelector('input[name="esfw_bulk_product_editor"]')
+
     };
 
     const toggle = toggles[target];
@@ -141,21 +181,20 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function syncModulePreview() {
-    // There must be exactly ONE module preview visible at a time.
-    // Preview visibility follows the currently opened sidebar card, not the
-    // saved module value, so switching between Barcode and Badge immediately
-    // switches the preview even before Save is pressed.
-    const activeTarget = getActiveTarget() || (activeCardInput ? activeCardInput.value : null);
 
-    // The Live Preview must follow BOTH the selected module card and its
-    // master toggle. If the module is disabled, its preview must be hidden
-    // even when that module's card is currently open.
+    const activeTarget = getActiveTarget() || (activeCardInput ? activeCardInput.value : null);
     const badgeEnabled = productBadgeToggle ? productBadgeToggle.checked : false;
     const barcodeEnabled = Barcodetoggle ? Barcodetoggle.checked : false;
     const whatsappEnabled = WhatsappToggle ? WhatsappToggle.checked : false;
     const showBadge = activeTarget === "product-badge-card" && badgeEnabled;
     const showBarcode = activeTarget === "product-barcode-card" && barcodeEnabled;
     const showWhatsapp = activeTarget === "whatsapp-card" && whatsappEnabled;
+    const invoiceEnabled = Invoicetoggle ? Invoicetoggle.checked : false;
+    const showInvoice = activeTarget === "invoice-delivery-note" && invoiceEnabled;
+
+    if (PreviewInvoice) {
+      PreviewInvoice.style.setProperty("display", showInvoice ? "" : "none", "important");
+    }
 
     if (previewSidebar) {
       previewSidebar.style.setProperty("display", showBadge ? "" : "none", "important");
@@ -259,6 +298,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (barcodeImagePreview) {
       barcodeImagePreview.style.display = showBarcode ? "" : "none";
     }
+    
   }
 
   // Keep the old function names available for the existing toggle handlers,
@@ -301,6 +341,7 @@ document.addEventListener("DOMContentLoaded", function () {
       targetCard.querySelectorAll(".esfw-tab-content").forEach((c) => c.classList.toggle("active", !!activeTab && c.id === activeTab.getAttribute("data-tab")));
 
       const tab = activeTab ? activeTab.getAttribute("data-tab") : "";
+      
       if (activeCardInput) activeCardInput.value = target;
       if (activeTabInput) activeTabInput.value = tab;
       window.localStorage.setItem("esfw_tab_" + target, tab || "");
@@ -328,6 +369,22 @@ document.addEventListener("DOMContentLoaded", function () {
   if (WhatsappToggle) {
     WhatsappToggle.addEventListener("change", syncModulePreview);
   }
+
+  if (Invoicetoggle) {
+    Invoicetoggle.addEventListener("change", syncModulePreview);
+  }
+// product-cost-price enabel and disable toggel 
+const costPriceToggle = document.querySelector(
+  '#cost-price-card input[name="esfw_product_cost_price"]'
+);
+
+if (costPriceToggle) {
+  costPriceToggle.addEventListener("change", function () {
+    updateStatusCard();
+    syncModulePreview();
+  });
+}
+  
 
   // Final initial sync: PHP/URL/localStorage may have restored a card before
   // this script runs. The visible preview must match that restored card.
@@ -419,6 +476,7 @@ jQuery(function ($) {
   const variationToggle = $('input[name="esfw_auto_variation_product_code"]');
   const groupedToggle = $('input[name="esfw_auto_grouped_product_code"]');
   const externalToggle = $('input[name="esfw_auto_external_product_code"]');
+  const bulkEditToggle = $('input[name="esfw_bulk_edit_product_code"]');
 
   function toggleMainSections(resetTab) {
     if (productToggle.is(":checked")) {
@@ -450,6 +508,7 @@ jQuery(function ($) {
     $("#variable-prefix-field").toggle(variationToggle.is(":checked"));
     $("#grouped-prefix-field").toggle(groupedToggle.is(":checked"));
     $("#external-prefix-field").toggle(externalToggle.is(":checked"));
+    $("#esfw-bulk-code-case-field").toggle(bulkEditToggle.is(":checked"));
   }
 
   productToggle.on("change", function () {
@@ -461,6 +520,7 @@ jQuery(function ($) {
   variationToggle.on("change", togglePrefixFields);
   groupedToggle.on("change", togglePrefixFields);
   externalToggle.on("change", togglePrefixFields);
+  bulkEditToggle.on("change", togglePrefixFields);
   toggleMainSections(false);
   togglePrefixFields();
 
@@ -1654,7 +1714,7 @@ jQuery(function ($) {
   function schedulePreview() {
     applyAlignment();
     window.clearTimeout(previewTimer);
-    previewTimer = window.setTimeout(requestPreview, 200);
+    previewTimer = window.setTimeout(requestPreview, 100);
   }
 
   $card.on(
@@ -1698,7 +1758,7 @@ jQuery(function ($) {
 });
 jQuery(document).on(
   "change",
-  ".esfw-product-code-toggle, .esfw-product-badge-toggle, .esfw-product-barcode-toggle, .esfw-product-duplicate-toggle, .esfw-delivery-pickup-scheduling-toggle,.esfw-whatsapp-toggle",
+  ".esfw-product-code-toggle, .esfw-product-badge-toggle, .esfw-product-barcode-toggle, .esfw-product-duplicate-toggle, .esfw-delivery-pickup-scheduling-toggle,.esfw-whatsapp-toggle,.esfw-invoice-toggle",
 
   function () {
     const $toggle = jQuery(this);
@@ -1749,7 +1809,53 @@ jQuery(document).on(
       },
     });
   });
+/**
+ * Product Cost Price master toggle.
+ *
+ * Saves the ON/OFF switch at once with AJAX, so the admin does not
+ * have to press "Save changes". When the switch is OFF, the Cost Price
+ * field is hidden on the product edit page.
+ */
+jQuery(document).on("change", ".esfw-product-cost-price-toggle", function () {
+  const $toggle = jQuery(this);
 
+  // "yes" when the switch is ON, "no" when it is OFF.
+  const status = $toggle.is(":checked") ? "yes" : "no";
+
+  // Stop if the admin script data (ajax url, nonce) is not loaded.
+  if (typeof esfwAdminL10n === "undefined" || !esfwAdminL10n.ajaxUrl) {
+    return;
+  }
+
+  // Lock the switch while the request is running (no double click).
+  $toggle.prop("disabled", true);
+
+  jQuery.ajax({
+    url: esfwAdminL10n.ajaxUrl,
+    type: "POST",
+    data: {
+      // PHP handler: ajax_update_cost_status() in class-product-cost-price.php.
+      action: "esfw_update_cost_status",
+      status: status,
+      // Security nonce, checked in PHP with check_ajax_referer().
+      nonce: esfwAdminL10n.moduleToggleNonce,
+    },
+    success: function (response) {
+      // Server refused to save: put the switch back to its old position.
+      if (!response.success) {
+        $toggle.prop("checked", status !== "yes");
+      }
+    },
+    error: function () {
+      // Request failed (network or server error): put the switch back.
+      $toggle.prop("checked", status !== "yes");
+    },
+    complete: function () {
+      // Unlock the switch after success or error.
+      $toggle.prop("disabled", false);
+    },
+  });
+});
 function esfwResetCardToFirstTab(cardEl) {
   if (!cardEl) {
     return;
@@ -2137,4 +2243,675 @@ jQuery(function ($) {
 
   });
 
+});
+
+/* ESFW: Unsaved Settings Reminder */
+
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.querySelector(".esfw-layout")?.closest("form");
+
+    if (!form) return;
+
+    const saveButtons = () =>
+        Array.from(
+            form.querySelectorAll(
+                'input[name="esfw_save"], button[name="esfw_save"]'
+            )
+        );
+
+    const getVisibleSaveButton = () =>
+        saveButtons().find(button => button.getClientRects().length > 0);
+
+    let isDirty = false;
+    let reminderDismissed = false;
+
+    const style = document.createElement("style");
+
+    // Keep your existing reminder CSS here.
+    style.textContent = `...`;
+
+    document.head.appendChild(style);
+
+    const reminder = document.createElement("div");
+    reminder.className = "esfw-save-reminder";
+    reminder.hidden = true;
+
+    reminder.innerHTML = `
+        <button type="button"
+            class="esfw-save-reminder-close"
+            aria-label="Close reminder"
+            title="Dismiss reminder">&times;</button>
+
+        <strong>You have unsaved changes!</strong>
+
+        <div>Please save your settings before leaving this page.</div>
+
+        <button type="button" class="esfw-save-go-to-save">
+            Go to Save Changes
+        </button>
+    `;
+
+    document.body.appendChild(reminder);
+
+    function showReminder() {
+        if (!isDirty || reminderDismissed) return;
+
+        reminder.hidden = false;
+
+        saveButtons().forEach(button => {
+            button.classList.add("esfw-save-bouncing");
+        });
+    }
+
+    function hideReminder() {
+        reminder.hidden = true;
+
+        saveButtons().forEach(button => {
+            button.classList.remove("esfw-save-bouncing");
+        });
+    }
+
+    // Close reminder and do not show it again on this page.
+    reminder
+        .querySelector(".esfw-save-reminder-close")
+        .addEventListener("click", function () {
+            reminderDismissed = true;
+            hideReminder();
+        });
+
+    // Scroll to Save Changes button.
+    reminder
+        .querySelector(".esfw-save-go-to-save")
+        .addEventListener("click", function () {
+            const saveButton = getVisibleSaveButton();
+
+            if (!saveButton) {
+                alert("Please open the settings section and locate Save Changes.");
+                return;
+            }
+
+            saveButton.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+            saveButton.focus();
+        });
+
+    // Show reminder only when a setting changes.
+    function handleSettingsChange(event) {
+        if (
+            event.target.matches(
+                'input[type="hidden"], input[type="submit"], button'
+            )
+        ) {
+            return;
+        }
+
+        isDirty = true;
+        showReminder();
+    }
+
+    form.addEventListener("input", handleSettingsChange);
+    form.addEventListener("change", handleSettingsChange);
+
+    // Tab and sidebar clicks must not reopen a dismissed reminder.
+    document.querySelectorAll(
+        ".esfw-tab, .esfw-sidebar-menu [data-target]"
+    ).forEach(function (item) {
+        item.addEventListener("click", function () {
+            if (isDirty) showReminder();
+        });
+    });
+
+    // Warn before leaving with unsaved changes.
+    window.addEventListener("beforeunload", function (event) {
+        if (!isDirty) return;
+
+        event.preventDefault();
+        event.returnValue = "";
+    });
+
+    // Reset reminder when the form is submitted.
+    form.addEventListener("submit", function () {
+        isDirty = false;
+        reminderDismissed = false;
+        hideReminder();
+    });
+});
+
+
+/*
+ * Product Code: Bulk Edit panel (Products list).
+ * A table with one row per selected product:
+ *   Product + current code | New Prefix | New Code Number | Preview
+ * - Rows start with the current prefix and number, so nothing changes
+ *   unless the user edits a row.
+ * - Custom numbers only. A row left as it is (or empty) is not changed.
+ * - A variable product row edits the code of the variable product itself.
+ *   "Show" opens its variations as sub-rows (loaded by AJAX). The first
+ *   sub-row, "Fill all variations from", is only a helper (it is not saved):
+ *   a prefix / first number there fills every variation in sequence
+ *   (1001, 1002, 1003 ...). Each variation row can still be edited by hand.
+ */
+jQuery(function ($) {
+  var $wrap = $(".esfw-bulk-code");
+
+  if (!$wrap.length) {
+    return;
+  }
+
+  var $tbody = $wrap.find("tbody");
+  var titles = document.getElementById("bulk-titles");
+  var state = {};   // key ("p123" / "v456") -> { prefix, number }
+  var open = {};    // product id -> variations visible?
+  var varData = {}; // product id -> [ {id,label,code} ] | "loading" | "failed"
+  var lastKey = null;
+  var items = [];
+  var entries = [];
+  var byKey = {};
+
+  function text(name) {
+    return String($wrap.data("text-" + name) || "");
+  }
+
+  function selectedItems() {
+    var list = [];
+
+    // WordPress lists every selected product as <div><a id="_123" class="ntdelbutton">Title</div>.
+    $("#bulk-titles .ntdelbutton").each(function () {
+      var id = String(this.id || "").replace(/^_/, "");
+
+      if (!/^\d+$/.test(id)) {
+        return;
+      }
+
+      var rowTitle = $("#post-" + id + " .row-title").first().text();
+      var name = $.trim(rowTitle || $(this).parent().text());
+
+      list.push({ id: id, name: name });
+    });
+
+    return list;
+  }
+
+  function productCodeFromList(id) {
+    var main = document.querySelector("#post-" + id + " td.column-product_code .esfw-parent-code");
+
+    if (main) {
+      return $.trim(main.textContent);
+    }
+
+    var cell = document.querySelector("#post-" + id + " td.column-product_code");
+
+    return cell ? $.trim(cell.textContent) : "";
+  }
+
+  function productType(id) {
+    // WooCommerce prints the real product type in a hidden div of every product row.
+    var inline = document.querySelector("#woocommerce_inline_" + id + " .product_type");
+
+    if (inline && $.trim(inline.textContent) !== "") {
+      return $.trim(inline.textContent);
+    }
+
+    var row = document.getElementById("post-" + id);
+    var match = row ? row.className.match(/product_type-([a-z0-9_-]+)/) : null;
+
+    return match ? match[1] : "simple";
+  }
+
+  function currentCode(entry) {
+    return entry.kind === "variation" ? entry.current : productCodeFromList(entry.id);
+  }
+
+  function applyCase(code) {
+    var mode = $wrap.data("case");
+
+    if (mode === "upper") {
+      return code.toUpperCase();
+    }
+
+    if (mode === "lower") {
+      return code.toLowerCase();
+    }
+
+    return code;
+  }
+
+  // Start every row with the current prefix and number of the product.
+  function initialValues(entry) {
+    if (entry.kind === "fill") {
+      return { prefix: "", number: "" };
+    }
+
+    var match = currentCode(entry).match(/^(.*?)(\d+)$/);
+
+    if (!match || match[1] === "") {
+      return { prefix: "", number: "" };
+    }
+
+    return { prefix: match[1], number: match[2] };
+  }
+
+  // number + i, keeping leading zeros (001 -> 002).
+  function addToNumber(number, i) {
+    if (!i) {
+      return number;
+    }
+
+    var next;
+
+    try {
+      next = (BigInt(number) + BigInt(i)).toString();
+    } catch (e) {
+      next = String(parseInt(number, 10) + i);
+    }
+
+    while (next.length < number.length) {
+      next = "0" + next;
+    }
+
+    return next;
+  }
+
+  // Flat list of table rows: product rows, each followed by its variation rows.
+  function buildEntries() {
+    entries = [];
+    byKey = {};
+
+    $.each(items, function (i, item) {
+      var type = productType(item.id);
+      var product = { key: "p" + item.id, kind: "product", id: item.id, name: item.name, type: type, kids: [] };
+
+      entries.push(product);
+      byKey[product.key] = product;
+
+      if (type === "variable" && $.isArray(varData[item.id]) && varData[item.id].length) {
+        // Helper row: fills all variations, never saved.
+        var fill = { key: "f" + item.id, kind: "fill", id: item.id, parentId: item.id, name: text("fill-label"), type: "fill" };
+
+        entries.push(fill);
+        byKey[fill.key] = fill;
+
+        $.each(varData[item.id], function (j, v) {
+          var kid = {
+            key: "v" + v.id,
+            kind: "variation",
+            id: String(v.id),
+            parentId: item.id,
+            name: v.label,
+            current: v.code || "",
+            type: "variation"
+          };
+
+          product.kids.push(kid);
+          entries.push(kid);
+          byKey[kid.key] = kid;
+        });
+      }
+    });
+  }
+
+  // Returns { type: "nochange" | "helper" | "invalid" | "needsnumber" | "code", code }.
+  function compute(entry) {
+    if (entry.kind === "fill") {
+      return { type: "helper" };
+    }
+
+    var values = state[entry.key];
+    var prefix = $.trim(values.prefix);
+    var number = $.trim(values.number);
+
+    if (prefix === "" && number === "") {
+      return { type: "nochange" };
+    }
+
+    if (prefix !== "" && !/^[A-Za-z0-9\-]+$/.test(prefix)) {
+      return { type: "invalid" };
+    }
+
+    if (number === "") {
+      return { type: "needsnumber" };
+    }
+
+    if (prefix === "") {
+      prefix = $wrap.data("prefix-" + (entry.type === "variation" ? "variable" : entry.type)) || "PRD-";
+    }
+
+    var code = applyCase(prefix + number);
+
+    if (code.toLowerCase() === currentCode(entry).toLowerCase()) {
+      return { type: "nochange" };
+    }
+
+    return { type: "code", code: code };
+  }
+
+  function renderPreviews() {
+    var results = {};
+    var seen = {};
+
+    $.each(entries, function (i, entry) {
+      var res = compute(entry);
+
+      results[entry.key] = res;
+
+      if (res.type === "code") {
+        var key = res.code.toLowerCase();
+        seen[key] = (seen[key] || 0) + 1;
+      }
+    });
+
+    $tbody.find("tr[data-key]").each(function () {
+      var entry = byKey[$(this).attr("data-key")];
+      var res = entry ? results[entry.key] : null;
+      var $cell = $(this).find(".esfw-bulk-code-preview");
+      var $out = $("<span>");
+
+      if (!res) {
+        return;
+      }
+
+      if (res.type === "code") {
+        $out.addClass("esfw-bulk-code-new").text(res.code);
+
+        if (seen[res.code.toLowerCase()] > 1) {
+          $out = $("<span>")
+            .append($("<span>").addClass("esfw-bulk-code-new").text(res.code))
+            .append($("<span>").addClass("esfw-bulk-code-error").css("display", "block").text(text("duplicate")));
+        }
+      } else if (res.type === "invalid") {
+        $out.addClass("esfw-bulk-code-error").text(text("invalid"));
+      } else if (res.type === "needsnumber") {
+        $out.addClass("esfw-bulk-code-error").text(text("needs-number"));
+      } else if (res.type === "helper") {
+        var changed = 0;
+
+        $.each(byKey["p" + entry.id].kids, function (i, kid) {
+          if (results[kid.key].type === "code") {
+            changed++;
+          }
+        });
+
+        if (changed) {
+          $out.addClass("esfw-bulk-code-new").text(text("will-change").replace("%d", changed));
+        } else {
+          $out.addClass("esfw-bulk-code-muted").text(text("variable"));
+        }
+      } else {
+        $out.addClass("esfw-bulk-code-muted").text(text("nochange"));
+      }
+
+      $cell.empty().append($out);
+    });
+  }
+
+  function toggleLabel(entry) {
+    var data = varData[entry.id];
+
+    if (data === "loading") {
+      return text("loading");
+    }
+
+    if (data === "failed") {
+      return text("load-failed");
+    }
+
+    if (!entry.kids.length) {
+      return text("no-variations");
+    }
+
+    return text("variations").replace("%d", entry.kids.length);
+  }
+
+  function buildRows() {
+    $tbody.empty();
+    buildEntries();
+
+    if (!entries.length) {
+      $tbody.append(
+        $("<tr>").append($("<td colspan='4'>").addClass("esfw-bulk-code-muted").text(text("empty")))
+      );
+      return;
+    }
+
+    $.each(entries, function (i, entry) {
+      if (!state[entry.key]) {
+        state[entry.key] = initialValues(entry);
+      }
+
+      var isVariable = entry.type === "variable";
+      var isFill = entry.kind === "fill";
+      var isVariation = entry.kind === "variation";
+      var values = state[entry.key];
+
+      var $name = $("<td>").append(
+        $("<span>").addClass("esfw-bulk-code-name").attr("title", entry.name).text(entry.name)
+      );
+
+      if (isFill) {
+        $name.find(".esfw-bulk-code-name").addClass("esfw-bulk-code-fill-label");
+      } else {
+        $name.append($("<span>").addClass("esfw-bulk-code-current").text(currentCode(entry) || text("nocode")));
+      }
+
+      if (isVariable) {
+        var $toggle = $("<a href='#'>")
+          .addClass("esfw-bulk-code-toggle")
+          .attr("data-id", entry.id)
+          .text(toggleLabel(entry));
+
+        if (entry.kids.length) {
+          $toggle.append(document.createTextNode(" · " + (open[entry.id] ? text("hide") : text("show"))));
+        }
+
+        $name.append($("<span>").addClass("esfw-bulk-code-current").append($toggle));
+      }
+
+      var $prefix = $("<input type='text' autocomplete='off'>")
+        .attr("data-key", entry.key)
+        .attr("data-field", "prefix")
+        .val(values.prefix);
+
+      var $number = $("<input type='text' inputmode='numeric' autocomplete='off'>")
+        .attr("data-key", entry.key)
+        .attr("data-field", "number")
+        .val(values.number);
+
+      if (isFill) {
+        // Helper inputs have no name, so they are never submitted.
+        $prefix.attr("placeholder", $wrap.data("prefix-variable") || "VAR-");
+        $number.attr("placeholder", "1001");
+      } else {
+        var base = "esfw_bulk_code[" + (isVariation ? entry.parentId + "][variations][" + entry.id : entry.id) + "]";
+
+        $prefix.attr("name", base + "[prefix]");
+        $number.attr("name", base + "[number]");
+      }
+
+      var $tr = $("<tr>")
+        .attr("data-key", entry.key)
+        .append($name)
+        .append($("<td>").append($prefix))
+        .append($("<td>").append($number))
+        .append($("<td>").addClass("esfw-bulk-code-preview"));
+
+      if (isVariation || isFill) {
+        $tr.addClass("esfw-bulk-code-var").attr("data-parent", entry.parentId);
+
+        if (isFill) {
+          $tr.addClass("esfw-bulk-code-fill");
+        }
+
+        if (!open[entry.parentId]) {
+          $tr.hide();
+        }
+      }
+
+      $tbody.append($tr);
+    });
+  }
+
+  // Load the variations of the selected variable products that are not loaded yet.
+  function loadVariations() {
+    var ids = [];
+
+    $.each(items, function (i, item) {
+      if (productType(item.id) === "variable" && !varData[item.id]) {
+        varData[item.id] = "loading";
+        ids.push(item.id);
+      }
+    });
+
+    if (!ids.length) {
+      return;
+    }
+
+    $.post($wrap.data("ajax-url"), {
+      action: "esfw_bulk_get_variations",
+      esfw_bulk_code_nonce: $wrap.find("input[name='esfw_bulk_code_nonce']").val(),
+      product_ids: ids
+    })
+      .done(function (response) {
+        var data = response && response.success && response.data ? response.data : null;
+
+        $.each(ids, function (i, id) {
+          varData[id] = data && $.isArray(data[id]) ? data[id] : "failed";
+        });
+      })
+      .fail(function () {
+        $.each(ids, function (i, id) {
+          varData[id] = "failed";
+        });
+      })
+      .always(function () {
+        lastKey = null;
+        refresh();
+      });
+  }
+
+  function dataSignature() {
+    return $.map(items, function (item) {
+      var data = varData[item.id];
+
+      return item.id + ($.isArray(data) ? ":" + data.length : data ? ":" + data : "");
+    }).join(",");
+  }
+
+  function refresh() {
+    items = selectedItems();
+    loadVariations();
+
+    var key = dataSignature();
+
+    if (key !== lastKey) {
+      lastKey = key;
+      buildRows();
+    }
+
+    renderPreviews();
+  }
+
+  // Fill every variation of a variable product from its first number: n, n+1, n+2 ...
+  function autofill(fill) {
+    var parent = byKey["p" + fill.id];
+    var values = state[fill.key];
+    var number = $.trim(values.number);
+
+    if (!parent || number === "") {
+      return;
+    }
+
+    $.each(parent.kids, function (i, kid) {
+      state[kid.key] = { prefix: values.prefix, number: addToNumber(number, i) };
+
+      $tbody.find("input[data-key='" + kid.key + "'][data-field='prefix']").val(state[kid.key].prefix);
+      $tbody.find("input[data-key='" + kid.key + "'][data-field='number']").val(state[kid.key].number);
+    });
+  }
+
+  $tbody.on("input", "input", function () {
+    var key = $(this).attr("data-key");
+    var field = $(this).attr("data-field");
+    var entry = byKey[key];
+
+    if (!entry || !state[key]) {
+      return;
+    }
+
+    if (field === "number") {
+      this.value = this.value.replace(/\D/g, "");
+    }
+    // Prefix: no new digits allowed (old digits already in a prefix are kept).
+    if (field === "prefix") {
+      var oldDigits = (state[key].prefix.match(/\d/g) || []).length;
+      var newDigits = (this.value.match(/\d/g) || []).length;
+
+      if (newDigits > oldDigits) {
+        this.value = state[key].prefix;
+      }
+    }
+
+    state[key][field] = this.value;
+
+    if (entry.kind === "fill") {
+      autofill(entry);
+    }
+
+    renderPreviews();
+  });
+
+  $tbody.on("click", ".esfw-bulk-code-toggle", function (event) {
+    var id = String($(this).attr("data-id"));
+
+    event.preventDefault();
+
+    if (!$.isArray(varData[id]) || !varData[id].length) {
+      return;
+    }
+
+    open[id] = !open[id];
+    lastKey = null;
+    refresh();
+  });
+
+  if (titles && window.MutationObserver) {
+    new MutationObserver(refresh).observe(titles, { childList: true, subtree: true });
+  }
+
+  // Start fresh when Bulk Edit is cancelled, re-check when it opens.
+  $(document).on("click", "#bulk-edit .cancel", function () {
+    state = {};
+    open = {};
+    lastKey = null;
+  });
+
+  $(document).on("click", "#doaction, #doaction2, #bulk_edit", function () {
+    setTimeout(refresh, 0);
+    setTimeout(refresh, 300);
+  });
+
+  refresh();
+});
+jQuery(function ($) {
+  var $toggle = $("#esfw-cost-general-toggle");
+  var $fields = $("#esfw-cost-general-fields");
+
+  function syncCostGeneral() {
+    $fields.toggle($toggle.is(":checked"));
+  }
+
+  $toggle.on("change", syncCostGeneral);
+  syncCostGeneral();
+});
+jQuery(function ($) {
+  function syncCostGroup() {
+    $(this)
+      .closest(".esfw-settings-box")
+      .find(".esfw-cost-setting-row")
+      .toggle($(this).is(":checked"));
+  }
+
+  $(".esfw-cost-group-toggle").each(syncCostGroup).on("change", syncCostGroup);
 });

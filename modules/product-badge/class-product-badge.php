@@ -542,7 +542,7 @@ class ESFW_Product_Badge
         // Reject SVG uploads containing unsafe scripts, handlers, URIs, or foreignObject elements.
         add_filter('wp_handle_upload_prefilter', [$this, 'reject_unsafe_svg_upload']);
 
-       // Allow "data:image/svg+xml" badge URLs because the SVG is safely generated and escaped before output.
+        // Allow "data:image/svg+xml" badge URLs because the SVG is safely generated and escaped before output.
         add_filter('kses_allowed_protocols', [$this, 'allow_data_uri_protocol']);
     }
 
@@ -909,6 +909,7 @@ class ESFW_Product_Badge
         global $wpdb;
 
         if ($variation_id) {
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
             $row = $wpdb->get_row(
                 $wpdb->prepare(
                     "SELECT badge_type, custom_text, badge_design
@@ -921,6 +922,7 @@ class ESFW_Product_Badge
                 ARRAY_A
             );
         } else {
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
             $row = $wpdb->get_row(
                 $wpdb->prepare(
                     "SELECT badge_type, custom_text, badge_design
@@ -960,13 +962,14 @@ class ESFW_Product_Badge
             $where = $variation_id
                 ? ['variation_id' => $variation_id]
                 : ['product_id' => $product_id, 'variation_id' => null];
-
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Update of the plugin's custom table.
             $wpdb->update($table, ['status' => 'deleted'], $where);
 
             return;
         }
 
         $existing_id = $variation_id
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Fresh lookup needed before saving.
             ? $wpdb->get_var(
                 $wpdb->prepare("SELECT id FROM {$wpdb->prefix}esfw_product_badges WHERE variation_id = %d", $variation_id)
             )
@@ -985,12 +988,13 @@ class ESFW_Product_Badge
         ];
 
         if ($existing_id) {
-            $wpdb->update(
+            $wpdb->update( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Update of the plugin's custom table.
                 $table,
                 $data,
                 $variation_id ? ['variation_id' => $variation_id] : ['product_id' => $product_id, 'variation_id' => null]
             );
         } else {
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery -- Insert into the plugin's custom table.
             $wpdb->insert(
                 $table,
                 array_merge(
@@ -1300,7 +1304,7 @@ class ESFW_Product_Badge
         }
 
         global $wpdb;
-
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Result is cached in a transient.
         $average = (float) $wpdb->get_var(
             "SELECT AVG(meta_value + 0)
             FROM {$wpdb->postmeta} pm
@@ -1337,12 +1341,13 @@ class ESFW_Product_Badge
         // It reflects real purchased quantities and works even when a
         // product's legacy _total_sales meta is missing/stale.
         $lookup_table = $wpdb->prefix . 'wc_order_product_lookup';
-
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Table check runs only when the transient is empty.
         $has_lookup_table = $wpdb->get_var(
             $wpdb->prepare('SHOW TABLES LIKE %s', $lookup_table)
         ) === $lookup_table;
 
         if ($has_lookup_table) {
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Result is cached in a transient.
             $ids = $wpdb->get_col(
                 "SELECT opl.product_id
         FROM {$wpdb->prefix}wc_order_product_lookup opl
@@ -1356,6 +1361,7 @@ class ESFW_Product_Badge
             );
         } else {
             // Legacy/fallback path for stores without the lookup table.
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Result is cached in a transient.
             $ids = $wpdb->get_col(
                 "SELECT p.ID
                 FROM {$wpdb->posts} p
@@ -1396,10 +1402,11 @@ class ESFW_Product_Badge
         global $wpdb;
 
         $lookup_table = $wpdb->prefix . 'wc_order_product_lookup';
-
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Table check runs only when the transient is empty.
         if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $lookup_table)) !== $lookup_table) {
             $ids = self::get_top_selling_product_ids();
         } else {
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Result is cached in a transient.
             $ids = $wpdb->get_col(
                 $wpdb->prepare(
                     "SELECT product_id
@@ -1436,7 +1443,7 @@ class ESFW_Product_Badge
 
         global $wpdb;
 
-        $ids = $wpdb->get_col(
+        $ids = $wpdb->get_col( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Result is cached in a transient.
             $wpdb->prepare(
                 "SELECT ID
             FROM {$wpdb->posts}

@@ -34,8 +34,8 @@ class ESFW_Product_Barcode_Display
         global $wpdb;
 
         if ($variation_id) {
-            $cache[$cache_key] = (string) $wpdb->get_var(
-                $wpdb->prepare(
+            $cache[$cache_key] = (string) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
+        $wpdb->prepare(
                     "SELECT product_code
                     FROM {$wpdb->prefix}esfw_product_codes
                     WHERE variation_id = %d
@@ -48,8 +48,8 @@ class ESFW_Product_Barcode_Display
             return $cache[$cache_key];
         }
 
-        $cache[$cache_key] = (string) $wpdb->get_var(
-            $wpdb->prepare(
+        $cache[$cache_key] = (string) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, cached per request in a static variable.
+        $wpdb->prepare(
                 "SELECT product_code
                 FROM {$wpdb->prefix}esfw_product_codes
                 WHERE product_id = %d
@@ -186,6 +186,7 @@ class ESFW_Product_Barcode_Display
 
         return ' <span class="esfw-barcode-preview-image esfw-barcode-align-' . esc_attr($alignment) . '" style="' . esc_attr('padding:' . $margin . 'px;') . '">' . $svg . $captions . '</span>';
     }
+    
 
     /**
      * @since 1.0.3

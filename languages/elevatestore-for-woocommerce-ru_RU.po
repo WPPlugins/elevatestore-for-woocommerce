@@ -1,0 +1,3164 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 12:41:59+0000\n"
+"PO-Revision-Date: 2026-12-17 19:33+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " Product Cost Price"
+msgstr "Цена продукта"
+
+msgid "Bulk Product Editor"
+msgstr "Массовый редактор продуктов"
+
+msgid "Reset this tab to its default settings?"
+msgstr "Сбросить эту вкладку к значениям по умолчанию?"
+
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr "Отменить эту партию? Каждое изменение в ней будет восстановлено."
+
+msgid "This SKU is already used by another product."
+msgstr "Этот SKU уже используется другим продуктом."
+
+msgid "Sale price cannot be higher than regular price."
+msgstr "Цена со скидкой не может быть выше обычной цены."
+
+msgid "Fix the highlighted rows before saving."
+msgstr "Исправьте выделенные строки перед сохранением."
+
+msgid "You have unsaved changes. Discard them and continue?"
+msgstr "У вас есть несохраненные изменения. Сбросить их и продолжить?"
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Showing %1$s-%2$s of %3$s products"
+msgstr "Показано %1$s-%2$s из %3$s продуктов"
+
+msgid "Page %1$s of %2$s"
+msgstr "Страница %1$s из %2$s"
+
+msgid "Could not load products. Please reload the page."
+msgstr "Не удалось загрузить продукты. Пожалуйста, обновите страницу."
+
+msgid "Could not check the products."
+msgstr "Не удалось проверить продукты."
+
+msgid "Could not load history. Please reload the page."
+msgstr "Не удалось загрузить историю. Пожалуйста, обновите страницу."
+
+msgid "Nothing to save."
+msgstr "Нечего сохранять."
+
+msgid "%1$s rows saved."
+msgstr "%1$s строк(и) сохранено."
+
+msgid "%1$s rows saved, %2$s need attention."
+msgstr "%1$s строк(и) сохранено, %2$s требуют внимания."
+
+msgid "Saving stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"Сохранение остановлено из-за ошибки. Обновите страницу, чтобы увидеть, что было "
+"сохранено."
+
+msgid "Bulk edit stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"Массовое редактирование остановлено из-за ошибки. Обновите страницу, чтобы "
+"увидеть, что было сохранено."
+
+msgid "Undo stopped because of an error."
+msgstr "Отмена остановлена из-за ошибки."
+
+msgid "Select at least one row first."
+msgstr "Сначала выберите хотя бы одну строку."
+
+msgid "Skipped"
+msgstr "Пропущено"
+
+msgid "No change"
+msgstr "Без изменений"
+
+msgid "%1$s products will be checked. Showing the first %2$s."
+msgstr "%1$s продуктов будет проверено. Показаны первые %2$s."
+
+msgid "Confirm bulk edit"
+msgstr "Подтвердить массовое редактирование"
+
+msgid "Yes, apply"
+msgstr "Да, применить"
+
+msgid ""
+"Are you sure you want to update %1$s product(s)? You can undo this later from "
+"History."
+msgstr ""
+"Вы уверены, что хотите обновить %1$s продукт(-ов)? Вы можете отменить это позже в "
+"Истории."
+
+msgid "Done %1$s of %2$s..."
+msgstr "Готово %1$s из %2$s..."
+
+msgid "Bulk edit finished: %1$s changed, %2$s unchanged, %3$s skipped."
+msgstr ""
+"Массовое редактирование завершено: %1$s изменено, %2$s без изменений, %3$s "
+"пропущено."
+
+msgid "Select at least one category."
+msgstr "Выберите хотя бы одну категорию."
+
+msgid "The media library is not available on this page."
+msgstr "Медиабиблиотека недоступна на этой странице."
+
+msgid "Choose product image"
+msgstr "Выберите изображение товара"
+
+msgid "Showing %1$s-%2$s of %3$s records"
+msgstr "Показано %1$s-%2$s из %3$s записей"
+
+msgid "Undo finished: %1$s changes restored, %2$s skipped."
+msgstr "Отмена завершена: %1$s изменения восстановлены, %2$s пропущено."
+
+msgid "You can undo this from the History tab."
+msgstr "Вы можете отменить это на вкладке История."
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Cost is above the sale price"
+msgstr "Цена выше цены распродажи"
+
+msgid "Cost is above the regular price"
+msgstr "Цена выше обычной цены"
+
+msgid "Design preview: this action is connected in a later step."
+msgstr "Предпросмотр дизайна: это действие связано на следующем этапе."
+
+msgid "[%1$s] Out of stock: %2$s"
+msgstr "[%1$s] Нет в наличии: %2$s"
+
+msgid "This product is now out of stock."
+msgstr "Этот продукт сейчас нет в наличии."
+
+msgid "[%1$s] Low stock: %2$s"
+msgstr "[%1$s] Низкий запас: %2$s"
+
+msgid "This product is running low on stock."
+msgstr "На складе осталось мало этого продукта."
+
+msgid "Product: %s"
+msgstr "Продукт: %s"
+
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+msgid "Stock left: %s"
+msgstr "Осталось на складе: %s"
+
+msgid "Edit product: %s"
+msgstr "Редактировать продукт: %s"
+
+msgid "Stock alerts"
+msgstr "Оповещения о запасах"
+
+msgid "Out of stock"
+msgstr "Нет в наличии"
+
+msgid "Low stock"
+msgstr "Низкий запас"
+
+msgid "Nothing here."
+msgstr "Здесь ничего нет."
+
+msgid "+ %d more"
+msgstr "+ %d еще"
+
+msgid "Open Bulk Product Editor"
+msgstr "Открыть массовый редактор продуктов"
+
+msgid "Order placed"
+msgstr "Заказ размещен"
+
+msgid "Order cancelled"
+msgstr "Заказ отменен"
+
+msgid "Manual edit"
+msgstr "Ручное редактирование"
+
+msgid "Bulk edit"
+msgstr "Массовое редактирование"
+
+msgid "Undo"
+msgstr "Отмена"
+
+msgid "Other"
+msgstr "Другое"
+
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin once, "
+"then try again."
+msgstr ""
+"Таблица истории еще не существует. Деактивируйте и активируйте плагин один раз, "
+"затем попробуйте снова."
+
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr ""
+"История не найдена. Изменения, которые вы сохраняете в Управлении продуктами, "
+"появляются здесь."
+
+msgid "#%d (deleted)"
+msgstr "#%d (удалено)"
+
+msgid "System"
+msgstr "Система"
+
+msgid "Undone"
+msgstr "Отменено"
+
+msgid "Undo skipped"
+msgstr "Отмена пропущена"
+
+msgid "Undo batch (%d)"
+msgstr "Отменить пакет (%d)"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Standard"
+msgstr "Стандартный"
+
+msgid "No shipping class"
+msgstr "Нет класса доставки"
+
+msgid "No brand"
+msgstr "Нет бренда"
+
+msgid "Published"
+msgstr "Опубликовано"
+
+msgid "Pending"
+msgstr "В ожидании"
+
+msgid "Private"
+msgstr "Частный"
+
+msgid "In stock"
+msgstr "На складе"
+
+msgid "On backorder"
+msgstr "Под заказ"
+
+msgid "Do not allow"
+msgstr "Не разрешать"
+
+msgid "Allow, notify"
+msgstr "Разрешить, уведомить"
+
+msgid "Allow"
+msgstr "Разрешить"
+
+msgid "No products match your search or filters."
+msgstr "Нет продуктов, соответствующих вашему запросу или фильтрам."
+
+msgid "Select row"
+msgstr "Выбрать строку"
+
+msgid "Show variations"
+msgstr "Показать вариации"
+
+msgid "Edit this on each variation"
+msgstr "Редактировать это в каждой вариации"
+
+msgid "Choose image"
+msgstr "Выбрать изображение"
+
+msgid "Remove image"
+msgstr "Удалить изображение"
+
+msgid "(no title)"
+msgstr "(нет названия)"
+
+msgid "tag 1, tag 2"
+msgstr "тег 1, тег 2"
+
+msgid "Too many rows in one request."
+msgstr "Слишком много строк в одном запросе."
+
+msgid "Invalid batch."
+msgstr "Недопустимый пакет."
+
+msgid "Nothing left to undo in this batch."
+msgstr "Нет больше, что можно отменить в этом пакете."
+
+msgid "An undo cannot be undone."
+msgstr "Отмену нельзя отменить."
+
+msgid "Product not found."
+msgstr "Товар не найден."
+
+msgid "You are not allowed to edit this product."
+msgstr "У вас нет разрешения редактировать этот товар."
+
+msgid "\"%s\" cannot be edited here."
+msgstr "\"%s\" не может быть отредактирован здесь."
+
+msgid "This field cannot be edited on this product."
+msgstr "Этому полю не разрешено редактирование для этого товара."
+
+msgid "Invalid value."
+msgstr "Недействительное значение."
+
+msgid "Name cannot be empty."
+msgstr "Имя не может быть пустым."
+
+msgid "Invalid status."
+msgstr "Недействительный статус."
+
+msgid "Price must be a number, zero or more."
+msgstr "Цена должна быть числом, ноль или больше."
+
+msgid "Weight must be a number, zero or more."
+msgstr "Вес должен быть числом, ноль или больше."
+
+msgid "Invalid dimensions."
+msgstr "Недействительные размеры."
+
+msgid "Dimensions must be numbers, zero or more."
+msgstr "Размеры должны быть числами, ноль или больше."
+
+msgid "Invalid tax class."
+msgstr "Недействительный налоговый класс."
+
+msgid "Stock quantity must be a whole number."
+msgstr "Количество на складе должно быть целым числом."
+
+msgid "Invalid stock status."
+msgstr "Недействительный статус запасов."
+
+msgid "Invalid backorders value."
+msgstr "Недействительное значение задатков."
+
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr "Порог низкого запаса должен быть целым числом, ноль или больше."
+
+msgid "Invalid shipping class."
+msgstr "Недействительный класс доставки."
+
+msgid "Invalid category."
+msgstr "Недействительная категория."
+
+msgid "Invalid brand."
+msgstr "Недействительный бренд."
+
+msgid "Invalid image."
+msgstr "Недействительное изображение."
+
+msgid "Invalid field."
+msgstr "Недействительное поле."
+
+msgid "Bulk editing is turned off in Settings."
+msgstr "Массовое редактирование отключено в настройках."
+
+msgid "Choose an action."
+msgstr "Выберите действие."
+
+msgid "Choose a field this action can be used on."
+msgstr "Выберите поле, на котором можно использовать это действие."
+
+msgid "Enter a valid number."
+msgstr "Введите допустимое число."
+
+msgid "Choose a value from the list."
+msgstr "Выберите значение из списка."
+
+msgid "Enter the text to find."
+msgstr "Введите текст для поиска."
+
+msgid "Enter a prefix or a suffix."
+msgstr "Введите префикс или суффикс."
+
+msgid "Choose two different fields to copy between."
+msgstr "Выберите два различных поля для копирования."
+
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to generate "
+"codes."
+msgstr ""
+"Код продукта можно очистить только здесь. Используйте модуль Код продукта для "
+"генерации кодов."
+
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the filter."
+msgstr ""
+"Слишком много продуктов. Массовое редактирование может изменить не более %d "
+"продуктов: уточните фильтр."
+
+msgid "The current value is empty."
+msgstr "Текущее значение пусто."
+
+msgid "Stock would go below 0."
+msgstr "Склад будет ниже 0."
+
+msgid "The result would be below 0."
+msgstr "Результат будет ниже 0."
+
+msgid "The source field is empty."
+msgstr "Исходное поле пустое."
+
+msgid "Use the Product Code module to generate codes."
+msgstr "Используйте модуль Код продукта для генерации кодов."
+
+msgid "Unknown action."
+msgstr "Неизвестное действие."
+
+msgid "No products to edit."
+msgstr "Нет продуктов для редактирования."
+
+msgid "Bulk Product Editor Usage"
+msgstr "Использование массового редактора продуктов"
+
+msgid "%s min"
+msgstr "%s мин"
+
+msgid "%s hrs"
+msgstr "%s ч"
+
+msgid "Products changed"
+msgstr "Измененные продукты"
+
+msgid "Bulk edits"
+msgstr "Массовые редактирования"
+
+msgid "Time saved (estimated)"
+msgstr "Сэкономленное время (оценочно)"
+
+msgid "Last %d day"
+msgstr "Последний %d день"
+
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr ""
+"%1$s изменения на складе из записанных заказов · %2$s массовых редактирований "
+"отменено"
+
+msgid "Basic"
+msgstr "Основной"
+
+msgid "Identifiers"
+msgstr "Идентификаторы"
+
+msgid "Pricing"
+msgstr "Ценообразование"
+
+msgid "Stock"
+msgstr "Склад"
+
+msgid "Shipping"
+msgstr "Доставка"
+
+msgid "Content"
+msgstr "Содержание"
+
+msgid "Bulk Product Editor settings were reset to default."
+msgstr ""
+"Настройки массового редактора продуктов были сброшены на значения по умолчанию."
+
+msgid "Stock quantity"
+msgstr "Количество на складе"
+
+msgid "Regular price"
+msgstr "Обычная цена"
+
+msgid "Edit products, prices and stock in one table."
+msgstr "Редактируйте продукты, цены и запасы в одной таблице."
+
+msgid "Manage Products"
+msgstr "Управление продуктами"
+
+msgid "History"
+msgstr "История"
+
+msgid "Total products"
+msgstr "Всего продуктов"
+
+msgid "Search name, SKU or Product Code"
+msgstr "Поиск имени, SKU или кода продукта"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "All categories"
+msgstr "Все категории"
+
+msgid "Product type"
+msgstr "Тип продукта"
+
+msgid "All types"
+msgstr "Все типы"
+
+msgid "Simple"
+msgstr "Простой"
+
+msgid "Variable"
+msgstr "Переменный"
+
+msgid "Product status"
+msgstr "Статус продукта"
+
+msgid "All statuses"
+msgstr "Все статусы"
+
+msgid "Columns"
+msgstr "Столбцы"
+
+msgid "Bulk Edit"
+msgstr "Массовое редактирование"
+
+msgid "unsaved"
+msgstr "несохранённый"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Save all changes"
+msgstr "Сохранить все изменения"
+
+msgid "Show or hide columns"
+msgstr "Показать или скрыть столбцы"
+
+msgid "Your choice is saved for your user only."
+msgstr "Ваш выбор сохранён только для вашего пользователя."
+
+msgid "Reset to default"
+msgstr "Сбросить на стандартные значения"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be undone "
+"from History."
+msgstr ""
+"Выберите действие, проверьте предварительный просмотр, затем примените. Каждое "
+"массовое редактирование можно отменить из Истории."
+
+msgid "Action"
+msgstr "Действие"
+
+msgid "Set to a value"
+msgstr "Установить значение"
+
+msgid "Increase or decrease"
+msgstr "Увеличить или уменьшить"
+
+msgid "Percent change"
+msgstr "Изменение в процентах"
+
+msgid "Find and replace"
+msgstr "Найти и заменить"
+
+msgid "Add prefix or suffix"
+msgstr "Добавить префикс или суффикс"
+
+msgid "Copy one field to another"
+msgstr "Скопировать одно поле в другое"
+
+msgid "Product Code: clear"
+msgstr "Код продукта: очистить"
+
+msgid "Field"
+msgstr "Поле"
+
+msgid "Copy from"
+msgstr "Копировать из"
+
+msgid "Sale price"
+msgstr "Цена со скидкой"
+
+msgid "Copy to"
+msgstr "Скопировать в"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Value"
+msgstr "Значение"
+
+msgid "Amount (use − to decrease)"
+msgstr "Количество (используйте − для уменьшения)"
+
+msgid "Percent (use − to decrease)"
+msgstr "Процент (используйте − для уменьшения)"
+
+msgid "Find"
+msgstr "Найти"
+
+msgid "Replace with"
+msgstr "Заменить на"
+
+msgid "Prefix"
+msgstr "Префикс"
+
+msgid "Suffix"
+msgstr "Суффикс"
+
+msgid "Selected rows"
+msgstr "Выбранные строки"
+
+msgid "All results of the current filter"
+msgstr "Все результаты текущего фильтра"
+
+msgid "Preview changes"
+msgstr "Предпросмотр изменений"
+
+msgid "Before"
+msgstr "До"
+
+msgid "After"
+msgstr "После"
+
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the time of "
+"saving."
+msgstr ""
+"Для количества на складе изменение рассчитывается от текущего запаса на момент "
+"сохранения."
+
+msgid "Large edits are saved in batches."
+msgstr "Большие редактирования сохраняются партиями."
+
+msgid "Apply changes"
+msgstr "Применить изменения"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Select all"
+msgstr "Выбрать все"
+
+msgid "Click to sort"
+msgstr "Нажмите для сортировки"
+
+msgid "View only (set in Settings)"
+msgstr "Просмотр только (установлено в Настройках)"
+
+msgid "Loading products..."
+msgstr "Загрузка продуктов..."
+
+msgid "Search categories"
+msgstr "Поиск категорий"
+
+msgid "Edit description"
+msgstr "Редактировать описание"
+
+msgid "Search product, SKU or batch"
+msgstr "Поиск продукта, SKU или партии"
+
+msgid "From"
+msgstr "От"
+
+msgid "To"
+msgstr "До"
+
+msgid "Movement"
+msgstr "Движение"
+
+msgid "Any movement"
+msgstr "Любое движение"
+
+msgid "Increased"
+msgstr "Увеличено"
+
+msgid "Decreased"
+msgstr "Уменьшено"
+
+msgid "Manual"
+msgstr "Ручной"
+
+msgid "All fields"
+msgstr "Все поля"
+
+msgid "Reason"
+msgstr "Причина"
+
+msgid "Any reason"
+msgstr "Любая причина"
+
+msgid "Field changed"
+msgstr "Поле изменено"
+
+msgid "Old value"
+msgstr "Старое значение"
+
+msgid "New value"
+msgstr "Новое значение"
+
+msgid "Updated by"
+msgstr "Обновлено кем"
+
+msgid "Date and time"
+msgstr "Дата и время"
+
+msgid "Batch"
+msgstr "Партия"
+
+msgid "Loading history..."
+msgstr "Загрузка истории..."
+
+msgid "General"
+msgstr "Общее"
+
+msgid "Fields & Columns"
+msgstr "Поля и столбцы"
+
+msgid "Stock & Alerts"
+msgstr "Запасы и оповещения"
+
+msgid "Editing & Permissions"
+msgstr "Редактирование и разрешения"
+
+msgid "Products per page"
+msgstr "Продуктов на странице"
+
+msgid "Default sorting"
+msgstr "Сортировка по умолчанию"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Date added"
+msgstr "Дата добавления"
+
+msgid "Sort direction"
+msgstr "Направление сортировки"
+
+msgid "Ascending"
+msgstr "По возрастанию"
+
+msgid "Descending"
+msgstr "По убыванию"
+
+msgid "History date format"
+msgstr "Формат даты истории"
+
+msgid "Site default"
+msgstr "По умолчанию сайта"
+
+msgid "Bulk editing"
+msgstr "Массовое редактирование"
+
+msgid "Confirm bulk changes"
+msgstr "Подтвердите массовые изменения"
+
+msgid "Warn about unsaved changes"
+msgstr "Предупредить об несохраненных изменениях"
+
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to make a "
+"field view-only (for example, lock SKU). Each user can still change their own "
+"columns from the table."
+msgstr ""
+"Показать определяет, отображается ли столбец в таблице. Отключите редактируемое, "
+"чтобы сделать поле только для чтения (например, заблокировать SKU). Каждый "
+"пользователь все равно может изменить свои собственные столбцы в таблице."
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Editable"
+msgstr "Редактируемый"
+
+msgid "Uses the Product Cost Price module"
+msgstr "Использует модуль стоимости продукта"
+
+msgid "Only shown when the Product Cost Price module is on"
+msgstr "Показывается только при включенном модуле стоимости продукта"
+
+msgid "Low stock alerts"
+msgstr "Уведомления о низком запасе"
+
+msgid "Out of stock alert"
+msgstr "Уведомление о отсутствии на складе"
+
+msgid "Dashboard widget"
+msgstr "Виджет панели управления"
+
+msgid "Usage widget"
+msgstr "Виджет использования"
+
+msgid "Default low stock threshold"
+msgstr "Порог низкого запаса по умолчанию"
+
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in %2$sWooCommerce "
+"inventory settings%3$s; a product-level threshold overrides it."
+msgstr ""
+"Использует порог WooCommerce (в данный момент %1$d). Измените его в %2$sнастройках "
+"инвентаря WooCommerce%3$s; порог на уровне продукта его переопределяет."
+
+msgid "Alert email recipients"
+msgstr "Получатели уведомлений по электронной почте"
+
+msgid "Separate several addresses with commas or new lines."
+msgstr "Разделите несколько адресов запятыми или переносами строк."
+
+msgid "Status colors"
+msgstr "Цвета статуса"
+
+msgid "Roles allowed to edit"
+msgstr "Роли, имеющие право редактировать"
+
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only admins. "
+"Administrators and Shop managers: shop managers too. Everyone with WooCommerce "
+"access can still view the table."
+msgstr ""
+"Кто может сохранять изменения, запускать массовое редактирование и отменять "
+"изменения. Администраторы: только администраторы. Администраторы и менеджеры "
+"магазинов: также менеджеры магазинов. Все с доступом к WooCommerce могут по-"
+"прежнему просматривать таблицу."
+
+msgid "Administrators"
+msgstr "Администраторы"
+
+msgid "Administrators and Shop managers"
+msgstr "Администраторы и менеджеры магазинов"
+
+msgid "Rows saved per batch"
+msgstr "Сохраненные строки за раз"
+
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site stays "
+"responsive."
+msgstr ""
+"Уменьшите это на медленном хостинге. Большие изменения сохраняются партиями, чтобы "
+"сайт оставался отзывчивым."
+
+msgid "No code"
+msgstr "Нет кода"
+
+msgid "Set the first number to fill all variations"
+msgstr "Установите первое число, чтобы заполнить все вариации"
+
+msgid "Loading variations…"
+msgstr "Загрузка вариаций…"
+
+msgid "Could not load variations"
+msgstr "Не удалось загрузить вариации"
+
+msgid "No variations"
+msgstr "Нет вариаций"
+
+msgid "%d variations"
+msgstr "%d вариаций"
+
+msgid "%d will change"
+msgstr "%d изменится"
+
+msgid "Fill all variations from:"
+msgstr "Заполнить все вариации из:"
+
+msgid "Hide"
+msgstr "Скрыть"
+
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "Неверный префикс (только буквы, цифры и дефисы)"
+
+msgid "Enter a number"
+msgstr "Введите число"
+
+msgid "Same code used twice in this list"
+msgstr "Один и тот же код использован дважды в этом списке"
+
+msgid "Select products to edit their codes."
+msgstr "Выберите продукты, чтобы изменить их коды."
+
+msgid "Product Code – Bulk Edit"
+msgstr "Код продукта – Массовое редактирование"
+
+msgid "Product (current code)"
+msgstr "Продукт (текущий код)"
+
+msgid "New Prefix"
+msgstr "Новый префикс"
+
+msgid "New Code Number"
+msgstr "Новый номер кода"
+
+msgid "Preview"
+msgstr "Предварительный просмотр"
+
+msgid "Leave a row unchanged if you do not want to modify that product's code."
+msgstr "Оставьте строку без изменений, если не хотите изменять код этого продукта."
+
+msgid ""
+"Please enter a code number for every product you change. Those products were "
+"skipped."
+msgstr ""
+"Пожалуйста, введите номер кода для каждого продукта, который вы изменяете. Эти "
+"продукты были пропущены."
+
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr "Некорректный префикс. Разрешены только буквы, цифры и дефисы."
+
+msgid "Some product codes could not be saved."
+msgstr "Некоторые коды продуктов не удалось сохранить."
+
+msgid "Product Code updated for %d product."
+msgstr "Код продукта обновлён для %d продукта."
+
+msgid "Product Code updated for %d variation."
+msgstr "Код продукта обновлён для %d вариации."
+
+msgid "Skipped because the code already exists: %s"
+msgstr "Пропущено, так как код уже существует: %s"
+
+msgid "%d variable product was skipped."
+msgstr "%d вариативный продукт был пропущен."
+
+msgid "Enable Bulk Edit for Product Code"
+msgstr "Включить массовое редактирование для кода продукта"
+
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the Products "
+"page, so you can change the prefix or number of the selected products."
+msgstr ""
+"Добавляет раздел кода продукта в панель массового редактирования WooCommerce на "
+"странице Продукты, чтобы вы могли изменить префикс или номер выбранных продуктов."
+
+msgid "Bulk Edit Code Letter Case"
+msgstr "Массовое редактирование регистра букв кода"
+
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns "
+"item-243 into ITEM-243."
+msgstr ""
+"Управляет регистрами букв кодов, сохранённых из массового редактирования. Пример: "
+"Заглавные буквы превращают item-243 в ITEM-243."
+
+msgid "Keep as typed"
+msgstr "Оставить как напечатано"
+
+msgid "UPPERCASE"
+msgstr "ЗАГЛАВНЫЕ БУКВЫ"
+
+msgid "lowercase"
+msgstr "строчные буквы"
+
+msgid "Recalculate old orders"
+msgstr "Пересчитать старые заказы"
+
+msgid "Done: %d orders updated."
+msgstr "Готово: %d заказов обновлено."
+
+msgid "Processing... %d orders done."
+msgstr "Обработка... %d заказов выполнено."
+
+msgid "Cost"
+msgstr "Стоимость"
+
+msgid "Gross Profit"
+msgstr "Валовая прибыль"
+
+msgid "Profit Margin"
+msgstr "Прибыль"
+
+msgid "(incl. tax)"
+msgstr "(включая налог)"
+
+msgid "(excl. tax)"
+msgstr "(без налога)"
+
+msgid "Gross Loss"
+msgstr "Валовые убытки"
+
+msgid "Total Cost of Goods"
+msgstr "Общая стоимость товаров"
+
+msgid "Cost Total"
+msgstr "Итоговая стоимость"
+
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "Введите закупочную цену этого товара, не включая налог."
+
+msgid "Profitability Overview"
+msgstr "Обзор прибыльности"
+
+msgid "Live"
+msgstr "В реальном времени"
+
+msgid "Profit"
+msgstr "Прибыль"
+
+msgid "Markup"
+msgstr "Наценка"
+
+msgid "— No change —"
+msgstr "— Без изменений —"
+
+msgid "Change to:"
+msgstr "Изменить на:"
+
+msgid "Increase by (fixed amount):"
+msgstr "Увеличить на (фиксированная сумма):"
+
+msgid "Increase by (%):"
+msgstr "Увеличить на (%):"
+
+msgid "Decrease by (fixed amount):"
+msgstr "Уменьшить на (фиксированная сумма):"
+
+msgid "Decrease by (%):"
+msgstr "Уменьшить на (%):"
+
+msgid "Enter value"
+msgstr "Введите значение"
+
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr ""
+"HTML-шаблон прибыли не был сохранен. Используйте хотя бы 1 плейсхолдер: %profit%, "
+"%profit_margin% или %markup%."
+
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit, turn "
+"on both \"Variation Cost\" and \"Replace Variation Cost\" in the ElevateStore "
+"Product Cost Price settings."
+msgstr ""
+"Закупочная цена не была изменена для переменных товаров. Чтобы изменить её в "
+"Массовом редактировании, включите и \"Стоимость вариации\", и \"Заменить стоимость "
+"вариации\" в настройках цены закупки ElevateStore."
+
+msgid "(all variations)"
+msgstr "(все вариации)"
+
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it as it "
+"is to keep each variation cost."
+msgstr ""
+"Изменение этого значения и сохранение заменяет стоимость ВСЕХ вариаций. Оставьте "
+"как есть, чтобы сохранить стоимость каждой вариации."
+
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the new "
+"units."
+msgstr ""
+"Запасы добавлены. Стоимость не была изменена, потому что для новых единиц не была "
+"введена стоимость."
+
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost yet."
+msgstr ""
+"Запасы добавлены. Стоимость не была пересчитана, потому что у этого товара ещё нет "
+"стоимости."
+
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation Expression "
+"in the settings is not valid."
+msgstr ""
+"Запасы добавлены. Стоимость не была пересчитана, потому что выражение для расчета "
+"стоимости в настройках некорректно."
+
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "Добавить запасы: количество должно быть больше 0."
+
+msgid "Add Stock: the cost can not be negative."
+msgstr "Добавить запасы: стоимость не может быть отрицательной."
+
+msgid "Add stock"
+msgstr "Добавить запас"
+
+msgid "Units received. The stock goes up by this number when you update the product."
+msgstr ""
+"Единицы получены. Запасы увеличиваются на это число, когда вы обновляете товар."
+
+msgid "Cost of added stock"
+msgstr "Стоимость добавленных запасов"
+
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with the "
+"formula from the settings."
+msgstr ""
+"Стоимость ОДНОЙ новой единицы (без учета налога). Стоимость товара пересчитывается "
+"по формуле из настроек."
+
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr "Добавить запасы: сначала включите \"Управлять запасами?\" для этого товара."
+
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr ""
+"Включите \"Управлять запасами?\" на вкладке Инвентаризация, чтобы использовать "
+"Добавить запасы."
+
+msgid "Weighted average"
+msgstr "Взвешенная средняя"
+
+msgid "Latest cost"
+msgstr "Последняя стоимость"
+
+msgid "Simple average"
+msgstr "Простой средний"
+
+msgid "Keep current cost"
+msgstr "Сохранить текущую стоимость"
+
+msgid "Custom formula"
+msgstr "Пользовательская формула"
+
+msgid "Formula:"
+msgstr "Формула:"
+
+msgid "stock before adding"
+msgstr "остаток до добавления"
+
+msgid "current Cost Price"
+msgstr "текущая стоимость"
+
+msgid "stock you add"
+msgstr "остаток, который вы добавляете"
+
+msgid "cost of one new unit"
+msgstr "стоимость одной новой единицы"
+
+msgid "total stock after adding"
+msgstr "общий остаток после добавления"
+
+msgid "Cost method:"
+msgstr "Метод расчета:"
+
+msgid "This link has expired. Please reload the product page and try again."
+msgstr ""
+"Эта ссылка истекла. Пожалуйста, перезагрузите страницу продукта и попробуйте снова."
+
+msgid "You are not allowed to download this history."
+msgstr "Вам не разрешено загружать эту историю."
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Stock added"
+msgstr "Добавленный остаток"
+
+msgid "Stock before"
+msgstr "Остаток до"
+
+msgid "Stock after"
+msgstr "Остаток после"
+
+msgid "Cost price before"
+msgstr "Стоимость до"
+
+msgid "Cost price after"
+msgstr "Стоимость после"
+
+msgid "Added by"
+msgstr "Добавлено"
+
+msgid "Download history (CSV)"
+msgstr "Скачать историю (CSV)"
+
+msgid "Delete this history line"
+msgstr "Удалить эту строку истории"
+
+msgid "Restock history"
+msgstr "История пополнения"
+
+msgid "Added"
+msgstr "Добавлено"
+
+msgid "Unit cost"
+msgstr "Стоимость единицы"
+
+msgid "Cost price"
+msgstr "Цена"
+
+msgid "Product Cost Price"
+msgstr "Цена продукта"
+
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "Управляйте стоимостью продуктов, затратами на заказы и аналитикой прибыли."
+
+msgid "Order Settings"
+msgstr "Настройки заказа"
+
+msgid "Analytics"
+msgstr "Аналитика"
+
+msgid "Manage cost prices associated with your products."
+msgstr "Управляйте ценами на продукты, связанными с вашими товарами."
+
+msgid "Cost Field"
+msgstr "Поле стоимости"
+
+msgid "Cost Field Title"
+msgstr "Название поля стоимости"
+
+msgid "Profit Calculation Settings"
+msgstr "Настройки расчета прибыли"
+
+msgid "Profit HTML Template"
+msgstr "HTML-шаблон прибыли"
+
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert it."
+msgstr ""
+"Настройте, как отображается информация о прибыли. Щелкните по заполнителю, чтобы "
+"вставить его."
+
+msgid "Available placeholders"
+msgstr "Доступные заполнительные элементы"
+
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "Щелкните по заполнителю, чтобы вставить его в позицию курсора."
+
+msgid "Get Price Method"
+msgstr "Метод получения цены"
+
+msgid "Excluding tax"
+msgstr "Исключая налог"
+
+msgid "Including tax"
+msgstr "Включая налог"
+
+msgid "Cost Decimals"
+msgstr "Десятичные знаки стоимости"
+
+msgid "Product List Columns"
+msgstr "Колонки списка продуктов"
+
+msgid "Show Cost"
+msgstr "Показать стоимость"
+
+msgid "Show Gross Profit"
+msgstr "Показать брутто-прибыль"
+
+msgid "Show Profit Margin"
+msgstr "Показать маржу прибыли"
+
+msgid "Variation Cost"
+msgstr "Стоимость вариации"
+
+msgid "Enable Variation Cost"
+msgstr "Включить стоимость вариации"
+
+msgid "Quick & Bulk Edit"
+msgstr "Быстрое и массовое редактирование"
+
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr ""
+"Управляйте ценами на продукты непосредственно из списка продуктов WooCommerce."
+
+msgid "Enable Cost Price in Quick Edit"
+msgstr "Включить стоимость в быстром редактировании"
+
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "Включить стоимость в массовом редактировании"
+
+msgid "Replace all variations from the main variable product"
+msgstr "Заменить все вариации от основного вариативного продукта"
+
+msgid "Stock Management"
+msgstr "Управление запасами"
+
+msgid "Add Stock"
+msgstr "Добавить запасы"
+
+msgid "Enable stock addition functionality on the product edit page."
+msgstr "Включить возможность добавления запасов на странице редактирования продукта."
+
+msgid "Format Decimals"
+msgstr "Формат десятичных знаков"
+
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "Расчет стоимости с использованием параметра десятичных знаков стоимости."
+
+msgid "Cost Calculation Expression"
+msgstr "Выражение расчета стоимости"
+
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to insert "
+"it."
+msgstr ""
+"Как рассчитывается новая стоимость, когда добавляются запасы. Щелкните по "
+"заполнителю, чтобы вставить его."
+
+msgid "Available placeholders:"
+msgstr "Доступные плейсхолдеры:"
+
+msgid "Empty Cost Field"
+msgstr "Пустое поле стоимости"
+
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr "Выберите, как обрабатывается пустая стоимость продукта при расчете."
+
+msgid "Prevent calculation"
+msgstr "Предотвратить расчет"
+
+msgid "Treat empty cost as zero"
+msgstr "Считать пустую стоимость равной нулю"
+
+msgid "History Date Format"
+msgstr "Формат даты истории"
+
+msgid "History Date Order"
+msgstr "Порядок даты истории"
+
+msgid "Descending (Newest First)"
+msgstr "По убыванию (новейшие сначала)"
+
+msgid "Ascending (Oldest First)"
+msgstr "По возрастанию (старейшие сначала)"
+
+msgid "Manage cost and profit information displayed in orders."
+msgstr "Управление информацией о стоимости и прибыли, отображаемой в заказах."
+
+msgid "Show Cost per Order Item"
+msgstr "Показать стоимость за товар в заказе"
+
+msgid "Show Total Cost of Goods"
+msgstr "Показать общую стоимость товаров"
+
+msgid "Order List Columns"
+msgstr "Столбцы списка заказов"
+
+msgid "Show Cost Total"
+msgstr "Показать общую стоимость"
+
+msgid "Analytics Settings"
+msgstr "Настройки аналитики"
+
+msgid "Configure reports and profitability analytics for your store."
+msgstr "Настройте отчеты и аналитику прибыльности для вашего магазина."
+
+msgid "Profitability Reports"
+msgstr "Отчеты о прибыльности"
+
+msgid "Product-wise Report"
+msgstr "Отчет по продуктам"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr ""
+"Добавляет столбцы стоимости, прибыли и маржи в аналитику WooCommerce, Продукты."
+
+msgid "Category-wise Report"
+msgstr "Отчет по категориям"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr ""
+"Добавляет столбцы стоимости, прибыли и маржи в аналитику WooCommerce, Категории."
+
+msgid "Date-wise Report"
+msgstr "Отчет по датам"
+
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr ""
+"Добавляет стоимость, прибыль и маржу к каждой строке дня, недели или месяца в "
+"аналитике WooCommerce, Доход."
+
+msgid "Analytics Dashboard"
+msgstr "Панель аналитики"
+
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "Показать карты стоимости и прибыли и график"
+
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, Orders, "
+"Products and Categories reports."
+msgstr ""
+"Показывает карты стоимости и прибыли и их график в верхней части отчетов по "
+"доходам, заказам, продуктам и категориям."
+
+msgid "Show Profitability Table"
+msgstr "Показать таблицу прибыльности"
+
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, Orders."
+msgstr ""
+"Добавляет столбцы стоимости и прибыли в список заказов в аналитике WooCommerce, "
+"Заказы."
+
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "Улучшите свой магазин WooCommerce с дополнительными функциями."
+
+msgid "westerndeal"
+msgstr "westerndeal"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "You are not allowed to do this."
+msgstr "Вам не разрешено это делать."
+
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore для WooCommerce"
+
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr ""
+"Мощные улучшения для вашего магазина и повышения продуктивности администраторов."
+
+msgid "Advanced Product Code"
+msgstr "Расширенный код продукта"
+
+msgid "Order Duplicator"
+msgstr "Дубликатор заказов"
+
+msgid "Product Barcode Generator"
+msgstr "Генератор штрих-кодов продукта"
+
+msgid "Product Badge"
+msgstr "Значок продукта"
+
+msgid "Delivery & Pickup Scheduling"
+msgstr "Планирование доставки и самовывоза"
+
+msgid "WhatsApp Support"
+msgstr "Поддержка WhatsApp"
+
+msgid "Invoice & Delivery Note"
+msgstr "Счет-фактура и накладная"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "Live Preview"
+msgstr "Живой просмотр"
+
+msgid "Updates instantly as you change any setting below — no need to save first."
+msgstr ""
+"Обновления происходят мгновенно при изменении любых параметров ниже — не нужно "
+"сначала сохранять."
+
+msgid "Updates instantly as you change any setting below - no need to save first."
+msgstr ""
+"Обновления происходят мгновенно при изменении любых параметров ниже - не нужно "
+"сначала сохранять."
+
+msgid "Product Page (Closed State)"
+msgstr "Страница продукта (закрытое состояние)"
+
+msgid "Floating Button"
+msgstr "Плавающая кнопка"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Chat Window (Open State)"
+msgstr "Окно чата (открытое состояние)"
+
+msgid "Chat Interface"
+msgstr "Интерфейс чата"
+
+msgid "Preview Settings"
+msgstr "Настройки предпросмотра"
+
+msgid "Position"
+msgstr "Позиция"
+
+msgid "Button Text"
+msgstr "Текст кнопки"
+
+msgid "Tooltip Text"
+msgstr "Текст подсказки"
+
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr "Предпросмотрите свой счет-фактуру или накладную перед генерацией PDF."
+
+msgid "Open Full Preview"
+msgstr "Открыть полный просмотр"
+
+msgid "Document Preview"
+msgstr "Предпросмотр документа"
+
+msgid "Print"
+msgstr "Печать"
+
+msgid "Download PDF"
+msgstr "Скачать PDF"
+
+msgid "Close Preview"
+msgstr "Закрыть просмотр"
+
+msgid "Need Help?"
+msgstr "Нужна помощь?"
+
+msgid "Documentation coming soon."
+msgstr "Документация будет скоро."
+
+msgid "ElevateStore for WooCommerce requires WooCommerce to be installed and active."
+msgstr "ElevateStore для WooCommerce требует установку и активацию WooCommerce."
+
+msgid "Plugin activation error"
+msgstr "Ошибка активации плагина"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and active. "
+"Please install/activate WooCommerce."
+msgstr ""
+"ElevateStore для WooCommerce требует установку и активацию WooCommerce. "
+"Пожалуйста, установите/активируйте WooCommerce."
+
+msgid "Your estimated delivery date"
+msgstr "Предполагаемая дата доставки"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Use this image"
+msgstr "Использовать это изображение"
+
+msgid "Delete all variation product codes too?"
+msgstr "Удалить также все коды вариаций продукта?"
+
+msgid "The WordPress media library could not be loaded."
+msgstr "Библиотека медиа WordPress не может быть загружена."
+
+msgid "Select Badge Image"
+msgstr "Выбрать изображение значка"
+
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr ""
+"Неподдерживаемый тип файла. Пожалуйста, выберите изображение в формате SVG, PNG, "
+"WebP или JPEG."
+
+msgid "Active"
+msgstr "Активный"
+
+msgid "Scheduled"
+msgstr "Запланировано"
+
+msgid "Expired"
+msgstr "Истек"
+
+msgid "Could not update the barcode preview."
+msgstr "Не удалось обновить предварительный просмотр штрих-кода."
+
+msgid "Refunded"
+msgstr "Возвращено"
+
+msgid "Draft"
+msgstr "Черновик"
+
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "Код товара может содержать только буквы, цифры и дефисы."
+
+msgid "Product Code must be at least 4 characters long."
+msgstr "Код товара должен быть длиной не менее 4 символов."
+
+msgid "Product Code cannot exceed 20 characters."
+msgstr "Код товара не может превышать 20 символов."
+
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr "Обнаружен дублирующийся код товара. Пожалуйста, используйте уникальный код."
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Product Code"
+msgstr "Код товара"
+
+msgid "Product"
+msgstr "Продукт"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Price"
+msgstr "Цена"
+
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+msgid "Pickup Date"
+msgstr "Дата забора"
+
+msgid "Delivery Date"
+msgstr "Дата доставки"
+
+msgid "Pickup Time"
+msgstr "Время забора"
+
+msgid "Delivery Time"
+msgstr "Время доставки"
+
+msgid "Delivery Date:"
+msgstr "Дата доставки:"
+
+msgid "Delivery Time:"
+msgstr "Время доставки:"
+
+msgid "Pickup Date:"
+msgstr "Дата забора:"
+
+msgid "Pickup Time:"
+msgstr "Время забора:"
+
+msgid "Change delivery date"
+msgstr "Изменить дату доставки"
+
+msgid "Previous month"
+msgstr "Предыдущий месяц"
+
+msgid "Next month"
+msgstr "Следующий месяц"
+
+msgid "Apply date"
+msgstr "Применить дату"
+
+msgid "Change pickup date"
+msgstr "Сменить дату забора"
+
+msgid "Pickup"
+msgstr "Забор"
+
+msgid "Delivery"
+msgstr "Доставка"
+
+msgid "Date:"
+msgstr "Дата:"
+
+msgid "Time:"
+msgstr "Время:"
+
+msgid "Delivery Information"
+msgstr "Информация о доставке"
+
+msgid "Earlier Delivery Fee: %s"
+msgstr "Плата за раннюю доставку: %s"
+
+msgid "Changing the delivery date is not allowed."
+msgstr "Смена даты доставки не разрешена."
+
+msgid "That pickup date is not available. Please choose another date."
+msgstr "Эта дата забора недоступна. Пожалуйста, выберите другую дату."
+
+msgid "Pickup is not available."
+msgstr "Забор недоступен."
+
+msgid "That date is not available. Please choose another date."
+msgstr "Эта дата недоступна. Пожалуйста, выберите другую дату."
+
+msgid "You must be logged in to change this order."
+msgstr "Вы должны войти в систему, чтобы изменить этот заказ."
+
+msgid "This order could not be found."
+msgstr "Этот заказ не найден."
+
+msgid "Delivery Date is not available."
+msgstr "Дата доставки недоступна."
+
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater than "
+"the total delivery time (Packaging + Shipping)."
+msgstr ""
+"Предыдущие дни доставки были скорректированы до %d дней, так как они не могут "
+"превышать общее время доставки (Упаковка + Перевозка)."
+
+msgid "Unable to update delivery option."
+msgstr "Не удалось обновить вариант доставки."
+
+msgid "This delivery option is not available."
+msgstr "Этот вариант доставки недоступен."
+
+msgid "Unable to calculate the delivery date."
+msgstr "Не удалось рассчитать дату доставки."
+
+msgid "This delivery date is not available."
+msgstr "Эта дата доставки недоступна."
+
+msgid "Quick Delivery"
+msgstr "Быстрая доставка"
+
+msgid "Manage delivery and pickup dates and times."
+msgstr "Управление датами и временем доставки и забора."
+
+msgid "Delivery Date & Time"
+msgstr "Дата и время доставки"
+
+msgid "Pickup Date & Time"
+msgstr "Дата и время забора"
+
+msgid "Display Settings"
+msgstr "Настройки отображения"
+
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr "Настройка требований к дате доставки и оценка настроек доставки."
+
+msgid "Enable Delivery Date"
+msgstr "Включить дату доставки"
+
+msgid "Date Format"
+msgstr "Формат даты"
+
+msgid ""
+"The frontend will use the date format configured in WordPress General Settings."
+msgstr ""
+"На фронтенде будет использоваться формат даты, настроенный в Общих настройках "
+"WordPress."
+
+msgid "Change Date Format"
+msgstr "Изменить формат даты"
+
+msgid "Packaging"
+msgstr "Упаковка"
+
+msgid "Number of working days required to process and package the order."
+msgstr "Количество рабочих дней, необходимых для обработки и упаковки заказа."
+
+msgid "Days"
+msgstr "Дни"
+
+msgid "Shipping Time"
+msgstr "Время доставки"
+
+msgid "Number of working days required to deliver the order after processing."
+msgstr "Количество рабочих дней, необходимых для доставки заказа после обработки."
+
+msgid "Unavailable Days"
+msgstr "Недоступные дни"
+
+msgid "Select the weekdays when delivery is not available."
+msgstr "Выберите будние дни, когда доставка недоступна."
+
+msgid "Sunday"
+msgstr "Воскресенье"
+
+msgid "Monday"
+msgstr "Понедельник"
+
+msgid "Tuesday"
+msgstr "Вторник"
+
+msgid "Wednesday"
+msgstr "Среда"
+
+msgid "Thursday"
+msgstr "Четверг"
+
+msgid "Friday"
+msgstr "Пятница"
+
+msgid "Saturday"
+msgstr "Суббота"
+
+msgid "Note:"
+msgstr "Примечание:"
+
+msgid "Change Delivery Date"
+msgstr "Изменить дату доставки"
+
+msgid ""
+"Allow customers to change their calculated delivery date within a defined date "
+"range."
+msgstr ""
+"Разрешить клиентам изменять рассчитанную дату доставки в пределах определенного "
+"диапазона дат."
+
+msgid "Allow Customer to Change Date"
+msgstr "Разрешить клиенту изменять дату"
+
+msgid "Allow customers to change their delivery date within the available date range"
+msgstr ""
+"Разрешить клиентам изменять дату доставки в пределах доступного диапазона дат"
+
+msgid "Previous Delivery Days"
+msgstr "Предыдущие дни доставки"
+
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"Максимальное количество дней до рассчитанной даты доставки, которое клиент может "
+"выбрать."
+
+msgid "Delivery Date Limit"
+msgstr "Предел даты доставки"
+
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"Максимальное количество дней после рассчитанной даты доставки, которое клиент "
+"может выбрать."
+
+msgid "Set an extra fee for delivery dates before the calculated delivery date."
+msgstr ""
+"Установите дополнительную плату за даты доставки до рассчитанной даты доставки."
+
+msgid "Enable Quick Delivery"
+msgstr "Включить быструю доставку"
+
+msgid "Quick Delivery Options"
+msgstr "Опции быстрой доставки"
+
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery dates are "
+"based on the Previous Delivery Days setting. For example, if Previous Delivery "
+"Days is set to 5, the previous 5 available delivery days will be shown, excluding "
+"disabled weekdays."
+msgstr ""
+"Выберите более раннюю дату доставки и введите ее дополнительную плату. Даты "
+"быстрой доставки основаны на настройке Предыдущие дни доставки. Например, если "
+"Предыдущие дни доставки установлены на 5, будут показаны предыдущие 5 доступных "
+"дней доставки, исключая отключенные будние дни."
+
+msgid "(Unavailable)"
+msgstr "(Недоступно)"
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "You can add a maximum of %d delivery options."
+msgstr "Вы можете добавить максимум %d вариантов доставки."
+
+msgid "Add Delivery Option"
+msgstr "Добавить вариант доставки"
+
+msgid "Configure default and custom delivery time ranges."
+msgstr "Настройте стандартные и пользовательские временные диапазоны доставки."
+
+msgid "Add Time"
+msgstr "Добавить время"
+
+msgid "Add a specific delivery time for this delivery date."
+msgstr "Добавьте конкретное время доставки для этой даты доставки."
+
+msgid "Start Time"
+msgstr "Время начала"
+
+msgid "End Time"
+msgstr "Время окончания"
+
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr "Настройте требования к дате получения и ожидаемые параметры получения."
+
+msgid "Enable Pickup Date & Time"
+msgstr "Включить дату и время получения"
+
+msgid "Pickup Location"
+msgstr "Место получения"
+
+msgid "Manage the pickup locations available to customers from WooCommerce settings."
+msgstr ""
+"Управляйте местами получения, доступными для клиентов, в настройках WooCommerce."
+
+msgid "Manage Pickup Locations"
+msgstr "Управлять местами получения"
+
+msgid "Processing"
+msgstr "Обработка"
+
+msgid ""
+"Number of working days required to prepare the order before it is ready for pickup."
+msgstr ""
+"Количество рабочих дней, необходимое для подготовки заказа перед его готовностью к "
+"получению."
+
+msgid "Pickup Date Limit"
+msgstr "Лимит даты получения"
+
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can select."
+msgstr ""
+"Количество дополнительных дней после рассчитанной даты получения, которые может "
+"выбрать клиент."
+
+msgid "Configure default and custom pickup time ranges."
+msgstr "Настройте стандартные и пользовательские временные диапазоны для получения."
+
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr "Добавьте конкретное время получения для выбранной даты получения."
+
+msgid "Where to Show Delivery Information"
+msgstr "Где отображать информацию о доставке"
+
+msgid "Choose where delivery date and time information should appear."
+msgstr "Выберите, где должна появляться информация о дате и времени доставки."
+
+msgid "Product Page"
+msgstr "Страница продукта"
+
+msgid "Cart Page"
+msgstr "Страница корзины"
+
+msgid "Checkout Page"
+msgstr "Страница оформления заказа"
+
+msgid "My Account Page"
+msgstr "Страница моего аккаунта"
+
+msgid "Order Details"
+msgstr "Сведения о заказе"
+
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View Order "
+"page."
+msgstr ""
+"Показывает дату и время доставки или получения на странице Мой аккаунт → Заказы → "
+"Просмотр заказа."
+
+msgid "Admin Order"
+msgstr "Админ Заказ"
+
+msgid "Invoice / Packing Slip"
+msgstr "Счет / Упаковочный лист"
+
+msgid "Invoice"
+msgstr "Счет"
+
+msgid "Invoice No."
+msgstr "Номер счета"
+
+msgid "Delivery Note"
+msgstr "Торговая накладная"
+
+msgid "Delivery Note No."
+msgstr "Номер торговой накладной"
+
+msgid "Invalid order."
+msgstr "Неверный заказ."
+
+msgid "Permission denied."
+msgstr "Доступ запрещен."
+
+msgid "Documents"
+msgstr "Документы"
+
+msgid "Generate %s"
+msgstr "Создать %s"
+
+msgid "generated"
+msgstr "сгенерирован"
+
+msgid "already existed (skipped)"
+msgstr "уже существовал (пропущен)"
+
+msgid "removed"
+msgstr "удален"
+
+msgid "could not be processed"
+msgstr "не может быть обработан"
+
+msgid "Order not found."
+msgstr "Заказ не найден."
+
+msgid "This document is switched off in ElevateStore settings."
+msgstr "Этот документ отключен в настройках ElevateStore."
+
+msgid "This document has not been generated for this order."
+msgstr "Этот документ еще не был сгенерирован для этого заказа."
+
+msgid "No documents found for the selected orders."
+msgstr "Документы для выбранных заказов не найдены."
+
+msgid "Document is being generated, please try again."
+msgstr "Документ создается, пожалуйста, попробуйте снова."
+
+msgid "This document is disabled in ElevateStore settings."
+msgstr "Этот документ отключен в настройках ElevateStore."
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "Back to Orders"
+msgstr "Назад к заказам"
+
+msgid "%d order(s) could not be processed."
+msgstr "%d заказ(ов) не удалось обработать."
+
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr "PDF библиотека недоступна. Пожалуйста, проверьте автозагрузчик Composer."
+
+msgid "Print %s"
+msgstr "Печать %s"
+
+msgid "You are not allowed to view this document."
+msgstr "Вам не разрешено просматривать этот документ."
+
+msgid "This document is not available for this order yet."
+msgstr "Этот документ пока недоступен для этого заказа."
+
+msgid "The document could not be created."
+msgstr "Документ не может быть создан."
+
+msgid "Barcode"
+msgstr "Штрихкод"
+
+msgid "Qty"
+msgstr "Кол-во"
+
+msgid "Tax"
+msgstr "Налог"
+
+msgid "Discount"
+msgstr "Скидка"
+
+msgid "Total"
+msgstr "Итого"
+
+msgid "No order products available."
+msgstr "Нет доступных продуктов заказа."
+
+msgid "Attempt to print declaration block with missing selector"
+msgstr "Попытка напечатать декларацию с отсутствующим селектором"
+
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr ""
+"Создавайте и управляйте счетами и товарными накладными для заказов WooCommerce."
+
+msgid "Delivery note"
+msgstr "Товарная накладная"
+
+msgid "General Settings"
+msgstr "Общие настройки"
+
+msgid "Enable Invoice"
+msgstr "Включить счет"
+
+msgid "Invoice Title"
+msgstr "Название счета"
+
+msgid "Invoice Number Format"
+msgstr "Формат номера счета"
+
+msgid "Next Invoice Number"
+msgstr "Следующий номер счета"
+
+msgid "Invoice Detail"
+msgstr "Детали счета"
+
+msgid "Show Invoice Number"
+msgstr "Показать номер счета"
+
+msgid "Show Invoice Date"
+msgstr "Показать дату счета"
+
+msgid "Show Order Number"
+msgstr "Показать номер заказа"
+
+msgid "Show Order Date"
+msgstr "Показать дату заказа"
+
+msgid "store Details"
+msgstr "детали магазина"
+
+msgid "Show Store Details "
+msgstr "Показать детали магазина"
+
+msgid "Show Store Logo"
+msgstr "Показать логотип магазина"
+
+msgid "Customer Details"
+msgstr "Детали клиента"
+
+msgid "Show Billing Address"
+msgstr "Показать платежный адрес"
+
+msgid "Show Shipping Address"
+msgstr "Показать адрес доставки"
+
+msgid "Show Customer Phone"
+msgstr "Показать телефон клиента"
+
+msgid "Show Customer Email"
+msgstr "Показать электронную почту клиента"
+
+msgid "Delivery Details"
+msgstr "Детали доставки"
+
+msgid "Show Delivery Date"
+msgstr "Показать дату доставки"
+
+msgid "Show Delivery Time"
+msgstr "Показать время доставки"
+
+msgid "Show Payment Method"
+msgstr "Показать способ оплаты"
+
+msgid "Show Shipping Method"
+msgstr "Показать способ доставки"
+
+msgid "Show Customer Note"
+msgstr "Показать примечание клиента"
+
+msgid "Product Table"
+msgstr "Таблица продуктов"
+
+msgid "Show SKU"
+msgstr "Показать SKU"
+
+msgid "Show Product Code"
+msgstr "Показать код продукта"
+
+msgid "Show Barcode"
+msgstr "Показать штрих-код"
+
+msgid "Show Quantity"
+msgstr "Показать количество"
+
+msgid "Show Product Price"
+msgstr "Показать цену продукта"
+
+msgid "Show Discount"
+msgstr "Показать скидку"
+
+msgid "Show Tax"
+msgstr "Показать налог"
+
+msgid "Tax / GST Details"
+msgstr "Детали налога / GST"
+
+msgid "Show Tax Rate"
+msgstr "Показать налоговую ставку"
+
+msgid "Footer & Terms Details"
+msgstr "Детали нижнего колонтитула и условий"
+
+msgid "Show Footer"
+msgstr "Показать нижний колонтитул"
+
+msgid "Show Terms & Conditions"
+msgstr "Показать условия и положения"
+
+msgid "Show Return Policy"
+msgstr "Показать политику возврата"
+
+msgid "Enable Delivery Note"
+msgstr "Включить накладную на доставку"
+
+msgid "Document Title"
+msgstr "Название документа"
+
+msgid "Next Delivery Note Number"
+msgstr "Номер следующей накладной на доставку"
+
+msgid "Show Delivery Note Number"
+msgstr "Показать номер накладной на доставку"
+
+msgid "Store Details"
+msgstr "Детали магазина"
+
+msgid "Show Store Details"
+msgstr "Показать детали магазина"
+
+msgid "Product Details"
+msgstr "Детали продукта"
+
+msgid "Show Prices"
+msgstr "Показать цены"
+
+msgid "Footer Details"
+msgstr "Детали нижнего колонтитула"
+
+msgid "Company / Store Information"
+msgstr "Информация о компании / магазине"
+
+msgid "Upload Logo"
+msgstr "Загрузить логотип"
+
+msgid "Recommended size: 200 x 80px"
+msgstr "Рекомендуемый размер: 200 x 80px"
+
+msgid "Choose Logo"
+msgstr "Выбрать логотип"
+
+msgid "Store Name"
+msgstr "Название магазина"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Primary Color"
+msgstr "Основной цвет"
+
+msgid "Paper Size"
+msgstr "Формат бумаги"
+
+msgid "A4"
+msgstr "A4"
+
+msgid "A5"
+msgstr "A5"
+
+msgid "Letter"
+msgstr "Letter"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "Website"
+msgstr "Вебсайт"
+
+msgid "Footer Settings"
+msgstr "Настройки подвала"
+
+msgid "Footer Text"
+msgstr "Текст подвала"
+
+msgid "Terms & Conditions"
+msgstr "Условия и положения"
+
+msgid "Return Policy"
+msgstr "Политика возврата"
+
+msgid "Pending payment"
+msgstr "Ожидает оплаты"
+
+msgid "On hold"
+msgstr "На удержании"
+
+msgid "Completed"
+msgstr "Завершено"
+
+msgid "Cancelled"
+msgstr "Отменено"
+
+msgid "Failed"
+msgstr "Не удалось"
+
+msgid "Email Attachments"
+msgstr "Вложения к письму"
+
+msgid "Invoice PDF"
+msgstr "PDF счёта"
+
+msgid "Adds the invoice as a PDF file."
+msgstr "Добавляет счёт в виде PDF-файла."
+
+msgid "Delivery note PDF"
+msgstr "PDF накладной"
+
+msgid "Adds the delivery note as a PDF file."
+msgstr "Добавляет накладную в виде PDF-файла."
+
+msgid "Customer emails only"
+msgstr "Только клиентские электронные письма"
+
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr ""
+"Административные и другие внутренние электронные письма не получат PDF-файлы."
+
+msgid "Show download links in email"
+msgstr "Показать ссылки для скачивания в письме"
+
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "Добавляет ссылки на счёт и накладную в текст письма."
+
+msgid "Order statuses"
+msgstr "Статусы заказов"
+
+msgid "Duplicate order"
+msgstr "Дублировать заказ"
+
+msgid "Duplicate Order"
+msgstr "Дублировать Заказ"
+
+msgid "Duplicate"
+msgstr "Дубликат"
+
+msgid "%d order duplicated successfully."
+msgstr "%d заказ успешно дублирован."
+
+msgid "Order duplicated successfully."
+msgstr "Заказ успешно дублирован."
+
+msgid "View new order"
+msgstr "Просмотреть новый заказ"
+
+msgid "Duplicated from order #%s."
+msgstr "Дублирован из заказа #%s."
+
+msgid "Duplicate WooCommerce orders from the orders list or the single order screen."
+msgstr ""
+"Дублировать заказы WooCommerce из списка заказов или экрана отдельного заказа."
+
+msgid "Duplicate Order Notes"
+msgstr "Дублировать Примечания к Заказу"
+
+msgid "Duplicate Coupons"
+msgstr "Дублировать Купоны"
+
+msgid "Duplicate Fees"
+msgstr "Дублировать Сборы"
+
+msgid "Duplicate Shipping"
+msgstr "Дублировать Доставку"
+
+msgid "Duplicated Order Status"
+msgstr "Дублированный Статус Заказа"
+
+msgid "Pending Payment"
+msgstr "Ожидает оплаты"
+
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: не удалось прочитать загруженный файл."
+
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr "ElevateStore: этот SVG-файл содержит скрипты и не может быть загружен."
+
+msgid "Choose a badge to display for this product."
+msgstr "Выберите значок для отображения для этого продукта."
+
+msgid "Custom Badge Text"
+msgstr "Текст пользовательского значка"
+
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "Отображается только при выборе \"Пользовательский\" выше."
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Sale"
+msgstr "Распродажа"
+
+msgid "New"
+msgstr "Новый"
+
+msgid "Featured"
+msgstr "Рекомендуемый"
+
+msgid "Bestseller"
+msgstr "Бестселлер"
+
+msgid "Low Stock"
+msgstr "Низкий запас"
+
+msgid "New Trending"
+msgstr "Новый в тренде"
+
+msgid "Recently Added"
+msgstr "Недавно добавленные"
+
+msgid "Out of Stock"
+msgstr "Нет в наличии"
+
+msgid "Custom"
+msgstr "Пользовательский"
+
+msgid "Badge Design"
+msgstr "Дизайн значка"
+
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control over "
+"appearance and placement."
+msgstr ""
+"Добавьте ручные, автоматические и динамические значки к вашим продуктам с полным "
+"контролем над внешним видом и размещением."
+
+msgid "Badge Appearance"
+msgstr "Внешний вид значка"
+
+msgid "Scheduling"
+msgstr "Планирование"
+
+msgid "Badge Sources"
+msgstr "Источники значков"
+
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr "Выберите, какие источники значков могут появляться на ваших продуктах."
+
+msgid "Enable Manual Badges"
+msgstr "Включить ручные значки"
+
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr ""
+"Включите это, чтобы выбрать значки для отдельных продуктов в Редактирование "
+"продукта → Инвентаризация → Значок."
+
+msgid "Enable Badge Content"
+msgstr "Включить содержание значка"
+
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a custom "
+"badge design and customize its text, colors, and appearance from Badge Appearance."
+msgstr ""
+"Включите это, чтобы отображать содержание значка на ваших продуктах. Вы можете "
+"выбрать пользовательский дизайн значка и настроить его текст, цвета и внешний вид "
+"в разделе Внешний вид значка."
+
+msgid "Enable Automatic Badges"
+msgstr "Включить автоматические значки"
+
+msgid ""
+"Turn this on to automatically show badges when products match the selected badge "
+"rules."
+msgstr ""
+"Включите это, чтобы автоматически отображать значки, когда продукты соответствуют "
+"выбранным правилам значков."
+
+msgid "Automatic Badge Rules"
+msgstr "Правила автоматического значка"
+
+msgid "Automatically display a badge on products that match these conditions."
+msgstr ""
+"Автоматически отображать значок на продуктах, которые соответствуют этим условиям."
+
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current one "
+"first."
+msgstr ""
+"Одно правило автоматического значка может быть активным в любое время. Сначала "
+"отключите текущее."
+
+msgid "Sale Badge"
+msgstr "Значок распродажи"
+
+msgid "New Arrival Badge"
+msgstr "Значок новинки"
+
+msgid "Featured Badge"
+msgstr "Значок избранного"
+
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> Catalog "
+"visibility -> Featured)."
+msgstr ""
+"Показывается автоматически на продуктах, отмеченных как Избранные (Экран "
+"редактирования продукта -> Видимость каталога -> Избранное)."
+
+msgid "Best Seller Badge"
+msgstr "Значок бестселлера"
+
+msgid "Low Stock Badge"
+msgstr "Значок низкого запаса"
+
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). Requires "
+"\"Manage stock?\" to be enabled on the product."
+msgstr ""
+"Показывается автоматически, когда количество товара на складе падает до или ниже "
+"вашего \"Порога низкого запаса\" WooCommerce (Настройки -> Продукты -> Запасы). "
+"Требуется, чтобы \"Управлять запасами?\" было включено для товара."
+
+msgid "Out of Stock Badge"
+msgstr "Значок отсутствия на складе"
+
+msgid "Trending Badge"
+msgstr "Значок тренда"
+
+msgid "Recently Added Badge"
+msgstr "Значок недавно добавленного"
+
+msgid "Popular Badge"
+msgstr "Значок популярности"
+
+msgid "Where to Show Badges"
+msgstr "Где показывать значки"
+
+msgid "Choose where badges are allowed to appear across your store."
+msgstr "Выберите, где значки могут отображаться в вашем магазине."
+
+msgid "Shop Page"
+msgstr "Страница магазина"
+
+msgid "Category Page"
+msgstr "Страница категории"
+
+msgid "Related Products"
+msgstr "Связанные продукты"
+
+msgid "Badge Content Type"
+msgstr "Тип содержимого значка"
+
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr ""
+"Используйте значок с цветным текстом или используйте графический значок вместо "
+"этого."
+
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr "Эти настройки доступны, когда Автоматический значок отключен."
+
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under Badge "
+"Sources in General Settings to unlock and use these settings."
+msgstr ""
+"Содержимое значка в настоящее время отключено. Включите \"Включить содержимое "
+"значка\" в источниках значков в Общих настройках, чтобы разблокировать и "
+"использовать эти настройки."
+
+msgid "Text Badge"
+msgstr "Текстовый значок"
+
+msgid "A colored label with your own text"
+msgstr "Цветная метка с вашим текстом"
+
+msgid "Image Badge"
+msgstr "Графический значок"
+
+msgid "Upload your own graphic instead"
+msgstr "Загрузите свой собственный графический элемент вместо этого"
+
+msgid "Badge Designs"
+msgstr "Дизайны значков"
+
+msgid "Badge Text"
+msgstr "Текст значка"
+
+msgid "Enter the text you want to display on the badge"
+msgstr "Введите текст, который вы хотите отобразить на значке"
+
+msgid "Background Color"
+msgstr "Цвет фона"
+
+msgid "Text Color"
+msgstr "Цвет текста"
+
+msgid "Badge Shadow"
+msgstr "Тень значка"
+
+msgid "Custom Image"
+msgstr "Пользовательское изображение"
+
+msgid "Upload the image you want to use for this badge."
+msgstr "Загрузите изображение, которое вы хотите использовать для этого жетона."
+
+msgid "Upload Badge"
+msgstr "Загрузить жетон"
+
+msgid "Replace Badge"
+msgstr "Заменить жетон"
+
+msgid "Remove Badge"
+msgstr "Удалить жетон"
+
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "Поддерживаются: SVG, PNG, WebP, JPEG"
+
+msgid "Recommended: 256×256 transparent image"
+msgstr "Рекомендуется: прозрачное изображение 256×256"
+
+msgid "Look & Feel"
+msgstr "Вид и ощущение"
+
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr ""
+"Выберите, как будет выглядеть ваш жетон и где он будет отображаться на ваших "
+"продуктах."
+
+msgid "Select where you want this badge to appear on your products."
+msgstr "Выберите, где вы хотите, чтобы этот жетон отображался на ваших продуктах."
+
+msgid "All Products"
+msgstr "Все продукты"
+
+msgid "On Sale"
+msgstr "На распродаже"
+
+msgid "New Arrival"
+msgstr "Новинка"
+
+msgid "Best Seller"
+msgstr "Бестселлер"
+
+msgid "Trending"
+msgstr "Тренды"
+
+msgid "Popular"
+msgstr "Популярный"
+
+msgid "Badge Size"
+msgstr "Размер жетона"
+
+msgid "Small"
+msgstr "Маленький"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Large"
+msgstr "Большой"
+
+msgid "Badge Position"
+msgstr "Позиция жетона"
+
+msgid "Top Left"
+msgstr "Вверху слева"
+
+msgid "Top Right"
+msgstr "Вверху справа"
+
+msgid "Bottom Left"
+msgstr "Внизу слева"
+
+msgid "Bottom Right"
+msgstr "Внизу справа"
+
+msgid "Badge Animation"
+msgstr "Анимация жетона"
+
+msgid "Fade"
+msgstr "Плавное появление"
+
+msgid "Bounce"
+msgstr "Подпрыгивание"
+
+msgid "Pulse"
+msgstr "Пульсация"
+
+msgid "Badge Scheduling"
+msgstr "Планирование жетонов"
+
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr ""
+"Установите дату начала и окончания, чтобы контролировать, когда ваши жетоны будут "
+"отображаться."
+
+msgid "Enable Scheduling"
+msgstr "Включить планирование"
+
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr ""
+"Ваш значок будет отображаться в дату/время начала и скрываться в дату/время "
+"окончания автоматически."
+
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr "Временные параметры следуют за вашим часовым поясом WordPress: %1$s (%2$s)."
+
+msgid "Current Status"
+msgstr "Текущий статус"
+
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or has "
+"ended."
+msgstr ""
+"Показывает, активен ли ваш график значка в данный момент, ожидает ли начала или "
+"завершен."
+
+msgid "Start Date"
+msgstr "Дата начала"
+
+msgid "End Date"
+msgstr "Дата окончания"
+
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. We "
+"created a compatible barcode value \"%2$s\" automatically. Your Product Code "
+"remains unchanged."
+msgstr ""
+"Ваш код продукта \"%1$s\" содержит символ, который %3$s не поддерживает. Мы "
+"автоматически создали совместимое значение штрих-кода \"%2$s\". Ваш код продукта "
+"остается неизменным."
+
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "Значение должно быть печатными символами ASCII (32-126)."
+
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 for "
+"codes with other characters."
+msgstr ""
+"Code 39 (в этом плагине) поддерживает только символы A-Z и 0-9. Используйте Code "
+"128 для кодов с другими символами."
+
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check digit)."
+msgstr ""
+"EAN-13 требует 12 или 13 числовых цифр (13-я должна быть допустимой контрольной "
+"цифрой)."
+
+msgid "EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr ""
+"EAN-8 требует 7 или 8 числовых цифр (8-я должна быть допустимой контрольной "
+"цифрой)."
+
+msgid "Print Label"
+msgstr "Напечатать ярлык"
+
+msgid "Print Barcode Labels"
+msgstr "Напечатать ярлыки штрих-кодов"
+
+msgid "You are not allowed to print barcode labels."
+msgstr "Вам не разрешено печатать ярлыки штрих-кодов."
+
+msgid "Barcode Labels"
+msgstr "Ярлыки штрих-кодов"
+
+msgid ""
+"One or more selected products are invalid or you do not have permission to access "
+"them."
+msgstr ""
+"Один или несколько выбранных продуктов недействительны или у вас нет разрешения на "
+"доступ к ним."
+
+msgid "Please select at least one product to print barcode labels."
+msgstr "Пожалуйста, выберите хотя бы один продукт для печати ярлыков штрих-кодов."
+
+msgid ""
+"One or more selected products are invalid. Please select the products again and "
+"try printing the barcode labels."
+msgstr ""
+"Один или несколько выбранных продуктов недействительны. Пожалуйста, выберите "
+"продукты снова и попробуйте напечатать ярлыки штрих-кодов."
+
+msgid ""
+"You are not allowed to print barcode labels for one or more selected products."
+msgstr ""
+"Вам не разрешено печатать ярлыки штрих-кодов для одного или нескольких выбранных "
+"продуктов."
+
+msgid ""
+"Security check failed. Please return to the Products page and try printing the "
+"barcode labels again."
+msgstr ""
+"Проверка безопасности не удалась. Пожалуйста, вернитесь на страницу Продуктов и "
+"попробуйте снова напечатать ярлыки штрих-кодов."
+
+msgid ""
+"No products were selected for barcode printing. Please return to the Products page "
+"and select at least one product."
+msgstr ""
+"Для печати штрих-кодов не было выбрано ни одного продукта. Пожалуйста, вернитесь "
+"на страницу Продуктов и выберите хотя бы один продукт."
+
+msgid "Value cannot be empty."
+msgstr "Значение не может быть пустым."
+
+msgid "Value is too long to encode as a QR code (max 134 bytes with this generator)."
+msgstr ""
+"Значение слишком длинное для кодирования как QR-код (макс 134 байта с этим "
+"генератором)."
+
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check digit)."
+msgstr ""
+"UPC-A требует 11 или 12 числовых цифр (12-я должна быть допустимой контрольной "
+"цифрой)."
+
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check "
+"digit)."
+msgstr ""
+"UPC-E требует 8-цифровой числовой код (цифра системы + 6 цифровых данных + "
+"контрольная цифра)."
+
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code assigned."
+msgstr ""
+"Нет штрих-кодов для печати. Убедитесь, что выбранные продукты имеют назначенный "
+"код продукта."
+
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your choice."
+msgstr ""
+"Сгенерируйте штрих-код из кода продукта каждого продукта в формате на ваш выбор."
+
+msgid "Advanced Settings"
+msgstr "Расширенные настройки"
+
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product Code "
+"module, so make sure a product has a code assigned before expecting a barcode."
+msgstr ""
+"Штрих-коды генерируются из кода продукта, хранимого модулем Расширенного кода "
+"продукта, поэтому убедитесь, что продукт имеет назначенный код, прежде чем ожидать "
+"штрих-код."
+
+msgid "Barcode Label"
+msgstr "Бирка с штрих-кодом"
+
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit "
+"pages. The default label is Barcode."
+msgstr ""
+"Установите метку, отображаемую над штрих-кодом на страницах редактирования товара "
+"и вариации. По умолчанию метка — Бирка с штрих-кодом."
+
+msgid "Label Text"
+msgstr "Текст метки"
+
+msgid "Barcode Type"
+msgstr "Тип штрих-кода"
+
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every barcode "
+"the plugin generates."
+msgstr ""
+"Выберите один тип штрих-кода для вашего магазина. Изменение его обновляет каждый "
+"штрих-код, который генерирует плагин."
+
+msgid "Where to Show Barcodes"
+msgstr "Где отображать штрих-коды"
+
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr "Выберите, где штрих-коды могут появляться в вашем магазине."
+
+msgid "Single Product Page"
+msgstr "Страница отдельного товара"
+
+msgid "Admin Orders"
+msgstr "Заказы администратора"
+
+msgid "Barcode Labels (Bulk Print)"
+msgstr "Бирки с штрих-кодами (оптовая печать)"
+
+msgid "Text & Labels"
+msgstr "Текст и метки"
+
+msgid "Show Human Readable Text"
+msgstr "Показать читаемый текст"
+
+msgid "Show Product Name"
+msgstr "Показать название товара"
+
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr "Недопустимый префикс для %s. Допускаются только буквы, цифры и дефисы."
+
+msgid "Enter unique product code."
+msgstr "Введите уникальный код товара."
+
+msgid "%d product code generated successfully."
+msgstr "%d код товара успешно сгенерирован."
+
+msgid "%d product code deleted successfully."
+msgstr "%d код товара успешно удален."
+
+msgid "Generate Product Codes"
+msgstr "Сгенерировать коды товаров"
+
+msgid "Delete Product Codes"
+msgstr "Удалить коды товаров"
+
+msgid "All Product Codes"
+msgstr "Все коды товаров"
+
+msgid "Has Product Code"
+msgstr "Имеет код товара"
+
+msgid "No Product Code"
+msgstr "Нет кода товара"
+
+msgid "Add and manage product codes with auto generation support."
+msgstr ""
+"Добавляйте и управляйте кодами товаров с поддержкой автоматической генерации."
+
+msgid "Code Labels"
+msgstr "Метки кода"
+
+msgid "Field Title"
+msgstr "Название поля"
+
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr "Отображается как метка кода товара на странице редактирования товара."
+
+msgid "Products Column Title"
+msgstr "Название столбца продуктов"
+
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products list."
+msgstr ""
+"Отображается как заголовок столбца Кода продукта в списке продуктов WooCommerce."
+
+msgid "Auto-Generate Product Code for New Products"
+msgstr "Автоматическая генерация кода продукта для новых продуктов"
+
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr ""
+"Автоматически генерирует уникальный Код продукта при создании нового продукта без "
+"вручную введенного Кода продукта. Настроенный Префикс используется, если он "
+"доступен."
+
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "Автоматическая генерация кодов продуктов оптом"
+
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" bulk "
+"action on the Products page."
+msgstr ""
+"Автоматические коды продуктов генерируются с помощью массового действия "
+"\"Генерировать коды продуктов\" на странице Продукты."
+
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "Включить автоматическую генерацию кода простого продукта"
+
+msgid "Simple Product Code Prefix"
+msgstr "Префикс кода простого продукта"
+
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes like "
+"SIM-{Product ID}."
+msgstr ""
+"Используется только для автоматически сгенерированных кодов продуктов. Пример: "
+"SIM- → генерирует коды, такие как SIM-{Product ID}."
+
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "Включить автоматическую генерацию кода вариации продукта"
+
+msgid "Variable Product Code Prefix"
+msgstr "Префикс кода вариативного продукта"
+
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes like "
+"VAR-{Product ID}."
+msgstr ""
+"Используется только для автоматически сгенерированных кодов продуктов. Пример: "
+"VAR- → генерирует коды, такие как VAR-{Product ID}."
+
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "Включить автоматическую генерацию кода сгруппированного продукта"
+
+msgid "Grouped Product Code Prefix"
+msgstr "Префикс кода сгруппированного продукта"
+
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes like "
+"GRP-{Product ID}."
+msgstr ""
+"Используется только для автоматически сгенерированных кодов продуктов. Пример: "
+"GRP- → генерирует коды, такие как GRP-{Product ID}."
+
+msgid "Enable Auto Generate External Product Code"
+msgstr "Включить автоматическую генерацию кода внешнего продукта"
+
+msgid "External Product Code Prefix"
+msgstr "Префикс кода внешнего продукта"
+
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes like "
+"EXT-{Product ID}."
+msgstr ""
+"Используется только для автоматически сгенерированных кодов продуктов. Пример: "
+"EXT- → генерирует коды, такие как EXT-{Product ID}."
+
+msgid "Where to Show Product Codes"
+msgstr "Где показывать коды продуктов"
+
+msgid "Choose where you want to display product codes."
+msgstr "Выберите, где вы хотите отображать коды продуктов."
+
+msgid "Show Bulk Code Actions"
+msgstr "Показать массовые действия кода"
+
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr "Показать или скрыть массовые действия Генерировать Код и Удалить Код."
+
+msgid "Hide Product Code When Empty"
+msgstr "Скрыть код продукта, когда пусто"
+
+msgid "Product Admin Column"
+msgstr "Столбец администратора продукта"
+
+msgid "Order Emails"
+msgstr "Email-уведомления о заказах"
+
+msgid "Close notification"
+msgstr "Закрыть уведомление"
+
+msgid "Close chat"
+msgstr "Закрыть чат"
+
+msgid "Invalid module."
+msgstr "Недействительный модуль."
+
+msgid "Allow customers to contact or place product enquiries through WhatsApp."
+msgstr "Позволить клиентам связываться или запрашивать продукты через WhatsApp."
+
+msgid "Chat Window"
+msgstr "Окно чата"
+
+msgid "Floating WhatsApp Button"
+msgstr "Плавающая кнопка WhatsApp"
+
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp button."
+msgstr ""
+"Настройте внешний вид, сообщение и положение вашей плавающей кнопки WhatsApp."
+
+msgid "Enable Floating Button"
+msgstr "Включить плавающую кнопку"
+
+msgid "WhatsApp Number"
+msgstr "Номер WhatsApp"
+
+msgid "Enter your WhatsApp number with country code."
+msgstr "Введите ваш номер WhatsApp с кодом страны."
+
+msgid "Default Message"
+msgstr "Сообщение по умолчанию"
+
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr "Это сообщение будет предварительно заполнено при открытии WhatsApp."
+
+msgid "You can use vars"
+msgstr "Вы можете использовать переменные"
+
+msgid "Click a variable to insert it into the message."
+msgstr "Нажмите на переменную, чтобы вставить ее в сообщение."
+
+msgid "Pre-filled text in the first message the user will send you."
+msgstr ""
+"Текст, который будет предварительно заполнен в первом сообщении, которое "
+"пользователь отправит вам."
+
+msgid "Floating Button Text"
+msgstr "Текст плавающей кнопки"
+
+msgid "Text displayed on the WhatsApp button."
+msgstr "Текст, отображаемый на кнопке WhatsApp."
+
+msgid "WhatsApp Icon"
+msgstr "Иконка WhatsApp"
+
+msgid "Default icon used for the WhatsApp button."
+msgstr "Иконка по умолчанию, используемая для кнопки WhatsApp."
+
+msgid "Default WhatsApp Icon"
+msgstr "Иконка WhatsApp по умолчанию"
+
+msgid "Used for the floating WhatsApp button."
+msgstr "Используется для плавающей кнопки WhatsApp."
+
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr "Текст, отображаемый, когда клиент наведет мышь на кнопку WhatsApp."
+
+msgid "Button Position"
+msgstr "Положение кнопки"
+
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "Выберите, где на сайте появится плавающая кнопка WhatsApp."
+
+msgid "Left"
+msgstr "Слева"
+
+msgid "Right"
+msgstr "Справа"
+
+msgid "Chat Window Settings"
+msgstr "Настройки окна чата"
+
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr ""
+"Настройте всплывающее окно чата, которое появляется перед открытием WhatsApp."
+
+msgid "Enable Chat Window"
+msgstr "Включить окно чата"
+
+msgid "Call to Action"
+msgstr "Призыв к действию"
+
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "Сообщение, отображаемое перед тем, как пользователь откроет WhatsApp."
+
+msgid "Hi! How can we help you today?"
+msgstr "Привет! Как мы можем помочь вам сегодня?"
+
+msgid "Define an attractive message that encourages users to contact you."
+msgstr ""
+"Определите привлекательное сообщение, которое побудит пользователей связаться с "
+"вами."
+
+msgid "Available variables:"
+msgstr "Доступные переменные:"
+
+msgid "Chat Button Text"
+msgstr "Текст кнопки чата"
+
+msgid "Text displayed on the Chat Window button."
+msgstr "Текст, отображаемый на кнопке Чат."
+
+msgid "User Approval"
+msgstr "Согласие пользователя"
+
+msgid "User approval is required before enabling the contact button."
+msgstr "Согласие пользователя требуется перед активацией кнопки контакта."
+
+msgid "Opt-in Text"
+msgstr "Текст согласия"
+
+msgid "I agree to be contacted through WhatsApp."
+msgstr "Я согласен на связь через WhatsApp."
+
+msgid "Add legal or consent information about how the user’s contact will be used."
+msgstr ""
+"Добавьте юридическую или согласительную информацию о том, как будет использоваться "
+"контакт пользователя."
+
+msgid "Auto Open"
+msgstr "Автооткрытие"
+
+msgid "Automatically show the Chat Window after a delay."
+msgstr "Автоматически показывать окно чата после задержки."
+
+msgid "Auto Open Delay"
+msgstr "Задержка автооткрытия"
+
+msgid "seconds"
+msgstr "секунд"
+
+msgid "Minimum Pages Visited"
+msgstr "Минимальное количество посещённых страниц"
+
+msgid "pages"
+msgstr "страницы"
+
+msgid "Notification Bubble"
+msgstr "Уведомляющий пузырь"
+
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "Показать уведомляющий пузырь рядом с кнопкой WhatsApp."
+
+msgid "Notification Text"
+msgstr "Текст уведомления"
+
+msgid "Text displayed inside the notification bubble."
+msgstr "Текст, отображаемый внутри уведомляющего пузыря."
+
+msgid "Display Delay"
+msgstr "Задержка отображения"
+
+msgid "Time before the notification bubble appears."
+msgstr "Время до появления уведомляющего пузыря."
+
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr "Выберите, где и на каких устройствах должна появляться кнопка WhatsApp."
+
+msgid "Show On"
+msgstr "Показать на"
+
+msgid "Product Pages"
+msgstr "Страницы продуктов"
+
+msgid "General Pages"
+msgstr "Общие страницы"
+
+msgid "Devices"
+msgstr "Устройства"
+
+msgid "Show on Mobile"
+msgstr "Показать на мобильных"
+
+msgid "Show on Desktop"
+msgstr "Показать на настольных"
+
+msgctxt "Order status"
+msgid "Draft"
+msgstr "Черновик"

@@ -1,309 +1,94 @@
 === ElevateStore for WooCommerce ===
 Contributors: westerndeal, abdullah17
-Tags: woocommerce, product code, barcode, product badges, duplicate orders
-Requires at least: 5.0
+Tags: woocommerce, product code, barcode, bulk edit, product badges
+Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-WooCommerce toolkit for product codes, barcode generation, product badges, duplicate orders, and essential store management tools.
+
+WooCommerce toolkit with product codes, barcodes, badges, delivery dates, invoices, cost and profit, bulk editing and WhatsApp chat.
 
 == Description ==
 
-ElevateStore for WooCommerce is a growing WooCommerce store management toolkit that adds product codes, barcode generation, product badges, order duplication, and other productivity features to your store.
-
-Manage custom product identifiers beyond the standard WooCommerce SKU, generate and print product barcodes, duplicate WooCommerce orders, and display customizable product badges — all from one plugin.
+ElevateStore for WooCommerce is a WooCommerce store management toolkit. Enable only the modules you need from WooCommerce > ElevateStore. Every module can be turned on or off on its own.
 
-ElevateStore is designed for WooCommerce store owners, administrators, warehouse teams, and developers who want practical tools to simplify everyday product and order management.
-
-ElevateStore also includes Delivery Date & Time Scheduling for configurable delivery and pickup dates, working days, date changes, quick delivery options, and supported store display locations.
-
-= WooCommerce Product Codes =
-
-Need a custom product identifier in addition to the standard WooCommerce SKU?
+= Product Codes =
 
-ElevateStore adds an independent Product Code system to WooCommerce. Create product codes manually or generate them automatically using configurable prefixes.
+A product identifier separate from the WooCommerce SKU, for Simple, Variable, Grouped and External products and for variations.
 
-Product codes can be used throughout your store, including product pages, cart, checkout, orders, emails, invoices, and the WooCommerce admin.
+* Add codes by hand or auto-generate them with product-type prefixes, including variations.
+* Bulk generate, bulk delete and bulk edit codes from the Products list (prefix and number per product, or fill all variations in sequence).
+* Search and filter products with or without a code. Duplicate codes are prevented and codes are validated.
+* Show codes on product pages, cart, checkout, order details, order emails, invoices and packing slips, and in a Products admin column. Field and column labels can be customized.
 
-Product Code Features
+= Barcode Generator =
 
-• Add custom product codes to WooCommerce products.
-• Automatically generate product codes.
-• Automatically generate codes for product variations.
-• Configure product-type based prefixes.
-• Support for Simple products.
-• Support for Variable products.
-• Support for individual Variations.
-• Support for Grouped products.
-• Support for External/Affiliate products.
-• Display product codes on product pages.
-• Display product codes in the cart.
-• Display product codes during checkout.
-• Display product codes in order details.
-• Display product codes in WooCommerce order emails.
-• Display product codes on invoices and packing slips.
-• Add a Product Code column to the WooCommerce Products admin screen.
-• Bulk generate product codes.
-• Bulk delete product codes.
-• Search WooCommerce products by product code.
-• Filter products with a Product Code.
-• Filter products without a Product Code.
-• Customize product code field labels.
-• Customize admin column labels.
-• Prevent duplicate product codes.
-• Validate product codes.
+* Barcodes from Product Codes for products and variations: Code 128, Code 39, EAN-13, EAN-8, UPC-A, UPC-E and QR Code.
+* Preview on product and variation edit screens. Show on product pages, admin orders, invoices and packing slips.
+* Bulk print barcode labels. Choose label text, type, human-readable text, product name and display locations.
 
-Product Codes work independently from WooCommerce SKUs, allowing you to keep your existing SKU structure while maintaining another identifier for internal operations, suppliers, warehouses, catalogs, or customer communication.
+= Product Badges =
 
-= WooCommerce Order Duplicator =
+* Manual badges (Sale, New, Featured, Bestseller, Low Stock, Out of Stock, Trending, Recently Added, custom text) and automatic badges based on product data, stock and sales. Each source can be switched on or off.
+* Text or image badges, built-in or uploaded images, custom designs chosen in the Product and Variation editor.
+* Control text and background color, design, size, position, animation and shadow.
+* Show on shop pages, category pages, single product pages and related products.
+* Schedule start and end date and time, following the WordPress timezone.
 
-Need to quickly copy or recreate an existing WooCommerce order?
+= Order Duplicator =
 
-The Order Duplicator lets administrators duplicate WooCommerce orders without manually entering the same customer, product, shipping, fee, or coupon information again.
+* Duplicate one or many orders from the Order Actions dropdown, the orders list or bulk actions.
+* Copy items and order data. Optionally copy notes, coupons, fees and shipping.
+* Choose the status of the copy: Draft, Pending payment or Processing.
 
-Order Duplication Features
+= Delivery & Pickup Scheduling =
 
-• Duplicate an order from the Order Actions dropdown.
-• Duplicate an order directly from the WooCommerce orders list.
-• Bulk duplicate multiple WooCommerce orders.
-• Copy order items and order information.
-• Optionally duplicate order notes.
-• Optionally duplicate coupons.
-• Optionally duplicate fees.
-• Optionally duplicate shipping information.
-• Choose the status assigned to duplicated orders.
-• Supports Draft status.
-• Supports Pending payment status.
-• Supports Processing status.
+* Processing days, shipping days and automatic delivery date calculation. Disable weekdays.
+* Interactive delivery date calendar. Let customers change the date and set how many previous days are allowed.
+* Pickup date scheduling, switched on separately. Customers choose Delivery or Pickup at checkout.
+* Quick Delivery options with charges.
+* Show dates in the product page, cart, checkout, My Account, order details, admin order, emails and invoice or packing slip.
 
-This can be useful when recreating customer orders, processing repeat orders, testing order workflows, or creating a new order based on an existing order.
+= WhatsApp Support =
 
-= WooCommerce Barcode Generator =
+* Floating WhatsApp button with number, label, tooltip and left or right position.
+* Optional chat window with custom message and button text, customer opt-in and approval, and automatic opening after a delay or a number of pages.
+* Notification bubble with custom text and delay.
+* Pre-filled message with the placeholders {SITE}, {TITLE}, {HOME}, {URL} and {HREF}.
+* Choose pages (product, shop, cart, checkout, general) and devices (mobile, desktop). Live preview in settings.
 
-Generate barcodes for WooCommerce products using your existing Product Codes.
+= PDF Invoices & Delivery Notes =
 
-ElevateStore includes a Product Barcode Generator that can create product barcodes and QR codes, display them on supported WooCommerce locations, and generate printable barcode labels.
+* Invoice and Delivery Note are enabled separately, each with its own title, number format and next number.
+* Choose which order, customer, address, payment, shipping and product table fields appear, including Product Code, Barcode and delivery date and time.
+* Store information, logo, color, footer, terms, return information, paper size and orientation, with live preview.
+* Download from the order screen, bulk generate from the orders list, and customer access in My Account.
+* Optional PDF email attachments: customer emails only, filter by order status, and download links in the email body.
+* PDFs for emails are temporary files and are cleaned up automatically.
 
-Supported Barcode Types
+= Product Cost Price & Profit =
 
-• Code 128.
-• Code 39.
-• EAN-13.
-• EAN-8.
-• UPC-A.
-• UPC-E.
-• QR Code.
+* Cost Price field (excluding tax) for products and variations, with a custom label and decimals. One cost can be set for all variations.
+* Live profit, margin and markup on the product screen, with a custom profit template and tax inclusion setting.
+* Edit cost in Quick Edit and Bulk Edit: set a value, or change by an amount or a percentage.
+* The cost is saved on each order item, so later cost changes never alter old orders. Show item cost, total cost and gross profit in orders and in the orders list.
+* WooCommerce Analytics: Cost, Profit and Margin in the Products, Categories, Orders and Revenue reports, summary cards and graph, with refunds included. Each report can be turned on or off, and Recalculate rebuilds the data.
+* Add stock box with a weighted-average cost formula you can customize and validate, a live preview, restock history with delete and CSV download, and support for variations.
 
-Barcode Features
+= Bulk Product Editor =
 
-• Automatically generate barcodes from product codes.
-• Generate barcodes for WooCommerce products.
-• Generate barcodes for product variations.
-• Preview barcodes on product edit screens.
-• Preview barcodes on variation edit screens.
-• Display barcodes on WooCommerce product pages.
-• Display barcodes in WooCommerce admin orders.
-• Display barcodes on invoices and packing slips.
-• Bulk print barcode labels.
-• Printable barcode label page.
+* One spreadsheet-style table for products and variations: edit name, image, status, categories, tags, brand, SKU, Product Code, prices, cost, tax class, stock, weight, dimensions, shipping class and descriptions.
+* Search by name, SKU or Product Code. Filter by category, type, status and stock level. Sort and choose columns (each user keeps their own).
+* Save all rows at once. Errors such as a duplicate SKU or a sale price above the regular price are highlighted, and unsaved changes are warned about.
+* Bulk Edit selected products or all filtered results: set a value, change by an amount or percentage, find and replace, add a prefix or suffix, copy one field to another, or clear Product Codes. Preview first, confirm, and large edits run in batches.
+* History tab with old and new value, reason, user and date, filters and a choice of date format. Undo a whole batch. Stock changes from orders, cancellations and refunds are recorded.
+* Low stock, Out of stock and In stock badges, low stock and out of stock email alerts, a dashboard widget and usage statistics.
+* Settings for columns, editable fields, page size, default sorting, batch size and who can edit (administrators, or administrators and shop managers).
 
-Barcode Customization
-
-Control how your WooCommerce barcodes appear with options for:
-
-• Barcode label.
-• Barcode type.
-• Human-readable text.
-• Product name.
-• Barcode display locations.
-
-= WooCommerce Product Badges =
-
-Highlight important products with customizable WooCommerce Product Badges.
-
-ElevateStore lets you manually assign badges or automatically display badges based on product information, stock levels, sales activity, and other conditions.
-
-Manual Product Badges
-
-Add badges to supported WooCommerce products.
-
-Available badge options include:
-
-• Sale.
-• New.
-• Featured.
-• Bestseller.
-• Low Stock.
-• Out of Stock.
-• Trending.
-• Recently Added.
-• Custom text.
-
-Automatic Product Badges
-
-Automatically display badges such as:
-
-• Sale.
-• New Arrival.
-• Featured.
-• Best Seller.
-• Low Stock.
-• Out of Stock.
-• Limited Stock.
-• Trending.
-• Recently Added.
-• Popular.
-
-Manual, automatic, custom-text, and dynamic badge sources can be enabled or disabled independently.
-
-Product Badge Display Locations
-
-Choose where WooCommerce product badges appear:
-
-• Shop pages.
-• Product category pages.
-• Single product pages.
-• Related products.
-
-Badge Design & Appearance
-
-Customize product badges with controls for:
-
-• Badge text.
-• Text color.
-• Background color.
-• Badge design.
-• Badge size.
-• Position.
-• Animation.
-• Shadow.
-
-Text Badges and Image Badges
-
-• Support text badges and image badges.
-• Use built-in badge images.
-• Upload custom badge images.
-• Replace or remove custom badge images.
-• Use automatic badge images for supported badge rules.
-
-Custom Badge Designs
-
-• Select custom badge designs directly from the Product and Variation editor.
-• Use the Badge Design grid to choose a design.
-• Save custom badge design selections for products and variations.
-• Render the selected design on the frontend.
-
-Badge Scheduling
-
-• Enable or disable badge scheduling.
-• Configure Start Date and Start Time.
-• Configure End Date and End Time.
-• Badge scheduling follows the WordPress site timezone.
-• View the configured timezone and current time.
-• Automatically activate and expire badges according to the configured schedule.
-
-= WooCommerce Delivery Date & Time Scheduling =
-
-Give customers more control over when they receive or collect their orders with flexible Delivery Date & Time Scheduling.
-
-ElevateStore allows store owners to configure delivery and pickup scheduling directly from WooCommerce settings. Customers can select an available delivery or pickup date during checkout, while store administrators can control processing time, shipping time, disabled weekdays, date changes, quick delivery options, and display locations.
-
-Delivery & Pickup Scheduling Features
-
-• Enable or disable Delivery Date & Time Scheduling.
-• Configure processing days for order preparation.
-• Configure shipping days for delivery calculation.
-• Automatically calculate the available delivery date.
-• Configure disabled weekdays.
-• Allow customers to change their delivery date.
-• Configure the allowed previous delivery days.
-• Display an interactive delivery date calendar.
-• Show the selected delivery date in the order summary.
-• Add Pickup Date & Time Scheduling.
-• Enable or disable pickup scheduling independently.
-• Allow customers to select a pickup date.
-• Allow customers to change the selected pickup date.
-• Support Delivery and Pickup selection during checkout.
-• Support Quick Delivery options.
-• Configure multiple Quick Delivery options.
-• Configure Quick Delivery charges.
-• Display delivery and pickup information in supported store locations.
-
-Delivery & Pickup Display Locations
-
-• Product Page.
-• Cart Page.
-• Checkout Page.
-• My Account Page.
-• Order Details.
-• Admin Order.
-• Email.
-• Invoice / Packing Slip.
-
-= Plugin Settings =
-
-ElevateStore provides a central settings page for configuring its WooCommerce management modules.
-
-The plugin also provides a Settings link directly from the active plugin row on the WordPress Plugins page for quick access to the ElevateStore settings page.
-
-= Why ElevateStore for WooCommerce? =
-
-WooCommerce provides the essential features needed to run an online store, but many stores need additional tools for everyday product and order management.
-
-Installing a separate plugin for every small store-management task can add unnecessary complexity.
-
-ElevateStore brings multiple practical WooCommerce tools together in one plugin.
-
-Use ElevateStore to:
-
-• Create product identifiers separate from WooCommerce SKU.
-• Generate and manage product barcodes.
-• Print barcode labels.
-• Duplicate existing WooCommerce orders.
-• Highlight products with customizable badges.
-• Improve product and order management workflows.
-• Reduce repetitive WooCommerce administration tasks.
-
-ElevateStore is built as a growing WooCommerce toolkit, allowing additional store-management features to be added while keeping related functionality in one place.
-
-= Who Is ElevateStore For? =
-
-ElevateStore can be useful for:
-
-• WooCommerce store owners.
-• Store administrators.
-• eCommerce managers.
-• Warehouse teams.
-• Inventory managers.
-• Retail businesses.
-• Wholesale stores.
-• Stores managing large product catalogs.
-• Developers managing WooCommerce stores for clients.
-
-Whether you need custom product codes, printable barcodes, faster order duplication, or flexible product badges, ElevateStore provides these tools from one WooCommerce plugin.
-
-= Why use this plugin? =
-
-Running a WooCommerce store often requires multiple plugins for product identification, order management, barcode generation, and product promotions. Managing several plugins increases complexity, affects performance, and makes store administration more difficult.
-
-ElevateStore for WooCommerce brings these essential store management tools together in one lightweight WooCommerce plugin.
-
-Whether you need custom product codes for inventory, duplicate customer orders in a few clicks, generate printable product barcodes, or highlight products with attractive badges, ElevateStore helps streamline your daily WooCommerce workflow.
-
-= Benefits =
-
-* Manage product codes independently from WooCommerce SKUs.
-* Duplicate WooCommerce orders quickly without recreating them manually.
-* Generate and print product barcodes for inventory and retail operations.
-* Increase product visibility with customizable badges.
-* Reduce repetitive admin tasks and improve productivity.
-* Configure each feature independently from a single settings page.
-* Designed to grow with new WooCommerce management tools in future releases.
-
-ElevateStore is built for WooCommerce store owners, warehouse teams, wholesalers, retailers, and developers who want practical tools to simplify product and order management while keeping their store organized and efficient.
+Quick start: activate the plugin, open WooCommerce > ElevateStore, turn on a module, configure it and save. Test a feature on a product, order or checkout before using it on live customer orders.
 
 == Installation ==
 
@@ -314,6 +99,8 @@ ElevateStore is built for WooCommerce store owners, warehouse teams, wholesalers
 5. Configure your settings.
 
 == Frequently Asked Questions ==
+
+Before using a feature, enable it in WooCommerce > ElevateStore and save its settings. If a feature does not appear where expected, check both its main toggle and its display-location settings.
 
 = Does this replace WooCommerce SKU? =
 
@@ -330,6 +117,10 @@ Yes. Auto-generation can be enabled from plugin settings.
 = Can I bulk generate product codes? =
 
 Yes. Bulk actions are available in the WooCommerce products list.
+
+= Can I bulk edit product codes, including variations? =
+
+Yes. Select products in the WooCommerce Products list, choose Bulk actions > Edit, and enter a prefix and number for each product. For a variable product you can edit its own code and the code of each variation, or fill all variations in sequence from one starting number.
 
 = Can I search products by product code? =
 
@@ -375,6 +166,55 @@ Yes. Customers can select the available Delivery or Pickup option during checkou
 
 Yes. Quick Delivery options can be configured from the Delivery Date & Time settings.
 
+= Does ElevateStore include WhatsApp chat for WooCommerce? =
+
+Yes. Enable WhatsApp Support in WooCommerce > ElevateStore to add a floating WhatsApp button and optional chat window. You can configure your WhatsApp number, pre-filled message, button label, tooltip, position, notification bubble, and chat-window behavior.
+
+= Can I choose where the WhatsApp button appears? =
+
+Yes. You can configure visibility on product pages, the shop page, cart, checkout, and general pages. Separate controls are available for mobile and desktop devices.
+
+= Can I customize the WhatsApp message? =
+
+Yes. Set a default message that is pre-filled when customers open WhatsApp. Supported placeholders can insert your site name, current page title, home page address, or current page URL.
+
+= Can the WhatsApp chat window open automatically? =
+
+Yes. You can enable automatic opening and configure its delay and the minimum number of pages a visitor must view. This behavior is optional.
+
+= Does ElevateStore generate invoice and delivery note PDFs? =
+
+Yes. Enable the Invoice & Delivery Note module, then enable Invoice and/or Delivery Note separately. Supported WooCommerce orders can then use the configured PDF documents.
+
+= Why is a barcode or Product Code missing from an invoice? =
+
+For fields supported by the invoice template, check that the Invoice & Delivery Note module and Invoice document are enabled. Then enable the Product Code or Product Barcode module, turn on its Invoice / Packing Slip display location, and enable the field in the invoice settings. The fields available on the Delivery Note can differ from those available on the Invoice.
+
+= Why is the delivery date or time missing from an invoice or delivery note? =
+
+Enable Delivery Date & Time Scheduling and delivery-date scheduling, turn on its Invoice / Packing Slip display location, and enable the delivery date/time option in the document settings. The document itself must also be enabled.
+
+= Can I attach invoice and delivery note PDFs to WooCommerce emails? =
+
+Yes. Go to WooCommerce > ElevateStore > Invoice & Delivery Note, enable the Invoice PDF and/or Delivery Note PDF option in Email Attachments, and save the settings. The main module and the corresponding document must also be enabled. Temporary email PDF files are stored in `wp-content/uploads/esfw-email-pdfs/` when writable and old files are cleaned when the PDF generation cleanup next runs.
+
+= Are generated PDF files permanently saved? =
+
+No. The plugin stores document details in a custom database table, but email attachment PDFs are temporary files. Normal invoice and delivery note viewing does not mean a permanent PDF archive is created. Keep separate backups if permanent document retention is required.
+
+= Can PDF attachments be sent only to customers? =
+
+Yes. Enable Customer emails only to exclude admin and other internal emails.
+
+= Can PDF attachments depend on order status? =
+
+Yes. Select one or more order statuses in Email Attachments. If no status is selected, attachments are not restricted by status.
+
+= Are email download links the same as PDF attachments? =
+
+No. Download links appear in the email body. PDF attachment settings control the actual PDF files attached to the email.
+
+
 == Screenshots ==
 
 1. Plugin settings page
@@ -391,8 +231,39 @@ Yes. Quick Delivery options can be configured from the Delivery Date & Time sett
 12. Delivery and Pickup selector during checkout
 13. Quick Delivery settings
 14. Delivery and Pickup information in order summary
+15. WhatsApp Support settings and floating button
+16. WhatsApp Chat Window and live preview
 
 == Changelog ==
+
+= 1.0.6 = 12 December 2026
+
+* Added: Invoice and Delivery Note PDF generation with separate document settings.
+* Added: Invoice and Delivery Note number formats, display options, live preview, and PDF download support.
+* Added: Optional PDF email attachments with customer-email-only control, order-status filtering, and email download links.
+* Added: Multiple language translation support for improved plugin accessibility.
+* Improved: Delivery note Product Code display now respects its own document setting and the Product Code module/display-location settings.
+* Updated: Documentation for Invoice & Delivery Note display requirements and PDF email attachment behavior.
+* Added: Product Cost Price module with a Cost Price field, live profit overview, variation cost, and Quick Edit and Bulk Edit support.
+* Added: Order item cost and profit information in WooCommerce orders.
+* Added: Cost, Profit and Margin columns, summary cards and totals in WooCommerce Analytics (Products, Categories, Orders and Revenue).
+* Added: Stock Management with an Add stock box, automatic cost recalculation, and a customizable cost formula.
+* Added: Cost formula validation. A wrong formula is not saved.
+* Added: Live Cost Price preview and formula tooltip while adding stock.
+* Added: Restock history with scroll, delete and CSV download.
+* Added: Bulk Edit for Product Codes in the WooCommerce Products list.
+* Added: Bulk Edit support for Simple, Variable, Grouped and External products.
+* Added: Bulk Edit of variation codes for Variable products, with a helper row to fill all variations in sequence.
+* Added: Live preview and duplicate code warning in the Bulk Edit panel.
+* Improved: Plugin data is removed on uninstall.
+* Added: Bulk Product Editor module to edit many products in one table, with search, filters, sorting and a choice of columns.
+* Added: Inline editing of products and variations with Save all changes, and highlighted rows for errors such as a duplicate SKU.
+* Added: Bulk Edit with preview and confirmation: set a value, increase or decrease by an amount or percentage, find and replace, prefix or suffix, copy a field, and clear Product Codes.
+* Added: History tab that records every change with old value, new value, reason, user and date, with a choice of date format.
+* Added: Undo batch to restore the old values of a whole bulk edit or save.
+* Added: Stock changes from orders, cancellations and refunds are recorded in History.
+* Added: Low stock and out of stock email alerts, and a dashboard widget for low and out of stock products.
+* Added: Settings for columns, editable fields, products per page, default sorting and who can edit.
 
 = 1.0.5 = 26 September 2026
 
@@ -436,7 +307,7 @@ Yes. Quick Delivery options can be configured from the Delivery Date & Time sett
 * Changed: Badge Scheduling status now uses Enable and Disable options.
 * Added: A timezone notice showing the configured WordPress timezone and current time.
 * Removed: Search Results, Upsells, and Cross-sells from the supported Product Badge display locations.
-* Changed: Badge preview images are no longer displayed on Product or Variation edit screens                                                      ; badges are rendered on the frontend.
+* Changed: Badge preview images are no longer displayed on Product or Variation edit screens; badges are rendered on the frontend.
 
 = 1.0.3 = 1 August 2026
 

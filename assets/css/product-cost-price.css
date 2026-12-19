@@ -1,0 +1,799 @@
+
+/* Product Cost Price - General Settings */
+
+#cost-general-settings .esfw-cost-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+#cost-general-settings .esfw-cost-section > .esfw-settings-box {
+    padding: 22px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+#cost-general-settings .esfw-cost-section h4.heading-three {
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeef2;
+    color: #25253b;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#cost-general-settings .esfw-cost-setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+#cost-general-settings .esfw-cost-setting-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#cost-general-settings .esfw-cost-setting-row > label:first-child {
+    color: #343444;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#cost-general-settings .esfw-cost-setting-row input[type="text"] {
+    width: 300px;
+    max-width: 100%;
+    min-height: 40px;
+    padding: 8px 12px;
+    border: 1px solid #dcdcE3;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+
+/* Profit HTML Template - Responsive Layout */
+
+#cost-general-settings .esfw-profit-template-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+#cost-general-settings .esfw-profit-template-row > label:first-child {
+    flex: 0 1 200px;
+    width: auto;
+    min-width: 0;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+
+#cost-general-settings .esfw-profit-template-fields {
+    flex: 1 1 300px;
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    margin-left: 0;
+    position: static;
+}
+
+#cost-general-settings .esfw-profit-template-label {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+#cost-general-settings .esfw-profit-template-fields {
+    flex: 0 0 300px;
+    width: 300px;
+    max-width: 100%;
+    min-width: 0;
+    margin-left: auto;
+}
+
+#cost-general-settings .esfw-profit-template-label {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+
+#cost-general-settings
+#esfw-profit-html-template {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 40px;
+    box-sizing: border-box;
+}
+#cost-general-settings .esfw-profit-placeholder-area {
+    display: none;
+    margin-top: 8px;
+}
+#cost-general-settings .esfw-profit-placeholder-heading {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 5px;
+    color: #343444;
+    font-size: 12px;
+}
+
+
+#cost-general-settings .esfw-profit-placeholder-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+}
+
+#cost-general-settings .esfw-profit-placeholder {
+    appearance: none;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #7c3aed;
+    font-size: 12px;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+#cost-general-settings .esfw-profit-placeholder:hover {
+    color: #5b21b6;
+    text-decoration: underline;
+}
+
+#cost-general-settings
+.esfw-profit-calculation-settings select {
+    width: 300px;
+    max-width: 100%;
+    min-height: 40px;
+    border: 1px solid #dcdce3;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    #cost-general-settings .esfw-profit-template-row
+    > label:first-child {
+        flex-basis: auto;
+        padding-top: 0;
+    }
+
+    #cost-general-settings .esfw-profit-template-label {
+        max-width: 100%;
+    }
+
+    #cost-general-settings
+    .esfw-profit-calculation-settings select {
+        width: 100%;
+    }
+}
+
+
+#cost-general-settings .esfw-cost-setting-row input[type="text"]:focus {
+    border-color: #8b5cf6;
+    outline: 2px solid rgba(139, 92, 246, 0.12);
+}
+
+/* Responsive Profit HTML Template - Keep label and field in one row */
+
+#cost-general-settings .esfw-profit-template-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+#cost-general-settings .esfw-profit-template-row > label:first-child {
+    flex: 0 0 165px;
+    width: 165px;
+    min-width: 0;
+    padding-top: 0;
+}
+
+#cost-general-settings .esfw-profit-template-fields {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    margin-left: 0;
+    position: static;
+}
+
+#cost-general-settings #esfw-profit-html-template {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    #cost-general-settings .esfw-profit-template-row {
+        flex-wrap: wrap;
+    }
+
+    #cost-general-settings .esfw-profit-template-row > label:first-child,
+    #cost-general-settings .esfw-profit-template-fields {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    #cost-general-settings .esfw-cost-section > .esfw-settings-box {
+        padding: 16px;
+    }
+
+    #cost-general-settings .esfw-cost-setting-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #cost-general-settings .esfw-cost-setting-row input[type="text"] {
+        width: 100%;
+    }
+}
+
+/* Product Cost Price - Order Settings */
+
+#cost-order-settings .esfw-cost-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+#cost-order-settings .esfw-cost-section > .esfw-settings-box {
+    padding: 22px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+#cost-order-settings .esfw-cost-section h4.heading-three {
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeef2;
+    color: #25253b;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#cost-order-settings .esfw-cost-setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+#cost-order-settings .esfw-cost-setting-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#cost-order-settings .esfw-cost-setting-row > label:first-child {
+    color: #343444;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    #cost-order-settings .esfw-cost-section > .esfw-settings-box {
+        padding: 16px;
+    }
+
+    #cost-order-settings .esfw-cost-setting-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+/* Product Cost Price - Analytics Settings */
+
+#cost-analytics-settings .esfw-cost-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+#cost-analytics-settings .esfw-cost-section > .esfw-settings-box {
+    padding: 22px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+#cost-analytics-settings .esfw-cost-section h4.heading-three {
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeef2;
+    color: #25253b;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#cost-analytics-settings .esfw-cost-setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+#cost-analytics-settings .esfw-cost-setting-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#cost-analytics-settings .esfw-cost-setting-row > label:first-child {
+    color: #343444;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    #cost-analytics-settings .esfw-cost-section > .esfw-settings-box {
+        padding: 16px;
+    }
+
+    #cost-analytics-settings .esfw-cost-setting-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+
+
+/* Product Cost Price - Live Preview */
+
+#esfw-profit-live-preview.esfw-profit-preview {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 12px 0 0;
+    padding: 16px 20px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    color: #18181b;
+}
+
+/* Profitability Overview heading */
+
+#esfw-profit-live-preview .esfw-profit-preview-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 15px;
+    font-weight: 600;
+}
+/* Common Heading Icon Style */
+#esfw-profit-live-preview .esfw-profit-preview-heading > .dashicons {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Profit Icon - Purple */
+#esfw-profit-live-preview .esfw-profit-preview-heading > .dashicons-chart-bar {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+/* Loss Icon - Red */
+#esfw-profit-live-preview .esfw-profit-preview-heading > .dashicons-arrow-down-alt {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Break-even Icon - Blue */
+#esfw-profit-live-preview .esfw-profit-preview-heading > .dashicons-chart-pie {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+/* Live status label */
+#esfw-profit-live-preview .esfw-profit-preview-live {
+    margin-left: auto;
+    padding: 4px 9px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 600;
+}
+/* Profit, margin and markup rows */
+#esfw-profit-live-preview .esfw-profit-preview-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 0;
+    margin: 0;
+    padding: 9px 0;
+}
+/* Row labels */
+#esfw-profit-live-preview .esfw-profit-preview-label {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    color: #475569;
+    font-size: 14px;
+}
+/* All values in black */
+#esfw-profit-live-preview .esfw-profit-preview-value {
+    flex: 0 1 auto;
+    min-width: 0;
+    color: #18181b;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+/* Responsive layout */
+@media (max-width: 600px) {
+    #esfw-profit-live-preview.esfw-profit-preview {
+        padding: 12px;
+    }
+    #esfw-profit-live-preview .esfw-profit-preview-row {
+        gap: 8px;
+    }
+    #esfw-profit-live-preview .esfw-profit-preview-value {
+        font-size: 13px;
+    }
+}
+
+/* Product Cost Price - Variation Profit Preview (slim strip) */
+
+.esfw-variation-profit-preview {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    width: 100%;
+    margin: 10px 0 6px;
+    padding: 9px 10px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #6d28d9;
+    border-radius: 8px;
+    color: #18181b;
+    font-size: 12px;
+}
+
+.esfw-variation-profit-preview .esfw-profit-preview-heading {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.esfw-variation-profit-preview .esfw-profit-preview-heading > .dashicons {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.esfw-variation-profit-preview .esfw-profit-preview-heading > .dashicons-chart-bar {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.esfw-variation-profit-preview .esfw-profit-preview-heading > .dashicons-arrow-down-alt {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.esfw-variation-profit-preview .esfw-profit-preview-heading > .dashicons-chart-pie {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.esfw-variation-profit-preview .esfw-vs-item {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+    padding-left: 8px;
+    border-left: 1px solid #e5e7eb;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.esfw-variation-profit-preview .esfw-vs-item b {
+    color: #18181b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.esfw-variation-profit-preview .esfw-vs-live {
+    margin-left: auto;
+    padding: 2px 9px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .esfw-variation-profit-preview .esfw-vs-item {
+        padding-left: 0;
+        border-left: 0;
+    }
+}
+/* ------------------------------------------------------------------
+ * Product Cost Price - Stock Management (General Settings tab)
+ * ----------------------------------------------------------------*/
+
+#cost-general-settings .esfw-stock-settings .esfw-stock-intro {
+    margin: -2px 0 4px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+/* Label on the left, small grey help text under it. */
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-info {
+    flex: 1;
+    min-width: 0;
+}
+
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-info > label {
+    display: block;
+    color: #343444;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-desc {
+    margin: 3px 0 0;
+    color: #6b7280;
+    font-size: 12.5px;
+    line-height: 1.5;
+}
+
+/* Dropdowns: same size as the other settings. */
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-row select,
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-row input[type="text"] {
+    box-sizing: border-box;
+}
+
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-row select {
+    width: 300px;
+    max-width: 100%;
+    min-height: 40px;
+    border: 1px solid #dcdce3;
+    border-radius: 8px;
+}
+
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-row select:focus {
+    border-color: #8b5cf6;
+    outline: 2px solid rgba(139, 92, 246, 0.12);
+    box-shadow: none;
+}
+
+/* Cost Calculation Expression: full width row, the long text fits. */
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-row--stack {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+#cost-general-settings .esfw-stock-settings .esfw-cost-setting-row--stack input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+}
+
+/* Placeholder pills. */
+#cost-general-settings .esfw-stock-placeholders {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+}
+
+#cost-general-settings .esfw-stock-placeholders-label {
+    margin-right: 2px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+#cost-general-settings button.esfw-stock-placeholder {
+    appearance: none;
+    padding: 2px 10px;
+    border: 1px solid #e4defc;
+    border-radius: 999px;
+    background: #f5f3ff;
+    color: #6d28d9;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    line-height: 1.7;
+    cursor: pointer;
+}
+
+#cost-general-settings button.esfw-stock-placeholder:hover {
+    border-color: #c4b5fd;
+    background: #ede9fe;
+}
+
+/* Options are dimmed while "Add Stock" is off. */
+#cost-general-settings .esfw-stock-options {
+    transition: opacity 0.15s ease;
+}
+
+
+@media (max-width: 600px) {
+    #cost-general-settings .esfw-stock-settings .esfw-cost-setting-row select {
+        width: 100%;
+    }
+}
+
+/* Add Stock (product edit page) */
+.esfw-stock-add-box {
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px solid #eeeef2;
+}
+
+.esfw-stock-add-box .esfw-stock-history-title {
+    margin: 8px 12px 4px !important;
+    padding: 0 !important;
+}
+
+.esfw-stock-add-box table.esfw-stock-history {
+    width: calc(100% - 24px);
+    margin: 0 12px 12px;
+}
+/* Product edit page: "Add stock" box. */
+#esfw-add-stock .inside { margin: 0; padding: 0; }
+#esfw-add-stock .esfw-as-table { width: 100%; border-collapse: collapse; }
+#esfw-add-stock .esfw-as-table td { padding: 8px 10px; border-bottom: 1px solid #dcdcde; vertical-align: middle; }
+#esfw-add-stock .esfw-as-table td:first-child { width: 38%; background: #f6f7f7; color: #50575e; }
+#esfw-add-stock .esfw-as-table input { width: 100%; box-sizing: border-box; }
+#esfw-add-stock .esfw-add-stock-hint { margin: 0; padding: 8px 10px; background: #fcf9e8; border-bottom: 1px solid #dcdcde; }
+#esfw-add-stock .esfw-as-history { margin: 0; }
+#esfw-add-stock .esfw-as-history summary { cursor: pointer; padding: 8px 10px; }
+#esfw-add-stock .esfw-as-history table { width: 100%; border-collapse: collapse; }
+#esfw-add-stock .esfw-as-history th,
+#esfw-add-stock .esfw-as-history td { padding: 8px 10px; text-align: left; border-top: 1px solid #dcdcde; }
+#esfw-add-stock .esfw-as-history th { background: #f6f7f7; font-weight: 500; }
+/* Add stock box: scrolling history (about 5 rows) and delete button. */
+#esfw-add-stock .esfw-as-scroll { max-height: 225px; overflow-y: auto; }
+#esfw-add-stock .esfw-as-history th { position: sticky; top: 0; z-index: 1; }
+#esfw-add-stock .esfw-as-delete { background: none; border: 0; padding: 0; cursor: pointer; color: #50575e; }
+#esfw-add-stock .esfw-as-delete:hover { color: #b32d2e; }
+/* Add stock box: light, thin scrollbar for the history list. */
+#esfw-add-stock .esfw-as-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #c3c4c7 transparent;
+}
+#esfw-add-stock .esfw-as-scroll::-webkit-scrollbar { width: 6px; }
+#esfw-add-stock .esfw-as-scroll::-webkit-scrollbar-track { background: transparent; }
+#esfw-add-stock .esfw-as-scroll::-webkit-scrollbar-thumb { background: #dcdcde; border-radius: 3px; }
+#esfw-add-stock .esfw-as-scroll::-webkit-scrollbar-thumb:hover { background: #c3c4c7; }
+
+/* Add stock box: download (CSV) icon on the right of the History heading. */
+#esfw-add-stock .esfw-as-download { float: right; color: #50575e; text-decoration: none; line-height: 1; }
+#esfw-add-stock .esfw-as-download:hover { color: #2271b1; }
+#esfw-add-stock .esfw-as-download svg { display: block; }
+#esfw-add-stock .esfw-as-download:focus { outline: none; box-shadow: none; }
+#esfw-add-stock .esfw-as-download:focus-visible { outline: 1px solid #2271b1; outline-offset: 2px; }
+
+/* Medium tooltips: width is set by JS (cost-price.js) from the free space on the right. */
+.esfw-admin-wrap .tooltip[data-tooltip-length="medium"]:after {
+  width: var(--esfw-tip-width, 250px);
+  padding: 12px 14px;
+}
+/* Products list: Cost / Gross Profit / Profit Margin columns */
+@media (min-width: 783px) {
+    .post-type-product .wp-list-table {
+        table-layout: auto;
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .post-type-product .wp-list-table th,
+    .post-type-product .wp-list-table td {
+        word-break: normal;
+        overflow-wrap: normal;
+        hyphens: none;
+    }
+}
+#cost-order-settings .esfw-cost-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeef2;
+}
+
+#cost-order-settings .esfw-cost-card-head h4.heading-three {
+    margin: 0;
+    padding: 0;
+    border-bottom: 0;
+}
+/* Mobile: toggle-only rows stay in one line (label left, toggle right) */
+@media (max-width: 600px) {
+    #cost-order-settings .esfw-cost-setting-row,
+    #cost-analytics-settings .esfw-cost-setting-row,
+    #cost-general-settings .esfw-cost-setting-row:has(> .esfw-switch) {
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+}
+
+/* Heading toggles never shrink or wrap */
+.esfw-cost-card-head .esfw-switch,
+.esfw-cost-general-head .esfw-switch {
+    flex-shrink: 0;
+}
+
+/* Settings rows: label stays on one line (so the ? icon and tooltip stay beside it),
+   and the field uses the remaining space instead of a fixed 300px. */
+.esfw-admin-wrap #cost-general-settings .esfw-cost-setting-row:not(.esfw-cost-setting-row--stack) > label:first-child {
+    flex: 0 0 auto;
+    min-width: 150px;
+    white-space: nowrap;
+}
+
+.esfw-admin-wrap #cost-general-settings .esfw-cost-setting-row:not(.esfw-cost-setting-row--stack) select,
+.esfw-admin-wrap #cost-general-settings .esfw-cost-setting-row:not(.esfw-cost-setting-row--stack) input[type="text"] {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    max-width: 300px;
+}
+#cost-general-settings #esfw-profit-html-template.esfw-field-invalid {
+    border-color: #f87171;
+    box-shadow: none;
+}
+
+#cost-general-settings #esfw-profit-html-template.esfw-field-invalid:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.25);
+}
+
+.esfw-profit-template-row .esfw-field-error {
+    margin: 6px 0 0;
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 600;
+}

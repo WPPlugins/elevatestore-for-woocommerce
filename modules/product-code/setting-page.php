@@ -24,6 +24,8 @@ $esfw_show_product_code_invoice = get_option('esfw_show_product_code_invoice', '
 $esfw_field_title  = get_option('esfw_field_title', 'Product Code');
 $esfw_column_title = get_option('esfw_column_title', 'Product Code');
 $esfw_show_bulk_code_actions = get_option('esfw_show_bulk_code_actions', 'yes');
+$esfw_bulk_edit_product_code = get_option('esfw_bulk_edit_product_code', 'yes');
+$esfw_bulk_code_case = get_option('esfw_bulk_code_case', 'keep');
 
 ?>
 
@@ -310,6 +312,53 @@ $esfw_show_bulk_code_actions = get_option('esfw_show_bulk_code_actions', 'yes');
             </div>
         </div>
 
+        <!-- Bulk Edit Product Code -->
+        <div class="esfw-setting-row esfw-master-toggle">
+            <div class="esfw-setting-toggle">
+                <label>
+                    <?php esc_html_e('Enable Bulk Edit for Product Code', 'elevatestore-for-woocommerce'); ?>
+                    <span
+                        class="tooltip"
+                        data-tooltip="<?php echo esc_attr__('Adds a Product Code section to the WooCommerce Bulk Edit panel on the Products page, so you can change the prefix or number of the selected products.', 'elevatestore-for-woocommerce'); ?>"
+                        data-tooltip-pos="right"
+                        data-tooltip-length="medium">
+                        <span class="dashicons dashicons-editor-help help-icon"></span>
+                    </span>
+                </label>
+
+                <label class="esfw-switch">
+                    <input
+                        type="checkbox"
+                        name="esfw_bulk_edit_product_code"
+                        <?php checked($esfw_bulk_edit_product_code, 'yes'); ?>>
+                    <span class="esfw-slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="esfw-setting-row" id="esfw-bulk-code-case-field">
+            <label>
+                <?php esc_html_e('Bulk Edit Code Letter Case', 'elevatestore-for-woocommerce'); ?>
+                <span
+                    class="tooltip"
+                    data-tooltip="<?php echo esc_attr__('Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns item-243 into ITEM-243.', 'elevatestore-for-woocommerce'); ?>"
+                    data-tooltip-pos="right"
+                    data-tooltip-length="medium">
+                    <span class="dashicons dashicons-editor-help help-icon"></span>
+                </span>
+            </label>
+            <select name="esfw_bulk_code_case" class="regular-text">
+                <option value="keep" <?php selected($esfw_bulk_code_case, 'keep'); ?>>
+                    <?php esc_html_e('Keep as typed', 'elevatestore-for-woocommerce'); ?>
+                </option>
+                <option value="upper" <?php selected($esfw_bulk_code_case, 'upper'); ?>>
+                    <?php esc_html_e('UPPERCASE', 'elevatestore-for-woocommerce'); ?>
+                </option>
+                <option value="lower" <?php selected($esfw_bulk_code_case, 'lower'); ?>>
+                    <?php esc_html_e('lowercase', 'elevatestore-for-woocommerce'); ?>
+                </option>
+            </select>
+        </div>
     </div>
 
     <!-- Display Settings -->

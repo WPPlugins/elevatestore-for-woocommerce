@@ -4,12 +4,13 @@
  * Plugin Name: ElevateStore for WooCommerce
  * Plugin URI: https://www.westerndeal.com/
  * Description: Enhance your WooCommerce store with additional features.
- * Version: 1.0.5
+ * Version: 1.0.6
  * Author: westerndeal
  * Author URI: https://www.westerndeal.com/
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: elevatestore-for-woocommerce
+ * Domain Path: /languages
  * Requires Plugins: woocommerce
  */
 
@@ -17,9 +18,27 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('ESFW_VERSION', '1.0.5');
+define('ESFW_VERSION', '1.0.6');
 define('ESFW_PATH', plugin_dir_path(__FILE__));
 define('ESFW_URL', plugin_dir_url(__FILE__));
+
+add_action('init', 'esfw_load_textdomain');
+
+function esfw_load_textdomain()
+{
+    // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- ZIP installs outside WordPress.org need this.
+    load_plugin_textdomain(
+        'elevatestore-for-woocommerce',
+        false,
+        dirname(plugin_basename(__FILE__)) . '/languages'
+    );
+}
+
+$esfw_pdf_autoload = ESFW_PATH . 'modules/invoice-delivery-note/lib/autoload.php';
+
+if (file_exists($esfw_pdf_autoload)) {
+    require_once $esfw_pdf_autoload;
+}
 
 add_action('before_woocommerce_init', 'esfw_declare_hpos_compatibility');
 
@@ -94,7 +113,6 @@ function esfw_init()
  * tables such as the one added for the Product Badge module.
  * @since 1.0.3
  */
-
 function esfw_maybe_upgrade()
 {
     global $wpdb;
@@ -103,19 +121,26 @@ function esfw_maybe_upgrade()
 
     $badges_table_name = $wpdb->prefix . 'esfw_product_badges';
     $delivery_datetime_table_name = $wpdb->prefix . 'esfw_delivery_datetime';
+    $invoice_delivery_note_table_name = $wpdb->prefix . 'esfw_invoice_delivery_note';
+    $bpe_history_table_name = $wpdb->prefix . 'esfw_bpe_history';
 
     $installed_version = get_option('esfw_version', '0');
 
+    /*
+     * Run table creation when the plugin version changes.
+     * This allows existing installations to receive new tables.
+     */
     if (version_compare($installed_version, ESFW_VERSION, '<')) {
-
-        require_once ESFW_PATH . 'includes/class-install.php';
 
         ESFW_Install::create_tables();
 
         update_option('esfw_version', ESFW_VERSION);
     }
 
-    // Check if Product Badges table exists.
+    /*
+     * Check if Product Badges table exists.
+     */
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Checks whether the plugin's own table exists; no WordPress API exists for this.
     $badges_exists = $wpdb->get_var(
         $wpdb->prepare(
             "SHOW TABLES LIKE %s",
@@ -123,7 +148,10 @@ function esfw_maybe_upgrade()
         )
     );
 
-    // Check if Delivery & Pickup Date/Time table exists.
+    /*
+     * Check if Delivery & Pickup Date/Time table exists.
+     */
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Checks whether the plugin's own table exists; no WordPress API exists for this.
     $datetime_exists = $wpdb->get_var(
         $wpdb->prepare(
             "SHOW TABLES LIKE %s",
@@ -131,15 +159,45 @@ function esfw_maybe_upgrade()
         )
     );
 
-    // Create all plugin tables if any required table is missing.
+    /*
+     * Check if Invoice/Delivery Note table exists.
+     */
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Checks whether the plugin's own table exists; no WordPress API exists for this.
+    $invoice_delivery_note_exists = $wpdb->get_var(
+        $wpdb->prepare(
+            "SHOW TABLES LIKE %s",
+            $invoice_delivery_note_table_name
+        )
+    );
+
+    /*
+     * Check if Bulk Product Editor history table exists.
+     */
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Checks whether the plugin's own table exists; no WordPress API exists for this.
+    $bpe_history_exists = $wpdb->get_var(
+        $wpdb->prepare(
+            "SHOW TABLES LIKE %s",
+            $bpe_history_table_name
+        )
+    );
+
+    /*
+     * Create all plugin tables if any required table is missing.
+     */
     if (
         $badges_exists !== $badges_table_name ||
-        $datetime_exists !== $delivery_datetime_table_name
+        $datetime_exists !== $delivery_datetime_table_name ||
+        $invoice_delivery_note_exists !== $invoice_delivery_note_table_name ||
+        $bpe_history_exists !== $bpe_history_table_name
+
     ) {
         ESFW_Install::create_tables();
     }
-    ESFW_Install::create_tables();
-    // Check whether badge_design column exists.
+
+    /*
+     * Check whether badge_design column exists.
+     */
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Checks whether the plugin's own table exists; no WordPress API exists for this.
     $badge_design_exists = $wpdb->get_var(
         $wpdb->prepare(
             'SHOW COLUMNS FROM `' . esc_sql($badges_table_name) . '` LIKE %s',
@@ -148,17 +206,21 @@ function esfw_maybe_upgrade()
     );
 
     if (!$badge_design_exists && $badges_exists === $badges_table_name) {
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.DirectDatabaseQuery.SchemaChange -- Adds a column to the plugin's own table on upgrade.
         $wpdb->query(
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.SchemaChange -- Adds a column to the plugin's own table on upgrade.
             'ALTER TABLE `' . esc_sql($badges_table_name) . '`
              ADD COLUMN `badge_design` VARCHAR(32) DEFAULT \'01\'
              AFTER `custom_text`'
         );
+        // phpcs:enable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.DirectDatabaseQuery.SchemaChange
     }
 
-    // Store current database/plugin version.
+    /*
+     * Store current database/plugin version.
+     */
     update_option('esfw_version', ESFW_VERSION);
 }
-
 /**
  * Show an admin notice when WooCommerce is missing or inactive.
  * @since 1.0.0

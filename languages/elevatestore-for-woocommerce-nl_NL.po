@@ -1,0 +1,3160 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elevatestore-for-"
+"woocommerce\n"
+"POT-Creation-Date: 2026-12-17 16:29+0530\n"
+"PO-Revision-Date: 2026-12-17 18:03+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " Product Cost Price"
+msgstr " Product Kostenprijs"
+
+msgid "Bulk Product Editor"
+msgstr "Bulk Product Editor"
+
+msgid "Reset this tab to its default settings?"
+msgstr "Dit tabblad resetten naar de standaardinstellingen?"
+
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr "Dit hele batch terugdraaien? Elke wijziging hierin wordt hersteld."
+
+msgid "This SKU is already used by another product."
+msgstr "Deze SKU wordt al gebruikt door een ander product."
+
+msgid "Sale price cannot be higher than regular price."
+msgstr "Verkoopprijs mag niet hoger zijn dan reguliere prijs."
+
+msgid "Fix the highlighted rows before saving."
+msgstr "Los de gemarkeerde rijen op voordat je opslaat."
+
+msgid "You have unsaved changes. Discard them and continue?"
+msgstr "Je hebt niet-opgeslagen wijzigingen. Ze negeren en doorgaan?"
+
+msgid "Loading..."
+msgstr "Laden..."
+
+msgid "Showing %1$s-%2$s of %3$s products"
+msgstr "Toont %1$s-%2$s van %3$s producten"
+
+msgid "Page %1$s of %2$s"
+msgstr "Pagina %1$s van %2$s"
+
+msgid "Could not load products. Please reload the page."
+msgstr "Kon de producten niet laden. Herlaad de pagina."
+
+msgid "Could not check the products."
+msgstr "Kon de producten niet controleren."
+
+msgid "Could not load history. Please reload the page."
+msgstr "Kon de geschiedenis niet laden. Herlaad de pagina."
+
+msgid "Nothing to save."
+msgstr "Niets om op te slaan."
+
+msgid "%1$s rows saved."
+msgstr "%1$s rijen opgeslagen."
+
+msgid "%1$s rows saved, %2$s need attention."
+msgstr "%1$s rijen opgeslagen, %2$s hebben aandacht nodig."
+
+msgid "Saving stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"Opslaan gestopt vanwege een fout. Herlaad de pagina om te zien wat is opgeslagen."
+
+msgid "Bulk edit stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"Bulkbewerking gestopt vanwege een fout. Herlaad de pagina om te zien wat is "
+"opgeslagen."
+
+msgid "Undo stopped because of an error."
+msgstr "Ongedaan maken gestopt vanwege een fout."
+
+msgid "Select at least one row first."
+msgstr "Selecteer eerst minimaal één rij."
+
+msgid "Skipped"
+msgstr "Overgeslagen"
+
+msgid "No change"
+msgstr "Geen wijziging"
+
+msgid "%1$s products will be checked. Showing the first %2$s."
+msgstr "%1$s producten worden gecontroleerd. Toont de eerste %2$s."
+
+msgid "Confirm bulk edit"
+msgstr "Bulkbewerking bevestigen"
+
+msgid "Yes, apply"
+msgstr "Ja, toepassen"
+
+msgid ""
+"Are you sure you want to update %1$s product(s)? You can undo this later from "
+"History."
+msgstr ""
+"Weet je zeker dat je %1$s product(en) wilt bijwerken? Je kunt dit later ongedaan "
+"maken vanuit Geschiedenis."
+
+msgid "Done %1$s of %2$s..."
+msgstr "Klaar %1$s van %2$s..."
+
+msgid "Bulk edit finished: %1$s changed, %2$s unchanged, %3$s skipped."
+msgstr "Bulkbewerking voltooid: %1$s gewijzigd, %2$s ongewijzigd, %3$s overgeslagen."
+
+msgid "Select at least one category."
+msgstr "Selecteer minimaal één categorie."
+
+msgid "The media library is not available on this page."
+msgstr "De mediabibliotheek is niet beschikbaar op deze pagina."
+
+msgid "Choose product image"
+msgstr "Kies productafbeelding"
+
+msgid "Showing %1$s-%2$s of %3$s records"
+msgstr "Toont %1$s-%2$s van %3$s records"
+
+msgid "Undo finished: %1$s changes restored, %2$s skipped."
+msgstr "Ongedaan maken voltooid: %1$s wijzigingen hersteld, %2$s overgeslagen."
+
+msgid "You can undo this from the History tab."
+msgstr "Je kunt dit ongedaan maken vanuit het tabblad Geschiedenis."
+
+msgid "Categories"
+msgstr "Categorieën"
+
+msgid "Cost is above the sale price"
+msgstr "Kosten zijn hoger dan de verkoopprijs"
+
+msgid "Cost is above the regular price"
+msgstr "Kosten zijn hoger dan de reguliere prijs"
+
+msgid "Design preview: this action is connected in a later step."
+msgstr "Ontwerpvoorbeeld: deze actie is verbonden in een latere stap."
+
+msgid "[%1$s] Out of stock: %2$s"
+msgstr "[%1$s] Niet op voorraad: %2$s"
+
+msgid "This product is now out of stock."
+msgstr "Dit product is nu niet op voorraad."
+
+msgid "[%1$s] Low stock: %2$s"
+msgstr "[%1$s] Lage voorraad: %2$s"
+
+msgid "This product is running low on stock."
+msgstr "Dit product heeft een lage voorraad."
+
+msgid "Product: %s"
+msgstr "Product: %s"
+
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+msgid "Stock left: %s"
+msgstr "Voorraad over: %s"
+
+msgid "Edit product: %s"
+msgstr "Bewerk product: %s"
+
+msgid "Stock alerts"
+msgstr "Voorraadwaarschuwingen"
+
+msgid "Out of stock"
+msgstr "Niet op voorraad"
+
+msgid "Low stock"
+msgstr "Lage voorraad"
+
+msgid "Nothing here."
+msgstr "Niets hier."
+
+msgid "+ %d more"
+msgstr "+ %d meer"
+
+msgid "Open Bulk Product Editor"
+msgstr "Open Bulk Product Editor"
+
+msgid "Order placed"
+msgstr "Bestelling geplaatst"
+
+msgid "Order cancelled"
+msgstr "Bestelling geannuleerd"
+
+msgid "Manual edit"
+msgstr "Handmatige bewerking"
+
+msgid "Bulk edit"
+msgstr "Bulk bewerken"
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "Other"
+msgstr "Overig"
+
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin once, "
+"then try again."
+msgstr ""
+"De geschiedenis tabel bestaat nog niet. Deactiveer en activeer de plugin eenmaal, "
+"probeer het daarna opnieuw."
+
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr ""
+"Geen geschiedenis gevonden. Wijzigingen die je opslaat in Beheer Producten "
+"verschijnen hier."
+
+msgid "#%d (deleted)"
+msgstr "#%d (verwijderd)"
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "Undone"
+msgstr "Ongedaan gemaakt"
+
+msgid "Undo skipped"
+msgstr "Ongedaan maken overgeslagen"
+
+msgid "Undo batch (%d)"
+msgstr "Ongedaan maken batch (%d)"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nee"
+
+msgid "Standard"
+msgstr "Standaard"
+
+msgid "No shipping class"
+msgstr "Geen verzendklasse"
+
+msgid "No brand"
+msgstr "Geen merk"
+
+msgid "Published"
+msgstr "Gepubliceerd"
+
+msgid "Pending"
+msgstr "In afwachting"
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "In stock"
+msgstr "Op voorraad"
+
+msgid "On backorder"
+msgstr "Op backorder"
+
+msgid "Do not allow"
+msgstr "Niet toestaan"
+
+msgid "Allow, notify"
+msgstr "Toestaan, meld"
+
+msgid "Allow"
+msgstr "Toestaan"
+
+msgid "No products match your search or filters."
+msgstr "Geen producten die overeenkomen met je zoekopdracht of filters."
+
+msgid "Select row"
+msgstr "Rij selecteren"
+
+msgid "Show variations"
+msgstr "Variaties tonen"
+
+msgid "Edit this on each variation"
+msgstr "Bewerk dit bij elke variatie"
+
+msgid "Choose image"
+msgstr "Kies afbeelding"
+
+msgid "Remove image"
+msgstr "Verwijder afbeelding"
+
+msgid "(no title)"
+msgstr "(geen titel)"
+
+msgid "tag 1, tag 2"
+msgstr "tag 1, tag 2"
+
+msgid "Too many rows in one request."
+msgstr "Te veel rijen in één verzoek."
+
+msgid "Invalid batch."
+msgstr "Ongeldige batch."
+
+msgid "Nothing left to undo in this batch."
+msgstr "Niets meer om ongedaan te maken in deze batch."
+
+msgid "An undo cannot be undone."
+msgstr "Een ongedaan maken kan niet worden ongedaan gemaakt."
+
+msgid "Product not found."
+msgstr "Product niet gevonden."
+
+msgid "You are not allowed to edit this product."
+msgstr "Je bent niet toegestaan dit product te bewerken."
+
+msgid "\"%s\" cannot be edited here."
+msgstr "\"%s\" kan hier niet worden bewerkt."
+
+msgid "This field cannot be edited on this product."
+msgstr "Dit veld kan niet worden bewerkt op dit product."
+
+msgid "Invalid value."
+msgstr "Ongeldige waarde."
+
+msgid "Name cannot be empty."
+msgstr "Naam mag niet leeg zijn."
+
+msgid "Invalid status."
+msgstr "Ongeldige status."
+
+msgid "Price must be a number, zero or more."
+msgstr "Prijs moet een getal zijn, nul of meer."
+
+msgid "Weight must be a number, zero or more."
+msgstr "Gewicht moet een getal zijn, nul of meer."
+
+msgid "Invalid dimensions."
+msgstr "Ongeldige afmetingen."
+
+msgid "Dimensions must be numbers, zero or more."
+msgstr "Afmetingen moeten getallen zijn, nul of meer."
+
+msgid "Invalid tax class."
+msgstr "Ongeldige btw-categorie."
+
+msgid "Stock quantity must be a whole number."
+msgstr "Voorraadhoeveelheid moet een heel getal zijn."
+
+msgid "Invalid stock status."
+msgstr "Ongeldige voorraadstatus."
+
+msgid "Invalid backorders value."
+msgstr "Ongeldige waarde voor achteraf bestellingen."
+
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr "Drempel voor lage voorraad moet een heel getal zijn, nul of meer."
+
+msgid "Invalid shipping class."
+msgstr "Ongeldige verzendklasse."
+
+msgid "Invalid category."
+msgstr "Ongeldige categorie."
+
+msgid "Invalid brand."
+msgstr "Ongeldig merk."
+
+msgid "Invalid image."
+msgstr "Ongeldig beeld."
+
+msgid "Invalid field."
+msgstr "Ongeldig veld."
+
+msgid "Bulk editing is turned off in Settings."
+msgstr "Bulkbewerking is uitgeschakeld in Instellingen."
+
+msgid "Choose an action."
+msgstr "Kies een actie."
+
+msgid "Choose a field this action can be used on."
+msgstr "Kies een veld waarop deze actie kan worden toegepast."
+
+msgid "Enter a valid number."
+msgstr "Voer een geldig nummer in."
+
+msgid "Choose a value from the list."
+msgstr "Kies een waarde uit de lijst."
+
+msgid "Enter the text to find."
+msgstr "Voer de te zoeken tekst in."
+
+msgid "Enter a prefix or a suffix."
+msgstr "Voer een voorvoegsel of een achtervoegsel in."
+
+msgid "Choose two different fields to copy between."
+msgstr "Kies twee verschillende velden om tussen te kopiëren."
+
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to generate "
+"codes."
+msgstr ""
+"Productcode kan hier alleen worden gewist. Gebruik de Productcode-module om codes "
+"te genereren."
+
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the filter."
+msgstr ""
+"Te veel producten. Een bulkbewerking kan maximaal %d producten wijzigen: verfijn "
+"de filter."
+
+msgid "The current value is empty."
+msgstr "De huidige waarde is leeg."
+
+msgid "Stock would go below 0."
+msgstr "Voorraad zou onder 0 komen."
+
+msgid "The result would be below 0."
+msgstr "Het resultaat zou onder 0 komen."
+
+msgid "The source field is empty."
+msgstr "Het bronveld is leeg."
+
+msgid "Use the Product Code module to generate codes."
+msgstr "Gebruik de Productcode-module om codes te genereren."
+
+msgid "Unknown action."
+msgstr "Onbekende actie."
+
+msgid "No products to edit."
+msgstr "Geen producten om te bewerken."
+
+msgid "Bulk Product Editor Usage"
+msgstr "Gebruik Bulk Producteditor"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "%s hrs"
+msgstr "%s uur"
+
+msgid "Products changed"
+msgstr "Producten gewijzigd"
+
+msgid "Bulk edits"
+msgstr "Bulkbewerkingen"
+
+msgid "Time saved (estimated)"
+msgstr "Tijd bespaard (geschat)"
+
+msgid "Last %d day"
+msgstr "Laatste %d dag"
+
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr ""
+"%1$s voorraadwijzigingen van geregistreerde bestellingen · %2$s bulkbewerkingen "
+"ongedaan gemaakt"
+
+msgid "Basic"
+msgstr "Basis"
+
+msgid "Identifiers"
+msgstr "Identificatoren"
+
+msgid "Pricing"
+msgstr "Prijzen"
+
+msgid "Stock"
+msgstr "Voorraad"
+
+msgid "Shipping"
+msgstr "Verzending"
+
+msgid "Content"
+msgstr "Inhoud"
+
+msgid "Bulk Product Editor settings were reset to default."
+msgstr "Instellingen van de Bulk Producteditor zijn teruggezet naar standaard."
+
+msgid "Stock quantity"
+msgstr "Voorraadhoeveelheid"
+
+msgid "Regular price"
+msgstr "Reguliere prijs"
+
+msgid "Edit products, prices and stock in one table."
+msgstr "Bewerk producten, prijzen en voorraad in één tabel."
+
+msgid "Manage Products"
+msgstr "Producten beheren"
+
+msgid "History"
+msgstr "Geschiedenis"
+
+msgid "Total products"
+msgstr "Totaal producten"
+
+msgid "Search name, SKU or Product Code"
+msgstr "Zoek naam, SKU of Productcode"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "All categories"
+msgstr "Alle categorieën"
+
+msgid "Product type"
+msgstr "Producttype"
+
+msgid "All types"
+msgstr "Alle types"
+
+msgid "Simple"
+msgstr "Eenvoudig"
+
+msgid "Variable"
+msgstr "Variabel"
+
+msgid "Product status"
+msgstr "Productstatus"
+
+msgid "All statuses"
+msgstr "Alle statussen"
+
+msgid "Columns"
+msgstr "Kolommen"
+
+msgid "Bulk Edit"
+msgstr "Bulk Bewerken"
+
+msgid "unsaved"
+msgstr "niet opgeslagen"
+
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+msgid "Save all changes"
+msgstr "Sla alle wijzigingen op"
+
+msgid "Show or hide columns"
+msgstr "Toon of verberg kolommen"
+
+msgid "Your choice is saved for your user only."
+msgstr "Je keuze is alleen opgeslagen voor jouw gebruiker."
+
+msgid "Reset to default"
+msgstr "Reset naar standaard"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be undone "
+"from History."
+msgstr ""
+"Kies een actie, controleer de preview en pas deze vervolgens toe. Elke "
+"bulkbewerking kan worden ongedaan gemaakt vanuit Geschiedenis."
+
+msgid "Action"
+msgstr "Actie"
+
+msgid "Set to a value"
+msgstr "Stel in op een waarde"
+
+msgid "Increase or decrease"
+msgstr "Verhoog of verlaag"
+
+msgid "Percent change"
+msgstr "Percentage verandering"
+
+msgid "Find and replace"
+msgstr "Zoeken en vervangen"
+
+msgid "Add prefix or suffix"
+msgstr "Voeg prefix of suffix toe"
+
+msgid "Copy one field to another"
+msgstr "Kopieer één veld naar een ander"
+
+msgid "Product Code: clear"
+msgstr "Productcode: wissen"
+
+msgid "Field"
+msgstr "Veld"
+
+msgid "Copy from"
+msgstr "Kopieer van"
+
+msgid "Sale price"
+msgstr "Verkoopprijs"
+
+msgid "Copy to"
+msgstr "Kopiëren naar"
+
+msgid "Clear"
+msgstr "Wissen"
+
+msgid "Value"
+msgstr "Waarde"
+
+msgid "Amount (use − to decrease)"
+msgstr "Bedrag (gebruik − om te verlagen)"
+
+msgid "Percent (use − to decrease)"
+msgstr "Percentage (gebruik − om te verlagen)"
+
+msgid "Find"
+msgstr "Zoeken"
+
+msgid "Replace with"
+msgstr "Vervangen door"
+
+msgid "Prefix"
+msgstr "Voorvoegsel"
+
+msgid "Suffix"
+msgstr "Achtervoegsel"
+
+msgid "Selected rows"
+msgstr "Geselecteerde rijen"
+
+msgid "All results of the current filter"
+msgstr "Alle resultaten van de huidige filter"
+
+msgid "Preview changes"
+msgstr "Wijzigingen bekijken"
+
+msgid "Before"
+msgstr "Voor"
+
+msgid "After"
+msgstr "Nazorg"
+
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the time of "
+"saving."
+msgstr ""
+"Voor de voorraadhoeveelheid wordt de wijziging berekend op basis van de huidige "
+"voorraad op het moment van opslaan."
+
+msgid "Large edits are saved in batches."
+msgstr "Grote bewerkingen worden in batch opgeslagen."
+
+msgid "Apply changes"
+msgstr " Wijzigingen toepassen"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Select all"
+msgstr "Selecteer alles"
+
+msgid "Click to sort"
+msgstr "Klik om te sorteren"
+
+msgid "View only (set in Settings)"
+msgstr "Alleen bekijken (instellen in Instellingen)"
+
+msgid "Loading products..."
+msgstr "Producten laden..."
+
+msgid "Search categories"
+msgstr "Categorieën zoeken"
+
+msgid "Edit description"
+msgstr "Beschrijving bewerken"
+
+msgid "Search product, SKU or batch"
+msgstr "Product, SKU of partij zoeken"
+
+msgid "From"
+msgstr "Van"
+
+msgid "To"
+msgstr "Naar"
+
+msgid "Movement"
+msgstr "Beweging"
+
+msgid "Any movement"
+msgstr "Iedere beweging"
+
+msgid "Increased"
+msgstr "Verhoogd"
+
+msgid "Decreased"
+msgstr "Verminderd"
+
+msgid "Manual"
+msgstr "Handmatig"
+
+msgid "All fields"
+msgstr "Alle velden"
+
+msgid "Reason"
+msgstr "Reden"
+
+msgid "Any reason"
+msgstr "Enige reden"
+
+msgid "Field changed"
+msgstr "Veld gewijzigd"
+
+msgid "Old value"
+msgstr "Oude waarde"
+
+msgid "New value"
+msgstr "Nieuwe waarde"
+
+msgid "Updated by"
+msgstr "Bijgewerkt door"
+
+msgid "Date and time"
+msgstr "Datum en tijd"
+
+msgid "Batch"
+msgstr "Batch"
+
+msgid "Loading history..."
+msgstr "Geschiedenis aan het laden..."
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Fields & Columns"
+msgstr "Velden & Kolommen"
+
+msgid "Stock & Alerts"
+msgstr "Voorraad & Alerts"
+
+msgid "Editing & Permissions"
+msgstr "Bewerken & Machtigingen"
+
+msgid "Products per page"
+msgstr "Producten per pagina"
+
+msgid "Default sorting"
+msgstr "Standaard sortering"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Date added"
+msgstr "Datum toegevoegd"
+
+msgid "Sort direction"
+msgstr "Sorteerrichting"
+
+msgid "Ascending"
+msgstr "Oplopend"
+
+msgid "Descending"
+msgstr "Aflopend"
+
+msgid "History date format"
+msgstr "Geschiedenis datumformaat"
+
+msgid "Site default"
+msgstr "Standaard site"
+
+msgid "Bulk editing"
+msgstr "Bulk bewerken"
+
+msgid "Confirm bulk changes"
+msgstr "Bulk wijzigingen bevestigen"
+
+msgid "Warn about unsaved changes"
+msgstr "Waarschuw voor niet-opgeslagen wijzigingen"
+
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to make a "
+"field view-only (for example, lock SKU). Each user can still change their own "
+"columns from the table."
+msgstr ""
+"Toon bepaalt of een kolom in de tabel verschijnt. Zet Bewerken uit om een veld "
+"alleen-lezen te maken (bijvoorbeeld, vergrendel SKU). Elke gebruiker kan nog "
+"steeds hun eigen kolommen uit de tabel wijzigen."
+
+msgid "Show"
+msgstr "Toon"
+
+msgid "Editable"
+msgstr "Bewerkt"
+
+msgid "Uses the Product Cost Price module"
+msgstr "Maakt gebruik van de Product Kostprijs-module"
+
+msgid "Only shown when the Product Cost Price module is on"
+msgstr "Alleen zichtbaar wanneer de Product Kostprijs-module aan staat"
+
+msgid "Low stock alerts"
+msgstr "Lage voorraadwaarschuwingen"
+
+msgid "Out of stock alert"
+msgstr "Uitverkocht waarschuwing"
+
+msgid "Dashboard widget"
+msgstr "Dashboard widget"
+
+msgid "Usage widget"
+msgstr "Gebruik widget"
+
+msgid "Default low stock threshold"
+msgstr "Standaard lage voorraad drempel"
+
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in %2$sWooCommerce "
+"inventory settings%3$s; a product-level threshold overrides it."
+msgstr ""
+"Maakt gebruik van de WooCommerce-drempel (momenteel %1$d). Wijzig deze in "
+"%2$sWooCommerce voorraadinstellingen%3$s; een productniveau-drempel overschrijft "
+"deze."
+
+msgid "Alert email recipients"
+msgstr "E-mailontvangers voor waarschuwingen"
+
+msgid "Separate several addresses with commas or new lines."
+msgstr "Scheide verschillende adressen met komma's of nieuwe regels."
+
+msgid "Status colors"
+msgstr "Statuskleuren"
+
+msgid "Roles allowed to edit"
+msgstr "Rollen die mogen bewerken"
+
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only admins. "
+"Administrators and Shop managers: shop managers too. Everyone with WooCommerce "
+"access can still view the table."
+msgstr ""
+"Wie kan wijzigingen opslaan, Bulk Bewerken uitvoeren en wijzigingen ongedaan "
+"maken. Beheerders: alleen admins. Beheerders en Winkelbeheerders: ook "
+"winkelbeheerders. Iedereen met WooCommerce-toegang kan de tabel nog steeds "
+"bekijken."
+
+msgid "Administrators"
+msgstr "Beheerders"
+
+msgid "Administrators and Shop managers"
+msgstr "Beheerders en Winkelbeheerders"
+
+msgid "Rows saved per batch"
+msgstr "Rijen per batch opgeslagen"
+
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site stays "
+"responsive."
+msgstr ""
+"Verlaag dit bij trage hosting. Grote bewerkingen worden in batches opgeslagen "
+"zodat de site responsief blijft."
+
+msgid "No code"
+msgstr "Geen code"
+
+msgid "Set the first number to fill all variations"
+msgstr "Stel het eerste nummer in om alle variaties in te vullen"
+
+msgid "Loading variations…"
+msgstr "Variaties laden…"
+
+msgid "Could not load variations"
+msgstr "Kon variaties niet laden"
+
+msgid "No variations"
+msgstr "Geen variaties"
+
+msgid "%d variations"
+msgstr "%d variaties"
+
+msgid "%d will change"
+msgstr "%d zal veranderen"
+
+msgid "Fill all variations from:"
+msgstr "Vul alle variaties vanuit:"
+
+msgid "Hide"
+msgstr "Verbergen"
+
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "Ongeldig voorvoegsel (alleen letters, cijfers en koppeltekens)"
+
+msgid "Enter a number"
+msgstr "Voer een nummer in"
+
+msgid "Same code used twice in this list"
+msgstr "Zelfde code twee keer gebruikt in deze lijst"
+
+msgid "Select products to edit their codes."
+msgstr "Selecteer producten om hun codes te bewerken."
+
+msgid "Product Code – Bulk Edit"
+msgstr "Productcode – Bulk Bewerking"
+
+msgid "Product (current code)"
+msgstr "Product (huidige code)"
+
+msgid "New Prefix"
+msgstr "Nieuwe Voorvoegsel"
+
+msgid "New Code Number"
+msgstr "Nieuw Code Nummer"
+
+msgid "Preview"
+msgstr "Voorbeeld"
+
+msgid "Leave a row unchanged if you do not want to modify that product's code."
+msgstr "Laat een rij ongewijzigd als je de code van dat product niet wilt aanpassen."
+
+msgid ""
+"Please enter a code number for every product you change. Those products were "
+"skipped."
+msgstr ""
+"Voer alstublieft een codenummer in voor elk product dat je wijzigt. Deze producten "
+"zijn overgeslagen."
+
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr "Ongeldig voorvoegsel. Alleen letters, cijfers en streepjes zijn toegestaan."
+
+msgid "Some product codes could not be saved."
+msgstr "Sommige productcodes konden niet worden opgeslagen."
+
+msgid "Product Code updated for %d product."
+msgstr "Productcode bijgewerkt voor %d product."
+
+msgid "Product Code updated for %d variation."
+msgstr "Productcode bijgewerkt voor %d variatie."
+
+msgid "Skipped because the code already exists: %s"
+msgstr "Overgeslagen omdat de code al bestaat: %s"
+
+msgid "%d variable product was skipped."
+msgstr "%d variabel product is overgeslagen."
+
+msgid "Enable Bulk Edit for Product Code"
+msgstr "Bulk Bewerking inschakelen voor Productcode"
+
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the Products "
+"page, so you can change the prefix or number of the selected products."
+msgstr ""
+"Voegt een Productcode-sectie toe aan het WooCommerce Bulk Bewerking paneel op de "
+"Producten pagina, zodat je het voorvoegsel of nummer van de geselecteerde "
+"producten kunt wijzigen."
+
+msgid "Bulk Edit Code Letter Case"
+msgstr "Bulk Bewerking Code Lettertype"
+
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns "
+"item-243 into ITEM-243."
+msgstr ""
+"Beheert de letters van codes die zijn opgeslagen uit Bulk Bewerking. Voorbeeld: "
+"Hoofdletters verandert item-243 in ITEM-243."
+
+msgid "Keep as typed"
+msgstr "Hou zoals getypt"
+
+msgid "UPPERCASE"
+msgstr "HOOFDLETTERS"
+
+msgid "lowercase"
+msgstr "kleine letters"
+
+msgid "Recalculate old orders"
+msgstr "Oude bestellingen herberekenen"
+
+msgid "Done: %d orders updated."
+msgstr "Klaar: %d bestellingen bijgewerkt."
+
+msgid "Processing... %d orders done."
+msgstr "Bezig met verwerken... %d bestellingen voltooid."
+
+msgid "Cost"
+msgstr "Kosten"
+
+msgid "Gross Profit"
+msgstr "Bruto Winst"
+
+msgid "Profit Margin"
+msgstr "Winstmarge"
+
+msgid "(incl. tax)"
+msgstr "(incl. btw)"
+
+msgid "(excl. tax)"
+msgstr "(excl. btw)"
+
+msgid "Gross Loss"
+msgstr "Bruto Verlies"
+
+msgid "Total Cost of Goods"
+msgstr "Totale kosten van goederen"
+
+msgid "Cost Total"
+msgstr "Kosten Totaal"
+
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "Voer de kostprijs van dit product in, exclusief belasting."
+
+msgid "Profitability Overview"
+msgstr "Winstgevendheidsoverzicht"
+
+msgid "Live"
+msgstr "Live"
+
+msgid "Profit"
+msgstr "Winst"
+
+msgid "Markup"
+msgstr "Opnieuw"
+
+msgid "— No change —"
+msgstr "— Geen verandering —"
+
+msgid "Change to:"
+msgstr "Veranderen naar:"
+
+msgid "Increase by (fixed amount):"
+msgstr "Verhoog met (vast bedrag):"
+
+msgid "Increase by (%):"
+msgstr "Verhoog met (%):"
+
+msgid "Decrease by (fixed amount):"
+msgstr "Verlaag met (vast bedrag):"
+
+msgid "Decrease by (%):"
+msgstr "Verlaag met (%):"
+
+msgid "Enter value"
+msgstr "Voer waarde in"
+
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr ""
+"Winst HTML-sjabloon is niet opgeslagen. Gebruik minstens 1 placeholder: %profit%, "
+"%profit_margin% of %markup%."
+
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit, turn "
+"on both \"Variation Cost\" and \"Replace Variation Cost\" in the ElevateStore "
+"Product Cost Price settings."
+msgstr ""
+"Kostprijs is niet gewijzigd voor variabele producten. Om dit te wijzigen in Bulk "
+"Bewerken, zet zowel \"Variatiekosten\" als \"Vervang Variatiekosten\" aan in de "
+"ElevateStore Kostprijsinstellingen."
+
+msgid "(all variations)"
+msgstr "(alle variaties)"
+
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it as it "
+"is to keep each variation cost."
+msgstr ""
+"Het wijzigen van deze waarde en opslaan vervangt de kosten van ALLE variaties. "
+"Laat het zoals het is om de kosten van elke variatie te behouden."
+
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the new "
+"units."
+msgstr ""
+"Voorraad toegevoegd. De kosten zijn niet gewijzigd omdat er geen kosten zijn "
+"ingevoerd voor de nieuwe eenheden."
+
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost yet."
+msgstr ""
+"Voorraad toegevoegd. De kosten zijn niet herberekend omdat dit product nog geen "
+"kosten heeft."
+
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation Expression "
+"in the settings is not valid."
+msgstr ""
+"Voorraad toegevoegd. De kosten zijn niet herberekend omdat de "
+"kostberekeningsformule in de instellingen ongeldig is."
+
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "Voorraad toevoegen: de hoeveelheid moet meer dan 0 zijn."
+
+msgid "Add Stock: the cost can not be negative."
+msgstr "Voorraad toevoegen: de kosten mogen niet negatief zijn."
+
+msgid "Add stock"
+msgstr "Voorraad toevoegen"
+
+msgid "Units received. The stock goes up by this number when you update the product."
+msgstr ""
+"Eenheden ontvangen. De voorraad stijgt met dit aantal wanneer je het product "
+"bijwerkt."
+
+msgid "Cost of added stock"
+msgstr "Kosten van toegevoegde voorraad"
+
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with the "
+"formula from the settings."
+msgstr ""
+"Kosten van EEN nieuwe eenheid (exclusief belasting). De productkosten worden "
+"herberekend met de formule uit de instellingen."
+
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr "Voorraad toevoegen: zet eerst \"Beheer voorraad?\" voor dit product aan."
+
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr ""
+"Zet \"Beheer voorraad?\" aan in het tabblad Voorraad om Voorraad toevoegen te "
+"gebruiken."
+
+msgid "Weighted average"
+msgstr "Gewogen gemiddelde"
+
+msgid "Latest cost"
+msgstr "Laatste kosten"
+
+msgid "Simple average"
+msgstr "Eenvoudig gemiddelde"
+
+msgid "Keep current cost"
+msgstr "Huidige kosten behouden"
+
+msgid "Custom formula"
+msgstr "Aangepaste formule"
+
+msgid "Formula:"
+msgstr "Formule:"
+
+msgid "stock before adding"
+msgstr "voorraad vóór toevoeging"
+
+msgid "current Cost Price"
+msgstr "huidige kostprijs"
+
+msgid "stock you add"
+msgstr "voorraad die je toevoegt"
+
+msgid "cost of one new unit"
+msgstr "kost van één nieuwe eenheid"
+
+msgid "total stock after adding"
+msgstr "totaal voorraad na toevoeging"
+
+msgid "Cost method:"
+msgstr "Kostenmethode:"
+
+msgid "This link has expired. Please reload the product page and try again."
+msgstr ""
+"Deze link is verlopen. Gelieve de productpagina opnieuw te laden en het opnieuw te "
+"proberen."
+
+msgid "You are not allowed to download this history."
+msgstr "Je bent niet toegestaan om deze geschiedenis te downloaden."
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Stock added"
+msgstr "Toegevoegde voorraad"
+
+msgid "Stock before"
+msgstr "Voorraad vóór"
+
+msgid "Stock after"
+msgstr "Voorraad na"
+
+msgid "Cost price before"
+msgstr "Kostprijs vóór"
+
+msgid "Cost price after"
+msgstr "Kostprijs na"
+
+msgid "Added by"
+msgstr "Toegevoegd door"
+
+msgid "Download history (CSV)"
+msgstr "Download geschiedenis (CSV)"
+
+msgid "Delete this history line"
+msgstr "Verwijder deze geschiedenisregel"
+
+msgid "Restock history"
+msgstr "Voorraadhistorie"
+
+msgid "Added"
+msgstr "Toegevoegd"
+
+msgid "Unit cost"
+msgstr "Eenheidskosten"
+
+msgid "Cost price"
+msgstr "Kostprijs"
+
+msgid "Product Cost Price"
+msgstr "Productkostprijs"
+
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "Beheer productkosten, orderkosten en winstanalyses."
+
+msgid "Order Settings"
+msgstr "Orderinstellingen"
+
+msgid "Analytics"
+msgstr "Analyses"
+
+msgid "Manage cost prices associated with your products."
+msgstr "Beheer kostprijzen in verband met uw producten."
+
+msgid "Cost Field"
+msgstr "Kostenveld"
+
+msgid "Cost Field Title"
+msgstr "Titel van het Kostenveld"
+
+msgid "Profit Calculation Settings"
+msgstr "Instellingen voor winstcalculatie"
+
+msgid "Profit HTML Template"
+msgstr "Winst HTML-sjabloon"
+
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert it."
+msgstr ""
+"Pas aan hoe winstinformatie wordt weergegeven. Klik op een placeholder om deze in "
+"te voegen."
+
+msgid "Available placeholders"
+msgstr "Beschikbare placeholders"
+
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "Klik op een placeholder om deze op de cursorpositie in te voegen."
+
+msgid "Get Price Method"
+msgstr "Krijg Prijs Methode"
+
+msgid "Excluding tax"
+msgstr "Exclusief belasting"
+
+msgid "Including tax"
+msgstr "Inclusief belasting"
+
+msgid "Cost Decimals"
+msgstr "Kosten Decimalen"
+
+msgid "Product List Columns"
+msgstr "Productlijst Kolommen"
+
+msgid "Show Cost"
+msgstr "Toon Kosten"
+
+msgid "Show Gross Profit"
+msgstr "Toon Brutowinst"
+
+msgid "Show Profit Margin"
+msgstr "Toon Winstmarge"
+
+msgid "Variation Cost"
+msgstr "Variatie Kosten"
+
+msgid "Enable Variation Cost"
+msgstr "Schakel Variatie Kosten in"
+
+msgid "Quick & Bulk Edit"
+msgstr "Snelle & Bulk Bewerking"
+
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr "Beheer productkostprijzen direct vanuit de WooCommerce productlijst."
+
+msgid "Enable Cost Price in Quick Edit"
+msgstr "Schakel Kostprijs in bij Snelle Bewerking"
+
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "Schakel Kostprijs in bij Bulk Bewerking"
+
+msgid "Replace all variations from the main variable product"
+msgstr "Vervang alle variaties van het hoofd variabele product"
+
+msgid "Stock Management"
+msgstr "Voorraadbeheer"
+
+msgid "Add Stock"
+msgstr "Voeg Voorraad Toe"
+
+msgid "Enable stock addition functionality on the product edit page."
+msgstr ""
+"Schakel functie voor het toevoegen van voorraad in op de productbewerkpagina."
+
+msgid "Format Decimals"
+msgstr "Formaat Decimalen"
+
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "Bereken kosten met behulp van de optie Kosten Decimalen."
+
+msgid "Cost Calculation Expression"
+msgstr "Kostenberekeningsuitdrukking"
+
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to insert "
+"it."
+msgstr ""
+"Hoe de nieuwe kosten worden berekend wanneer er voorraad wordt toegevoegd. Klik op "
+"een placeholder om deze in te voegen."
+
+msgid "Available placeholders:"
+msgstr "Beschikbare plaatsaanduidingen:"
+
+msgid "Empty Cost Field"
+msgstr "Leeg Kostenveld"
+
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr "Kies hoe een lege productprijs wordt behandeld tijdens de berekening."
+
+msgid "Prevent calculation"
+msgstr "Berekening voorkomen"
+
+msgid "Treat empty cost as zero"
+msgstr "Behandel lege kosten als nul"
+
+msgid "History Date Format"
+msgstr "Datumnotatie Geschiedenis"
+
+msgid "History Date Order"
+msgstr "Datumvolgorde Geschiedenis"
+
+msgid "Descending (Newest First)"
+msgstr "Aflopend (Nieuwste Eerst)"
+
+msgid "Ascending (Oldest First)"
+msgstr "Stijgend (Oudste Eerst)"
+
+msgid "Manage cost and profit information displayed in orders."
+msgstr "Beheer kosten- en win-informatie die in bestellingen wordt weergegeven."
+
+msgid "Show Cost per Order Item"
+msgstr "Toon Kosten per Bestelitem"
+
+msgid "Show Total Cost of Goods"
+msgstr "Toon Totale Kosten van Goederen"
+
+msgid "Order List Columns"
+msgstr "Bestellijst Kolommen"
+
+msgid "Show Cost Total"
+msgstr "Toon Kostentotaal"
+
+msgid "Analytics Settings"
+msgstr "Analyse-instellingen"
+
+msgid "Configure reports and profitability analytics for your store."
+msgstr "Configureer rapporten en winstgevendheidsanalyses voor jouw winkel."
+
+msgid "Profitability Reports"
+msgstr "Winstgevendheidsrapporten"
+
+msgid "Product-wise Report"
+msgstr "Product-wise Rapport"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr ""
+"Voegt Kosten-, Winst- en Margekolommen toe aan WooCommerce Analytics, Producten."
+
+msgid "Category-wise Report"
+msgstr "Categorie-wise Rapport"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr ""
+"Voegt Kosten-, Winst- en Margekolommen toe aan WooCommerce Analytics, Categorieën."
+
+msgid "Date-wise Report"
+msgstr "Datum-wise Rapport"
+
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr ""
+"Voegt Kosten, Winst en Marge toe aan elke dag-, week- of maandrij in WooCommerce "
+"Analytics, Omzet."
+
+msgid "Analytics Dashboard"
+msgstr "Analyse-dashboard"
+
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "Toon Kosten- & Winstkaarten en Grafiek"
+
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, Orders, "
+"Products and Categories reports."
+msgstr ""
+"Toont Kosten- en Winstkaarten en hun grafiek bovenaan de Omzet-, Bestellingen-, "
+"Producten- en Categorieënrapporten."
+
+msgid "Show Profitability Table"
+msgstr "Toon Winstgevendheid Tabel"
+
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, Orders."
+msgstr ""
+"Voegt Kosten- en Winstkolommen toe aan de bestellijst in WooCommerce Analytics, "
+"Bestellingen."
+
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore voor WooCommerce"
+
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "Verbeter je WooCommerce-winkel met extra functies."
+
+msgid "westerndeal"
+msgstr "westerndeal"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "You are not allowed to do this."
+msgstr "Je bent niet toegestaan om dit te doen."
+
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr ""
+"Krachtige verbeteringen voor je winkel en de productiviteit van de administratie."
+
+msgid "Advanced Product Code"
+msgstr "Geavanceerde Productcode"
+
+msgid "Order Duplicator"
+msgstr "Bestel Duplicator"
+
+msgid "Product Barcode Generator"
+msgstr "Product Barcode Generator"
+
+msgid "Product Badge"
+msgstr "Product Badge"
+
+msgid "Delivery & Pickup Scheduling"
+msgstr "Levering & Ophaalplanning"
+
+msgid "WhatsApp Support"
+msgstr "WhatsApp Ondersteuning"
+
+msgid "Invoice & Delivery Note"
+msgstr "Factuur & Leveringsbon"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+msgid "Disabled"
+msgstr "Uitgeschakeld"
+
+msgid "Live Preview"
+msgstr "Live Voorbeeld"
+
+msgid "Updates instantly as you change any setting below — no need to save first."
+msgstr ""
+"Updates onmiddellijk terwijl je instellingen hieronder wijzigt — geen behoefte om "
+"eerst op te slaan."
+
+msgid "Updates instantly as you change any setting below - no need to save first."
+msgstr ""
+"Updates onmiddellijk terwijl je instellingen hieronder wijzigt - geen behoefte om "
+"eerst op te slaan."
+
+msgid "Product Page (Closed State)"
+msgstr "Productpagina (Gesloten Status)"
+
+msgid "Floating Button"
+msgstr "Drijvende Knop"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Chat Window (Open State)"
+msgstr "Chatvenster (Open Status)"
+
+msgid "Chat Interface"
+msgstr "Chatinterface"
+
+msgid "Preview Settings"
+msgstr "Voorinstellingen"
+
+msgid "Position"
+msgstr "Positie"
+
+msgid "Button Text"
+msgstr "Knoptekst"
+
+msgid "Tooltip Text"
+msgstr "Tooltiptekst"
+
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr "Bekijk je factuur of leveringsbon voordat je de PDF genereert."
+
+msgid "Open Full Preview"
+msgstr "Open Volledige Voorbeeld"
+
+msgid "Document Preview"
+msgstr "Documentvoorbeeld"
+
+msgid "Print"
+msgstr "Afdrukken"
+
+msgid "Download PDF"
+msgstr "Download PDF"
+
+msgid "Close Preview"
+msgstr "Sluit Voorbeeld"
+
+msgid "Need Help?"
+msgstr "Hulp Nodig?"
+
+msgid "Documentation coming soon."
+msgstr "Documentatie komt binnenkort."
+
+msgid "ElevateStore for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+"ElevateStore voor WooCommerce vereist dat WooCommerce is geïnstalleerd en actief "
+"is."
+
+msgid "Plugin activation error"
+msgstr "Fout bij het activeren van de plugin"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and active. "
+"Please install/activate WooCommerce."
+msgstr ""
+"ElevateStore voor WooCommerce vereist dat WooCommerce is geïnstalleerd en actief "
+"is. Installeer/activeer alsjeblieft WooCommerce."
+
+msgid "Your estimated delivery date"
+msgstr "Jouw geschatte leverdatum"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Use this image"
+msgstr "Gebruik deze afbeelding"
+
+msgid "Delete all variation product codes too?"
+msgstr "Verwijder ook alle variatie productcodes?"
+
+msgid "The WordPress media library could not be loaded."
+msgstr "De WordPress mediabibliotheek kon niet worden geladen."
+
+msgid "Select Badge Image"
+msgstr "Selecteer Badge Afbeelding"
+
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr ""
+"Niet-ondersteund bestandstype. Kies alsjeblieft een SVG, PNG, WebP of JPEG "
+"afbeelding."
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Scheduled"
+msgstr "Gepland"
+
+msgid "Expired"
+msgstr "Verlopen"
+
+msgid "Could not update the barcode preview."
+msgstr "Kon de barcodevoorstelling niet bijwerken."
+
+msgid "Refunded"
+msgstr "Terugbetaald"
+
+msgid "Draft"
+msgstr "Concept"
+
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "Productcode kan alleen letters, cijfers en koppeltekens bevatten."
+
+msgid "Product Code must be at least 4 characters long."
+msgstr "Productcode moet minstens 4 tekens lang zijn."
+
+msgid "Product Code cannot exceed 20 characters."
+msgstr "Productcode mag niet langer zijn dan 20 tekens."
+
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr "Dupliceer Productcode gevonden. Gebruik alstublieft een unieke code."
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Product Code"
+msgstr "Productcode"
+
+msgid "Product"
+msgstr "Product"
+
+msgid "Apply"
+msgstr "Toepassen"
+
+msgid "Price"
+msgstr "Prijs"
+
+msgid "Save Changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Pickup Date"
+msgstr "Ophalen Datum"
+
+msgid "Delivery Date"
+msgstr "Leverdatum"
+
+msgid "Pickup Time"
+msgstr "Ophalen Tijd"
+
+msgid "Delivery Time"
+msgstr "Levertijd"
+
+msgid "Delivery Date:"
+msgstr "Leverdatum:"
+
+msgid "Delivery Time:"
+msgstr "Levertijd:"
+
+msgid "Pickup Date:"
+msgstr "Ophalen Datum:"
+
+msgid "Pickup Time:"
+msgstr "Ophalen Tijd:"
+
+msgid "Change delivery date"
+msgstr "Wijzig leverdatum"
+
+msgid "Previous month"
+msgstr "Vorige maand"
+
+msgid "Next month"
+msgstr "Volgende maand"
+
+msgid "Apply date"
+msgstr "Toepassen datum"
+
+msgid "Change pickup date"
+msgstr "Wijzig ophaaldatum"
+
+msgid "Pickup"
+msgstr "Ophalen"
+
+msgid "Delivery"
+msgstr "Levering"
+
+msgid "Date:"
+msgstr "Datum:"
+
+msgid "Time:"
+msgstr "Tijd:"
+
+msgid "Delivery Information"
+msgstr "Leveringsinformatie"
+
+msgid "Earlier Delivery Fee: %s"
+msgstr "Vroegere leveringskosten: %s"
+
+msgid "Changing the delivery date is not allowed."
+msgstr "Het wijzigen van de leverdatum is niet toegestaan."
+
+msgid "That pickup date is not available. Please choose another date."
+msgstr "Die ophaaldatum is niet beschikbaar. Kies een andere datum."
+
+msgid "Pickup is not available."
+msgstr "Ophalen is niet beschikbaar."
+
+msgid "That date is not available. Please choose another date."
+msgstr "Die datum is niet beschikbaar. Kies een andere datum."
+
+msgid "You must be logged in to change this order."
+msgstr "U moet ingelogd zijn om deze bestelling te wijzigen."
+
+msgid "This order could not be found."
+msgstr "Deze bestelling kon niet worden gevonden."
+
+msgid "Delivery Date is not available."
+msgstr "Leveringsdatum is niet beschikbaar."
+
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater than "
+"the total delivery time (Packaging + Shipping)."
+msgstr ""
+"Vorige leveringsdagen zijn aangepast naar %d dagen omdat het niet groter kan zijn "
+"dan de totale levertijd (Verpakking + Verzendkosten)."
+
+msgid "Unable to update delivery option."
+msgstr "Kon de leveringsoptie niet bijwerken."
+
+msgid "This delivery option is not available."
+msgstr "Deze leveringsoptie is niet beschikbaar."
+
+msgid "Unable to calculate the delivery date."
+msgstr "Kon de leveringsdatum niet berekenen."
+
+msgid "This delivery date is not available."
+msgstr "Deze leveringsdatum is niet beschikbaar."
+
+msgid "Quick Delivery"
+msgstr "Snelle levering"
+
+msgid "Manage delivery and pickup dates and times."
+msgstr "Beheer leverings- en ophaaldatums en tijden."
+
+msgid "Delivery Date & Time"
+msgstr "Leveringsdatum & Tijd"
+
+msgid "Pickup Date & Time"
+msgstr "Ophaaldatum & Tijd"
+
+msgid "Display Settings"
+msgstr "Weergave-instellingen"
+
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr "Configureer vereisten voor leveringsdatums en geschatte levertijden."
+
+msgid "Enable Delivery Date"
+msgstr "Schakel leveringsdatum in"
+
+msgid "Date Format"
+msgstr "Datumformaat"
+
+msgid ""
+"The frontend will use the date format configured in WordPress General Settings."
+msgstr ""
+"De frontend gebruikt het datumformaat dat is geconfigureerd in de algemene "
+"instellingen van WordPress."
+
+msgid "Change Date Format"
+msgstr "Wijzig Datumformaat"
+
+msgid "Packaging"
+msgstr "Verpakking"
+
+msgid "Number of working days required to process and package the order."
+msgstr ""
+"Aantal werkdag(en) die nodig zijn om de bestelling te verwerken en te verpakken."
+
+msgid "Days"
+msgstr "Dagen"
+
+msgid "Shipping Time"
+msgstr "Verzendtijd"
+
+msgid "Number of working days required to deliver the order after processing."
+msgstr "Aantal werkdag(en) die nodig zijn om de bestelling na verwerking te leveren."
+
+msgid "Unavailable Days"
+msgstr "Onbeschikbare Dagen"
+
+msgid "Select the weekdays when delivery is not available."
+msgstr "Selecteer de weekdagen waarop levering niet beschikbaar is."
+
+msgid "Sunday"
+msgstr "Zondag"
+
+msgid "Monday"
+msgstr "Maandag"
+
+msgid "Tuesday"
+msgstr "Dinsdag"
+
+msgid "Wednesday"
+msgstr "Woensdag"
+
+msgid "Thursday"
+msgstr "Donderdag"
+
+msgid "Friday"
+msgstr "Vrijdag"
+
+msgid "Saturday"
+msgstr "Zaterdag"
+
+msgid "Note:"
+msgstr "Opmerking:"
+
+msgid "Change Delivery Date"
+msgstr "Wijzig Leveringsdatum"
+
+msgid ""
+"Allow customers to change their calculated delivery date within a defined date "
+"range."
+msgstr ""
+"Sta klanten toe hun berekende leveringsdatum te wijzigen binnen een gedefinieerd "
+"datumbereik."
+
+msgid "Allow Customer to Change Date"
+msgstr "Sta Klant Toe Datum te Wijzigen"
+
+msgid "Allow customers to change their delivery date within the available date range"
+msgstr ""
+"Sta klanten toe hun leveringsdatum te wijzigen binnen het beschikbare datumbereik"
+
+msgid "Previous Delivery Days"
+msgstr "Vorig Leveringsdagen"
+
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"Maximaal aantal dagen voor de berekende leveringsdatum dat de klant kan selecteren."
+
+msgid "Delivery Date Limit"
+msgstr "Leveringsdatum Limiet"
+
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer can "
+"select."
+msgstr ""
+"Maximaal aantal dagen na de berekende leveringsdatum dat de klant kan selecteren."
+
+msgid "Set an extra fee for delivery dates before the calculated delivery date."
+msgstr ""
+"Stel een bijkomende vergoeding in voor leveringsdata vóór de berekende "
+"leveringsdatum."
+
+msgid "Enable Quick Delivery"
+msgstr "Schakel Snelle Levering In"
+
+msgid "Quick Delivery Options"
+msgstr "Opties voor Snelle Levering"
+
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery dates are "
+"based on the Previous Delivery Days setting. For example, if Previous Delivery "
+"Days is set to 5, the previous 5 available delivery days will be shown, excluding "
+"disabled weekdays."
+msgstr ""
+"Kies een eerdere leveringsdatum en voer de bijkomende vergoeding in. Snelle "
+"Leveringsdata zijn gebaseerd op de instelling Vorige Leveringsdagen. Als "
+"bijvoorbeeld Vorige Leveringsdagen is ingesteld op 5, worden de voorgaande 5 "
+"beschikbare leveringsdagen weergegeven, exclusief uitgeschakelde weekdagen."
+
+msgid "(Unavailable)"
+msgstr "(Niet beschikbaar)"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "You can add a maximum of %d delivery options."
+msgstr "Je kunt maximaal %d bezorgopties toevoegen."
+
+msgid "Add Delivery Option"
+msgstr "Bezorgoptie Toevoegen"
+
+msgid "Configure default and custom delivery time ranges."
+msgstr "Configureer standaard en aangepaste bezorgtijdvensters."
+
+msgid "Add Time"
+msgstr "Tijd Toevoegen"
+
+msgid "Add a specific delivery time for this delivery date."
+msgstr "Voeg een specifieke bezorgtijd toe voor deze bezorgdatum."
+
+msgid "Start Time"
+msgstr "Begintijd"
+
+msgid "End Time"
+msgstr "Eindtijd"
+
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr "Configureer vereisten voor afhaaldatum en geschatte afhaalinstellingen."
+
+msgid "Enable Pickup Date & Time"
+msgstr "Schakel Afhaaldatum & Tijd In"
+
+msgid "Pickup Location"
+msgstr "Afhaal locatie"
+
+msgid "Manage the pickup locations available to customers from WooCommerce settings."
+msgstr ""
+"Beheer de afhaallocaties die beschikbaar zijn voor klanten vanuit WooCommerce-"
+"instellingen."
+
+msgid "Manage Pickup Locations"
+msgstr "Beheer Afhaallocaties"
+
+msgid "Processing"
+msgstr "Verwerking"
+
+msgid ""
+"Number of working days required to prepare the order before it is ready for pickup."
+msgstr ""
+"Aantal werkdagen dat nodig is om de bestelling voor te bereiden voordat deze klaar "
+"is voor afhaling."
+
+msgid "Pickup Date Limit"
+msgstr "Limiet Afhaaldatum"
+
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can select."
+msgstr "Aantal extra dagen na de berekende afhaaldatum die de klant kan selecteren."
+
+msgid "Configure default and custom pickup time ranges."
+msgstr "Configureer standaard en aangepaste afhaaltijdvensters."
+
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr "Voeg een specifieke afhaaltijd toe voor de geselecteerde afhaaldatum."
+
+msgid "Where to Show Delivery Information"
+msgstr "Waar Bezorginformatie Tonen"
+
+msgid "Choose where delivery date and time information should appear."
+msgstr "Kies waar de informatie over bezorgdatum en -tijd moet verschijnen."
+
+msgid "Product Page"
+msgstr "Productpagina"
+
+msgid "Cart Page"
+msgstr "Winkelwagentje pagina"
+
+msgid "Checkout Page"
+msgstr "Afrekenpagina"
+
+msgid "My Account Page"
+msgstr "Mijn Accountpagina"
+
+msgid "Order Details"
+msgstr "Bestelinformatie"
+
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View Order "
+"page."
+msgstr ""
+"Toont de bezorg- of afhaaldatum en tijd op de Mijn Account → Bestellingen → "
+"Bestelling Bekijken pagina."
+
+msgid "Admin Order"
+msgstr "Admin Bestelling"
+
+msgid "Invoice / Packing Slip"
+msgstr "Factuur / Pakbon"
+
+msgid "Invoice"
+msgstr "Factuur"
+
+msgid "Invoice No."
+msgstr "Factuurnr."
+
+msgid "Delivery Note"
+msgstr "Pakbon"
+
+msgid "Delivery Note No."
+msgstr "Pakbonnr."
+
+msgid "Invalid order."
+msgstr "Ongeldige bestelling."
+
+msgid "Permission denied."
+msgstr "Toegang geweigerd."
+
+msgid "Documents"
+msgstr "Documenten"
+
+msgid "Generate %s"
+msgstr "Genereer %s"
+
+msgid "generated"
+msgstr "gegenereerd"
+
+msgid "already existed (skipped)"
+msgstr "bestond al (overgeslagen)"
+
+msgid "removed"
+msgstr "verwijderd"
+
+msgid "could not be processed"
+msgstr "kon niet worden verwerkt"
+
+msgid "Order not found."
+msgstr "Bestelling niet gevonden."
+
+msgid "This document is switched off in ElevateStore settings."
+msgstr "Dit document is uitgeschakeld in de ElevateStore-instellingen."
+
+msgid "This document has not been generated for this order."
+msgstr "Dit document is nog niet gegenereerd voor deze bestelling."
+
+msgid "No documents found for the selected orders."
+msgstr "Geen documenten gevonden voor de geselecteerde bestellingen."
+
+msgid "Document is being generated, please try again."
+msgstr "Document wordt gegenereerd, probeer het opnieuw."
+
+msgid "This document is disabled in ElevateStore settings."
+msgstr "Dit document is uitgeschakeld in de ElevateStore-instellingen."
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "Back to Orders"
+msgstr "Terug naar bestellingen"
+
+msgid "%d order(s) could not be processed."
+msgstr "%d bestelling(en) konden niet worden verwerkt."
+
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr "PDF-bibliotheek is niet beschikbaar. Controleer de Composer-autoloader."
+
+msgid "Print %s"
+msgstr "Print %s"
+
+msgid "You are not allowed to view this document."
+msgstr "U bent niet toegestaan om dit document te bekijken."
+
+msgid "This document is not available for this order yet."
+msgstr "Dit document is nog niet beschikbaar voor deze bestelling."
+
+msgid "The document could not be created."
+msgstr "Het document kon niet worden aangemaakt."
+
+msgid "Barcode"
+msgstr "Barcode"
+
+msgid "Qty"
+msgstr "Aantal"
+
+msgid "Tax"
+msgstr "Belasting"
+
+msgid "Discount"
+msgstr "Korting"
+
+msgid "Total"
+msgstr "Totaal"
+
+msgid "No order products available."
+msgstr "Geen bestelproducten beschikbaar."
+
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr "Maak en beheer facturen en afleverbonnen voor WooCommerce-bestellingen."
+
+msgid "Delivery note"
+msgstr "Afleverbon"
+
+msgid "General Settings"
+msgstr "Algemene instellingen"
+
+msgid "Enable Invoice"
+msgstr "Schakel factuur in"
+
+msgid "Invoice Title"
+msgstr "Factuurtitel"
+
+msgid "Invoice Number Format"
+msgstr "Factuurnummerformaat"
+
+msgid "Next Invoice Number"
+msgstr "Volgend factuurnummer"
+
+msgid "Invoice Detail"
+msgstr "Factuurdetails"
+
+msgid "Show Invoice Number"
+msgstr "Toon factuurnummer"
+
+msgid "Show Invoice Date"
+msgstr "Toon factuurdatum"
+
+msgid "Show Order Number"
+msgstr "Toon bestelnummer"
+
+msgid "Show Order Date"
+msgstr "Toon besteldatum"
+
+msgid "store Details"
+msgstr "winkeldetails"
+
+msgid "Show Store Details "
+msgstr "Toon winkeldetails"
+
+msgid "Show Store Logo"
+msgstr "Toon winkellogo"
+
+msgid "Customer Details"
+msgstr "Klantgegevens"
+
+msgid "Show Billing Address"
+msgstr "Toon factuuradres"
+
+msgid "Show Shipping Address"
+msgstr "Toon verzendadres"
+
+msgid "Show Customer Phone"
+msgstr "Toon telefoonnummer klant"
+
+msgid "Show Customer Email"
+msgstr "Toon e-mailadres klant"
+
+msgid "Delivery Details"
+msgstr "Leveringsdetails"
+
+msgid "Show Delivery Date"
+msgstr "Toon leverdatum"
+
+msgid "Show Delivery Time"
+msgstr "Toon Levertijd"
+
+msgid "Show Payment Method"
+msgstr "Toon Betalingsmethode"
+
+msgid "Show Shipping Method"
+msgstr "Toon Verzendmethode"
+
+msgid "Show Customer Note"
+msgstr "Toon Klantnotitie"
+
+msgid "Product Table"
+msgstr "Producttabel"
+
+msgid "Show SKU"
+msgstr "Toon SKU"
+
+msgid "Show Product Code"
+msgstr "Toon Productcode"
+
+msgid "Show Barcode"
+msgstr "Toon Barcode"
+
+msgid "Show Quantity"
+msgstr "Toon Hoeveelheid"
+
+msgid "Show Product Price"
+msgstr "Toon Productprijs"
+
+msgid "Show Discount"
+msgstr "Toon Kortingspercentage"
+
+msgid "Show Tax"
+msgstr "Toon Belasting"
+
+msgid "Tax / GST Details"
+msgstr "Belasting / GST Gegevens"
+
+msgid "Show Tax Rate"
+msgstr "Toon Belastingtarief"
+
+msgid "Footer & Terms Details"
+msgstr "Footer & Voorwaarden Gegevens"
+
+msgid "Show Footer"
+msgstr "Toon Footer"
+
+msgid "Show Terms & Conditions"
+msgstr "Toon Algemene Voorwaarden"
+
+msgid "Show Return Policy"
+msgstr "Toon Retourbeleid"
+
+msgid "Enable Delivery Note"
+msgstr "Schakel Leverspecificatie in"
+
+msgid "Document Title"
+msgstr "Documenttitel"
+
+msgid "Next Delivery Note Number"
+msgstr "Volgend Leverspecificatienummer"
+
+msgid "Show Delivery Note Number"
+msgstr "Toon Leverspecificatienummer"
+
+msgid "Store Details"
+msgstr "Winkelgegevens"
+
+msgid "Show Store Details"
+msgstr "Toon Winkelgegevens"
+
+msgid "Product Details"
+msgstr "Productgegevens"
+
+msgid "Show Prices"
+msgstr "Toon Prijzen"
+
+msgid "Footer Details"
+msgstr "Footergegevens"
+
+msgid "Company / Store Information"
+msgstr "Bedrijf / Winkelinformatie"
+
+msgid "Upload Logo"
+msgstr "Upload Logo"
+
+msgid "Recommended size: 200 x 80px"
+msgstr "Aanbevolen grootte: 200 x 80px"
+
+msgid "Choose Logo"
+msgstr "Kies Logo"
+
+msgid "Store Name"
+msgstr "Winkelnaam"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Primary Color"
+msgstr "Primaire Kleur"
+
+msgid "Paper Size"
+msgstr "Papierformaat"
+
+msgid "A4"
+msgstr "A4"
+
+msgid "A5"
+msgstr "A5"
+
+msgid "Letter"
+msgstr "Brief"
+
+msgid "Phone"
+msgstr "Telefoon"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Footer Settings"
+msgstr "Voettekstinstellingen"
+
+msgid "Footer Text"
+msgstr "Voettekst"
+
+msgid "Terms & Conditions"
+msgstr "Voorwaarden"
+
+msgid "Return Policy"
+msgstr "Retourbeleid"
+
+msgid "Pending payment"
+msgstr "In behandeling betaling"
+
+msgid "On hold"
+msgstr "In behandeling"
+
+msgid "Completed"
+msgstr "Voltooid"
+
+msgid "Cancelled"
+msgstr "Geannuleerd"
+
+msgid "Failed"
+msgstr "Mislukt"
+
+msgid "Email Attachments"
+msgstr "E-mailbijlagen"
+
+msgid "Invoice PDF"
+msgstr "Factuur PDF"
+
+msgid "Adds the invoice as a PDF file."
+msgstr "Voegt de factuur toe als een PDF-bestand."
+
+msgid "Delivery note PDF"
+msgstr "Leveringsbon PDF"
+
+msgid "Adds the delivery note as a PDF file."
+msgstr "Voegt de leveringsbon toe als een PDF-bestand."
+
+msgid "Customer emails only"
+msgstr "Alleen klant-e-mails"
+
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr "Beheerders- en andere interne e-mails ontvangen de PDF's niet."
+
+msgid "Show download links in email"
+msgstr "Toon downloadlinks in e-mail"
+
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "Voegt factuur- en leveringsbonlinks toe in de e-mailinhoud."
+
+msgid "Order statuses"
+msgstr "Bestelstatussen"
+
+msgid "Draft <span class=\"count\">(%s)</span>"
+msgstr "Concept <span class=\"count\">(%s)</span>"
+
+msgid "Duplicate order"
+msgstr "Dupliceer bestelling"
+
+msgid "Duplicate Order"
+msgstr "Dupliceer Bestelling"
+
+msgid "Duplicate"
+msgstr "Dupliceren"
+
+msgid "%d order duplicated successfully."
+msgstr "%d bestelling(en) succesvol gedupliceerd."
+
+msgid "Order duplicated successfully."
+msgstr "Bestelling succesvol gedupliceerd."
+
+msgid "View new order"
+msgstr "Bekijk nieuwe bestelling"
+
+msgid "Duplicated from order #%s."
+msgstr "Gedupliceerd van bestelling #%s."
+
+msgid "Duplicate WooCommerce orders from the orders list or the single order screen."
+msgstr ""
+"Dupliceer WooCommerce-bestellingen vanuit de bestellingenlijst of het scherm voor "
+"enkele bestellingen."
+
+msgid "Duplicate Order Notes"
+msgstr "Dupliceer Bestelnotities"
+
+msgid "Duplicate Coupons"
+msgstr "Dupliceer Coupons"
+
+msgid "Duplicate Fees"
+msgstr "Dupliceer Kosten"
+
+msgid "Duplicate Shipping"
+msgstr "Dupliceer Verzendkosten"
+
+msgid "Duplicated Order Status"
+msgstr "Gedupliceerde Bestelstatus"
+
+msgid "Pending Payment"
+msgstr "In afwachting van betaling"
+
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: kon het geüploade bestand niet lezen."
+
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr "ElevateStore: dit SVG-bestand bevat scripting en kan niet worden geüpload."
+
+msgid "Choose a badge to display for this product."
+msgstr "Kies een badge om voor dit product weer te geven."
+
+msgid "Custom Badge Text"
+msgstr "Aangepaste Badge Tekst"
+
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "Alleen weergegeven wanneer \"Aangepast\" hierboven is geselecteerd."
+
+msgid "None"
+msgstr "Geen"
+
+msgid "Sale"
+msgstr "Verkoop"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "Featured"
+msgstr "Uitgelicht"
+
+msgid "Bestseller"
+msgstr "Bestseller"
+
+msgid "Low Stock"
+msgstr "Weinig Voorraad"
+
+msgid "New Trending"
+msgstr "Nieuw Trending"
+
+msgid "Recently Added"
+msgstr "Onlangs Toegevoegd"
+
+msgid "Out of Stock"
+msgstr "Niet op Voorraad"
+
+msgid "Custom"
+msgstr "Aangepast"
+
+msgid "Badge Design"
+msgstr "Badge Ontwerp"
+
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control over "
+"appearance and placement."
+msgstr ""
+"Voeg handmatige, automatische en dynamische badges toe aan je producten met "
+"volledige controle over uiterlijk en plaatsing."
+
+msgid "Badge Appearance"
+msgstr "Badge Uiterlijk"
+
+msgid "Scheduling"
+msgstr "Planning"
+
+msgid "Badge Sources"
+msgstr "Badge Bronnen"
+
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr "Kies welke badgebronnen toegestaan zijn om op je producten te verschijnen."
+
+msgid "Enable Manual Badges"
+msgstr "Schakel Handmatige Badges In"
+
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr ""
+"Zet dit aan om badges voor individuele producten te kiezen vanuit Product Bewerken "
+"→ Voorraad → Badge."
+
+msgid "Enable Badge Content"
+msgstr "Schakel Badge Inhoud In"
+
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a custom "
+"badge design and customize its text, colors, and appearance from Badge Appearance."
+msgstr ""
+"Zet dit aan om Badge Inhoud op je producten weer te geven. Je kunt een aangepast "
+"badge ontwerp kiezen en de tekst, kleuren en het uiterlijk ervan aanpassen vanuit "
+"Badge Uiterlijk."
+
+msgid "Enable Automatic Badges"
+msgstr "Schakel Automatische Badges In"
+
+msgid ""
+"Turn this on to automatically show badges when products match the selected badge "
+"rules."
+msgstr ""
+"Zet dit aan om automatisch badges weer te geven wanneer producten voldoen aan de "
+"geselecteerde badge regels."
+
+msgid "Automatic Badge Rules"
+msgstr "Automatische Badge Regels"
+
+msgid "Automatically display a badge on products that match these conditions."
+msgstr "Toon automatisch een badge op producten die voldoen aan deze voorwaarden."
+
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current one "
+"first."
+msgstr ""
+"Slechts één automatische badge regel kan tegelijkertijd actief zijn. Zet eerst de "
+"huidige uit."
+
+msgid "Sale Badge"
+msgstr "Verkoop Badge"
+
+msgid "New Arrival Badge"
+msgstr "Nieuwe Aankomst Badge"
+
+msgid "Featured Badge"
+msgstr "Uitgelichte Badge"
+
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> Catalog "
+"visibility -> Featured)."
+msgstr ""
+"Wordt automatisch weergegeven op producten die als Uitgelicht zijn gemarkeerd "
+"(Product bewerken scherm -> Cataloguszichtbaarheid -> Uitgelicht)."
+
+msgid "Best Seller Badge"
+msgstr "Bestverkochte Badge"
+
+msgid "Low Stock Badge"
+msgstr "Weinig Voorraad Badge"
+
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). Requires "
+"\"Manage stock?\" to be enabled on the product."
+msgstr ""
+"Wordt automatisch weergegeven wanneer de voorraadhoeveelheid van een product daalt "
+"tot of onder uw WooCommerce \"Drempel voor lage voorraad\" (Instellingen -> "
+"Producten -> Voorraad). Vereist dat \"Voorraad beheren?\" geactiveerd is op het "
+"product."
+
+msgid "Out of Stock Badge"
+msgstr "Niet op Voorraad Badge"
+
+msgid "Trending Badge"
+msgstr "Trending Badge"
+
+msgid "Recently Added Badge"
+msgstr "Recent Toegevoegd Badge"
+
+msgid "Popular Badge"
+msgstr "Populaire Badge"
+
+msgid "Where to Show Badges"
+msgstr "Waar Badges Weergeven"
+
+msgid "Choose where badges are allowed to appear across your store."
+msgstr "Kies waar badges zijn toegestaan in uw winkel."
+
+msgid "Shop Page"
+msgstr "Winkelpagina"
+
+msgid "Category Page"
+msgstr "Categoriepagina"
+
+msgid "Related Products"
+msgstr "Gerelateerde Producten"
+
+msgid "Badge Content Type"
+msgstr "Badge Inhoudstype"
+
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr ""
+"Gebruik een gekleurde tekstbadge, of vervang deze door een grafische "
+"afbeeldingsbadge."
+
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr ""
+"Deze instellingen zijn beschikbaar wanneer de Automatische Badge is uitgeschakeld."
+
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under Badge "
+"Sources in General Settings to unlock and use these settings."
+msgstr ""
+"Badge Inhoud is momenteel uitgeschakeld. Zet \"Activeer Badge Inhoud\" aan onder "
+"Badge Bronnen in Algemene Instellingen om deze instellingen te ontgrendelen en te "
+"gebruiken."
+
+msgid "Text Badge"
+msgstr "Tekst Badge"
+
+msgid "A colored label with your own text"
+msgstr "Een gekleurd label met uw eigen tekst"
+
+msgid "Image Badge"
+msgstr "Afbeelding Badge"
+
+msgid "Upload your own graphic instead"
+msgstr "Upload uw eigen grafische afbeelding"
+
+msgid "Badge Designs"
+msgstr "Badge Ontwerpen"
+
+msgid "Badge Text"
+msgstr "Badge Tekst"
+
+msgid "Enter the text you want to display on the badge"
+msgstr "Voer de tekst in die u op de badge wilt weergeven"
+
+msgid "Background Color"
+msgstr "Achtergrondkleur"
+
+msgid "Text Color"
+msgstr "Tekstkleur"
+
+msgid "Badge Shadow"
+msgstr "Badge Schaduw"
+
+msgid "Custom Image"
+msgstr "Aangepaste Afbeelding"
+
+msgid "Upload the image you want to use for this badge."
+msgstr "Upload de afbeelding die je wilt gebruiken voor deze badge."
+
+msgid "Upload Badge"
+msgstr "Upload Badge"
+
+msgid "Replace Badge"
+msgstr "Vervang Badge"
+
+msgid "Remove Badge"
+msgstr "Verwijder Badge"
+
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "Ondersteund: SVG, PNG, WebP, JPEG"
+
+msgid "Recommended: 256×256 transparent image"
+msgstr "Aanbevolen: 256×256 transparante afbeelding"
+
+msgid "Look & Feel"
+msgstr "Uiterlijk"
+
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr "Kies hoe je badge eruit ziet en waar deze op je producten verschijnt."
+
+msgid "Select where you want this badge to appear on your products."
+msgstr "Selecteer waar je deze badge op je producten wilt laten verschijnen."
+
+msgid "All Products"
+msgstr "Alle Producten"
+
+msgid "On Sale"
+msgstr "In de Aanbieding"
+
+msgid "New Arrival"
+msgstr "Nieuwe Aankomst"
+
+msgid "Best Seller"
+msgstr "Best Verkoper"
+
+msgid "Trending"
+msgstr "Trending"
+
+msgid "Popular"
+msgstr "Populair"
+
+msgid "Badge Size"
+msgstr "Badge Grootte"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "Large"
+msgstr "Groot"
+
+msgid "Badge Position"
+msgstr "Badge Positie"
+
+msgid "Top Left"
+msgstr "Bovenaan Links"
+
+msgid "Top Right"
+msgstr "Bovenaan Rechts"
+
+msgid "Bottom Left"
+msgstr "Onderaan Links"
+
+msgid "Bottom Right"
+msgstr "Onderaan Rechts"
+
+msgid "Badge Animation"
+msgstr "Badge Animatie"
+
+msgid "Fade"
+msgstr "Vervaag"
+
+msgid "Bounce"
+msgstr "Stuiter"
+
+msgid "Pulse"
+msgstr "Pulse"
+
+msgid "Badge Scheduling"
+msgstr "Badge Planning"
+
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr ""
+"Stel een start- en einddatum in om te bepalen wanneer je badges worden weergegeven."
+
+msgid "Enable Scheduling"
+msgstr "Inplannen inschakelen"
+
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr ""
+"Je badge verschijnt automatisch op de Startdatum/tijd en verdwijnt op de Einddatum/"
+"tijd."
+
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr "Schema tijden volgen je WordPress tijdzone: %1$s (%2$s)."
+
+msgid "Current Status"
+msgstr "Huidige status"
+
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or has "
+"ended."
+msgstr ""
+"Toont of je badge schema momenteel actief is, wacht om te starten of is beëindigd."
+
+msgid "Start Date"
+msgstr "Startdatum"
+
+msgid "End Date"
+msgstr "Einddatum"
+
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. We "
+"created a compatible barcode value \"%2$s\" automatically. Your Product Code "
+"remains unchanged."
+msgstr ""
+"Je Productcode \"%1$s\" bevat een teken dat %3$s niet ondersteunt. We hebben "
+"automatisch een compatibele barcodewaarde \"%2$s\" aangemaakt. Je Productcode "
+"blijft ongewijzigd."
+
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 for "
+"codes with other characters."
+msgstr ""
+"Code 39 (in deze plugin) ondersteunt alleen A-Z en 0-9 tekens. Gebruik Code 128 "
+"voor codes met andere tekens."
+
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "Waarde moet afdrukbare ASCII-tekens zijn (32-126)."
+
+msgid "EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr "EAN-8 vereist 7 of 8 cijfers (de 8e moet een geldige controlegetal zijn)."
+
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check digit)."
+msgstr ""
+"EAN-13 vereist 12 of 13 cijfers (de 13e moet een geldige controlegetal zijn)."
+
+msgid "Print Label"
+msgstr "Etiket afdrukken"
+
+msgid "Print Barcode Labels"
+msgstr "Barcode etiketten afdrukken"
+
+msgid "You are not allowed to print barcode labels."
+msgstr "Je bent niet toegestaan om barcode etiketten af te drukken."
+
+msgid "Barcode Labels"
+msgstr "Barcode etiketten"
+
+msgid ""
+"One or more selected products are invalid or you do not have permission to access "
+"them."
+msgstr ""
+"Een of meer geselecteerde producten zijn ongeldig of je hebt geen toestemming om "
+"ze te openen."
+
+msgid "Please select at least one product to print barcode labels."
+msgstr ""
+"Selecteer alstublieft minstens één product om barcode etiketten af te drukken."
+
+msgid ""
+"One or more selected products are invalid. Please select the products again and "
+"try printing the barcode labels."
+msgstr ""
+"Een of meer geselecteerde producten zijn ongeldig. Selecteer de producten opnieuw "
+"en probeer de barcode etiketten opnieuw af te drukken."
+
+msgid ""
+"You are not allowed to print barcode labels for one or more selected products."
+msgstr ""
+"Je bent niet toegestaan om barcode etiketten af te drukken voor een of meer "
+"geselecteerde producten."
+
+msgid ""
+"Security check failed. Please return to the Products page and try printing the "
+"barcode labels again."
+msgstr ""
+"Beveiligingscontrole mislukt. Ga terug naar de Productenpagina en probeer de "
+"barcode etiketten opnieuw af te drukken."
+
+msgid ""
+"No products were selected for barcode printing. Please return to the Products page "
+"and select at least one product."
+msgstr ""
+"Er zijn geen producten geselecteerd voor barcode afdrukken. Ga terug naar de "
+"Productenpagina en selecteer minstens één product."
+
+msgid "Value cannot be empty."
+msgstr "Waarde mag niet leeg zijn."
+
+msgid "Value is too long to encode as a QR code (max 134 bytes with this generator)."
+msgstr ""
+"Waarde is te lang om als een QR-code te coderen (max 134 bytes met deze generator)."
+
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check digit)."
+msgstr "UPC-A vereist 11 of 12 cijfers (de 12e moet een geldige controlegetal zijn)."
+
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check "
+"digit)."
+msgstr ""
+"UPC-E vereist een 8-cijferige numerieke code (systeemcijfer + 6 datacijfers + "
+"controlecijfer)."
+
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code assigned."
+msgstr ""
+"Geen barcodes om af te drukken. Zorg ervoor dat de geselecteerde producten een "
+"Productcode hebben toegewezen."
+
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your choice."
+msgstr ""
+"Genereer een barcode van de Productcode van elk product, in het door jou gekozen "
+"formaat."
+
+msgid "Advanced Settings"
+msgstr "Geavanceerde instellingen"
+
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product Code "
+"module, so make sure a product has a code assigned before expecting a barcode."
+msgstr ""
+"Barcodes worden gegenereerd van de Productcode die is opgeslagen door de "
+"Geavanceerde Productcode-module, dus zorg ervoor dat een product een code heeft "
+"toegewezen voordat je een barcode verwacht."
+
+msgid "Barcode Label"
+msgstr "Barcode Etiket"
+
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit "
+"pages. The default label is Barcode."
+msgstr ""
+"Stel het label in dat boven de barcode wordt weergegeven op de pagina's Product "
+"Bewerken en Variatie Bewerken. Het standaardlabel is Barcode."
+
+msgid "Label Text"
+msgstr "Labeltekst"
+
+msgid "Barcode Type"
+msgstr "Barcode Type"
+
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every barcode "
+"the plugin generates."
+msgstr ""
+"Kies één barcodetype voor uw hele winkel. Dit wijzigen werkt elke barcode bij die "
+"de plugin genereert."
+
+msgid "Where to Show Barcodes"
+msgstr "Waar Barcodes Tonen"
+
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr "Kies waar barcodes in uw winkel mogen verschijnen."
+
+msgid "Single Product Page"
+msgstr "Enkele Productpagina"
+
+msgid "Admin Orders"
+msgstr "Admin Bestellingen"
+
+msgid "Barcode Labels (Bulk Print)"
+msgstr "Barcode Etiketten (Bulk Afdrukken)"
+
+msgid "Text & Labels"
+msgstr "Tekst & Labels"
+
+msgid "Show Human Readable Text"
+msgstr "Toon Menselijk Leesbare Tekst"
+
+msgid "Show Product Name"
+msgstr "Toon Productnaam"
+
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr ""
+"Ongeldige prefix voor %s. Alleen letters, cijfers en koppeltekens zijn toegestaan."
+
+msgid "Enter unique product code."
+msgstr "Voer unieke productcode in."
+
+msgid "%d product code generated successfully."
+msgstr "%d productcode succesvol gegenereerd."
+
+msgid "%d product code deleted successfully."
+msgstr "%d productcode succesvol verwijderd."
+
+msgid "Generate Product Codes"
+msgstr "Genereer Productcodes"
+
+msgid "Delete Product Codes"
+msgstr "Verwijder Productcodes"
+
+msgid "All Product Codes"
+msgstr "Alle Productcodes"
+
+msgid "Has Product Code"
+msgstr "Heeft Productcode"
+
+msgid "No Product Code"
+msgstr "Geen Productcode"
+
+msgid "Add and manage product codes with auto generation support."
+msgstr ""
+"Voeg productcodes toe en beheer ze met ondersteuning voor automatische generatie."
+
+msgid "Code Labels"
+msgstr "Code Labels"
+
+msgid "Field Title"
+msgstr "Veldtitel"
+
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr "Weergegeven als het Productcode-label op de productbewerkpagina."
+
+msgid "Products Column Title"
+msgstr "Producten Kolomtitel"
+
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products list."
+msgstr ""
+"Weergegeven als de kolomkop voor Productcode in de WooCommerce Productenlijst."
+
+msgid "Auto-Generate Product Code for New Products"
+msgstr "Auto-genereren van Productcode voor Nieuwe Producten"
+
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr ""
+"Er wordt automatisch een unieke Productcode gegenereerd wanneer een nieuw product "
+"wordt aangemaakt zonder een handmatig ingevoerde Productcode. Het geconfigureerde "
+"Voorvoegsel wordt gebruikt wanneer beschikbaar."
+
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "Auto-genereren van Productcodes in Bulk"
+
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" bulk "
+"action on the Products page."
+msgstr ""
+"Automatische productcodes worden gegenereerd met behulp van de \"Productcodes "
+"genereren\" bulkactie op de Productenpagina."
+
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "Auto-genereren van eenvoudige Productcode inschakelen"
+
+msgid "Simple Product Code Prefix"
+msgstr "Voorvoegsel voor Eenvoudige Productcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes like "
+"SIM-{Product ID}."
+msgstr ""
+"Alleen gebruikt voor automatisch gegenereerde productcodes. Voorbeeld: SIM- → "
+"genereert codes zoals SIM-{Product ID}."
+
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "Auto-genereren van Variatie Productcode inschakelen"
+
+msgid "Variable Product Code Prefix"
+msgstr "Voorvoegsel voor Variabele Productcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes like "
+"VAR-{Product ID}."
+msgstr ""
+"Alleen gebruikt voor automatisch gegenereerde productcodes. Voorbeeld: VAR- → "
+"genereert codes zoals VAR-{Product ID}."
+
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "Auto-genereren van Groep Productcode inschakelen"
+
+msgid "Grouped Product Code Prefix"
+msgstr "Voorvoegsel voor Groep Productcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes like "
+"GRP-{Product ID}."
+msgstr ""
+"Alleen gebruikt voor automatisch gegenereerde productcodes. Voorbeeld: GRP- → "
+"genereert codes zoals GRP-{Product ID}."
+
+msgid "Enable Auto Generate External Product Code"
+msgstr "Auto-genereren van Externe Productcode inschakelen"
+
+msgid "External Product Code Prefix"
+msgstr "Voorvoegsel voor Externe Productcode"
+
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes like "
+"EXT-{Product ID}."
+msgstr ""
+"Alleen gebruikt voor automatisch gegenereerde productcodes. Voorbeeld: EXT- → "
+"genereert codes zoals EXT-{Product ID}."
+
+msgid "Where to Show Product Codes"
+msgstr "Waar Productcodes Tonen"
+
+msgid "Choose where you want to display product codes."
+msgstr "Kies waar je productcodes wilt weergeven."
+
+msgid "Show Bulk Code Actions"
+msgstr "Toon Bulkcode Acties"
+
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr "Toon of verberg de bulkacties Code genereren en Code verwijderen."
+
+msgid "Hide Product Code When Empty"
+msgstr "Verberg Productcode wanneer Leeg"
+
+msgid "Product Admin Column"
+msgstr "Product Admin Kolom"
+
+msgid "Order Emails"
+msgstr "Bestelbevestigingen"
+
+msgid "Close notification"
+msgstr "Sluit melding"
+
+msgid "Close chat"
+msgstr "Sluit chat"
+
+msgid "Invalid module."
+msgstr "Ongeldig module."
+
+msgid "Allow customers to contact or place product enquiries through WhatsApp."
+msgstr ""
+"Sta klanten toe om contact op te nemen of productvragen te stellen via WhatsApp."
+
+msgid "Chat Window"
+msgstr "Chatvenster"
+
+msgid "Floating WhatsApp Button"
+msgstr "Vijfde WhatsApp-knop"
+
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp button."
+msgstr ""
+"Configureer het uiterlijk, het bericht en de positie van uw drijvende WhatsApp-"
+"knop."
+
+msgid "Enable Floating Button"
+msgstr "Drijvende knop inschakelen"
+
+msgid "WhatsApp Number"
+msgstr "WhatsApp-nummer"
+
+msgid "Enter your WhatsApp number with country code."
+msgstr "Voer uw WhatsApp-nummer in met landcode."
+
+msgid "Default Message"
+msgstr "Standaard bericht"
+
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr "Dit bericht wordt automatisch ingevuld wanneer WhatsApp opent."
+
+msgid "You can use vars"
+msgstr "U kunt variabelen gebruiken"
+
+msgid "Click a variable to insert it into the message."
+msgstr "Klik op een variabele om deze in het bericht in te voegen."
+
+msgid "Pre-filled text in the first message the user will send you."
+msgstr ""
+"Vooraf ingevulde tekst in het eerste bericht dat de gebruiker naar u zal sturen."
+
+msgid "Floating Button Text"
+msgstr "Tekst van de drijvende knop"
+
+msgid "Text displayed on the WhatsApp button."
+msgstr "Tekst die op de WhatsApp-knop wordt weergegeven."
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp-pictogram"
+
+msgid "Default icon used for the WhatsApp button."
+msgstr "Standaardpictogram dat wordt gebruikt voor de WhatsApp-knop."
+
+msgid "Default WhatsApp Icon"
+msgstr "Standaard WhatsApp-pictogram"
+
+msgid "Used for the floating WhatsApp button."
+msgstr "Gebruik voor de drijvende WhatsApp-knop."
+
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr ""
+"Tekst die wordt weergegeven wanneer de klant met de muis boven de WhatsApp-knop "
+"zweeft."
+
+msgid "Button Position"
+msgstr "Knoppositie"
+
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "Kies waar de drijvende WhatsApp-knop op de site verschijnt."
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Chat Window Settings"
+msgstr "Instellingen voor chatvenster"
+
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr "Configureer de chatpopup die verschijnt voordat WhatsApp opent."
+
+msgid "Enable Chat Window"
+msgstr "Chatvenster inschakelen"
+
+msgid "Call to Action"
+msgstr "Oproep tot actie"
+
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "Bericht dat wordt weergegeven voordat de gebruiker WhatsApp opent."
+
+msgid "Hi! How can we help you today?"
+msgstr "Hallo! Hoe kunnen we u vandaag helpen?"
+
+msgid "Define an attractive message that encourages users to contact you."
+msgstr ""
+"Definieer een aantrekkelijk bericht dat gebruikers aanmoedigt om contact met u op "
+"te nemen."
+
+msgid "Available variables:"
+msgstr "Beschikbare variabelen:"
+
+msgid "Chat Button Text"
+msgstr "Tekst van de chatknop"
+
+msgid "Text displayed on the Chat Window button."
+msgstr "Tekst die wordt weergegeven op de Chatvenster-knop."
+
+msgid "User Approval"
+msgstr "Gebruikersgoedkeuring"
+
+msgid "User approval is required before enabling the contact button."
+msgstr "Gebruikersgoedkeuring is vereist voordat de contactknop wordt ingeschakeld."
+
+msgid "Opt-in Text"
+msgstr "Opt-in Tekst"
+
+msgid "I agree to be contacted through WhatsApp."
+msgstr "Ik ga akkoord om via WhatsApp gecontacteerd te worden."
+
+msgid "Add legal or consent information about how the user’s contact will be used."
+msgstr ""
+"Voeg juridische of toestemming-informatie toe over hoe het contact van de "
+"gebruiker zal worden gebruikt."
+
+msgid "Auto Open"
+msgstr "Automatisch Openen"
+
+msgid "Automatically show the Chat Window after a delay."
+msgstr "Toon het Chatvenster automatisch na een vertraging."
+
+msgid "Auto Open Delay"
+msgstr "Vertraging bij Automatisch Openen"
+
+msgid "seconds"
+msgstr "seconden"
+
+msgid "Minimum Pages Visited"
+msgstr "Minimaal Aantal Bezochte Pagina's"
+
+msgid "pages"
+msgstr "pagina's"
+
+msgid "Notification Bubble"
+msgstr "Notificatieballon"
+
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "Toon een notificatieballon nabij de WhatsApp-knop."
+
+msgid "Notification Text"
+msgstr "Notificatietekst"
+
+msgid "Text displayed inside the notification bubble."
+msgstr "Tekst die binnen de notificatieballon wordt weergegeven."
+
+msgid "Display Delay"
+msgstr "Weergavevertraging"
+
+msgid "Time before the notification bubble appears."
+msgstr "Tijd voordat de notificatieballon verschijnt."
+
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr "Kies waar en op welke apparaten de WhatsApp-knop moet verschijnen."
+
+msgid "Show On"
+msgstr "Toon Op"
+
+msgid "Product Pages"
+msgstr "Productpagina's"
+
+msgid "General Pages"
+msgstr "Algemene Pagina's"
+
+msgid "Devices"
+msgstr "Apparaten"
+
+msgid "Show on Mobile"
+msgstr "Toon op Mobiel"
+
+msgid "Show on Desktop"
+msgstr "Toon op Desktop"
+
+msgctxt "Order status"
+msgid "Draft"
+msgstr "Concept"

@@ -8,7 +8,7 @@ global $wpdb;
 
 $esfw_render_args = [
     'show_text'  => get_option('esfw_barcode_show_text', 'yes') === 'yes',
-    
+
 ];
 
 $esfw_show_name = get_option('esfw_barcode_show_name') === 'yes';
@@ -23,7 +23,7 @@ foreach ($product_ids as $esfw_product_id) {
         continue;
     }
 
-    $esfw_code = $wpdb->get_var(
+    $esfw_code = $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table, fresh value needed for label printing.
         $wpdb->prepare(
             "SELECT product_code
             FROM {$wpdb->prefix}esfw_product_codes
@@ -147,4 +147,4 @@ foreach ($product_ids as $esfw_product_id) {
 
 </body>
 
-</html> 
+</html>

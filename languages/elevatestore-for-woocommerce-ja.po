@@ -1,0 +1,3114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ElevateStore for WooCommerce 1.0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 12:41:59+0000\n"
+"PO-Revision-Date: 2026-12-17 19:07+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " Product Cost Price"
+msgstr " 商品原価"
+
+msgid "Bulk Product Editor"
+msgstr "バルク商品エディタ"
+
+msgid "Reset this tab to its default settings?"
+msgstr "このタブをデフォルト設定にリセットしますか？"
+
+msgid "Undo this whole batch? Every change in it is restored."
+msgstr "このバッチ全体を元に戻しますか？すべての変更が復元されます。"
+
+msgid "This SKU is already used by another product."
+msgstr "このSKUは別の商品ですでに使用されています。"
+
+msgid "Sale price cannot be higher than regular price."
+msgstr "販売価格は通常価格より高くすることはできません。"
+
+msgid "Fix the highlighted rows before saving."
+msgstr "保存する前にハイライトされた行を修正してください。"
+
+msgid "You have unsaved changes. Discard them and continue?"
+msgstr "保存されていない変更があります。それを破棄して続行しますか？"
+
+msgid "Loading..."
+msgstr "読み込み中..."
+
+msgid "Showing %1$s-%2$s of %3$s products"
+msgstr "%1$s-%2$s の %3$s 商品を表示中"
+
+msgid "Page %1$s of %2$s"
+msgstr "ページ %1$s / %2$s"
+
+msgid "Could not load products. Please reload the page."
+msgstr "商品を読み込むことができませんでした。ページを再読み込みしてください。"
+
+msgid "Could not check the products."
+msgstr "商品の確認ができませんでした。"
+
+msgid "Could not load history. Please reload the page."
+msgstr "履歴を読み込むことができませんでした。ページを再読み込みしてください。"
+
+msgid "Nothing to save."
+msgstr "保存するものがありません。"
+
+msgid "%1$s rows saved."
+msgstr "%1$s 行が保存されました。"
+
+msgid "%1$s rows saved, %2$s need attention."
+msgstr "%1$s 行が保存されましたが、%2$s 行が注意を要します。"
+
+msgid "Saving stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"エラーが発生したため、保存が停止しました。何が保存されたかを見るためにページを再"
+"読み込みしてください。"
+
+msgid ""
+"Bulk edit stopped because of an error. Reload the page to see what was saved."
+msgstr ""
+"エラーが発生したため、バルク編集が停止しました。何が保存されたかを見るためにペー"
+"ジを再読み込みしてください。"
+
+msgid "Undo stopped because of an error."
+msgstr "元に戻すがエラーのために停止しました。"
+
+msgid "Select at least one row first."
+msgstr "最初に少なくとも1行を選択してください。"
+
+msgid "Skipped"
+msgstr "スキップ"
+
+msgid "No change"
+msgstr "変更なし"
+
+msgid "%1$s products will be checked. Showing the first %2$s."
+msgstr "%1$s 商品が確認されます。最初の %2$s を表示中。"
+
+msgid "Confirm bulk edit"
+msgstr "バルク編集を確認"
+
+msgid "Yes, apply"
+msgstr "はい、適用"
+
+msgid ""
+"Are you sure you want to update %1$s product(s)? You can undo this later from "
+"History."
+msgstr "%1$s 商品を更新してもよろしいですか？後で履歴から元に戻すことができます。"
+
+msgid "Done %1$s of %2$s..."
+msgstr "%1$s / %2$s 完了..."
+
+msgid "Bulk edit finished: %1$s changed, %2$s unchanged, %3$s skipped."
+msgstr "バルク編集が終了しました：%1$s 変更、%2$s 変更なし、%3$s スキップ。"
+
+msgid "Select at least one category."
+msgstr "少なくとも1つのカテゴリーを選択してください。"
+
+msgid "The media library is not available on this page."
+msgstr "このページではメディアライブラリが利用できません。"
+
+msgid "Choose product image"
+msgstr "商品画像を選択"
+
+msgid "Showing %1$s-%2$s of %3$s records"
+msgstr "%1$s-%2$s の %3$s 件を表示"
+
+msgid "Undo finished: %1$s changes restored, %2$s skipped."
+msgstr "取り消し完了: %1$s 件の変更が復元され、%2$s 件がスキップされました。"
+
+msgid "You can undo this from the History tab."
+msgstr "履歴タブから取り消すことができます。"
+
+msgid "Categories"
+msgstr "カテゴリー"
+
+msgid "Cost is above the sale price"
+msgstr "コストが販売価格を上回っています"
+
+msgid "Cost is above the regular price"
+msgstr "コストが通常価格を上回っています"
+
+msgid "Design preview: this action is connected in a later step."
+msgstr "デザインプレビュー: このアクションは後のステップでつながります。"
+
+msgid "[%1$s] Out of stock: %2$s"
+msgstr "[%1$s] 在庫切れ: %2$s"
+
+msgid "This product is now out of stock."
+msgstr "この商品は現在在庫切れです。"
+
+msgid "[%1$s] Low stock: %2$s"
+msgstr "[%1$s] 在庫が少ない: %2$s"
+
+msgid "This product is running low on stock."
+msgstr "この商品の在庫が少なくなっています。"
+
+msgid "Product: %s"
+msgstr "商品: %s"
+
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+msgid "Stock left: %s"
+msgstr "残りの在庫: %s"
+
+msgid "Edit product: %s"
+msgstr "商品を編集: %s"
+
+msgid "Stock alerts"
+msgstr "在庫アラート"
+
+msgid "Out of stock"
+msgstr "在庫切れ"
+
+msgid "Low stock"
+msgstr "在庫が少ない"
+
+msgid "Nothing here."
+msgstr "ここには何もありません。"
+
+msgid "+ %d more"
+msgstr "+ %d 件追加"
+
+msgid "Open Bulk Product Editor"
+msgstr "バルク商品エディタを開く"
+
+msgid "Order placed"
+msgstr "注文が完了しました"
+
+msgid "Order cancelled"
+msgstr "注文がキャンセルされました"
+
+msgid "Manual edit"
+msgstr "手動編集"
+
+msgid "Bulk edit"
+msgstr "バルク編集"
+
+msgid "Undo"
+msgstr "取り消し"
+
+msgid "Other"
+msgstr "その他"
+
+msgid ""
+"The history table does not exist yet. Deactivate and activate the plugin once, "
+"then try again."
+msgstr ""
+"履歴テーブルはまだ存在しません。プラグインを一度無効にして再度有効にし、その後再"
+"試行してください。"
+
+msgid "No history found. Changes you save in Manage Products appear here."
+msgstr "履歴が見つかりません。Manage Products で保存した変更がここに表示されます。"
+
+msgid "#%d (deleted)"
+msgstr "#%d (削除済み)"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Undone"
+msgstr "取り消し"
+
+msgid "Undo skipped"
+msgstr "取り消しがスキップされました"
+
+msgid "Undo batch (%d)"
+msgstr "バッチ取り消し (%d)"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "Standard"
+msgstr "標準"
+
+msgid "No shipping class"
+msgstr "配送クラスなし"
+
+msgid "No brand"
+msgstr "ブランドなし"
+
+msgid "Published"
+msgstr "公開済み"
+
+msgid "Pending"
+msgstr "保留中"
+
+msgid "Private"
+msgstr "非公開"
+
+msgid "In stock"
+msgstr "在庫あり"
+
+msgid "On backorder"
+msgstr "バックオーダー中"
+
+msgid "Do not allow"
+msgstr "許可しない"
+
+msgid "Allow, notify"
+msgstr "許可、通知"
+
+msgid "Allow"
+msgstr "許可"
+
+msgid "No products match your search or filters."
+msgstr "検索またはフィルターに一致する商品はありません。"
+
+msgid "Select row"
+msgstr "行を選択"
+
+msgid "Show variations"
+msgstr "バリエーションを表示"
+
+msgid "Edit this on each variation"
+msgstr "各バリエーションを編集"
+
+msgid "Choose image"
+msgstr "画像を選択"
+
+msgid "Remove image"
+msgstr "画像を削除"
+
+msgid "(no title)"
+msgstr "(タイトルなし)"
+
+msgid "tag 1, tag 2"
+msgstr "タグ 1, タグ 2"
+
+msgid "Too many rows in one request."
+msgstr "1回のリクエストで行が多すぎます。"
+
+msgid "Invalid batch."
+msgstr "無効なバッチです。"
+
+msgid "Nothing left to undo in this batch."
+msgstr "このバッチでは取り消すものは残っていません。"
+
+msgid "An undo cannot be undone."
+msgstr "元に戻すことはできません。"
+
+msgid "Product not found."
+msgstr "商品が見つかりません。"
+
+msgid "You are not allowed to edit this product."
+msgstr "この商品を編集する権限がありません。"
+
+msgid "\"%s\" cannot be edited here."
+msgstr "\"%s\" はここで編集できません。"
+
+msgid "This field cannot be edited on this product."
+msgstr "このフィールドはこの商品の編集ができません。"
+
+msgid "Invalid value."
+msgstr "無効な値です。"
+
+msgid "Name cannot be empty."
+msgstr "名前は空にできません。"
+
+msgid "Invalid status."
+msgstr "無効なステータスです。"
+
+msgid "Price must be a number, zero or more."
+msgstr "価格はゼロまたはそれ以上の数字でなければなりません。"
+
+msgid "Weight must be a number, zero or more."
+msgstr "重さはゼロまたはそれ以上の数字でなければなりません。"
+
+msgid "Invalid dimensions."
+msgstr "無効な寸法です。"
+
+msgid "Dimensions must be numbers, zero or more."
+msgstr "寸法はゼロまたはそれ以上の数字でなければなりません。"
+
+msgid "Invalid tax class."
+msgstr "無効な税クラスです。"
+
+msgid "Stock quantity must be a whole number."
+msgstr "在庫数量は整数でなければなりません。"
+
+msgid "Invalid stock status."
+msgstr "無効な在庫ステータスです。"
+
+msgid "Invalid backorders value."
+msgstr "無効なバックオーダー値です。"
+
+msgid "Low stock threshold must be a whole number, zero or more."
+msgstr "低在庫閾値はゼロ以上の整数でなければなりません。"
+
+msgid "Invalid shipping class."
+msgstr "無効な配送クラスです。"
+
+msgid "Invalid category."
+msgstr "無効なカテゴリです。"
+
+msgid "Invalid brand."
+msgstr "無効なブランドです。"
+
+msgid "Invalid image."
+msgstr "無効な画像です。"
+
+msgid "Invalid field."
+msgstr "無効なフィールドです。"
+
+msgid "Bulk editing is turned off in Settings."
+msgstr "設定でバルク編集がオフになっています。"
+
+msgid "Choose an action."
+msgstr "アクションを選択してください。"
+
+msgid "Choose a field this action can be used on."
+msgstr "このアクションに使用できるフィールドを選択してください。"
+
+msgid "Enter a valid number."
+msgstr "有効な数字を入力してください。"
+
+msgid "Choose a value from the list."
+msgstr "リストから値を選択してください。"
+
+msgid "Enter the text to find."
+msgstr "検索するテキストを入力してください。"
+
+msgid "Enter a prefix or a suffix."
+msgstr "接頭辞または接尾辞を入力してください。"
+
+msgid "Choose two different fields to copy between."
+msgstr "コピーするために異なる2つのフィールドを選択してください。"
+
+msgid ""
+"Product Code can only be cleared here. Use the Product Code module to generate "
+"codes."
+msgstr ""
+"商品コードはここでのみクリアできます。商品コードモジュールを使用してコードを生成"
+"してください。"
+
+msgid ""
+"Too many products. A bulk edit can change %d products at most: narrow the filter."
+msgstr ""
+"商品が多すぎます。一度に変更できる商品は最大で%d件です：フィルターを絞ってくださ"
+"い。"
+
+msgid "The current value is empty."
+msgstr "現在の値は空です。"
+
+msgid "Stock would go below 0."
+msgstr "在庫が0未満になります。"
+
+msgid "The result would be below 0."
+msgstr "結果が0未満になります。"
+
+msgid "The source field is empty."
+msgstr "ソースフィールドが空です。"
+
+msgid "Use the Product Code module to generate codes."
+msgstr "商品コードモジュールを使用してコードを生成してください。"
+
+msgid "Unknown action."
+msgstr "不明なアクションです。"
+
+msgid "No products to edit."
+msgstr "編集する商品がありません。"
+
+msgid "Bulk Product Editor Usage"
+msgstr "バルク商品エディタの使用"
+
+msgid "%s min"
+msgstr "%s 分"
+
+msgid "%s hrs"
+msgstr "%s 時間"
+
+msgid "Products changed"
+msgstr "変更された商品"
+
+msgid "Bulk edits"
+msgstr "一括編集"
+
+msgid "Time saved (estimated)"
+msgstr "節約した時間（推定値）"
+
+msgid "Last %d day"
+msgstr "最終 %d 日"
+
+msgid "%1$s stock changes from orders recorded · %2$s bulk edits undone"
+msgstr "%1$s 注文記録からの在庫変更 · %2$s 一括編集が元に戻されました"
+
+msgid "Basic"
+msgstr "基本"
+
+msgid "Identifiers"
+msgstr "識別子"
+
+msgid "Pricing"
+msgstr "価格設定"
+
+msgid "Stock"
+msgstr "在庫"
+
+msgid "Shipping"
+msgstr "配送"
+
+msgid "Content"
+msgstr "コンテンツ"
+
+msgid "Bulk Product Editor settings were reset to default."
+msgstr "バルク商品エディタの設定はデフォルトにリセットされました。"
+
+msgid "Stock quantity"
+msgstr "在庫数量"
+
+msgid "Regular price"
+msgstr "定価"
+
+msgid "Edit products, prices and stock in one table."
+msgstr "一つのテーブルで商品、価格、在庫を編集します。"
+
+msgid "Manage Products"
+msgstr "商品を管理する"
+
+msgid "History"
+msgstr "履歴"
+
+msgid "Total products"
+msgstr "合計商品数"
+
+msgid "Search name, SKU or Product Code"
+msgstr "名前、SKU、または商品コードを検索"
+
+msgid "Category"
+msgstr "カテゴリー"
+
+msgid "All categories"
+msgstr "すべてのカテゴリ"
+
+msgid "Product type"
+msgstr "商品タイプ"
+
+msgid "All types"
+msgstr "すべてのタイプ"
+
+msgid "Simple"
+msgstr "シンプル"
+
+msgid "Variable"
+msgstr "バリアブル"
+
+msgid "Product status"
+msgstr "商品ステータス"
+
+msgid "All statuses"
+msgstr "すべてのステータス"
+
+msgid "Columns"
+msgstr "列"
+
+msgid "Bulk Edit"
+msgstr "一括編集"
+
+msgid "unsaved"
+msgstr "未保存"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "Save all changes"
+msgstr "すべての変更を保存"
+
+msgid "Show or hide columns"
+msgstr "列を表示または非表示にする"
+
+msgid "Your choice is saved for your user only."
+msgstr "あなたの選択は、あなたのユーザーのためにのみ保存されます。"
+
+msgid "Reset to default"
+msgstr "デフォルトにリセット"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid ""
+"Choose an action, check the preview, then apply. Every bulk edit can be undone "
+"from History."
+msgstr ""
+"アクションを選択し、プレビューを確認してから適用してください。すべての一括編集は"
+"履歴から元に戻すことができます。"
+
+msgid "Action"
+msgstr "アクション"
+
+msgid "Set to a value"
+msgstr "値を設定"
+
+msgid "Increase or decrease"
+msgstr "増加または減少"
+
+msgid "Percent change"
+msgstr "パーセント変更"
+
+msgid "Find and replace"
+msgstr "検索と置換"
+
+msgid "Add prefix or suffix"
+msgstr "プレフィックスまたはサフィックスを追加"
+
+msgid "Copy one field to another"
+msgstr "1つのフィールドを別のフィールドにコピー"
+
+msgid "Product Code: clear"
+msgstr "商品コード：クリア"
+
+msgid "Field"
+msgstr "フィールド"
+
+msgid "Copy from"
+msgstr "コピー元"
+
+msgid "Sale price"
+msgstr "販売価格"
+
+msgid "Copy to"
+msgstr "コピー先"
+
+msgid "Clear"
+msgstr "クリア"
+
+msgid "Value"
+msgstr "値"
+
+msgid "Amount (use − to decrease)"
+msgstr "金額（減少するには−を使用）"
+
+msgid "Percent (use − to decrease)"
+msgstr "パーセント（減少するには−を使用）"
+
+msgid "Find"
+msgstr "検索"
+
+msgid "Replace with"
+msgstr "置き換え"
+
+msgid "Prefix"
+msgstr "プレフィックス"
+
+msgid "Suffix"
+msgstr "サフィックス"
+
+msgid "Selected rows"
+msgstr "選択された行"
+
+msgid "All results of the current filter"
+msgstr "現在のフィルターのすべての結果"
+
+msgid "Preview changes"
+msgstr "変更をプレビュー"
+
+msgid "Before"
+msgstr "前"
+
+msgid "After"
+msgstr "後"
+
+msgid ""
+"For stock quantity, the change is calculated from the current stock at the time "
+"of saving."
+msgstr "在庫数量については、変更は保存時の現在の在庫から計算されます。"
+
+msgid "Large edits are saved in batches."
+msgstr "大規模な編集はバッチで保存されます。"
+
+msgid "Apply changes"
+msgstr "変更を適用"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Select all"
+msgstr "すべて選択"
+
+msgid "Click to sort"
+msgstr "クリックして並べ替え"
+
+msgid "View only (set in Settings)"
+msgstr "表示のみ（設定で設定）"
+
+msgid "Loading products..."
+msgstr "商品を読み込み中..."
+
+msgid "Search categories"
+msgstr "カテゴリを検索"
+
+msgid "Edit description"
+msgstr "説明を編集"
+
+msgid "Search product, SKU or batch"
+msgstr "商品、SKU またはバッチを検索"
+
+msgid "From"
+msgstr "から"
+
+msgid "To"
+msgstr "まで"
+
+msgid "Movement"
+msgstr "動き"
+
+msgid "Any movement"
+msgstr "任意の動き"
+
+msgid "Increased"
+msgstr "増加"
+
+msgid "Decreased"
+msgstr "減少"
+
+msgid "Manual"
+msgstr "手動"
+
+msgid "All fields"
+msgstr "すべてのフィールド"
+
+msgid "Reason"
+msgstr "理由"
+
+msgid "Any reason"
+msgstr "任意の理由"
+
+msgid "Field changed"
+msgstr "フィールドが変更されました"
+
+msgid "Old value"
+msgstr "古い値"
+
+msgid "New value"
+msgstr "新しい値"
+
+msgid "Updated by"
+msgstr "更新者"
+
+msgid "Date and time"
+msgstr "日付と時刻"
+
+msgid "Batch"
+msgstr "バッチ"
+
+msgid "Loading history..."
+msgstr "履歴を読み込んでいます..."
+
+msgid "General"
+msgstr "一般"
+
+msgid "Fields & Columns"
+msgstr "フィールドと列"
+
+msgid "Stock & Alerts"
+msgstr "在庫とアラート"
+
+msgid "Editing & Permissions"
+msgstr "編集と権限"
+
+msgid "Products per page"
+msgstr "ページごとの製品"
+
+msgid "Default sorting"
+msgstr "デフォルトのソート"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Date added"
+msgstr "追加日"
+
+msgid "Sort direction"
+msgstr "ソート方向"
+
+msgid "Ascending"
+msgstr "昇順"
+
+msgid "Descending"
+msgstr "降順"
+
+msgid "History date format"
+msgstr "履歴の日付形式"
+
+msgid "Site default"
+msgstr "サイトデフォルト"
+
+msgid "Bulk editing"
+msgstr "バルク編集"
+
+msgid "Confirm bulk changes"
+msgstr "バルク変更を確認"
+
+msgid "Warn about unsaved changes"
+msgstr "未保存の変更について警告"
+
+msgid ""
+"Show decides whether a column appears in the table. Turn Editable off to make a "
+"field view-only (for example, lock SKU). Each user can still change their own "
+"columns from the table."
+msgstr ""
+"表示は、列がテーブルに表示されるかどうかを決定します。フィールドを表示のみ（例え"
+"ば、SKUをロック）にするには、編集可能をオフにします。各ユーザーは、テーブルから自"
+"分の列を変更できます。"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "Editable"
+msgstr "編集可能"
+
+msgid "Uses the Product Cost Price module"
+msgstr "製品コスト価格モジュールを使用"
+
+msgid "Only shown when the Product Cost Price module is on"
+msgstr "製品コスト価格モジュールがオンのときのみ表示されます"
+
+msgid "Low stock alerts"
+msgstr "在庫不足アラート"
+
+msgid "Out of stock alert"
+msgstr "在庫切れアラート"
+
+msgid "Dashboard widget"
+msgstr "ダッシュボードウィジェット"
+
+msgid "Usage widget"
+msgstr "使用状況ウィジェット"
+
+msgid "Default low stock threshold"
+msgstr "デフォルトの在庫不足閾値"
+
+msgid ""
+"Uses the WooCommerce threshold (currently %1$d). Change it in %2$sWooCommerce "
+"inventory settings%3$s; a product-level threshold overrides it."
+msgstr ""
+"WooCommerceの閾値を使用します（現在 %1$d）。 %2$sWooCommerceの在庫設定%3$s で変更"
+"できます。製品レベルの閾値がこれを上書きします。"
+
+msgid "Alert email recipients"
+msgstr "アラートメールの受取人"
+
+msgid "Separate several addresses with commas or new lines."
+msgstr "いくつかのアドレスはカンマまたは改行で区切ってください。"
+
+msgid "Status colors"
+msgstr "ステータス色"
+
+msgid "Roles allowed to edit"
+msgstr "編集を許可されたロール"
+
+msgid ""
+"Who can save changes, run Bulk Edit and undo changes. Administrators: only "
+"admins. Administrators and Shop managers: shop managers too. Everyone with "
+"WooCommerce access can still view the table."
+msgstr ""
+"変更を保存できるユーザー、バルク編集を実行できるユーザー、および変更を元に戻すこ"
+"とができるユーザー。管理者：管理者のみ。管理者とショップマネージャー：ショップマ"
+"ネージャーも含まれます。WooCommerceにアクセスできるすべての人がテーブルを表示でき"
+"ます。"
+
+msgid "Administrators"
+msgstr "管理者"
+
+msgid "Administrators and Shop managers"
+msgstr "管理者とショップマネージャー"
+
+msgid "Rows saved per batch"
+msgstr "バッチごとの保存行数"
+
+msgid ""
+"Lower this on slow hosting. Large edits are saved in batches so the site stays "
+"responsive."
+msgstr ""
+"遅いホスティングの場合はこれを下げます。大きな編集はバッチで保存されるため、サイ"
+"トは応答性を保ちます。"
+
+msgid "No code"
+msgstr "コードなし"
+
+msgid "Set the first number to fill all variations"
+msgstr "すべてのバリエーションを埋めるための最初の数字を設定"
+
+msgid "Loading variations…"
+msgstr "バリエーションを読み込み中…"
+
+msgid "Could not load variations"
+msgstr "バリエーションを読み込めませんでした"
+
+msgid "No variations"
+msgstr "バリエーションなし"
+
+msgid "%d variations"
+msgstr "%d のバリエーション"
+
+msgid "%d will change"
+msgstr "%d が変更されます"
+
+msgid "Fill all variations from:"
+msgstr "次からすべてのバリエーションを埋める:"
+
+msgid "Hide"
+msgstr "非表示"
+
+msgid "Invalid prefix (letters, numbers and hyphens only)"
+msgstr "無効なプレフィックス（文字、数字、およびハイフンのみ）"
+
+msgid "Enter a number"
+msgstr "数字を入力してください"
+
+msgid "Same code used twice in this list"
+msgstr "このリストで同じコードが2回使用されています"
+
+msgid "Select products to edit their codes."
+msgstr "編集するコードを持つ商品を選択してください。"
+
+msgid "Product Code – Bulk Edit"
+msgstr "商品コード – 一括編集"
+
+msgid "Product (current code)"
+msgstr "商品 (現在のコード)"
+
+msgid "New Prefix"
+msgstr "新しいプレフィックス"
+
+msgid "New Code Number"
+msgstr "新しいコード番号"
+
+msgid "Preview"
+msgstr "プレビュー"
+
+msgid "Leave a row unchanged if you do not want to modify that product's code."
+msgstr "その商品のコードを変更したくない場合は、行を変更せずに残してください。"
+
+msgid ""
+"Please enter a code number for every product you change. Those products were "
+"skipped."
+msgstr ""
+"変更するすべての商品についてコード番号を入力してください。それらの商品はスキップ"
+"されました。"
+
+msgid "Invalid prefix. Only letters, numbers and hyphens are allowed."
+msgstr ""
+"無効なプレフィックスです。文字、数字、およびハイフンのみが許可されています。"
+
+msgid "Some product codes could not be saved."
+msgstr "一部の商品コードを保存できませんでした。"
+
+msgid "Product Code updated for %d product."
+msgstr "%d 商品のコードが更新されました。"
+
+msgid "Product Code updated for %d variation."
+msgstr "%d バリエーションのコードが更新されました。"
+
+msgid "Skipped because the code already exists: %s"
+msgstr "既に存在するためスキップされました: %s"
+
+msgid "%d variable product was skipped."
+msgstr "%d の可変商品がスキップされました。"
+
+msgid "Enable Bulk Edit for Product Code"
+msgstr "商品コードの一括編集を有効にする"
+
+msgid ""
+"Adds a Product Code section to the WooCommerce Bulk Edit panel on the Products "
+"page, so you can change the prefix or number of the selected products."
+msgstr ""
+"製品ページのWooCommerce一括編集パネルに商品コードセクションを追加します。選択した"
+"商品のプレフィックスや番号を変更できます。"
+
+msgid "Bulk Edit Code Letter Case"
+msgstr "一括編集コード大文字小文字設定"
+
+msgid ""
+"Controls the letters of codes saved from Bulk Edit. Example: Uppercase turns "
+"item-243 into ITEM-243."
+msgstr ""
+"一括編集から保存されたコードの文字を制御します。例: 大文字にすると item-243 が "
+"ITEM-243 になります。"
+
+msgid "Keep as typed"
+msgstr "入力されたままにする"
+
+msgid "UPPERCASE"
+msgstr "大文字"
+
+msgid "lowercase"
+msgstr "小文字"
+
+msgid "Recalculate old orders"
+msgstr "過去の注文を再計算する"
+
+msgid "Done: %d orders updated."
+msgstr "完了: %d 注文が更新されました。"
+
+msgid "Processing... %d orders done."
+msgstr "処理中... %d 注文完了。"
+
+msgid "Cost"
+msgstr "コスト"
+
+msgid "Gross Profit"
+msgstr "粗利益"
+
+msgid "Profit Margin"
+msgstr "利益率"
+
+msgid "(incl. tax)"
+msgstr "(税込)"
+
+msgid "(excl. tax)"
+msgstr "(税抜)"
+
+msgid "Gross Loss"
+msgstr "粗損失"
+
+msgid "Total Cost of Goods"
+msgstr "商品の合計コスト"
+
+msgid "Cost Total"
+msgstr "コスト合計"
+
+msgid "Enter the cost price of this product, excluding tax."
+msgstr "この商品のコスト価格を入力してください（税抜き）。"
+
+msgid "Profitability Overview"
+msgstr "収益性の概要"
+
+msgid "Live"
+msgstr "ライブ"
+
+msgid "Profit"
+msgstr "利益"
+
+msgid "Markup"
+msgstr "マークアップ"
+
+msgid "— No change —"
+msgstr "— 変更なし —"
+
+msgid "Change to:"
+msgstr "変更内容："
+
+msgid "Increase by (fixed amount):"
+msgstr "増加（固定額）："
+
+msgid "Increase by (%):"
+msgstr "増加（％）："
+
+msgid "Decrease by (fixed amount):"
+msgstr "減少（固定額）："
+
+msgid "Decrease by (%):"
+msgstr "減少（％）："
+
+msgid "Enter value"
+msgstr "値を入力してください"
+
+msgid ""
+"Profit HTML Template was not saved. Use at least 1 placeholder: %profit%, "
+"%profit_margin% or %markup%."
+msgstr ""
+"利益HTMLテンプレートは保存されませんでした。プレースホルダーを少なくとも1つ使用し"
+"てください：%profit%、%profit_margin%または%markup%。"
+
+msgid ""
+"Cost Price was not changed for variable products. To change it in Bulk Edit, "
+"turn on both \"Variation Cost\" and \"Replace Variation Cost\" in the "
+"ElevateStore Product Cost Price settings."
+msgstr ""
+"変数商品に対してコスト価格が変更されませんでした。バルク編集で変更するには、"
+"ElevateStore製品コスト価格設定で「バリエーションコスト」と「バリエーションコスト"
+"を置き換え」を両方オンにしてください。"
+
+msgid "(all variations)"
+msgstr "(すべてのバリエーション)"
+
+msgid ""
+"Changing this value and saving replaces the cost of ALL variations. Leave it as "
+"it is to keep each variation cost."
+msgstr ""
+"この値を変更して保存すると、すべてのバリエーションのコストが置き換えられます。各"
+"バリエーションのコストを保持するには、そのままにしてください。"
+
+msgid ""
+"Stock added. The cost was not changed because no cost was entered for the new "
+"units."
+msgstr ""
+"在庫が追加されました。新しい単位のコストが入力されていないため、コストは変更され"
+"ませんでした。"
+
+msgid ""
+"Stock added. The cost was not recalculated because this product has no cost yet."
+msgstr ""
+"在庫が追加されました。この商品にはまだコストが設定されていないため、コストは再計"
+"算されませんでした。"
+
+msgid ""
+"Stock added. The cost was not recalculated because the Cost Calculation "
+"Expression in the settings is not valid."
+msgstr ""
+"在庫が追加されました。設定のコスト計算式が無効なため、コストは再計算されませんで"
+"した。"
+
+msgid "Add Stock: the quantity must be more than 0."
+msgstr "在庫を追加：数量は0より大きくする必要があります。"
+
+msgid "Add Stock: the cost can not be negative."
+msgstr "在庫を追加：コストは負になってはいけません。"
+
+msgid "Add stock"
+msgstr "在庫を追加"
+
+msgid ""
+"Units received. The stock goes up by this number when you update the product."
+msgstr "受け取った単位。商品を更新すると、この数だけ在庫が増えます。"
+
+msgid "Cost of added stock"
+msgstr "追加された在庫のコスト"
+
+msgid ""
+"Cost of ONE new unit (excluding tax). The product cost is recalculated with the "
+"formula from the settings."
+msgstr ""
+"新しい単位1つのコスト（税抜き）。商品コストは設定の数式に従って再計算されます。"
+
+msgid "Add Stock: turn on \"Manage stock?\" for this product first."
+msgstr "在庫を追加：まずこの商品の「在庫を管理？」をオンにしてください。"
+
+msgid "Turn on \"Manage stock?\" in the Inventory tab to use Add stock."
+msgstr "在庫を管理？の設定を在庫タブでオンにして、在庫を追加を使用してください。"
+
+msgid "Weighted average"
+msgstr "加重平均"
+
+msgid "Latest cost"
+msgstr "最新のコスト"
+
+msgid "Simple average"
+msgstr "単純平均"
+
+msgid "Keep current cost"
+msgstr "現在のコストを維持"
+
+msgid "Custom formula"
+msgstr "カスタム式"
+
+msgid "Formula:"
+msgstr "式："
+
+msgid "stock before adding"
+msgstr "追加前の在庫"
+
+msgid "current Cost Price"
+msgstr "現在のコスト価格"
+
+msgid "stock you add"
+msgstr "追加する在庫"
+
+msgid "cost of one new unit"
+msgstr "新しいユニット1個のコスト"
+
+msgid "total stock after adding"
+msgstr "追加後の総在庫"
+
+msgid "Cost method:"
+msgstr "コスト方式："
+
+msgid "This link has expired. Please reload the product page and try again."
+msgstr "このリンクは期限切れです。商品ページを再読み込みして再試行してください。"
+
+msgid "You are not allowed to download this history."
+msgstr "この履歴をダウンロードすることはできません。"
+
+msgid "Date"
+msgstr "日付"
+
+msgid "Stock added"
+msgstr "追加された在庫"
+
+msgid "Stock before"
+msgstr "前の在庫"
+
+msgid "Stock after"
+msgstr "後の在庫"
+
+msgid "Cost price before"
+msgstr "前のコスト価格"
+
+msgid "Cost price after"
+msgstr "後のコスト価格"
+
+msgid "Added by"
+msgstr "追加者"
+
+msgid "Download history (CSV)"
+msgstr "履歴をダウンロード (CSV)"
+
+msgid "Delete this history line"
+msgstr "この履歴行を削除"
+
+msgid "Restock history"
+msgstr "再入荷履歴"
+
+msgid "Added"
+msgstr "追加済み"
+
+msgid "Unit cost"
+msgstr "ユニットコスト"
+
+msgid "Cost price"
+msgstr "コスト価格"
+
+msgid "Product Cost Price"
+msgstr "製品コスト価格"
+
+msgid "Manage product costs, order costs and profit analytics."
+msgstr "製品コスト、注文コストおよび利益分析を管理します。"
+
+msgid "Order Settings"
+msgstr "注文設定"
+
+msgid "Analytics"
+msgstr "分析"
+
+msgid "Manage cost prices associated with your products."
+msgstr "製品に関連するコスト価格を管理します。"
+
+msgid "Cost Field"
+msgstr "コストフィールド"
+
+msgid "Cost Field Title"
+msgstr "コストフィールドタイトル"
+
+msgid "Profit Calculation Settings"
+msgstr "利益計算設定"
+
+msgid "Profit HTML Template"
+msgstr "利益HTMLテンプレート"
+
+msgid ""
+"Customize how profit information is displayed. Click a placeholder to insert it."
+msgstr ""
+"利益情報の表示方法をカスタマイズします。プレースホルダーをクリックして挿入しま"
+"す。"
+
+msgid "Available placeholders"
+msgstr "使用可能なプレースホルダー"
+
+msgid "Click a placeholder to insert it at the cursor position."
+msgstr "プレースホルダーをクリックしてカーソル位置に挿入します。"
+
+msgid "Get Price Method"
+msgstr "価格取得方法"
+
+msgid "Excluding tax"
+msgstr "税抜き"
+
+msgid "Including tax"
+msgstr "税込み"
+
+msgid "Cost Decimals"
+msgstr "コスト小数点"
+
+msgid "Product List Columns"
+msgstr "製品リストの列"
+
+msgid "Show Cost"
+msgstr "コストを表示"
+
+msgid "Show Gross Profit"
+msgstr "総利益を表示"
+
+msgid "Show Profit Margin"
+msgstr "利益率を表示"
+
+msgid "Variation Cost"
+msgstr "バリエーションコスト"
+
+msgid "Enable Variation Cost"
+msgstr "バリエーションコストを有効にする"
+
+msgid "Quick & Bulk Edit"
+msgstr "クイック＆バルク編集"
+
+msgid "Manage product cost prices directly from the WooCommerce product list."
+msgstr "WooCommerce製品リストから直接製品のコスト価格を管理します。"
+
+msgid "Enable Cost Price in Quick Edit"
+msgstr "クイック編集でコスト価格を有効にする"
+
+msgid "Enable Cost Price in Bulk Edit"
+msgstr "バルク編集でコスト価格を有効にする"
+
+msgid "Replace all variations from the main variable product"
+msgstr "メインのバリアブル製品からすべてのバリエーションを置き換えます"
+
+msgid "Stock Management"
+msgstr "在庫管理"
+
+msgid "Add Stock"
+msgstr "在庫を追加"
+
+msgid "Enable stock addition functionality on the product edit page."
+msgstr "製品編集ページで在庫追加機能を有効にします。"
+
+msgid "Format Decimals"
+msgstr "小数点のフォーマット"
+
+msgid "Calculate cost using the Cost Decimals option."
+msgstr "コスト小数点オプションを使用してコストを計算します。"
+
+msgid "Cost Calculation Expression"
+msgstr "コスト計算式"
+
+msgid ""
+"How the new cost is worked out when stock is added. Click a placeholder to "
+"insert it."
+msgstr ""
+"在庫が追加されたときに新しいコストがどのように計算されるか。プレースホルダーをク"
+"リックして挿入します。"
+
+msgid "Available placeholders:"
+msgstr "使用可能なプレースホルダー："
+
+msgid "Empty Cost Field"
+msgstr "空のコストフィールド"
+
+msgid "Choose how an empty product cost is handled during calculation."
+msgstr "計算中に空の製品コストをどのように処理するかを選択します。"
+
+msgid "Prevent calculation"
+msgstr "計算を防止"
+
+msgid "Treat empty cost as zero"
+msgstr "空のコストをゼロとして扱う"
+
+msgid "History Date Format"
+msgstr "履歴日付形式"
+
+msgid "History Date Order"
+msgstr "履歴日付順序"
+
+msgid "Descending (Newest First)"
+msgstr "降順（最新が最初）"
+
+msgid "Ascending (Oldest First)"
+msgstr "昇順（最古が最初）"
+
+msgid "Manage cost and profit information displayed in orders."
+msgstr "注文に表示されるコストと利益情報を管理します。"
+
+msgid "Show Cost per Order Item"
+msgstr "注文アイテムごとのコストを表示"
+
+msgid "Show Total Cost of Goods"
+msgstr "商品の総コストを表示"
+
+msgid "Order List Columns"
+msgstr "注文リストの列"
+
+msgid "Show Cost Total"
+msgstr "コスト合計を表示"
+
+msgid "Analytics Settings"
+msgstr "分析設定"
+
+msgid "Configure reports and profitability analytics for your store."
+msgstr "店舗のレポートと収益性分析を設定します。"
+
+msgid "Profitability Reports"
+msgstr "収益性レポート"
+
+msgid "Product-wise Report"
+msgstr "製品別レポート"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Products."
+msgstr "コスト、利益、およびマージンの列をWooCommerce分析、製品に追加します。"
+
+msgid "Category-wise Report"
+msgstr "カテゴリー別レポート"
+
+msgid "Adds Cost, Profit and Margin columns to WooCommerce Analytics, Categories."
+msgstr "コスト、利益、およびマージンの列をWooCommerce分析、カテゴリに追加します。"
+
+msgid "Date-wise Report"
+msgstr "日別レポート"
+
+msgid ""
+"Adds Cost, Profit and Margin to each day, week or month row in WooCommerce "
+"Analytics, Revenue."
+msgstr ""
+"各日、週、または月の行にコスト、利益、およびマージンをWooCommerce分析、収益に追加"
+"します。"
+
+msgid "Analytics Dashboard"
+msgstr "分析ダッシュボード"
+
+msgid "Show Cost & Profit Cards and Graph"
+msgstr "コストと利益のカードとグラフを表示"
+
+msgid ""
+"Shows Cost and Profit cards and their graph at the top of the Revenue, Orders, "
+"Products and Categories reports."
+msgstr ""
+"収益、注文、製品、およびカテゴリーレポートの上部にコストと利益のカードとそのグラ"
+"フを表示します。"
+
+msgid "Show Profitability Table"
+msgstr "収益性テーブルを表示"
+
+msgid ""
+"Adds Cost and Profit columns to the order list in WooCommerce Analytics, Orders."
+msgstr "WooCommerce分析、注文の注文リストにコストと利益の列を追加します。"
+
+msgid "https://www.westerndeal.com/"
+msgstr "https://www.westerndeal.com/"
+
+msgid "Enhance your WooCommerce store with additional features."
+msgstr "追加機能であなたのWooCommerceストアを強化します。"
+
+msgid "westerndeal"
+msgstr "westerndeal"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "You are not allowed to do this."
+msgstr "この操作は許可されていません。"
+
+msgid "ElevateStore for WooCommerce"
+msgstr "ElevateStore for WooCommerce"
+
+msgid "Powerful enhancements for your store and admin productivity."
+msgstr "あなたのストアと管理の生産性のための強力な拡張。"
+
+msgid "Advanced Product Code"
+msgstr "高度な商品コード"
+
+msgid "Order Duplicator"
+msgstr "注文の複製"
+
+msgid "Product Barcode Generator"
+msgstr "商品バーコード生成器"
+
+msgid "Product Badge"
+msgstr "商品バッジ"
+
+msgid "Delivery & Pickup Scheduling"
+msgstr "配達と引き取りのスケジューリング"
+
+msgid "WhatsApp Support"
+msgstr "WhatsAppサポート"
+
+msgid "Invoice & Delivery Note"
+msgstr "請求書と納品書"
+
+msgid "Status"
+msgstr "ステータス"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Live Preview"
+msgstr "ライブプレビュー"
+
+msgid "Updates instantly as you change any setting below — no need to save first."
+msgstr "以下の設定を変更するとすぐに更新されます — 先に保存する必要はありません。"
+
+msgid "Updates instantly as you change any setting below - no need to save first."
+msgstr "以下の設定を変更するとすぐに更新されます - 先に保存する必要はありません。"
+
+msgid "Product Page (Closed State)"
+msgstr "商品ページ（クローズ状態）"
+
+msgid "Floating Button"
+msgstr "フローティングボタン"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Chat Window (Open State)"
+msgstr "チャットウィンドウ（オープン状態）"
+
+msgid "Chat Interface"
+msgstr "チャットインターフェース"
+
+msgid "Preview Settings"
+msgstr "プレビュー設定"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Button Text"
+msgstr "ボタンテキスト"
+
+msgid "Tooltip Text"
+msgstr "ツールチップテキスト"
+
+msgid "Preview your invoice or delivery note before generating the PDF."
+msgstr "PDFを生成する前に、請求書または納品書をプレビューします。"
+
+msgid "Open Full Preview"
+msgstr "全画面プレビューを開く"
+
+msgid "Document Preview"
+msgstr "ドキュメントプレビュー"
+
+msgid "Print"
+msgstr "印刷"
+
+msgid "Download PDF"
+msgstr "PDFをダウンロード"
+
+msgid "Close Preview"
+msgstr "プレビューを閉じる"
+
+msgid "Need Help?"
+msgstr "ヘルプが必要ですか？"
+
+msgid "Documentation coming soon."
+msgstr "ドキュメントは近日公開予定です。"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+"ElevateStore for WooCommerceはWooCommerceがインストールされ、アクティブである必要"
+"があります。"
+
+msgid "Plugin activation error"
+msgstr "プラグインのアクティベーションエラー"
+
+msgid ""
+"ElevateStore for WooCommerce requires WooCommerce to be installed and active. "
+"Please install/activate WooCommerce."
+msgstr ""
+"ElevateStore for WooCommerceはWooCommerceがインストールされ、アクティブである必要"
+"があります。WooCommerceをインストール/アクティブにしてください。"
+
+msgid "Your estimated delivery date"
+msgstr "あなたの推定配達日"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Use this image"
+msgstr "この画像を使用"
+
+msgid "Delete all variation product codes too?"
+msgstr "すべてのバリエーションプロダクトコードも削除しますか？"
+
+msgid "The WordPress media library could not be loaded."
+msgstr "WordPressメディアライブラリを読み込めませんでした。"
+
+msgid "Select Badge Image"
+msgstr "バッジ画像を選択"
+
+msgid "Unsupported file type. Please choose an SVG, PNG, WebP or JPEG image."
+msgstr ""
+"サポートされていないファイルタイプです。SVG、PNG、WebPまたはJPEGの画像を選択して"
+"ください。"
+
+msgid "Active"
+msgstr "アクティブ"
+
+msgid "Scheduled"
+msgstr "スケジュール済み"
+
+msgid "Expired"
+msgstr "期限切れ"
+
+msgid "Could not update the barcode preview."
+msgstr "バーコードプレビューを更新できませんでした。"
+
+msgid "Refunded"
+msgstr "返金済み"
+
+msgid "Draft"
+msgstr "下書き"
+
+msgid "Product Code can only contain letters, numbers and hyphens."
+msgstr "商品コードには文字、数字、およびハイフンのみを含めることができます。"
+
+msgid "Product Code must be at least 4 characters long."
+msgstr "商品コードは4文字以上でなければなりません。"
+
+msgid "Product Code cannot exceed 20 characters."
+msgstr "商品コードは20文字を超えることはできません。"
+
+msgid "Duplicate Product Code found. Please use a unique code."
+msgstr "重複した商品コードが見つかりました。ユニークなコードを使用してください。"
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Product Code"
+msgstr "商品コード"
+
+msgid "Product"
+msgstr "商品"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Price"
+msgstr "価格"
+
+msgid "Save Changes"
+msgstr "変更を保存"
+
+msgid "Pickup Date"
+msgstr "受け取り日"
+
+msgid "Delivery Date"
+msgstr "配達日"
+
+msgid "Pickup Time"
+msgstr "受け取り時間"
+
+msgid "Delivery Time"
+msgstr "配達時間"
+
+msgid "Delivery Date:"
+msgstr "配達日："
+
+msgid "Delivery Time:"
+msgstr "配達時間："
+
+msgid "Pickup Date:"
+msgstr "受け取り日："
+
+msgid "Pickup Time:"
+msgstr "受け取り時間："
+
+msgid "Change delivery date"
+msgstr "配達日を変更する"
+
+msgid "Previous month"
+msgstr "前の月"
+
+msgid "Next month"
+msgstr "来月"
+
+msgid "Apply date"
+msgstr "日付を適用"
+
+msgid "Change pickup date"
+msgstr "受け取り日を変更"
+
+msgid "Pickup"
+msgstr "お届け"
+
+msgid "Delivery"
+msgstr "配達"
+
+msgid "Date:"
+msgstr "日付："
+
+msgid "Time:"
+msgstr "時間："
+
+msgid "Delivery Information"
+msgstr "配達情報"
+
+msgid "Earlier Delivery Fee: %s"
+msgstr "早期配達料金：%s"
+
+msgid "Changing the delivery date is not allowed."
+msgstr "配達日を変更することはできません。"
+
+msgid "That pickup date is not available. Please choose another date."
+msgstr "その受け取り日は利用できません。別の日を選択してください。"
+
+msgid "Pickup is not available."
+msgstr "受け取りは利用できません。"
+
+msgid "That date is not available. Please choose another date."
+msgstr "その日付は利用できません。別の日を選択してください。"
+
+msgid "You must be logged in to change this order."
+msgstr "この注文を変更するにはログインが必要です。"
+
+msgid "This order could not be found."
+msgstr "この注文は見つかりませんでした。"
+
+msgid "Delivery Date is not available."
+msgstr "配達日が利用できません。"
+
+msgid ""
+"Previous Delivery Days was adjusted to %d days because it cannot be greater than "
+"the total delivery time (Packaging + Shipping)."
+msgstr ""
+"前の配達日数は、総配達時間（梱包 + 配送）を超えることはできないため、%d 日に調整"
+"されました。"
+
+msgid "Unable to update delivery option."
+msgstr "配達オプションを更新できません。"
+
+msgid "This delivery option is not available."
+msgstr "この配達オプションは利用できません。"
+
+msgid "Unable to calculate the delivery date."
+msgstr "配達日を計算できません。"
+
+msgid "This delivery date is not available."
+msgstr "この配達日は利用できません。"
+
+msgid "Quick Delivery"
+msgstr "クイック配達"
+
+msgid "Manage delivery and pickup dates and times."
+msgstr "配達および受け取りの日付と時間を管理します。"
+
+msgid "Delivery Date & Time"
+msgstr "配達日 & 時間"
+
+msgid "Pickup Date & Time"
+msgstr "受け取り日 & 時間"
+
+msgid "Display Settings"
+msgstr "表示設定"
+
+msgid "Configure delivery date requirements and estimated delivery settings."
+msgstr "配達日要件と推定配達設定を構成します。"
+
+msgid "Enable Delivery Date"
+msgstr "配達日を有効にする"
+
+msgid "Date Format"
+msgstr "日付フォーマット"
+
+msgid ""
+"The frontend will use the date format configured in WordPress General Settings."
+msgstr ""
+"フロントエンドでは、WordPressの一般設定に設定された日付フォーマットが使用されま"
+"す。"
+
+msgid "Change Date Format"
+msgstr "日付フォーマットを変更"
+
+msgid "Packaging"
+msgstr "パッケージング"
+
+msgid "Number of working days required to process and package the order."
+msgstr "注文を処理してパッケージするのに必要な営業日数。"
+
+msgid "Days"
+msgstr "日"
+
+msgid "Shipping Time"
+msgstr "配送時間"
+
+msgid "Number of working days required to deliver the order after processing."
+msgstr "処理後に注文を配送するのに必要な営業日数。"
+
+msgid "Unavailable Days"
+msgstr "配送不可日"
+
+msgid "Select the weekdays when delivery is not available."
+msgstr "配送が不可な曜日を選択してください。"
+
+msgid "Sunday"
+msgstr "日曜日"
+
+msgid "Monday"
+msgstr "月曜日"
+
+msgid "Tuesday"
+msgstr "火曜日"
+
+msgid "Wednesday"
+msgstr "水曜日"
+
+msgid "Thursday"
+msgstr "木曜日"
+
+msgid "Friday"
+msgstr "金曜日"
+
+msgid "Saturday"
+msgstr "土曜日"
+
+msgid "Note:"
+msgstr "注:"
+
+msgid "Change Delivery Date"
+msgstr "配送日を変更"
+
+msgid ""
+"Allow customers to change their calculated delivery date within a defined date "
+"range."
+msgstr "顧客が定義された日付範囲内で計算された配送日を変更できるようにします。"
+
+msgid "Allow Customer to Change Date"
+msgstr "顧客が日付を変更できるようにする"
+
+msgid ""
+"Allow customers to change their delivery date within the available date range"
+msgstr "顧客が利用可能な日付範囲内で配送日を変更できるようにします。"
+
+msgid "Previous Delivery Days"
+msgstr "以前の配送日"
+
+msgid ""
+"Maximum number of days before the calculated delivery date that the customer can "
+"select."
+msgstr "顧客が選択できる計算された配送日の前の最大日数。"
+
+msgid "Delivery Date Limit"
+msgstr "配送日制限"
+
+msgid ""
+"Maximum number of days after the calculated delivery date that the customer can "
+"select."
+msgstr "顧客が選択できる計算された配送日の後の最大日数。"
+
+msgid "Set an extra fee for delivery dates before the calculated delivery date."
+msgstr "計算された配送日の前の日付に対して追加料金を設定します。"
+
+msgid "Enable Quick Delivery"
+msgstr "クイック配送を有効化"
+
+msgid "Quick Delivery Options"
+msgstr "クイック配送オプション"
+
+msgid ""
+"Choose an earlier delivery date and enter its extra fee. Quick Delivery dates "
+"are based on the Previous Delivery Days setting. For example, if Previous "
+"Delivery Days is set to 5, the previous 5 available delivery days will be shown, "
+"excluding disabled weekdays."
+msgstr ""
+"早めの配送日を選択し、その追加料金を入力してください。クイック配送日は以前の配送"
+"日の設定に基づいています。たとえば、以前の配送日が5に設定されている場合、無効な曜"
+"日を除いて、以前の5つの利用可能な配送日が表示されます。"
+
+msgid "(Unavailable)"
+msgstr "(利用できません)"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "You can add a maximum of %d delivery options."
+msgstr "%d の配達オプションを最大で追加できます。"
+
+msgid "Add Delivery Option"
+msgstr "配達オプションを追加"
+
+msgid "Configure default and custom delivery time ranges."
+msgstr "デフォルトおよびカスタムの配達時間範囲を設定します。"
+
+msgid "Add Time"
+msgstr "時間を追加"
+
+msgid "Add a specific delivery time for this delivery date."
+msgstr "この配達日についての特定の配達時間を追加します。"
+
+msgid "Start Time"
+msgstr "開始時間"
+
+msgid "End Time"
+msgstr "終了時間"
+
+msgid "Configure pickup date requirements and estimated pickup settings."
+msgstr "受け取り日要件と推定受け取り設定を構成します。"
+
+msgid "Enable Pickup Date & Time"
+msgstr "受け取り日と時間を有効にする"
+
+msgid "Pickup Location"
+msgstr "受け取り場所"
+
+msgid ""
+"Manage the pickup locations available to customers from WooCommerce settings."
+msgstr "WooCommerceの設定から顧客が利用できる受け取り場所を管理します。"
+
+msgid "Manage Pickup Locations"
+msgstr "受け取り場所を管理"
+
+msgid "Processing"
+msgstr "処理中"
+
+msgid ""
+"Number of working days required to prepare the order before it is ready for "
+"pickup."
+msgstr "ピックアップの準備ができるまでに必要な営業日数。"
+
+msgid "Pickup Date Limit"
+msgstr "受け取り日制限"
+
+msgid ""
+"Number of extra days after the calculated pickup date that the customer can "
+"select."
+msgstr "顧客が選択できる計算された受け取り日後の余分な日数。"
+
+msgid "Configure default and custom pickup time ranges."
+msgstr "デフォルトおよびカスタムの受け取り時間範囲を設定します。"
+
+msgid "Add a specific pickup time for the selected pickup date."
+msgstr "選択した受け取り日の特定の受け取り時間を追加します。"
+
+msgid "Where to Show Delivery Information"
+msgstr "配達情報を表示する場所"
+
+msgid "Choose where delivery date and time information should appear."
+msgstr "配達日と時間の情報が表示される場所を選択します。"
+
+msgid "Product Page"
+msgstr "製品ページ"
+
+msgid "Cart Page"
+msgstr "カートページ"
+
+msgid "Checkout Page"
+msgstr "チェックアウトページ"
+
+msgid "My Account Page"
+msgstr "マイアカウントページ"
+
+msgid "Order Details"
+msgstr "注文詳細"
+
+msgid ""
+"Shows the delivery or pickup date and time on the My Account → Orders → View "
+"Order page."
+msgstr ""
+"マイアカウント → 注文 → 注文を見るページに配達または受け取り日と時間が表示されま"
+"す。"
+
+msgid "Admin Order"
+msgstr "管理者注文"
+
+msgid "Invoice / Packing Slip"
+msgstr "インボイス / 梱包明細書"
+
+msgid "Invoice"
+msgstr "インボイス"
+
+msgid "Invoice No."
+msgstr "インボイス番号"
+
+msgid "Delivery Note"
+msgstr "納品書"
+
+msgid "Delivery Note No."
+msgstr "納品書番号"
+
+msgid "Invalid order."
+msgstr "無効な注文です。"
+
+msgid "Permission denied."
+msgstr "権限が拒否されました。"
+
+msgid "Documents"
+msgstr "ドキュメント"
+
+msgid "Generate %s"
+msgstr "%s を生成"
+
+msgid "generated"
+msgstr "生成済み"
+
+msgid "already existed (skipped)"
+msgstr "既に存在しています（スキップされました）"
+
+msgid "removed"
+msgstr "削除されました"
+
+msgid "could not be processed"
+msgstr "処理できませんでした"
+
+msgid "Order not found."
+msgstr "注文が見つかりませんでした。"
+
+msgid "This document is switched off in ElevateStore settings."
+msgstr "このドキュメントはElevateStore設定で無効にされています。"
+
+msgid "This document has not been generated for this order."
+msgstr "この注文のためにドキュメントは生成されていません。"
+
+msgid "No documents found for the selected orders."
+msgstr "選択した注文にドキュメントは見つかりませんでした。"
+
+msgid "Document is being generated, please try again."
+msgstr "ドキュメントが生成中です。再度お試しください。"
+
+msgid "This document is disabled in ElevateStore settings."
+msgstr "このドキュメントはElevateStore設定で無効です。"
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "Back to Orders"
+msgstr "注文に戻る"
+
+msgid "%d order(s) could not be processed."
+msgstr "%d 件の注文を処理できませんでした。"
+
+msgid "PDF library is not available. Please check the Composer autoloader."
+msgstr ""
+"PDFライブラリが利用できません。Composerのオートローダーを確認してください。"
+
+msgid "Print %s"
+msgstr "%s を印刷"
+
+msgid "You are not allowed to view this document."
+msgstr "このドキュメントを表示する権限がありません。"
+
+msgid "This document is not available for this order yet."
+msgstr "この注文のためにドキュメントはまだ利用できません。"
+
+msgid "The document could not be created."
+msgstr "ドキュメントを作成できませんでした。"
+
+msgid "Barcode"
+msgstr "バーコード"
+
+msgid "Qty"
+msgstr "数量"
+
+msgid "Tax"
+msgstr "税金"
+
+msgid "Discount"
+msgstr "割引"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "No order products available."
+msgstr "注文した商品はありません。"
+
+msgid "Attempt to print declaration block with missing selector"
+msgstr "セレクターが欠落している状態で宣言ブロックの印刷を試みています"
+
+msgid "Create and manage invoices and delivery notes for WooCommerce orders."
+msgstr "WooCommerceの注文の請求書と納品書を作成および管理します。"
+
+msgid "Delivery note"
+msgstr "納品書"
+
+msgid "General Settings"
+msgstr "一般設定"
+
+msgid "Enable Invoice"
+msgstr "請求書を有効にする"
+
+msgid "Invoice Title"
+msgstr "請求書タイトル"
+
+msgid "Invoice Number Format"
+msgstr "請求書番号の形式"
+
+msgid "Next Invoice Number"
+msgstr "次の請求書番号"
+
+msgid "Invoice Detail"
+msgstr "請求書の詳細"
+
+msgid "Show Invoice Number"
+msgstr "請求書番号を表示"
+
+msgid "Show Invoice Date"
+msgstr "請求書日付を表示"
+
+msgid "Show Order Number"
+msgstr "注文番号を表示"
+
+msgid "Show Order Date"
+msgstr "注文日付を表示"
+
+msgid "store Details"
+msgstr "店舗の詳細"
+
+msgid "Show Store Details "
+msgstr "店舗の詳細を表示"
+
+msgid "Show Store Logo"
+msgstr "店舗のロゴを表示"
+
+msgid "Customer Details"
+msgstr "顧客の詳細"
+
+msgid "Show Billing Address"
+msgstr "請求先住所を表示"
+
+msgid "Show Shipping Address"
+msgstr "配送先住所を表示"
+
+msgid "Show Customer Phone"
+msgstr "顧客の電話を表示"
+
+msgid "Show Customer Email"
+msgstr "顧客のメールを表示"
+
+msgid "Delivery Details"
+msgstr "配送の詳細"
+
+msgid "Show Delivery Date"
+msgstr "配送日を表示"
+
+msgid "Show Delivery Time"
+msgstr "配達時間を表示"
+
+msgid "Show Payment Method"
+msgstr "支払い方法を表示"
+
+msgid "Show Shipping Method"
+msgstr "配送方法を表示"
+
+msgid "Show Customer Note"
+msgstr "顧客メモを表示"
+
+msgid "Product Table"
+msgstr "商品テーブル"
+
+msgid "Show SKU"
+msgstr "SKUを表示"
+
+msgid "Show Product Code"
+msgstr "商品コードを表示"
+
+msgid "Show Barcode"
+msgstr "バーコードを表示"
+
+msgid "Show Quantity"
+msgstr "数量を表示"
+
+msgid "Show Product Price"
+msgstr "商品価格を表示"
+
+msgid "Show Discount"
+msgstr "割引を表示"
+
+msgid "Show Tax"
+msgstr "税金を表示"
+
+msgid "Tax / GST Details"
+msgstr "税金 / GSTの詳細"
+
+msgid "Show Tax Rate"
+msgstr "税率を表示"
+
+msgid "Footer & Terms Details"
+msgstr "フッターと条件の詳細"
+
+msgid "Show Footer"
+msgstr "フッターを表示"
+
+msgid "Show Terms & Conditions"
+msgstr "利用規約を表示"
+
+msgid "Show Return Policy"
+msgstr "返品ポリシーを表示"
+
+msgid "Enable Delivery Note"
+msgstr "配達メモを有効にする"
+
+msgid "Document Title"
+msgstr "文書タイトル"
+
+msgid "Next Delivery Note Number"
+msgstr "次の配達メモ番号"
+
+msgid "Show Delivery Note Number"
+msgstr "配達メモ番号を表示"
+
+msgid "Store Details"
+msgstr "店舗の詳細"
+
+msgid "Show Store Details"
+msgstr "店舗の詳細を表示"
+
+msgid "Product Details"
+msgstr "商品の詳細"
+
+msgid "Show Prices"
+msgstr "価格を表示"
+
+msgid "Footer Details"
+msgstr "フッターの詳細"
+
+msgid "Company / Store Information"
+msgstr "会社 / 店舗情報"
+
+msgid "Upload Logo"
+msgstr "ロゴをアップロード"
+
+msgid "Recommended size: 200 x 80px"
+msgstr "推奨サイズ: 200 x 80px"
+
+msgid "Choose Logo"
+msgstr "ロゴを選択"
+
+msgid "Store Name"
+msgstr "店舗名"
+
+msgid "Address"
+msgstr "住所"
+
+msgid "Primary Color"
+msgstr "主要色"
+
+msgid "Paper Size"
+msgstr "用紙サイズ"
+
+msgid "A4"
+msgstr "A4"
+
+msgid "A5"
+msgstr "A5"
+
+msgid "Letter"
+msgstr "レター"
+
+msgid "Phone"
+msgstr "電話"
+
+msgid "Email"
+msgstr "メール"
+
+msgid "Website"
+msgstr "ウェブサイト"
+
+msgid "Footer Settings"
+msgstr "フッター設定"
+
+msgid "Footer Text"
+msgstr "フッターのテキスト"
+
+msgid "Terms & Conditions"
+msgstr "利用規約"
+
+msgid "Return Policy"
+msgstr "返品ポリシー"
+
+msgid "Pending payment"
+msgstr "保留中の支払い"
+
+msgid "On hold"
+msgstr "保留中"
+
+msgid "Completed"
+msgstr "完了"
+
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+msgid "Failed"
+msgstr "失敗"
+
+msgid "Email Attachments"
+msgstr "メール添付ファイル"
+
+msgid "Invoice PDF"
+msgstr "請求書PDF"
+
+msgid "Adds the invoice as a PDF file."
+msgstr "請求書をPDFファイルとして追加します。"
+
+msgid "Delivery note PDF"
+msgstr "納品書PDF"
+
+msgid "Adds the delivery note as a PDF file."
+msgstr "納品書をPDFファイルとして追加します。"
+
+msgid "Customer emails only"
+msgstr "顧客のメールのみ"
+
+msgid "Admin and other internal emails will not get the PDFs."
+msgstr "管理者やその他の内部メールはPDFを受け取りません。"
+
+msgid "Show download links in email"
+msgstr "メールにダウンロードリンクを表示"
+
+msgid "Adds invoice and delivery note links inside the email body."
+msgstr "メール本文内に請求書および納品書のリンクを追加します。"
+
+msgid "Order statuses"
+msgstr "注文のステータス"
+
+msgid "Duplicate order"
+msgstr "重複注文"
+
+msgid "Duplicate Order"
+msgstr "重複注文"
+
+msgid "Duplicate"
+msgstr "重複"
+
+msgid "%d order duplicated successfully."
+msgstr "%d 件の注文が正常に重複されました。"
+
+msgid "Order duplicated successfully."
+msgstr "注文が正常に重複されました。"
+
+msgid "View new order"
+msgstr "新しい注文を見る"
+
+msgid "Duplicated from order #%s."
+msgstr "注文 #%s から重複しました。"
+
+msgid ""
+"Duplicate WooCommerce orders from the orders list or the single order screen."
+msgstr "注文リストまたは単一注文画面からWooCommerceの注文を重複します。"
+
+msgid "Duplicate Order Notes"
+msgstr "重複注文のメモ"
+
+msgid "Duplicate Coupons"
+msgstr "重複クーポン"
+
+msgid "Duplicate Fees"
+msgstr "重複料金"
+
+msgid "Duplicate Shipping"
+msgstr "重複配送"
+
+msgid "Duplicated Order Status"
+msgstr "重複した注文ステータス"
+
+msgid "Pending Payment"
+msgstr "入金待ち"
+
+msgid "ElevateStore: could not read the uploaded file."
+msgstr "ElevateStore: アップロードされたファイルを読み取れませんでした。"
+
+msgid "ElevateStore: this SVG file contains scripting and cannot be uploaded."
+msgstr ""
+"ElevateStore: このSVGファイルにはスクリプトが含まれており、アップロードできませ"
+"ん。"
+
+msgid "Choose a badge to display for this product."
+msgstr "この製品に表示するバッジを選択してください。"
+
+msgid "Custom Badge Text"
+msgstr "カスタムバッジテキスト"
+
+msgid "Shown only when \"Custom\" is selected above."
+msgstr "\"カスタム\"が上で選択されている場合にのみ表示されます。"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Sale"
+msgstr "セール"
+
+msgid "New"
+msgstr "新着"
+
+msgid "Featured"
+msgstr "特集"
+
+msgid "Bestseller"
+msgstr "ベストセラー"
+
+msgid "Low Stock"
+msgstr "在庫低"
+
+msgid "New Trending"
+msgstr "新しいトレンド"
+
+msgid "Recently Added"
+msgstr "最近追加された"
+
+msgid "Out of Stock"
+msgstr "在庫切れ"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Badge Design"
+msgstr "バッジデザイン"
+
+msgid ""
+"Add manual, automatic and dynamic badges to your products with full control over "
+"appearance and placement."
+msgstr "外観と配置を完全に制御して、手動、自動、動的バッジを製品に追加します。"
+
+msgid "Badge Appearance"
+msgstr "バッジの外観"
+
+msgid "Scheduling"
+msgstr "スケジューリング"
+
+msgid "Badge Sources"
+msgstr "バッジソース"
+
+msgid "Choose which badge sources are allowed to appear on your products."
+msgstr "製品に表示されるバッジソースを選択してください。"
+
+msgid "Enable Manual Badges"
+msgstr "手動バッジを有効にする"
+
+msgid ""
+"Turn this on to choose badges for individual products from Product Edit → "
+"Inventory → Badge."
+msgstr ""
+"これをオンにすると、製品編集 → 在庫 → バッジから各製品のバッジを選択できます。"
+
+msgid "Enable Badge Content"
+msgstr "バッジコンテンツを有効にする"
+
+msgid ""
+"Turn this on to display Badge Content on your products. You can choose a custom "
+"badge design and customize its text, colors, and appearance from Badge "
+"Appearance."
+msgstr ""
+"これをオンにすると、製品にバッジコンテンツを表示できます。バッジの外観からカスタ"
+"ムバッジデザインを選択し、テキスト、色、外観をカスタマイズできます。"
+
+msgid "Enable Automatic Badges"
+msgstr "自動バッジを有効にする"
+
+msgid ""
+"Turn this on to automatically show badges when products match the selected badge "
+"rules."
+msgstr ""
+"これをオンにすると、製品が選択したバッジルールに一致する場合に自動的にバッジが表"
+"示されます。"
+
+msgid "Automatic Badge Rules"
+msgstr "自動バッジルール"
+
+msgid "Automatically display a badge on products that match these conditions."
+msgstr "これらの条件に一致する製品に自動的にバッジを表示します。"
+
+msgid ""
+"Only one automatic badge rule can be active at a time. Turn off the current one "
+"first."
+msgstr ""
+"同時に一つの自動バッジルールだけがアクティブであることができます。現在のルールを"
+"まずオフにしてください。"
+
+msgid "Sale Badge"
+msgstr "セールバッジ"
+
+msgid "New Arrival Badge"
+msgstr "新着バッジ"
+
+msgid "Featured Badge"
+msgstr "注目バッジ"
+
+msgid ""
+"Shows automatically on products marked as Featured (Product edit screen -> "
+"Catalog visibility -> Featured)."
+msgstr ""
+"注目としてマークされた商品の自動表示 (商品編集画面 -> カタログの表示 -> 注目)."
+
+msgid "Best Seller Badge"
+msgstr "ベストセラーバッジ"
+
+msgid "Low Stock Badge"
+msgstr "在庫不足バッジ"
+
+msgid ""
+"Shows automatically when a product's stock quantity drops to or below your "
+"WooCommerce \"Low stock threshold\" (Settings -> Products -> Inventory). "
+"Requires \"Manage stock?\" to be enabled on the product."
+msgstr ""
+"商品の在庫数量が WooCommerce の「在庫不足の閾値」（設定 -> 商品 -> 在庫）以下に下"
+"がると自動表示されます。商品に「在庫管理」を有効にする必要があります。"
+
+msgid "Out of Stock Badge"
+msgstr "在庫切れバッジ"
+
+msgid "Trending Badge"
+msgstr "トレンドバッジ"
+
+msgid "Recently Added Badge"
+msgstr "最近追加されたバッジ"
+
+msgid "Popular Badge"
+msgstr "人気バッジ"
+
+msgid "Where to Show Badges"
+msgstr "バッジの表示場所"
+
+msgid "Choose where badges are allowed to appear across your store."
+msgstr "ストア全体でバッジを表示できる場所を選択してください。"
+
+msgid "Shop Page"
+msgstr "ショップページ"
+
+msgid "Category Page"
+msgstr "カテゴリーページ"
+
+msgid "Related Products"
+msgstr "関連商品"
+
+msgid "Badge Content Type"
+msgstr "バッジのコンテンツタイプ"
+
+msgid "Use a colored text badge, or swap in a graphic image badge instead."
+msgstr ""
+"カラーテキストバッジを使用するか、グラフィックイメージバッジに切り替えます。"
+
+msgid "These settings are available when Automatic Badge is turned off."
+msgstr "これらの設定は、オートマチックバッジがオフになっているときに利用できます。"
+
+msgid ""
+"Badge Content is currently disabled. Turn on \"Enable Badge Content\" under "
+"Badge Sources in General Settings to unlock and use these settings."
+msgstr ""
+"バッジコンテンツは現在無効です。一般設定のバッジソースで「バッジコンテンツを有効"
+"にする」をオンにして、これらの設定をアンロックして使用してください。"
+
+msgid "Text Badge"
+msgstr "テキストバッジ"
+
+msgid "A colored label with your own text"
+msgstr "自分のテキストを含むカラーレーベル"
+
+msgid "Image Badge"
+msgstr "画像バッジ"
+
+msgid "Upload your own graphic instead"
+msgstr "代わりに自分のグラフィックをアップロード"
+
+msgid "Badge Designs"
+msgstr "バッジデザイン"
+
+msgid "Badge Text"
+msgstr "バッジテキスト"
+
+msgid "Enter the text you want to display on the badge"
+msgstr "バッジに表示したいテキストを入力してください"
+
+msgid "Background Color"
+msgstr "背景色"
+
+msgid "Text Color"
+msgstr "テキスト色"
+
+msgid "Badge Shadow"
+msgstr "バッジの影"
+
+msgid "Custom Image"
+msgstr "カスタム画像"
+
+msgid "Upload the image you want to use for this badge."
+msgstr "このバッジに使用したい画像をアップロードしてください。"
+
+msgid "Upload Badge"
+msgstr "バッジをアップロード"
+
+msgid "Replace Badge"
+msgstr "バッジを置き換える"
+
+msgid "Remove Badge"
+msgstr "バッジを削除"
+
+msgid "Supported: SVG, PNG, WebP, JPEG"
+msgstr "サポートされている形式: SVG, PNG, WebP, JPEG"
+
+msgid "Recommended: 256×256 transparent image"
+msgstr "推奨: 256×256の透明な画像"
+
+msgid "Look & Feel"
+msgstr "見た目と雰囲気"
+
+msgid "Choose how your badge looks and where it appears on your products."
+msgstr "バッジの見た目と製品上での表示位置を選択してください。"
+
+msgid "Select where you want this badge to appear on your products."
+msgstr "このバッジを製品上に表示する位置を選択してください。"
+
+msgid "All Products"
+msgstr "すべての製品"
+
+msgid "On Sale"
+msgstr "セール中"
+
+msgid "New Arrival"
+msgstr "新着"
+
+msgid "Best Seller"
+msgstr "ベストセラー"
+
+msgid "Trending"
+msgstr "トレンド"
+
+msgid "Popular"
+msgstr "人気"
+
+msgid "Badge Size"
+msgstr "バッジのサイズ"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Badge Position"
+msgstr "バッジの位置"
+
+msgid "Top Left"
+msgstr "左上"
+
+msgid "Top Right"
+msgstr "右上"
+
+msgid "Bottom Left"
+msgstr "左下"
+
+msgid "Bottom Right"
+msgstr "右下"
+
+msgid "Badge Animation"
+msgstr "バッジのアニメーション"
+
+msgid "Fade"
+msgstr "フェード"
+
+msgid "Bounce"
+msgstr "バウンス"
+
+msgid "Pulse"
+msgstr "パルス"
+
+msgid "Badge Scheduling"
+msgstr "バッジのスケジューリング"
+
+msgid "Set a start and end date to control when your badges are displayed."
+msgstr "バッジが表示される日時を制御するために、開始日と終了日を設定してください。"
+
+msgid "Enable Scheduling"
+msgstr "スケジューリングを有効にする"
+
+msgid ""
+"Your badge will show at the Start Date/Time and hide at the End Date/Time "
+"automatically."
+msgstr "あなたのバッジは開始日時に表示され、終了日時に自動的に隠れます。"
+
+msgid "Schedule times follow your WordPress timezone: %1$s (%2$s)."
+msgstr "スケジュール時間はあなたのWordPressタイムゾーンに従います: %1$s (%2$s)。"
+
+msgid "Current Status"
+msgstr "現在のステータス"
+
+msgid ""
+"Shows whether your badge schedule is currently active, waiting to start, or has "
+"ended."
+msgstr ""
+"あなたのバッジスケジュールが現在アクティブであるか、開始待ちであるか、または終了"
+"したかを示します。"
+
+msgid "Start Date"
+msgstr "開始日"
+
+msgid "End Date"
+msgstr "終了日"
+
+msgid ""
+"Your Product Code \"%1$s\" contains a character that %3$s does not support. We "
+"created a compatible barcode value \"%2$s\" automatically. Your Product Code "
+"remains unchanged."
+msgstr ""
+"あなたの製品コード \"%1$s\" には %3$s がサポートしていない文字が含まれています。"
+"互換性のあるバーコード値 \"%2$s\" を自動的に作成しました。あなたの製品コードは変"
+"更されていません。"
+
+msgid "Value must be printable ASCII characters (32-126)."
+msgstr "値は印刷可能なASCII文字（32〜126）でなければなりません。"
+
+msgid ""
+"Code 39 (in this plugin) supports only A-Z and 0-9 characters. Use Code 128 for "
+"codes with other characters."
+msgstr ""
+"このプラグインのコード39はA-Zおよび0-9の文字のみをサポートします。他の文字を含む"
+"コードにはコード128を使用してください。"
+
+msgid ""
+"EAN-13 requires 12 or 13 numeric digits (the 13th must be a valid check digit)."
+msgstr ""
+"EAN-13は12または13桁の数字が必要です（13桁目は有効なチェックデジットでなければな"
+"りません）。"
+
+msgid "EAN-8 requires 7 or 8 numeric digits (the 8th must be a valid check digit)."
+msgstr ""
+"EAN-8は7または8桁の数字が必要です（8桁目は有効なチェックデジットでなければなりま"
+"せん）。"
+
+msgid "Print Label"
+msgstr "ラベルを印刷"
+
+msgid "Print Barcode Labels"
+msgstr "バーコードラベルを印刷"
+
+msgid "You are not allowed to print barcode labels."
+msgstr "バーコードラベルを印刷することは許可されていません。"
+
+msgid "Barcode Labels"
+msgstr "バーコードラベル"
+
+msgid ""
+"One or more selected products are invalid or you do not have permission to "
+"access them."
+msgstr "選択した商品が無効であるか、アクセスする権限がありません。"
+
+msgid "Please select at least one product to print barcode labels."
+msgstr "バーコードラベルを印刷するために、少なくとも1つの商品を選択してください。"
+
+msgid ""
+"One or more selected products are invalid. Please select the products again and "
+"try printing the barcode labels."
+msgstr ""
+"選択した商品が無効です。商品を再度選択し、バーコードラベルの印刷を試みてくださ"
+"い。"
+
+msgid ""
+"You are not allowed to print barcode labels for one or more selected products."
+msgstr ""
+"選択した1つ以上の商品について、バーコードラベルを印刷することは許可されていませ"
+"ん。"
+
+msgid ""
+"Security check failed. Please return to the Products page and try printing the "
+"barcode labels again."
+msgstr ""
+"セキュリティチェックに失敗しました。製品ページに戻って、もう一度バーコードラベル"
+"の印刷を試みてください。"
+
+msgid ""
+"No products were selected for barcode printing. Please return to the Products "
+"page and select at least one product."
+msgstr ""
+"バーコード印刷のために選択された商品がありません。製品ページに戻って、少なくとも1"
+"つの商品を選択してください。"
+
+msgid "Value cannot be empty."
+msgstr "値は空にできません。"
+
+msgid ""
+"Value is too long to encode as a QR code (max 134 bytes with this generator)."
+msgstr ""
+"値がQRコードとしてエンコードするには長すぎます（このジェネレーターでは最大134バイ"
+"ト）。"
+
+msgid ""
+"UPC-A requires 11 or 12 numeric digits (the 12th must be a valid check digit)."
+msgstr ""
+"UPC-Aは11または12桁の数字が必要です（12桁目は有効なチェックデジットでなければなり"
+"ません）。"
+
+msgid ""
+"UPC-E requires an 8-digit numeric code (system digit + 6 data digits + check "
+"digit)."
+msgstr ""
+"UPC-Eは8桁の数字コードが必要です（システム桁 + 6桁のデータ + チェックデジット）。"
+
+msgid ""
+"No barcodes to print. Make sure the selected products have a Product Code "
+"assigned."
+msgstr ""
+"印刷するバーコードがありません。選択した商品に製品コードが割り当てられていること"
+"を確認してください。"
+
+msgid ""
+"Generate a barcode from each product's Product Code, in the format of your "
+"choice."
+msgstr "各商品の製品コードから、選択したフォーマットでバーコードを生成します。"
+
+msgid "Advanced Settings"
+msgstr "詳細設定"
+
+msgid ""
+"Barcodes are generated from the Product Code stored by the Advanced Product Code "
+"module, so make sure a product has a code assigned before expecting a barcode."
+msgstr ""
+"バーコードは、詳細製品コードモジュールによって格納された製品コードから生成される"
+"ため、バーコードを期待する前に製品にコードが割り当てられていることを確認してくだ"
+"さい。"
+
+msgid "Barcode Label"
+msgstr "バーコードラベル"
+
+msgid ""
+"Set the label shown above the barcode on the Product Edit and Variation Edit "
+"pages. The default label is Barcode."
+msgstr ""
+"商品編集ページおよびバリエーション編集ページに表示されるバーコードの上に表示され"
+"るラベルを設定します。デフォルトのラベルはバーコードです。"
+
+msgid "Label Text"
+msgstr "ラベルテキスト"
+
+msgid "Barcode Type"
+msgstr "バーコードタイプ"
+
+msgid ""
+"Choose one barcode type for your entire store. Changing it updates every barcode "
+"the plugin generates."
+msgstr ""
+"店舗全体で1つのバーコードタイプを選択します。これを変更すると、プラグインが生成す"
+"るすべてのバーコードが更新されます。"
+
+msgid "Where to Show Barcodes"
+msgstr "バーコードを表示する場所"
+
+msgid "Choose where barcodes are allowed to appear across your store."
+msgstr "店舗全体でバーコードが表示される場所を選択します。"
+
+msgid "Single Product Page"
+msgstr "単一商品ページ"
+
+msgid "Admin Orders"
+msgstr "管理者注文"
+
+msgid "Barcode Labels (Bulk Print)"
+msgstr "バーコードラベル（バルク印刷）"
+
+msgid "Text & Labels"
+msgstr "テキストとラベル"
+
+msgid "Show Human Readable Text"
+msgstr "人間が読めるテキストを表示"
+
+msgid "Show Product Name"
+msgstr "商品名を表示"
+
+msgid "Invalid prefix for %s. Only letters, numbers and hyphens are allowed."
+msgstr ""
+"%s の無効なプレフィックスです。文字、数字、ハイフンのみが許可されています。"
+
+msgid "Enter unique product code."
+msgstr "ユニークな商品コードを入力してください。"
+
+msgid "%d product code generated successfully."
+msgstr "%d の商品コードが正常に生成されました。"
+
+msgid "%d product code deleted successfully."
+msgstr "%d の商品コードが正常に削除されました。"
+
+msgid "Generate Product Codes"
+msgstr "商品コードを生成"
+
+msgid "Delete Product Codes"
+msgstr "商品コードを削除"
+
+msgid "All Product Codes"
+msgstr "すべての商品コード"
+
+msgid "Has Product Code"
+msgstr "商品コードあり"
+
+msgid "No Product Code"
+msgstr "商品コードなし"
+
+msgid "Add and manage product codes with auto generation support."
+msgstr "自動生成サポートを使って商品コードを追加および管理します。"
+
+msgid "Code Labels"
+msgstr "コードラベル"
+
+msgid "Field Title"
+msgstr "フィールドタイトル"
+
+msgid "Displayed as the Product Code label on the product edit page."
+msgstr "商品編集ページで商品コードラベルとして表示されます。"
+
+msgid "Products Column Title"
+msgstr "製品列タイトル"
+
+msgid ""
+"Displayed as the Product Code column heading in the WooCommerce Products list."
+msgstr "WooCommerce製品リストの製品コード列の見出しとして表示されます。"
+
+msgid "Auto-Generate Product Code for New Products"
+msgstr "新しい製品のための製品コードを自動生成"
+
+msgid ""
+"Automatically generates a unique Product Code when a new product is created "
+"without a manually entered Product Code. The configured Prefix is used when "
+"available."
+msgstr ""
+"手動で入力された製品コードなしで新しい製品が作成されると、一意の製品コードが自動"
+"的に生成されます。設定された接頭辞が利用可能な場合に使用されます。"
+
+msgid "Auto-Generate Product Codes in Bulk"
+msgstr "製品コードを一括自動生成"
+
+msgid ""
+"Automatic product codes are generated using the \"Generate Product Codes\" bulk "
+"action on the Products page."
+msgstr ""
+"製品ページの「製品コード生成」一括アクションを使用して自動的に製品コードが生成さ"
+"れます。"
+
+msgid "Enable Auto Generate Simple Product Code"
+msgstr "シンプルな製品コードを自動生成を有効にする"
+
+msgid "Simple Product Code Prefix"
+msgstr "シンプルな製品コード接頭辞"
+
+msgid ""
+"Used only for auto-generated product codes. Example: SIM- → generates codes like "
+"SIM-{Product ID}."
+msgstr ""
+"自動生成された製品コードのみに使用されます。例：SIM- → SIM-{製品ID}のようなコード"
+"を生成します。"
+
+msgid "Enable Auto Generate Variation Product Code"
+msgstr "バリエーション製品コードを自動生成を有効にする"
+
+msgid "Variable Product Code Prefix"
+msgstr "可変製品コード接頭辞"
+
+msgid ""
+"Used only for auto-generated product codes. Example: VAR- → generates codes like "
+"VAR-{Product ID}."
+msgstr ""
+"自動生成された製品コードのみに使用されます。例：VAR- → VAR-{製品ID}のようなコード"
+"を生成します。"
+
+msgid "Enable Auto Generate Grouped Product Code"
+msgstr "グループ化された製品コードを自動生成を有効にする"
+
+msgid "Grouped Product Code Prefix"
+msgstr "グループ化された製品コード接頭辞"
+
+msgid ""
+"Used only for auto-generated product codes. Example: GRP- → generates codes like "
+"GRP-{Product ID}."
+msgstr ""
+"自動生成された製品コードのみに使用されます。例：GRP- → GRP-{製品ID}のようなコード"
+"を生成します。"
+
+msgid "Enable Auto Generate External Product Code"
+msgstr "外部製品コードを自動生成を有効にする"
+
+msgid "External Product Code Prefix"
+msgstr "外部製品コード接頭辞"
+
+msgid ""
+"Used only for auto-generated product codes. Example: EXT- → generates codes like "
+"EXT-{Product ID}."
+msgstr ""
+"自動生成された製品コードのみに使用されます。例：EXT- → EXT-{製品ID}のようなコード"
+"を生成します。"
+
+msgid "Where to Show Product Codes"
+msgstr "製品コードを表示する場所"
+
+msgid "Choose where you want to display product codes."
+msgstr "製品コードを表示したい場所を選択してください。"
+
+msgid "Show Bulk Code Actions"
+msgstr "一括コードアクションを表示"
+
+msgid "Show or hide the Generate a Code and Delete Code bulk actions."
+msgstr ""
+"コードを生成するおよびコードを削除する一括アクションを表示または非表示にします。"
+
+msgid "Hide Product Code When Empty"
+msgstr "空の時に製品コードを非表示"
+
+msgid "Product Admin Column"
+msgstr "製品管理列"
+
+msgid "Order Emails"
+msgstr "注文メール"
+
+msgid "Close notification"
+msgstr "通知を閉じる"
+
+msgid "Close chat"
+msgstr "チャットを閉じる"
+
+msgid "Invalid module."
+msgstr "無効なモジュールです。"
+
+msgid "Allow customers to contact or place product enquiries through WhatsApp."
+msgstr ""
+"顧客がWhatsAppを通じてお問い合わせや製品に関する問い合わせを行うことを許可しま"
+"す。"
+
+msgid "Chat Window"
+msgstr "チャットウィンドウ"
+
+msgid "Floating WhatsApp Button"
+msgstr "浮動WhatsAppボタン"
+
+msgid ""
+"Configure the appearance, message, and position of your floating WhatsApp button."
+msgstr "浮動WhatsAppボタンの外観、メッセージ、および位置を設定します。"
+
+msgid "Enable Floating Button"
+msgstr "浮動ボタンを有効にする"
+
+msgid "WhatsApp Number"
+msgstr "WhatsApp番号"
+
+msgid "Enter your WhatsApp number with country code."
+msgstr "国コードを含むWhatsApp番号を入力してください。"
+
+msgid "Default Message"
+msgstr "デフォルトメッセージ"
+
+msgid "This message will be pre-filled when WhatsApp opens."
+msgstr "WhatsAppが開くときにこのメッセージが事前に入力されます。"
+
+msgid "You can use vars"
+msgstr "変数を使用できます"
+
+msgid "Click a variable to insert it into the message."
+msgstr "変数をクリックしてメッセージに挿入します。"
+
+msgid "Pre-filled text in the first message the user will send you."
+msgstr "ユーザーが最初に送信するメッセージに事前に入力されたテキスト。"
+
+msgid "Floating Button Text"
+msgstr "浮動ボタンのテキスト"
+
+msgid "Text displayed on the WhatsApp button."
+msgstr "WhatsAppボタンに表示されるテキスト。"
+
+msgid "WhatsApp Icon"
+msgstr "WhatsAppアイコン"
+
+msgid "Default icon used for the WhatsApp button."
+msgstr "WhatsAppボタンに使用されるデフォルトアイコン。"
+
+msgid "Default WhatsApp Icon"
+msgstr "デフォルトWhatsAppアイコン"
+
+msgid "Used for the floating WhatsApp button."
+msgstr "浮動WhatsAppボタンに使用されます。"
+
+msgid "Text shown when the customer hovers over the WhatsApp button."
+msgstr "顧客がWhatsAppボタンにマウスオーバーしたときに表示されるテキスト。"
+
+msgid "Button Position"
+msgstr "ボタンの位置"
+
+msgid "Choose where the floating WhatsApp button appears on the site."
+msgstr "浮動WhatsAppボタンがサイト上に表示される場所を選択します。"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Right"
+msgstr "右"
+
+msgid "Chat Window Settings"
+msgstr "チャットウィンドウ設定"
+
+msgid "Configure the chat popup that appears before WhatsApp opens."
+msgstr "WhatsAppが開く前に表示されるチャットポップアップを設定します。"
+
+msgid "Enable Chat Window"
+msgstr "チャットウィンドウを有効にする"
+
+msgid "Call to Action"
+msgstr "行動を促すメッセージ"
+
+msgid "Message displayed before the user opens WhatsApp."
+msgstr "ユーザーがWhatsAppを開く前に表示されるメッセージ。"
+
+msgid "Hi! How can we help you today?"
+msgstr "こんにちは！今日はどのようにお手伝いできますか？"
+
+msgid "Define an attractive message that encourages users to contact you."
+msgstr "ユーザーに連絡を促す魅力的なメッセージを定義します。"
+
+msgid "Available variables:"
+msgstr "利用可能な変数："
+
+msgid "Chat Button Text"
+msgstr "チャットボタンのテキスト"
+
+msgid "Text displayed on the Chat Window button."
+msgstr "チャットウィンドウボタンに表示されるテキスト。"
+
+msgid "User Approval"
+msgstr "ユーザー承認"
+
+msgid "User approval is required before enabling the contact button."
+msgstr "連絡ボタンを有効にする前にユーザーの承認が必要です。"
+
+msgid "Opt-in Text"
+msgstr "オプトインテキスト"
+
+msgid "I agree to be contacted through WhatsApp."
+msgstr "WhatsAppを通じて連絡されることに同意します。"
+
+msgid "Add legal or consent information about how the user’s contact will be used."
+msgstr ""
+"ユーザーの連絡先がどのように使用されるかについての法的または同意情報を追加しま"
+"す。"
+
+msgid "Auto Open"
+msgstr "自動オープン"
+
+msgid "Automatically show the Chat Window after a delay."
+msgstr "遅延後にチャットウィンドウを自動的に表示します。"
+
+msgid "Auto Open Delay"
+msgstr "自動オープン遅延"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "Minimum Pages Visited"
+msgstr "訪問した最小ページ数"
+
+msgid "pages"
+msgstr "ページ"
+
+msgid "Notification Bubble"
+msgstr "通知バブル"
+
+msgid "Show a notification bubble near the WhatsApp button."
+msgstr "WhatsAppボタンの近くに通知バブルを表示します。"
+
+msgid "Notification Text"
+msgstr "通知テキスト"
+
+msgid "Text displayed inside the notification bubble."
+msgstr "通知バブル内に表示されるテキスト。"
+
+msgid "Display Delay"
+msgstr "表示遅延"
+
+msgid "Time before the notification bubble appears."
+msgstr "通知バブルが表示される前の時間。"
+
+msgid "Choose where and on which devices the WhatsApp button should appear."
+msgstr "WhatsAppボタンが表示される場所とデバイスを選択します。"
+
+msgid "Show On"
+msgstr "表示場所"
+
+msgid "Product Pages"
+msgstr "製品ページ"
+
+msgid "General Pages"
+msgstr "一般ページ"
+
+msgid "Devices"
+msgstr "デバイス"
+
+msgid "Show on Mobile"
+msgstr "モバイルに表示"
+
+msgid "Show on Desktop"
+msgstr "デスクトップに表示"
+
+msgctxt "Order status"
+msgid "Draft"
+msgstr "ドラフト"
